@@ -3,7 +3,7 @@
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
@@ -12,7 +12,7 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 Get status of an executed RTR administrator command on a single host.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
 | :white_check_mark: | __sequence_id__ | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences |
@@ -20,21 +20,21 @@ Get status of an executed RTR administrator command on a single host.
 Execute a RTR administrator command on a single host.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `cp` - `encrypt` - `env` - `eventlog` - `filehash` - `get` - `getsid` - `help` - `history` - `ipconfig` - `kill` - `ls` - `map` - `memdump` - `mkdir` - `mount` - `mv` - `netstat` - `ps` - `put` - `reg query` - `reg set` - `reg delete` - `reg load` - `reg unload` - `restart` - `rm` - `run` - `runscript` - `shutdown` - `unmap` - `xmemdump` - `zip`  Required values.  The rest of the fields are unused. **`base_command`** Active-Responder command type we are going to execute, for example: `get` or `cp`.  Refer to the RTR documentation for the full list of commands. **`command_string`** Full command string for the command. For example  `get some_file.txt` **`session_id`** RTR session ID to run the command on |
 ## RTR-GetPut-Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | File IDs |
 ## RTR-CreatePut-Files
 Upload a new put-file to use for the RTR `put` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __file__ | formData | _file_ | put-file to upload |
 | :white_check_mark: | __description__ | formData | _string_ | File description |
@@ -44,21 +44,21 @@ Upload a new put-file to use for the RTR `put` command.
 Delete a put-file based on the ID given.  Can only delete one file at a time.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | File id |
 ## RTR-GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | File IDs |
 ## RTR-CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __file__ | formData | _file_ | custom-script file to upload.  These should be powershell scripts. |
 | :white_check_mark: | __description__ | formData | _string_ | File description |
@@ -71,14 +71,14 @@ Upload a new custom-script to use for the RTR `runscript` command.
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | File id |
 ## RTR-UpdateScripts
 Upload a new scripts to replace an existing one.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | formData | _string_ | ID to update |
 | | __file__ | formData | _file_ | custom-script file to upload.  These should be powershell scripts. |
@@ -92,7 +92,7 @@ Upload a new scripts to replace an existing one.
 Get a list of put-file ID's that are available to the user for the `put` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __filter__ | query | _string_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
@@ -102,7 +102,7 @@ Get a list of put-file ID's that are available to the user for the `put` command
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __filter__ | query | _string_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |

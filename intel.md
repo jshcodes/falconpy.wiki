@@ -3,7 +3,7 @@
 Get info about actors that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return actors from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of actors to return. The value must be between 1 and 5000. |
@@ -15,7 +15,7 @@ Get info about actors that match provided FQL filters.
 Get info about indicators that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return indicators from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of indicators to return. The number must be between 1 and 50000 |
@@ -27,7 +27,7 @@ Get info about indicators that match provided FQL filters.
 Get info about reports that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return reports from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of reports to return. The value must be between 1 and 5000. |
@@ -39,7 +39,7 @@ Get info about reports that match provided FQL filters.
 Retrieve specific actors using their actor IDs.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the actors you want to retrieve. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
@@ -47,21 +47,21 @@ Retrieve specific actors using their actor IDs.
 Retrieve specific indicators using their indicator IDs.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 ## GetIntelReportPDF
 Return a Report PDF attachment
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | The ID of the report you want to download as a PDF. |
 ## GetIntelReportEntities
 Retrieve specific reports using their report IDs.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the reports you want to retrieve. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
@@ -69,7 +69,7 @@ Retrieve specific reports using their report IDs.
 Download earlier rule sets.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __Accept__ | header | _string_ | Choose the format you want the rule set in. |
 | :white_check_mark: | __id__ | query | _integer_ | The ID of the rule set. |
@@ -78,7 +78,7 @@ Download earlier rule sets.
 Download the latest rule set.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __Accept__ | header | _string_ | Choose the format you want the rule set in. |
 | :white_check_mark: | __type__ | query | _string_ | The rule news report type. Accepted values:  snort-suricata-master  snort-suricata-update  snort-suricata-changelog  yara-master  yara-update  yara-changelog  common-event-format  netwitness |
@@ -87,14 +87,14 @@ Download the latest rule set.
 Retrieve details for rule sets for the specified ids.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The ids of rules to return. |
 ## QueryIntelActorIds
 Get actor IDs that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return actors IDs from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of actor IDs to return. The value must be between 1 and 5000. |
@@ -105,7 +105,7 @@ Get actor IDs that match provided FQL filters.
 Get indicators IDs that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return indicator IDs from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of indicator IDs to return. The number must be between 1 and 50000 |
@@ -117,7 +117,7 @@ Get indicators IDs that match provided FQL filters.
 Get report IDs that match provided FQL filters.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return report IDs from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of report IDs to return. The value must be between 1 and 5000. |
@@ -128,7 +128,7 @@ Get report IDs that match provided FQL filters.
 Search for rule IDs that match provided filter criteria.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | Set the starting row number to return reports from. Defaults to 0. |
 | | __limit__ | query | _integer_ | The number of rule IDs to return. Defaults to 10. |

@@ -3,7 +3,7 @@
 Retrieves the file associated with the given ID (SHA256)
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
@@ -12,7 +12,7 @@ Retrieves the file associated with the given ID (SHA256)
 Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __body__ | body | _string_ | Content of the uploaded sample in binary format. For example, use `--data-binary @$FILE_PATH` when using cURL. Max file size: 100 MB.  Accepted file formats:  - Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc. - Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` - PDF - APK - Executable JAR - Windows script component: `.sct` - Windows shortcut: `.lnk` - Windows help: `.chm` - HTML application: `.hta` - Windows script file: `.wsf` - Javascript: `.js` - Visual Basic: `.vbs`,  `.vbe` - Shockwave Flash: `.swf` - Perl: `.pl` - Powershell: `.ps1`, `.psd1`, `.psm1` - Scalable vector graphics: `.svg` - Python: `.py` - Linux ELF executables - Email files: MIME RFC 822 `.eml`, Outlook `.msg`. |
@@ -24,7 +24,7 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 Removes a sample, including file, meta and submissions from the collection
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |

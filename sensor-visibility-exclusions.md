@@ -3,21 +3,21 @@
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to retrieve |
 ## createSVExclusionsV1
 Create the sensor visibility exclusions
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 ## deleteSensorVisibilityExclusionsV1
 Delete the sensor visibility exclusions by id
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to delete |
 | | __comment__ | query | _string_ | Explains why this exclusions was deleted |
@@ -25,6 +25,6 @@ Delete the sensor visibility exclusions by id
 Update the sensor visibility exclusions
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 

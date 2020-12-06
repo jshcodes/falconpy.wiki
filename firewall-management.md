@@ -3,63 +3,63 @@
 Aggregate events for customer
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Query criteria and settings |
 ## aggregate-policy-rules
 Aggregate rules within a policy for customer
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Query criteria and settings |
 ## aggregate-rule-groups
 Aggregate rule groups for customer
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Query criteria and settings |
 ## aggregate-rules
 Aggregate rules for customer
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Query criteria and settings |
 ## get-events
 Get events entities by ID and optionally version
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The events to retrieve, identified by ID |
 ## get-firewall-fields
 Get the firewall field specifications by ID
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the rule types to retrieve |
 ## get-platforms
 Get platforms by ID, e.g., windows or mac or droid
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the platforms to retrieve |
 ## get-policy-containers
 Get policy container entities by policy ID
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The policy container(s) to retrieve, identified by policy ID |
 ## update-policy-container
 Update an identified policy container
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user id |
 | :white_check_mark: | __body__ | body | _string_ 
@@ -67,14 +67,14 @@ Update an identified policy container
 Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order.
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the rule groups to retrieve |
 ## create-rule-group
 Create new rule group on a platform for a customer with a name and description, and return the ID
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user id |
 | | __clone_id__ | query | _string_ | A rule group ID from which to copy rules. If this is provided then the 'rules' property of the body is ignored. |
@@ -85,7 +85,7 @@ Create new rule group on a platform for a customer with a name and description, 
 Delete rule group entities by ID
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user id |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the rule groups to be deleted |
@@ -94,7 +94,7 @@ Delete rule group entities by ID
 Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user id |
 | | __comment__ | query | _string_ | Audit log comment for this action |
@@ -103,14 +103,14 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string)
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The rules to retrieve, identified by ID |
 ## query-events
 Find all event IDs matching the query with filter
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __sort__ | query | _string_ | Possible order by fields:  |
 | | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: enabled, platform, name, description, etc TODO. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
@@ -122,7 +122,7 @@ Find all event IDs matching the query with filter
 Get the firewall field specification IDs for the provided platform
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __platform_id__ | query | _string_ | Get fields configuration for this platform |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
@@ -131,7 +131,7 @@ Get the firewall field specification IDs for the provided platform
 Get the list of platform names
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | Number of ids to return. |
@@ -139,7 +139,7 @@ Get the list of platform names
 Find all firewall rule IDs matching the query with filter, and return them in precedence order
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __id__ | query | _string_ | The ID of the policy container within which to query |
 | | __sort__ | query | _string_ | Possible order by fields:  |
@@ -151,7 +151,7 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 Find all rule group IDs matching the query with filter
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __sort__ | query | _string_ | Possible order by fields:  |
 | | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: enabled, platform, name, description, etc TODO. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
@@ -163,7 +163,7 @@ Find all rule group IDs matching the query with filter
 Find all rule IDs matching the query with filter
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
+| Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __sort__ | query | _string_ | Possible order by fields:  |
 | | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: enabled, platform, name, description, etc TODO. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
