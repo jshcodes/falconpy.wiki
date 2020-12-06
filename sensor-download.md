@@ -49,7 +49,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DownloadSensorInstallerById',)
+PARAMS={
+    'id': 'string'
+}
+
+response = falcon.command('DownloadSensorInstallerById', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```

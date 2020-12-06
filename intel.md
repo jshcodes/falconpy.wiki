@@ -125,7 +125,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIntelActorEntities', ids='comma delimit')
+PARAMS={
+    'fields': [ array ],
+}
+
+response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -169,7 +173,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIntelReportPDF',)
+PARAMS={
+    'id': 'string'
+}
+
+response = falcon.command('GetIntelReportPDF', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -192,7 +200,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIntelReportEntities', ids='comma delimit')
+PARAMS={
+    'fields': [ array ],
+}
+
+response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -218,7 +230,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'id': integer,
-    'format': 'string',
+    'format': 'string'
 }
 
 response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers={})
@@ -247,7 +259,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'type': 'string',
-    'format': 'string',
+    'format': 'string'
 }
 
 response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers={})

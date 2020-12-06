@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchAdminCmd', parameters=PARAMS, body={})

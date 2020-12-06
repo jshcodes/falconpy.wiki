@@ -19,7 +19,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'action_name': 'string',
+    'action_name': 'string'
 }
 
 response = falcon.command('PerformActionV2', parameters=PARAMS, body={})

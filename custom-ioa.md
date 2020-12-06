@@ -108,7 +108,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('delete-rule-groupsMixin0', headers={}, ids='comma delimit')
+PARAMS={
+    'comment': 'string',
+}
+
+response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers={}, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -245,7 +249,12 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('delete-rules', headers={}, ids='comma delimit')
+PARAMS={
+    'rule_group_id': 'string',
+    'comment': 'string',
+}
+
+response = falcon.command('delete-rules', parameters=PARAMS, headers={}, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```

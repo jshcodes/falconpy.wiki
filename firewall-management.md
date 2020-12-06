@@ -245,7 +245,7 @@ falcon = FalconSDK.APIHarness(creds={
 PARAMS={
     'clone_id': 'string',
     'library': 'string',
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('create-rule-group', parameters=PARAMS, body={}, headers={})
@@ -272,7 +272,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('delete-rule-groups', headers={}, ids='comma delimit')
+PARAMS={
+    'comment': 'string',
+}
+
+response = falcon.command('delete-rule-groups', parameters=PARAMS, headers={}, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -297,7 +301,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('update-rule-group', parameters=PARAMS, body={}, headers={})

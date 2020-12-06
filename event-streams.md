@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'action_name': 'string',
-    'appId': 'string',
+    'appId': 'string'
 }
 
 response = falcon.command('refreshActiveStreamSession', parameters=PARAMS)

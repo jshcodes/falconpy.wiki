@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'id': 'string',
-    'name': 'string',
+    'name': 'string'
 }
 
 response = falcon.command('GetArtifacts', parameters=PARAMS, headers={})
@@ -222,7 +222,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetSampleV2', headers={}, ids='comma delimit')
+PARAMS={
+    'password_protected': 'string',
+}
+
+response = falcon.command('GetSampleV2', parameters=PARAMS, headers={}, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```

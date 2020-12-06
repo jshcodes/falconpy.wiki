@@ -39,7 +39,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('queryCombinedSensorUpdateBuilds',)
+PARAMS={
+    'platform': 'string'
+}
+
+response = falcon.command('queryCombinedSensorUpdateBuilds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -161,7 +165,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'action_name': 'string',
+    'action_name': 'string'
 }
 
 response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS, body={})

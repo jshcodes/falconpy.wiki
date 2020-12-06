@@ -127,7 +127,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'type': 'string',
-    'value': 'string',
+    'value': 'string'
 }
 
 response = falcon.command('UpdateIOC', parameters=PARAMS, body={})

@@ -85,7 +85,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'action_name': 'string',
+    'action_name': 'string'
 }
 
 response = falcon.command('performGroupAction', parameters=PARAMS, body={})

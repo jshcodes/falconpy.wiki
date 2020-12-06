@@ -41,7 +41,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'user_uuid': 'string',
+    'user_uuid': 'string'
 }
 
 response = falcon.command('GrantUserRoleIds', parameters=PARAMS, body={})
@@ -67,7 +67,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RevokeUserRoleIds', ids='comma delimit')
+PARAMS={
+    'user_uuid': 'string',
+}
+
+response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -110,7 +114,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetUserRoleIds',)
+PARAMS={
+    'user_uuid': 'string'
+}
+
+response = falcon.command('GetUserRoleIds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -176,7 +184,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DeleteUser',)
+PARAMS={
+    'user_uuid': 'string'
+}
+
+response = falcon.command('DeleteUser', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -200,7 +212,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'user_uuid': 'string',
+    'user_uuid': 'string'
 }
 
 response = falcon.command('UpdateUser', parameters=PARAMS, body={})
@@ -267,7 +279,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RetrieveUserUUID',)
+PARAMS={
+    'uid': [ array ]
+}
+
+response = falcon.command('RetrieveUserUUID', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```

@@ -43,7 +43,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchActiveResponderCmd', parameters=PARAMS, body={})
@@ -72,7 +72,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchCmd', parameters=PARAMS, body={})
@@ -131,7 +131,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchGetCmd', parameters=PARAMS, body={})
@@ -160,7 +160,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchInitSessions', parameters=PARAMS, body={})
@@ -189,7 +189,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'timeout': integer,
-    'timeout_duration': 'string',
+    'timeout_duration': 'string'
 }
 
 response = falcon.command('BatchRefreshSessions', parameters=PARAMS, body={})
@@ -344,7 +344,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-ListFiles',)
+PARAMS={
+    'session_id': 'string'
+}
+
+response = falcon.command('RTR-ListFiles', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -367,7 +371,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-DeleteFile', ids='comma delimit')
+PARAMS={
+    'session_id': 'string',
+}
+
+response = falcon.command('RTR-DeleteFile', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -505,7 +513,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-DeleteSession',)
+PARAMS={
+    'session_id': 'string'
+}
+
+response = falcon.command('RTR-DeleteSession', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```

@@ -94,7 +94,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'mode': 'string',
+    'mode': 'string'
 }
 
 response = falcon.command('ProvisionAWSAccounts', parameters=PARAMS, body={})

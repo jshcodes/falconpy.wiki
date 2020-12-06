@@ -85,7 +85,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'action_name': 'string',
+    'action_name': 'string'
 }
 
 response = falcon.command('performFirewallPoliciesAction', parameters=PARAMS, body={})
@@ -156,7 +156,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'clone_id': 'string',
+    'clone_id': 'string'
 }
 
 response = falcon.command('createFirewallPolicies', parameters=PARAMS, body={})

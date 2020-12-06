@@ -19,7 +19,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetSampleV3', headers={}, ids='comma delimit')
+PARAMS={
+    'password_protected': 'string',
+}
+
+response = falcon.command('GetSampleV3', parameters=PARAMS, headers={}, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```

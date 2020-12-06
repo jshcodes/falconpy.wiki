@@ -22,7 +22,15 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetCSPMAwsAccount', ids='comma delimit')
+PARAMS={
+    'scan-type': 'string',
+    'organization-ids': [ array ],
+    'status': 'string',
+    'limit': integer,
+    'offset': integer,
+}
+
+response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -67,7 +75,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DeleteCSPMAwsAccount', ids='comma delimit')
+PARAMS={
+    'organization-ids': [ array ],
+}
+
+response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -135,7 +147,14 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetCSPMAzureAccount', ids='comma delimit')
+PARAMS={
+    'scan-type': 'string',
+    'status': 'string',
+    'limit': integer,
+    'offset': integer,
+}
+
+response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
@@ -205,7 +224,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'id': 'string',
-    'tenant-id': 'string',
+    'tenant-id': 'string'
 }
 
 response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body={})
@@ -230,7 +249,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetCSPMAzureUserScriptsAttachment',)
+PARAMS={
+    'tenant-id': 'string'
+}
+
+response = falcon.command('GetCSPMAzureUserScriptsAttachment', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -324,7 +347,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetCSPMScanSchedule',)
+PARAMS={
+    'cloud-platform': [ array ]
+}
+
+response = falcon.command('GetCSPMScanSchedule', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```

@@ -62,7 +62,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('deleteSensorVisibilityExclusionsV1', ids='comma delimit')
+PARAMS={
+    'comment': 'string',
+}
+
+response = falcon.command('deleteSensorVisibilityExclusionsV1', parameters=PARAMS, ids='comma delimit')
 print(response)
 falcon.deauthenticate()
 ```
