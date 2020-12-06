@@ -3,7 +3,7 @@
 Get sensor installer details by provided query
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | <sub><sup>Name</sup></sub>  | <sub><sup>Type</sup></sub>  | <sub><sup>Datatype</sup></sub> | <sub><sup>Description</sup></sub> |
+| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | The first item to return, where 0 is the latest item. Use with the limit parameter to manage pagination of results. |
 | | __limit__ | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
@@ -13,27 +13,27 @@ Get sensor installer details by provided query
 Download sensor installer by SHA256 ID
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | <sub><sup>Name</sup></sub>  | <sub><sup>Type</sup></sub>  | <sub><sup>Datatype</sup></sub> | <sub><sup>Description</sup></sub> |
+| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :ballot_box_with_check: | __id__ | query | _string_ | SHA256 of the installer to download |
+| :white_check_mark: | __id__ | query | _string_ | SHA256 of the installer to download |
 ## GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | <sub><sup>Name</sup></sub>  | <sub><sup>Type</sup></sub>  | <sub><sup>Datatype</sup></sub> | <sub><sup>Description</sup></sub> |
+| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :ballot_box_with_check: | __ids__ | query | array (_string_) | The IDs of the installers |
+| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the installers |
 ## GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | <sub><sup>Name</sup></sub>  | <sub><sup>Type</sup></sub>  | <sub><sup>Datatype</sup></sub> | <sub><sup>Description</sup></sub> |
+| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 ## GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
 
 #### Parameters
-| <sub><sup>Required</sup></sub> | <sub><sup>Name</sup></sub>  | <sub><sup>Type</sup></sub>  | <sub><sup>Datatype</sup></sub> | <sub><sup>Description</sup></sub> |
+| <sub><sup>Required</sup></sub> | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _integer_ | The first item to return, where 0 is the latest item. Use with the limit parameter to manage pagination of results. |
 | | __limit__ | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
