@@ -243,7 +243,6 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'X-CS-USERNAME': 'string',
     'clone_id': 'string',
     'library': 'string',
     'comment': 'string',
@@ -298,7 +297,6 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'X-CS-USERNAME': 'string',
     'comment': 'string',
 }
 

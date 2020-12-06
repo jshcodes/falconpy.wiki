@@ -217,9 +217,8 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'Accept': 'string',
     'id': integer,
-    'format': 'string'
+    'format': 'string',
 }
 
 response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers={})
@@ -247,9 +246,8 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'Accept': 'string',
     'type': 'string',
-    'format': 'string'
+    'format': 'string',
 }
 
 response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers={})

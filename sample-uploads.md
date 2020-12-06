@@ -47,7 +47,6 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'X-CS-USERUUID': 'string',
     'file_name': 'string',
     'comment': 'string',
 }

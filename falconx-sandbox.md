@@ -22,7 +22,6 @@ falcon = FalconSDK.APIHarness(creds={
 PARAMS={
     'id': 'string',
     'name': 'string',
-    'Accept-Encoding': 'string'
 }
 
 response = falcon.command('GetArtifacts', parameters=PARAMS, headers={})
@@ -251,7 +250,6 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'X-CS-USERUUID': 'string',
     'file_name': 'string',
     'comment': 'string',
 }
