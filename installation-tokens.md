@@ -6,12 +6,42 @@ Gets the details of one or more audit events by id.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __ids__ | query | array (_string_) | IDs of audit events to retrieve details for |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('audit-events-read', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## customer-settings-read
 Check current installation token settings.
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('customer-settings-read')
+print(response)
+falcon.deauthenticate()
+```
 ## tokens-read
 Gets the details of one or more tokens by id.
 
@@ -19,6 +49,21 @@ Gets the details of one or more tokens by id.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __ids__ | query | array (_string_) | IDs of tokens to retrieve details for |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('tokens-read', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## tokens-create
 Creates a token.
 
@@ -26,6 +71,21 @@ Creates a token.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('tokens-create', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## tokens-delete
 Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead.
 
@@ -33,6 +93,21 @@ Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/e
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The token ids to delete. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('tokens-delete', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## tokens-update
 Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore.
 
@@ -41,6 +116,21 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The token ids to update. |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('tokens-update', body={}, ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## audit-events-query
 Search for audit events by providing an FQL filter and paging details.
 
@@ -51,6 +141,28 @@ Search for audit events by providing an FQL filter and paging details.
 | | __limit__ | query | _integer_ | The maximum records to return. [1-1000]. Defaults to 50. |
 | | __sort__ | query | _string_ | The property to sort by (e.g. timestamp.desc). |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results (e.g., `action:'token_create'`). |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.command('audit-events-query', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## tokens-query
 Search for tokens by providing an FQL filter and paging details.
 
@@ -61,3 +173,25 @@ Search for tokens by providing an FQL filter and paging details.
 | | __limit__ | query | _integer_ | The maximum records to return. [1-1000]. Defaults to 50. |
 | | __sort__ | query | _string_ | The property to sort by (e.g. created_timestamp.desc). |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results (e.g., `status:'valid'`). |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.command('tokens-query', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

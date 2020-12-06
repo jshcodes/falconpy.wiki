@@ -6,6 +6,21 @@ Get aggregates on session data.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Supported aggregations:  - `term` - `date_range`  Supported aggregation members:  **`date_ranges`** If peforming a date range query specify the **`from`** and **`to`** date ranges.  These can be in common date formats like `2019-07-18` or `now` **`field`** Term you want to aggregate on.  If doing a `date_range` query, this is the date field you want to apply the date ranges to **`filter`** Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). **`name`** Name of the aggregation **`size`** Size limit to apply to the queries. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-AggregateSessions', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## BatchActiveResponderCmd
 Batch executes a RTR active-responder command across the hosts mapped to the given batch ID.
 
@@ -15,6 +30,26 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `cp` - `encrypt` - `env` - `eventlog` - `filehash` - `get` - `getsid` - `help` - `history` - `ipconfig` - `kill` - `ls` - `map` - `memdump` - `mkdir` - `mount` - `mv` - `netstat` - `ps` - `reg query` - `reg set` - `reg delete` - `reg load` - `reg unload` - `restart` - `rm` - `runscript` - `shutdown` - `unmap` - `xmemdump` - `zip`  **`base_command`** Active-Responder command type we are going to execute, for example: `get` or `cp`.  Refer to the RTR documentation for the full list of commands. **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`command_string`** Full command string for the command. For example  `get some_file.txt` **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+}
+
+response = falcon.command('BatchActiveResponderCmd', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## BatchCmd
 Batch executes a RTR read-only command across the hosts mapped to the given batch ID.
 
@@ -24,6 +59,26 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `env` - `eventlog` - `filehash` - `getsid` - `help` - `history` - `ipconfig` - `ls` - `mount` - `netstat` - `ps` - `reg query`  **`base_command`** read-only command type we are going to execute, for example: `ls` or `cd`.  Refer to the RTR documentation for the full list of commands. **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`command_string`** Full command string for the command. For example  `cd C:some_directory` **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+}
+
+response = falcon.command('BatchCmd', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## BatchGetCmdStatus
 Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing.
 
@@ -33,6 +88,27 @@ Retrieves the status of the specified batch get command.  Will return successful
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __batch_get_cmd_req_id__ | query | _string_ | Batch Get Command Request ID received from `/real-time-response/combined/get-command/v1` |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+    'batch_get_cmd_req_id': 'string'
+}
+
+response = falcon.command('BatchGetCmdStatus', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## BatchGetCmd
 Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results.
 
@@ -42,6 +118,26 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __body__ | body | _string_ | **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`file_path`** Full path to the file that is to be retrieved from each host in the batch. **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+}
+
+response = falcon.command('BatchGetCmd', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## BatchInitSessions
 Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host.
 
@@ -51,6 +147,26 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __body__ | body | _string_ | **`host_ids`** List of host agent ID's to initialize a RTR session on **`existing_batch_id`** Optional batch ID. Use an existing batch ID if you want to initialize new hosts and add them to the existing batch |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+}
+
+response = falcon.command('BatchInitSessions', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## BatchRefreshSessions
 Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed.
 
@@ -60,6 +176,26 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 | | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
 | | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 | :white_check_mark: | __body__ | body | _string_ | **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`hosts_to_remove`** Hosts to remove from the batch session.  Heartbeats will no longer happen on these hosts and the sessions will expire. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'timeout': integer,
+    'timeout_duration': 'string',
+}
+
+response = falcon.command('BatchRefreshSessions', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-CheckActiveResponderCommandStatus
 Get status of an executed active-responder command on a single host.
 
@@ -68,6 +204,26 @@ Get status of an executed active-responder command on a single host.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
 | :white_check_mark: | __sequence_id__ | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'cloud_request_id': 'string',
+    'sequence_id': integer
+}
+
+response = falcon.command('RTR-CheckActiveResponderCommandStatus', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ExecuteActiveResponderCommand
 Execute an active responder command on a single host.
 
@@ -75,6 +231,21 @@ Execute an active responder command on a single host.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `cp` - `encrypt` - `env` - `eventlog` - `filehash` - `get` - `getsid` - `help` - `history` - `ipconfig` - `kill` - `ls` - `map` - `memdump` - `mkdir` - `mount` - `mv` - `netstat` - `ps` - `reg query` - `reg set` - `reg delete` - `reg load` - `reg unload` - `restart` - `rm` - `runscript` - `shutdown` - `unmap` - `xmemdump` - `zip`  Required values.  The rest of the fields are unused. **`base_command`** Active-Responder command type we are going to execute, for example: `get` or `cp`.  Refer to the RTR documentation for the full list of commands. **`command_string`** Full command string for the command. For example  `get some_file.txt` **`session_id`** RTR session ID to run the command on |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-ExecuteActiveResponderCommand', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-CheckCommandStatus
 Get status of an executed command on a single host.
 
@@ -83,6 +254,26 @@ Get status of an executed command on a single host.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
 | :white_check_mark: | __sequence_id__ | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'cloud_request_id': 'string',
+    'sequence_id': integer
+}
+
+response = falcon.command('RTR-CheckCommandStatus', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ExecuteCommand
 Execute a command on a single host.
 
@@ -90,6 +281,21 @@ Execute a command on a single host.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `env` - `eventlog` - `filehash` - `getsid` - `help` - `history` - `ipconfig` - `ls` - `mount` - `netstat` - `ps` - `reg query`  Required values.  The rest of the fields are unused. **`base_command`** read-only command type we are going to execute, for example: `ls` or `cd`.  Refer to the RTR documentation for the full list of commands. **`command_string`** Full command string for the command. For example  `cd C:some_directory` **`session_id`** RTR session ID to run the command on |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-ExecuteCommand', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-GetExtractedFileContents
 Get RTR extracted file contents for specified session and sha256.
 
@@ -99,6 +305,27 @@ Get RTR extracted file contents for specified session and sha256.
 | :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
 | :white_check_mark: | __sha256__ | query | _string_ | Extracted SHA256 (e.g. 'efa256a96af3b556cd3fc9d8b1cf587d72807d7805ced441e8149fc279db422b') |
 | | __filename__ | query | _string_ | Filename to use for the archive name and the file within the archive. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'session_id': 'string',
+    'sha256': 'string',
+    'filename': 'string'
+}
+
+response = falcon.command('RTR-GetExtractedFileContents', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ListFiles
 Get a list of files for the specified RTR session.
 
@@ -106,6 +333,21 @@ Get a list of files for the specified RTR session.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-ListFiles',)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-DeleteFile
 Delete a RTR session file.
 
@@ -114,6 +356,21 @@ Delete a RTR session file.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | RTR Session file id |
 | :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-DeleteFile', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ListQueuedSessions
 Get queued session metadata by session ID.
 
@@ -121,6 +378,21 @@ Get queued session metadata by session ID.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | **`ids`** List of RTR sessions to retrieve.  RTR will only return the sessions that were created by the calling user |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-ListQueuedSessions', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-DeleteQueuedSession
 Delete a queued session command
 
@@ -129,6 +401,26 @@ Delete a queued session command
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
 | :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'session_id': 'string',
+    'cloud_request_id': 'string'
+}
+
+response = falcon.command('RTR-DeleteQueuedSession', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-PulseSession
 Refresh a session timeout on a single host.
 
@@ -136,6 +428,21 @@ Refresh a session timeout on a single host.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | **`device_id`** The host agent ID to refresh the RTR session on.  RTR will retrieve an existing session for the calling user on this host |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-PulseSession', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ListSessions
 Get session metadata by session id.
 
@@ -143,6 +450,21 @@ Get session metadata by session id.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | **`ids`** List of RTR sessions to retrieve.  RTR will only return the sessions that were created by the calling user |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-ListSessions', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-InitSession
 Initialize a new session with the RTR cloud.
 
@@ -150,6 +472,21 @@ Initialize a new session with the RTR cloud.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | **`device_id`** The host agent ID to initialize the RTR session on.  RTR will retrieve an existing session for the calling user on this host |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-InitSession', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-DeleteSession
 Delete a session.
 
@@ -157,6 +494,21 @@ Delete a session.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('RTR-DeleteSession',)
+print(response)
+falcon.deauthenticate()
+```
 ## RTR-ListAllSessions
 Get a list of session_ids.
 
@@ -167,3 +519,25 @@ Get a list of session_ids.
 | | __limit__ | query | _integer_ | Number of ids to return. |
 | | __sort__ | query | _string_ | Sort by spec. Ex: 'date_created|asc'. |
 | | __filter__ | query | _string_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). “user_id” can accept a special value ‘@me’ which will restrict results to records with current user’s ID. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.command('RTR-ListAllSessions', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

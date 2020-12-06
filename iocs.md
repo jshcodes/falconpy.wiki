@@ -7,6 +7,26 @@ Number of hosts in your customer account that have observed a given custom IOC
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
 | :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string'
+}
+
+response = falcon.command('DevicesCount', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## GetIOC
 Get an IOC by providing a type and value
 
@@ -15,6 +35,26 @@ Get an IOC by providing a type and value
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
 | :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string'
+}
+
+response = falcon.command('GetIOC', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## CreateIOC
 Create a new IOC
 
@@ -22,6 +62,21 @@ Create a new IOC
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Create a new IOC by providing a JSON object that includes these key/value pairs:  **type** (required): The type of the indicator. Valid values:  - sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  - md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  - domain: A domain name. Length - min: 1, max: 200.  - ipv4: An IPv4 address. Must be a valid IP address.  - ipv6: An IPv6 address. Must be a valid IP address.  **value** (required): The string representation of the indicator.  **policy** (required): Action to take when a host observes the custom IOC. Values:  - detect: Enable detections for this custom IOC  - none: Disable detections for this custom IOC  **share_level** (optional): Visibility of this custom IOC. All custom IOCs are visible only within your customer account, so only one value is valid:  - red  **expiration_days** (optional): Number of days this custom IOC is active. Only applies for the types `domain`, `ipv4`, and `ipv6`.  **source** (optional): The source where this indicator originated. This can be used for tracking where this indicator was defined. Limit 200 characters.  **description** (optional): Descriptive label for this custom IOC |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('CreateIOC', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## DeleteIOC
 Delete an IOC by providing a type and value
 
@@ -30,6 +85,26 @@ Delete an IOC by providing a type and value
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
 | :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string'
+}
+
+response = falcon.command('DeleteIOC', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## UpdateIOC
 Update an IOC by providing a type and value
 
@@ -39,6 +114,26 @@ Update an IOC by providing a type and value
 | :white_check_mark: | __body__ | body | _string_ 
 | :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
 | :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string',
+}
+
+response = falcon.command('UpdateIOC', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## DevicesRanOn
 Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1
 
@@ -49,6 +144,28 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 | :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
 | | __limit__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the offset parameter to manage pagination of results. |
 | | __offset__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the limit parameter to manage pagination of results. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string',
+    'limit': 'string',
+    'offset': 'string'
+}
+
+response = falcon.command('DevicesRanOn', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## QueryIOCs
 Search the custom IOCs in your customer account
 
@@ -65,6 +182,34 @@ Search the custom IOCs in your customer account
 | | __created_by__ | query | _string_ | created_by |
 | | __deleted_by__ | query | _string_ | The user or API client who deleted the custom IOC |
 | | __include_deleted__ | query | _string_ |  true: Include deleted IOCs  false: Don't include deleted IOCs (default)  |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'types': 'string',
+    'values': 'string',
+    'from.expiration_timestamp': 'string',
+    'to.expiration_timestamp': 'string',
+    'policies': 'string',
+    'sources': 'string',
+    'share_levels': 'string',
+    'created_by': 'string',
+    'deleted_by': 'string',
+    'include_deleted': 'string'
+}
+
+response = falcon.command('QueryIOCs', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## ProcessesRanOn
 Search for processes associated with a custom IOC
 
@@ -76,6 +221,29 @@ Search for processes associated with a custom IOC
 | :white_check_mark: | __device_id__ | query | _string_ | Specify a host's ID to return only processes from that host. Get a host's ID from GET /devices/queries/devices/v1, the Falcon console, or the Streaming API. |
 | | __limit__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the offset parameter to manage pagination of results. |
 | | __offset__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the limit parameter to manage pagination of results. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'type': 'string',
+    'value': 'string',
+    'device_id': 'string',
+    'limit': 'string',
+    'offset': 'string'
+}
+
+response = falcon.command('ProcessesRanOn', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## entities.processes
 For the provided ProcessID retrieve the process details
 
@@ -83,3 +251,18 @@ For the provided ProcessID retrieve the process details
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ProcessID for the running process you want to lookup |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('entities.processes', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```

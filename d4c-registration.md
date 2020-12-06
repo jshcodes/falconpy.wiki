@@ -7,6 +7,21 @@ Return information about Azure account registration
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __ids__ | query | array (_string_) | SubscriptionIDs of accounts to select for this status operation. If this is empty then all accounts are returned. |
 | | __scan-type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAzureAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
@@ -14,6 +29,21 @@ Creates a new account in our system for a customer and generates a script for th
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('CreateCSPMAzureAccount', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
@@ -21,18 +51,63 @@ Update an Azure service account in our system by with the user-created client_id
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | ClientID to use for the Service Principal associated with the customer's Azure account |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('UpdateCSPMAzureAccountClientID',)
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAzureUserScriptsAttachment')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAzureUserScripts')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMCGPAccount
 Returns information about the current status of an GCP account.
 
@@ -41,6 +116,21 @@ Returns information about the current status of an GCP account.
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __scan-type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
 | | __ids__ | query | array (_string_) | Parent IDs of accounts |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMCGPAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## CreateCSPMGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
 
@@ -48,15 +138,60 @@ Creates a new account in our system for a customer and generates a new service a
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('CreateCSPMGCPAccount', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMGCPUserScriptsAttachment')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMGCPUserScripts')
+print(response)
+falcon.deauthenticate()
+```

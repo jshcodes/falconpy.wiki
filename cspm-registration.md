@@ -11,6 +11,21 @@ Returns information about the current status of an AWS account.
 | | __status__ | query | _string_ | Account status to filter results by. |
 | | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAwsAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## CreateCSPMAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
@@ -18,6 +33,21 @@ Creates a new account in our system for a customer and generates a script for th
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('CreateCSPMAwsAccount', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## DeleteCSPMAwsAccount
 Deletes an existing AWS account or organization in our system.
 
@@ -26,18 +56,63 @@ Deletes an existing AWS account or organization in our system.
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __ids__ | query | array (_string_) | AWS account IDs to remove |
 | | __organization-ids__ | query | array (_string_) | AWS organization IDs to remove |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('DeleteCSPMAwsAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAwsConsoleSetupURLs')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAwsAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAwsAccountScriptsAttachment')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAzureAccount
 Return information about Azure account registration
 
@@ -49,6 +124,21 @@ Return information about Azure account registration
 | | __status__ | query | _string_ | Account status to filter results by. |
 | | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAzureAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
@@ -56,6 +146,21 @@ Creates a new account in our system for a customer and generates a script for th
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('CreateCSPMAzureAccount', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## DeleteCSPMAzureAccount
 Deletes an Azure subscription from the system.
 
@@ -63,6 +168,21 @@ Deletes an Azure subscription from the system.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | Azure subscription IDs to remove |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('DeleteCSPMAzureAccount', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
@@ -72,6 +192,26 @@ Update an Azure service account in our system by with the user-created client_id
 | :white_check_mark: | __id__ | query | _string_ | ClientID to use for the Service Principal associated with the customer's Azure account |
 | | __tenant-id__ | query | _string_ | Tenant ID to update client ID for. Required if multiple tenants are registered. |
 | :white_check_mark: | __body__ | body | _string_ | This is a placeholder only. Please ignore this field. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'id': 'string',
+    'tenant-id': 'string',
+}
+
+response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
@@ -79,6 +219,21 @@ Return a script for customer to run in their cloud environment to grant us acces
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __tenant-id__ | query | _string_ | Tenant ID to generate script for. Defaults to most recently registered tenant. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMAzureUserScriptsAttachment',)
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
 
@@ -86,6 +241,21 @@ Given a policy ID, returns detailed policy information.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | Policy ID |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMPolicy', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMPolicySettings
 Returns information about current policy settings.
 
@@ -94,6 +264,26 @@ Returns information about current policy settings.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __service__ | query | _string_ | Service type to filter policy settings by. |
 | | __policy-id__ | query | _string_ | Policy ID |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'service': 'string',
+    'policy-id': 'string'
+}
+
+response = falcon.command('GetCSPMPolicySettings', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## UpdateCSPMPolicySettings
 Updates a policy setting - can be used to override policy severity or to disable a policy entirely.
 
@@ -101,6 +291,21 @@ Updates a policy setting - can be used to override policy severity or to disable
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('UpdateCSPMPolicySettings', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetCSPMScanSchedule
 Returns scan schedule configuration for one or more cloud platforms.
 
@@ -108,6 +313,21 @@ Returns scan schedule configuration for one or more cloud platforms.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __cloud-platform__ | query | array (_string_) | Cloud Platform |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetCSPMScanSchedule',)
+print(response)
+falcon.deauthenticate()
+```
 ## UpdateCSPMScanSchedule
 Updates scan schedule configuration for one or more cloud platforms.
 
@@ -115,3 +335,18 @@ Updates scan schedule configuration for one or more cloud platforms.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('UpdateCSPMScanSchedule', body={})
+print(response)
+falcon.deauthenticate()
+```

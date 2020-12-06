@@ -9,6 +9,28 @@ Query environment wide CrowdScore and return the entity data
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-2500] |
 | | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('CrowdScore', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## GetBehaviors
 Get details on behaviors by providing behavior IDs
 
@@ -16,6 +38,21 @@ Get details on behaviors by providing behavior IDs
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetBehaviors', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## PerformIncidentAction
 Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description
 
@@ -23,6 +60,21 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('PerformIncidentAction', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetIncidents
 Get details on incidents by providing incident IDs
 
@@ -30,6 +82,21 @@ Get details on incidents by providing incident IDs
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetIncidents', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## QueryBehaviors
 Search for behaviors by providing an FQL filter, sorting, and paging details
 
@@ -40,6 +107,28 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
 | | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('QueryBehaviors', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## QueryIncidents
 Search for incidents by providing an FQL filter, sorting, and paging details
 
@@ -50,3 +139,25 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 | | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'sort': 'string',
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('QueryIncidents', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

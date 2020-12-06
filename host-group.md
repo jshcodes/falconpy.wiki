@@ -10,6 +10,29 @@ Search for members of a Host Group in your environment by providing an FQL filte
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('queryCombinedGroupMembers', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## queryCombinedHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Groups which match the filter criteria
 
@@ -20,6 +43,28 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('queryCombinedHostGroups', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## performGroupAction
 Perform the specified action on the Host Groups specified in the request
 
@@ -28,6 +73,25 @@ Perform the specified action on the Host Groups specified in the request
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'action_name': 'string',
+}
+
+response = falcon.command('performGroupAction', parameters=PARAMS, body={})
+print(response)
+falcon.deauthenticate()
+```
 ## getHostGroups
 Retrieve a set of Host Groups by specifying their IDs
 
@@ -35,6 +99,21 @@ Retrieve a set of Host Groups by specifying their IDs
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Host Groups to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('getHostGroups', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## createHostGroups
 Create Host Groups by specifying details about the group to create
 
@@ -42,6 +121,21 @@ Create Host Groups by specifying details about the group to create
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('createHostGroups', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## deleteHostGroups
 Delete a set of Host Groups by specifying their IDs
 
@@ -49,6 +143,21 @@ Delete a set of Host Groups by specifying their IDs
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Host Groups to delete |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('deleteHostGroups', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## updateHostGroups
 Update Host Groups by specifying the ID of the group and details to update
 
@@ -56,6 +165,21 @@ Update Host Groups by specifying the ID of the group and details to update
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('updateHostGroups', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## queryGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
@@ -67,6 +191,29 @@ Search for members of a Host Group in your environment by providing an FQL filte
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('queryGroupMembers', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## queryHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria
 
@@ -77,3 +224,25 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('queryHostGroups', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

@@ -8,6 +8,21 @@ Retrieves the file associated with the given ID (SHA256)
 | | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
 | | __password_protected__ | query | _string_ | Flag whether the sample should be zipped and password protected with pass='infected' |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetSampleV3', headers={}, ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## UploadSampleV3
 Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint.
 
@@ -20,6 +35,27 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 | :white_check_mark: | __file_name__ | query | _string_ | Name of the file. |
 | | __comment__ | query | _string_ | A descriptive comment to identify the file for other users. |
 | | __is_confidential__ | query | _boolean_ | Defines visibility of this file in Falcon MalQuery, either via the API or the Falcon console.  - `true`: File is only shown to users within your customer account - `false`: File can be seen by other CrowdStrike customers   Default: `true`. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'X-CS-USERUUID': 'string',
+    'file_name': 'string',
+    'comment': 'string',
+}
+
+response = falcon.command('UploadSampleV3', parameters=PARAMS, body={}, data={}, headers={})
+print(response)
+falcon.deauthenticate()
+```
 ## DeleteSampleV3
 Removes a sample, including file, meta and submissions from the collection
 
@@ -28,3 +64,18 @@ Removes a sample, including file, meta and submissions from the collection
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('DeleteSampleV3', headers={}, ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```

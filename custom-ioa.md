@@ -6,6 +6,21 @@ Get pattern severities by ID.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-patterns', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## get-platformsMixin0
 Get platforms by ID.
 
@@ -13,6 +28,21 @@ Get platforms by ID.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-platformsMixin0', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## get-rule-groupsMixin0
 Get rule groups by ID.
 
@@ -20,6 +50,21 @@ Get rule groups by ID.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-rule-groupsMixin0', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## create-rule-groupMixin0
 Create a rule group for a platform with a name and an optional description. Returns the rule group.
 
@@ -28,6 +73,21 @@ Create a rule group for a platform with a name and an optional description. Retu
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('create-rule-groupMixin0', body={}, headers={})
+print(response)
+falcon.deauthenticate()
+```
 ## delete-rule-groupsMixin0
 Delete rule groups by ID.
 
@@ -37,6 +97,21 @@ Delete rule groups by ID.
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | | __comment__ | query | _string_ | Explains why the entity is being deleted |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('delete-rule-groupsMixin0', headers={}, ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## update-rule-groupMixin0
 Update a rule group. The following properties can be modified: name, description, enabled.
 
@@ -45,6 +120,21 @@ Update a rule group. The following properties can be modified: name, description
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('update-rule-groupMixin0', body={}, headers={})
+print(response)
+falcon.deauthenticate()
+```
 ## get-rule-types
 Get rule types by ID.
 
@@ -52,6 +142,21 @@ Get rule types by ID.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-rule-types', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## get-rules-get
 Get rules by ID and optionally version in the following format: `ID[:version]`.
 
@@ -59,6 +164,21 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | The "ids" field contains a list of the rules to retrieve. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-rules-get', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## get-rulesMixin0
 Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size.
 
@@ -66,6 +186,21 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('get-rulesMixin0', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## create-rule
 Create a rule within a rule group. Returns the rule.
 
@@ -74,6 +209,21 @@ Create a rule within a rule group. Returns the rule.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('create-rule', body={}, headers={})
+print(response)
+falcon.deauthenticate()
+```
 ## delete-rules
 Delete rules from a rule group by ID.
 
@@ -84,6 +234,21 @@ Delete rules from a rule group by ID.
 | :white_check_mark: | __rule_group_id__ | query | _string_ | The parent rule group |
 | | __comment__ | query | _string_ | Explains why the entity is being deleted |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('delete-rules', headers={}, ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## update-rules
 Update rules within a rule group. Return the updated rules.
 
@@ -92,6 +257,21 @@ Update rules within a rule group. Return the updated rules.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('update-rules', body={}, headers={})
+print(response)
+falcon.deauthenticate()
+```
 ## validate
 Validates field values and checks for matches if a test string is provided.
 
@@ -99,6 +279,21 @@ Validates field values and checks for matches if a test string is provided.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('validate', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## query-patterns
 Get all pattern severity IDs.
 
@@ -107,6 +302,26 @@ Get all pattern severity IDs.
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-patterns', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## query-platformsMixin0
 Get all platform IDs.
 
@@ -115,6 +330,26 @@ Get all platform IDs.
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-platformsMixin0', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## query-rule-groups-full
 Find all rule groups matching the query with optional filter.
 
@@ -126,6 +361,29 @@ Find all rule groups matching the query with optional filter.
 | | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-rule-groups-full', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## query-rule-groupsMixin0
 Finds all rule group IDs matching the query with optional filter.
 
@@ -137,6 +395,29 @@ Finds all rule group IDs matching the query with optional filter.
 | | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-rule-groupsMixin0', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## query-rule-types
 Get all rule type IDs.
 
@@ -145,6 +426,26 @@ Get all rule type IDs.
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-rule-types', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## query-rulesMixin0
 Finds all rule IDs matching the query with optional filter.
 
@@ -156,3 +457,26 @@ Finds all rule IDs matching the query with optional filter.
 | | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.command('query-rulesMixin0', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

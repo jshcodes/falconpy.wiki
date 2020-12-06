@@ -9,6 +9,28 @@ Get sensor installer details by provided query
 | | __limit__ | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
 | | __sort__ | query | _string_ | Sort items using their properties. Common sort options include:  <ul><li>version|asc</li><li>release_date|desc</li></ul> |
 | | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). An asterisk wildcard * includes all results.  Common filter options include: <ul><li>platform:"windows"</li><li>version:>"5.2"</li></ul> |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.command('GetCombinedSensorInstallersByQuery', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```
 ## DownloadSensorInstallerById
 Download sensor installer by SHA256 ID
 
@@ -16,6 +38,21 @@ Download sensor installer by SHA256 ID
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | SHA256 of the installer to download |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('DownloadSensorInstallerById',)
+print(response)
+falcon.deauthenticate()
+```
 ## GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
@@ -23,12 +60,42 @@ Get sensor installer details by provided SHA256 IDs
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the installers |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetSensorInstallersEntities', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetSensorInstallersCCIDByQuery')
+print(response)
+falcon.deauthenticate()
+```
 ## GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
 
@@ -39,3 +106,25 @@ Get sensor installer IDs by provided query
 | | __limit__ | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
 | | __sort__ | query | _string_ | Sort items using their properties. Common sort options include:  <ul><li>version|asc</li><li>release_date|desc</li></ul> |
 | | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). An asterisk wildcard * includes all results.  Common filter options include: <ul><li>platform:"windows"</li><li>version:>"5.2"</li></ul> |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.command('GetSensorInstallersByQuery', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

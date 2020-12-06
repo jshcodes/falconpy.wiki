@@ -6,6 +6,21 @@ Get scans aggregations as specified via json in request body.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetScansAggregates', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetScans
 Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
@@ -13,6 +28,21 @@ Check the status of a volume scan. Time required for analysis increases with the
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ID of a submitted scan |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetScans', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## ScanSamples
 Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
@@ -20,6 +50,21 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Submit a batch of SHA256s for ml scanning. The samples must have been previously uploaded through `/samples/entities/samples/v3` |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('ScanSamples', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## QuerySubmissionsMixin0
 Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria.
 
@@ -30,3 +75,25 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 | | __offset__ | query | _string_ | The offset to start retrieving submissions from. |
 | | __limit__ | query | _integer_ | Maximum number of volume IDs to return. Max: 5000. |
 | | __sort__ | query | _string_ | Sort order: `asc` or `desc`. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS={
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('QuerySubmissionsMixin0', parameters=PARAMS)
+print(response)
+falcon.deauthenticate()
+```

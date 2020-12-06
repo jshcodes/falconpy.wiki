@@ -5,6 +5,21 @@ Get information about search and download quotas in your environment
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetMalQueryQuotasV1')
+print(response)
+falcon.deauthenticate()
+```
 ## PostMalQueryFuzzySearchV1
 Search Falcon MalQuery quickly, but with more potential for false positives. Search for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity.
 
@@ -12,6 +27,21 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Fuzzy search parameters. See model for more details. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('PostMalQueryFuzzySearchV1', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## GetMalQueryDownloadV1
 Download a file indexed by MalQuery. Specify the file using its SHA256. Only one file is supported at this time
 
@@ -19,6 +49,21 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The file SHA256. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetMalQueryDownloadV1', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetMalQueryMetadataV1
 Retrieve indexed files metadata by their hash
 
@@ -26,6 +71,21 @@ Retrieve indexed files metadata by their hash
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The file SHA256. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetMalQueryMetadataV1', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetMalQueryRequestV1
 Check the status and results of an asynchronous request, such as hunt or exact-search. Supports a single request id at this time.
 
@@ -33,6 +93,21 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | Identifier of a MalQuery request |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetMalQueryRequestV1', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## GetMalQueryEntitiesSamplesFetchV1
 Fetch a zip archive with password 'infected' containing the samples. Call this once the /entities/samples-multidownload request has finished processing
 
@@ -40,6 +115,21 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | Multidownload job id |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('GetMalQueryEntitiesSamplesFetchV1', ids='comma delimit')
+print(response)
+falcon.deauthenticate()
+```
 ## PostMalQueryEntitiesSamplesMultidownloadV1
 Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip
 
@@ -47,6 +137,21 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Download request. See model for more details. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('PostMalQueryEntitiesSamplesMultidownloadV1', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## PostMalQueryExactSearchV1
 Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint
 
@@ -54,6 +159,21 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Exact search parameters. See model for more details. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('PostMalQueryExactSearchV1', body={})
+print(response)
+falcon.deauthenticate()
+```
 ## PostMalQueryHuntV1
 Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint
 
@@ -61,3 +181,18 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Hunt parameters. See model for more details. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+response = falcon.command('PostMalQueryHuntV1', body={})
+print(response)
+falcon.deauthenticate()
+```
