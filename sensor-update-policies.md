@@ -1,4 +1,5 @@
 # Using the Sensor Update Policies service collection
+![Uber class only](image/uber-only.png)
 ## revealUninstallToken
 Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
 

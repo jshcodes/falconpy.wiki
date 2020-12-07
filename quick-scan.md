@@ -1,4 +1,5 @@
 # Using the Quick Scan service collection
+![Uber class only](image/uber-only.png)
 ## GetScansAggregates
 Get scans aggregations as specified via json in request body.
 

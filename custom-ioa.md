@@ -1,4 +1,5 @@
 # Using the Custom IOA service collection
+![Uber class only](image/uber-only.png)
 ## get-patterns
 Get pattern severities by ID.
 

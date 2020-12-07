@@ -1,4 +1,5 @@
 # Using the CSPM Registration service collection
+![Uber class only](image/uber-only.png)
 ## GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 

@@ -1,4 +1,5 @@
 # Using the IOA Exclusions service collection
+![Uber class only](image/uber-only.png)
 ## getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 

@@ -1,4 +1,5 @@
 # Using the Sensor Visibility Exclusions service collection
+![Uber class only](image/uber-only.png)
 ## getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 

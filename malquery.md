@@ -1,4 +1,5 @@
 # Using the Malquery service collection
+![Uber class only](image/uber-only.png)
 ## GetMalQueryQuotasV1
 Get information about search and download quotas in your environment
 

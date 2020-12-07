@@ -1,4 +1,5 @@
 # Using the Installation Tokens service collection
+![Uber class only](image/uber-only.png)
 ## audit-events-read
 Gets the details of one or more audit events by id.
 

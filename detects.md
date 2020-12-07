@@ -1,4 +1,5 @@
 # Using the Detects service collection
+![Uber class only](image/uber-only.png)
 ## GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 

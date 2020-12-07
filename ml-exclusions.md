@@ -1,4 +1,5 @@
 # Using the ML Exclusions service collection
+![Uber class only](image/uber-only.png)
 ## getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 

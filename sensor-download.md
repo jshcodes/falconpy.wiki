@@ -1,4 +1,5 @@
 # Using the Sensor Download service collection
+![Uber class only](image/uber-only.png)
 ## GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
 

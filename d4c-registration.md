@@ -1,4 +1,5 @@
 # Using the D4C Registration service collection
+![Uber class only](image/uber-only.png)
 ## GetCSPMAzureAccount
 Return information about Azure account registration
 

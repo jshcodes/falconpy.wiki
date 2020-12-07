@@ -1,4 +1,5 @@
 # Using the Sample Uploads service collection
+![Uber class only](image/uber-only.png)
 ## GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
 
