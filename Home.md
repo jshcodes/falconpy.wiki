@@ -1,14 +1,13 @@
 ![CrowdStrike Falcon](image/cs-logo.png)
 
-![PyPI](https://img.shields.io/pypi/v/crowdstrike-falconpy)
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/crowdstrike-falconpy)
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
-# Welcome to the FalconPy Wiki 
+# Welcome to the FalconPy SDK Wiki 
 This wiki is focused on documenting the FalconPy SDK for the CrowdStrike Falcon OAuth2 API.
 
-## What is FalconPy
-FalconPy contains a collection of Python classes that abstract CrowdStrike Falcon OAuth2 API interaction, 
+## What is the FalconPy SDK for?
+The FalconPy SDK contains a collection of Python classes that abstract CrowdStrike Falcon OAuth2 API interaction, 
 removing duplicative code and allowing developers to focus on just the logic of their solution requirements. 
 
 ## SDK Contents
@@ -60,6 +59,7 @@ There are currently 19 classes defined that represent individual service collect
 
 
 ## Installation
+![PyPI](https://img.shields.io/pypi/v/crowdstrike-falconpy)
 ![PyPI - Implementation](https://img.shields.io/pypi/implementation/crowdstrike-falconpy)
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/crowdstrike-falconpy)
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/crowdstrike-falconpy)
