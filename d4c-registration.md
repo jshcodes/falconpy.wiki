@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'scan-type': 'string'
 }
 
@@ -75,7 +75,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string'
 }
 
@@ -150,7 +150,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'scan-type': 'string'
 }
 

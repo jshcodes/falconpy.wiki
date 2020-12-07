@@ -46,7 +46,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'after': 'string',
     'limit': integer,
     'sort': 'string',

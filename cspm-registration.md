@@ -25,7 +25,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'scan-type': 'string',
     'organization-ids': [
        'string',
@@ -87,7 +87,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'organization-ids': [
        'string',
        'string'
@@ -168,7 +168,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'scan-type': 'string',
     'status': 'string',
     'limit': integer,
@@ -252,7 +252,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string',
     'tenant-id': 'string'
 }
@@ -281,7 +281,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'tenant-id': 'string'
 }
 
@@ -336,7 +336,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'service': 'string',
     'policy-id': 'string'
 }
@@ -391,7 +391,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'cloud-platform': [
        'string',
        'string'

@@ -23,7 +23,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string',
     'filter': 'string',
     'offset': integer,
@@ -58,7 +58,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': integer,
     'limit': integer,
@@ -90,7 +90,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'action_name': 'string'
 }
 
@@ -242,7 +242,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string',
     'filter': 'string',
     'offset': integer,
@@ -277,7 +277,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': integer,
     'limit': integer,

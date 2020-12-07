@@ -266,7 +266,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'clone_id': 'string',
     'library': 'string',
     'comment': 'string'
@@ -298,7 +298,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'comment': 'string'
 }
 
@@ -329,7 +329,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'comment': 'string'
 }
 
@@ -386,7 +386,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
@@ -421,7 +421,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'platform_id': 'string',
     'offset': 'string',
     'limit': integer
@@ -452,7 +452,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': 'string',
     'limit': integer
 }
@@ -486,7 +486,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string',
     'sort': 'string',
     'filter': 'string',
@@ -524,7 +524,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
@@ -562,7 +562,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'sort': 'string',
     'filter': 'string',
     'q': 'string',

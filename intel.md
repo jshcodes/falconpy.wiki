@@ -24,7 +24,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -65,7 +65,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -103,7 +103,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -140,7 +140,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'fields': [
        'string',
        'string'
@@ -196,7 +196,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string'
 }
 
@@ -225,7 +225,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'fields': [
        'string',
        'string'
@@ -258,7 +258,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': integer,
     'format': 'string'
 }
@@ -289,7 +289,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'format': 'string'
 }
@@ -346,7 +346,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -383,7 +383,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -420,7 +420,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',
@@ -461,7 +461,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': integer,
     'limit': integer,
     'sort': 'string',

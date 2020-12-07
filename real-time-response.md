@@ -45,7 +45,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -76,7 +76,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -107,7 +107,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string',
     'batch_get_cmd_req_id': 'string'
@@ -139,7 +139,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -170,7 +170,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -201,7 +201,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -231,7 +231,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'cloud_request_id': 'string',
     'sequence_id': integer
 }
@@ -285,7 +285,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'cloud_request_id': 'string',
     'sequence_id': integer
 }
@@ -340,7 +340,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'session_id': 'string',
     'sha256': 'string',
     'filename': 'string'
@@ -370,7 +370,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'session_id': 'string'
 }
 
@@ -399,7 +399,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'session_id': 'string'
 }
 
@@ -452,7 +452,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'session_id': 'string',
     'cloud_request_id': 'string'
 }
@@ -553,7 +553,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'session_id': 'string'
 }
 
@@ -584,7 +584,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'offset': 'string',
     'limit': integer,
     'sort': 'string',

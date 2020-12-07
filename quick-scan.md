@@ -95,7 +95,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': 'string',
     'limit': integer,

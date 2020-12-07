@@ -22,7 +22,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'action_name': 'string',
     'appId': 'string'
 }
@@ -55,7 +55,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'appId': 'string',
     'format': 'string'
 }

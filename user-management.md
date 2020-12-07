@@ -46,7 +46,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'user_uuid': 'string'
 }
 
@@ -76,7 +76,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'user_uuid': 'string'
 }
 
@@ -128,7 +128,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'user_uuid': 'string'
 }
 
@@ -207,7 +207,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'user_uuid': 'string'
 }
 
@@ -237,7 +237,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'user_uuid': 'string'
 }
 
@@ -312,7 +312,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'uid': [
        'string',
        'string'

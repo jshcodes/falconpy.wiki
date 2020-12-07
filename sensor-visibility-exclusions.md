@@ -68,7 +68,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'comment': 'string'
 }
 

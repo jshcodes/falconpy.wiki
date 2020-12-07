@@ -23,7 +23,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'limit': integer,
     'offset': integer,
     'sort': 'string',
@@ -104,7 +104,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'mode': 'string'
 }
 
@@ -236,7 +236,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'limit': integer,
     'offset': integer,
     'sort': 'string',

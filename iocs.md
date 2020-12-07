@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string'
 }
@@ -52,7 +52,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string'
 }
@@ -108,7 +108,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string'
 }
@@ -140,7 +140,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string'
 }
@@ -173,7 +173,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string',
     'limit': 'string',
@@ -214,7 +214,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'types': 'string',
     'values': 'string',
     'from.expiration_timestamp': 'string',
@@ -256,7 +256,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'type': 'string',
     'value': 'string',
     'device_id': 'string',

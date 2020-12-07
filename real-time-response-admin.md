@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'timeout': integer,
     'timeout_duration': 'string'
 }
@@ -51,7 +51,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'cloud_request_id': 'string',
     'sequence_id': integer
 }
@@ -132,7 +132,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PAYLOAD={
+PAYLOAD = {
     'description': 'string',
     'name': 'string',
     'comments_for_audit_log': 'string',
@@ -217,7 +217,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PAYLOAD={
+PAYLOAD = {
     'description': 'string',
     'name': 'string',
     'comments_for_audit_log': 'string',
@@ -285,7 +285,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PAYLOAD={
+PAYLOAD = {
     'id': 'string',
     'description': 'string',
     'name': 'string',
@@ -325,7 +325,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': 'string',
     'limit': integer,
@@ -359,7 +359,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': 'string',
     'limit': integer,

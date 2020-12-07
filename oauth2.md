@@ -20,7 +20,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PAYLOAD={
+PAYLOAD = {
     'token': 'string'
 }
 
@@ -51,7 +51,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PAYLOAD={
+PAYLOAD = {
     'client_id': 'string',
     'client_secret': 'string',
     'member_cid': 'string'

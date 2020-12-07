@@ -21,7 +21,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'id': 'string',
     'name': 'string'
 }
@@ -173,7 +173,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': 'string',
     'limit': integer,
@@ -207,7 +207,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'filter': 'string',
     'offset': 'string',
     'limit': integer,
@@ -241,7 +241,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'password_protected': 'string'
 }
 
@@ -275,13 +275,13 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'file_name': 'string',
     'comment': 'string',
     'is_confidential': boolean
 }
 
-PAYLOAD={
+PAYLOAD = {
 }
 
 response = falcon.command('UploadSampleV2', parameters=PARAMS, body={}, data=PAYLOAD, headers={})

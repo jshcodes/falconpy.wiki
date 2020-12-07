@@ -22,7 +22,7 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'password_protected': 'string'
 }
 
@@ -56,13 +56,13 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-PARAMS={
+PARAMS = {
     'file_name': 'string',
     'comment': 'string',
     'is_confidential': boolean
 }
 
-PAYLOAD={
+PAYLOAD = {
 }
 
 response = falcon.command('UploadSampleV3', parameters=PARAMS, body={}, data=PAYLOAD, headers={})
