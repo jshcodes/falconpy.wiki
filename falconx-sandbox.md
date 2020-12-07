@@ -732,7 +732,3 @@ response = falcon.command('QuerySampleV1', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-
-
-
-<p align='center'><img width='350' height='68' src='image/cs-footer.png'></p>
