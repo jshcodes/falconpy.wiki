@@ -3,7 +3,6 @@
 Retrieves the file associated with the given ID (SHA256)
 
 #### Content-Type
-- Consumes: _*/*_
 - Produces: _application/octet-stream_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
@@ -87,7 +86,6 @@ falcon.deauthenticate()
 Removes a sample, including file, meta and submissions from the collection
 
 #### Content-Type
-- Consumes: _*/*_
 - Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
