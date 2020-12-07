@@ -1,4 +1,4 @@
-# device-control-policies
+# Device Control Policies
 ## queryCombinedDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 

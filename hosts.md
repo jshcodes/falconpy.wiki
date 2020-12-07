@@ -1,4 +1,4 @@
-# hosts
+# Hosts
 ## PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
 

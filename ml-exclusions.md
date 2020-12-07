@@ -1,4 +1,4 @@
-# ml-exclusions
+# ML Exclusions
 ## getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 

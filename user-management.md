@@ -1,4 +1,4 @@
-# user-management
+# User Management
 ## GetRoles
 Get info about a role
 

@@ -1,4 +1,4 @@
-# real-time-response-admin
+# Real Time Response Admin
 ## BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 

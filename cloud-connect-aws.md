@@ -1,4 +1,4 @@
-# cloud-connect-aws
+# Cloud Connect AWS
 ## QueryAWSAccounts
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 

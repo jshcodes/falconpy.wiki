@@ -1,4 +1,4 @@
-# sensor-visibility-exclusions
+# Sensor Visibility Exclusions
 ## getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 

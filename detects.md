@@ -1,4 +1,4 @@
-# detects
+# Detects
 ## GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 

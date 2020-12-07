@@ -1,4 +1,4 @@
-# intel
+# Intel
 ## QueryIntelActorEntities
 Get info about actors that match provided FQL filters.
 

@@ -1,4 +1,4 @@
-# sensor-update-policies
+# Sensor Update Policies
 ## revealUninstallToken
 Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
 

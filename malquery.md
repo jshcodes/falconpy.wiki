@@ -1,4 +1,4 @@
-# malquery
+# Malquery
 ## GetMalQueryQuotasV1
 Get information about search and download quotas in your environment
 

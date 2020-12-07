@@ -1,4 +1,4 @@
-# quick-scan
+# Quick Scan
 ## GetScansAggregates
 Get scans aggregations as specified via json in request body.
 

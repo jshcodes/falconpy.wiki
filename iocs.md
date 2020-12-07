@@ -1,4 +1,4 @@
-# iocs
+# IOCs
 ## DevicesCount
 Number of hosts in your customer account that have observed a given custom IOC
 

@@ -1,4 +1,4 @@
-# custom-ioa
+# Custom IOA
 ## get-patterns
 Get pattern severities by ID.
 

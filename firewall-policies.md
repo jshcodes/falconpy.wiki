@@ -1,4 +1,4 @@
-# firewall-policies
+# Firewall Policies
 ## queryCombinedFirewallPolicyMembers
 Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 

@@ -1,4 +1,4 @@
-# ioa-exclusions
+# IOA Exclusions
 ## getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 

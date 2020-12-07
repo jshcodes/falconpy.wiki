@@ -19,11 +19,11 @@ The Uber class, which provides a single harness for interacting with the entire 
 > Examples for interacting with service classes are shown when available. Uber class examples are shown for all operations.
 
 ### Available service classes
-There are currently 19 classes defined that represent 19 of the available service collections within the CrowdStrike Falcon OAuth2 API. 
+There are currently 19 classes defined that represent individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
 > There are 11 additional classes planned that will cover remaining available service collections. 
-> Customers needing to access service collections that are not covered by one of the existing classes 
-> may make use of the Uber class in order to access these service endpoints.
+> Customers needing to access service collections that are not covered by one of the existing service classes 
+> may make use of the Uber class in order to access these service collections.
 
 + [cloud_connect_aws](cloud-connect-aws) - AWS Cloud Operations
 + [detects](detects) - Detections

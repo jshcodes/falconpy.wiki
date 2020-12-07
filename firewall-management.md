@@ -1,4 +1,4 @@
-# firewall-management
+# Firewall Management
 ## aggregate-events
 Aggregate events for customer
 

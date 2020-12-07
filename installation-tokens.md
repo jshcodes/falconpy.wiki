@@ -1,4 +1,4 @@
-# installation-tokens
+# Installation Tokens
 ## audit-events-read
 Gets the details of one or more audit events by id.
 
