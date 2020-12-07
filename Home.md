@@ -12,8 +12,8 @@ removing duplicative code and allowing developers to focus on just the logic of 
 
 ## SDK Contents
 This SDK provides two distinct methods for interacting with the CrowdStrike Falcon OAuth2 API.
-Service classes, representing a single service collection, with methods defined for every available operation.
-The Uber class, which provides a single harness for interacting with the entire API, covering all available service collections.
++ Service classes, representing a single service collection, with methods defined for every available operation.
++ The Uber class, which provides a single harness for interacting with the entire API, covering all available service collections.
 
 > Examples for interacting with service classes are shown when available. Uber class examples are shown for all operations.
 
