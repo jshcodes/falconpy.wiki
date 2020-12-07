@@ -58,6 +58,7 @@ There are currently 19 service classes defined that provide an interface to indi
 + [sensor_download](sensor-download) - Sensor download
 
 ## Installation
+![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)
 ![PyPI](https://img.shields.io/pypi/v/crowdstrike-falconpy)
 ![PyPI - Implementation](https://img.shields.io/pypi/implementation/crowdstrike-falconpy)
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/crowdstrike-falconpy)
@@ -301,6 +302,8 @@ $ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
 ```
 
 ## CrowdStrike FalconPy is completely _free_
+![PyPI - License](https://img.shields.io/pypi/l/crowdstrike-falconpy)
+
 This is free and unencumbered software released into the public domain.
 
 Anyone is free to copy, modify, publish, use, compile, sell, or
