@@ -25,38 +25,38 @@ There are currently 19 classes defined that represent 19 of the available servic
 > Customers needing to access service collections that are not covered by one of the existing classes 
 > may make use of the Uber class in order to access these service endpoints.
 
-+ [cloud_connect_aws](cloud-connect-aws.md) - AWS Cloud Operations
-+ [detects](detects.md) - Detections
-+ [device_control_policies](device-control-policies.md) - Device Control
-+ [event_streams](event-streams.md) - Event Streams
-+ [falconx_sandbox](falconx-sandbox.md) - The Falcon Sandbox
-+ [firewall_management](firewall-management.md) - Firewall administration
-+ [firewall_policies](firewall-policies.md) - Firewall policy management
-+ [host_group](host-group.md) - Host groups
-+ [hosts](hosts.md) - Hosts
-+ [incidents](incidents.md) - Incidents
-+ [intel](intel.md) - Threat Intel
-+ [iocs](iocs.md) - Indicators of Compromise
-+ [oauth2](oauth2.md) - OAuth2 authentication
-+ [prevention_policy](prevention-policy.md) - Prevention policies
-+ [real_time_response_admin](real-time-response-admin.md) - Real time response administration
-+ [real_time_response](real-time-response.md) - Real time response
-+ [sensor_update_policy](sensor-update-policy.md) - Sensor policy management
-+ [spotlight_vulnerabilities](spotlight-vulnerabilities.md) - Vulnerabilities
-+ [user_management](user-management.md) - User administration
++ [cloud_connect_aws](cloud-connect-aws) - AWS Cloud Operations
++ [detects](detects) - Detections
++ [device_control_policies](device-control-policies) - Device Control
++ [event_streams](event-streams) - Event Streams
++ [falconx_sandbox](falconx-sandbox) - The Falcon Sandbox
++ [firewall_management](firewall-management) - Firewall administration
++ [firewall_policies](firewall-policies) - Firewall policy management
++ [host_group](host-group) - Host groups
++ [hosts](hosts) - Hosts
++ [incidents](incidents) - Incidents
++ [intel](intel) - Threat Intel
++ [iocs](iocs) - Indicators of Compromise
++ [oauth2](oauth2) - OAuth2 authentication
++ [prevention_policy](prevention-policy) - Prevention policies
++ [real_time_response_admin](real-time-response-admin) - Real time response administration
++ [real_time_response](real-time-response) - Real time response
++ [sensor_update_policy](sensor-update-policy) - Sensor policy management
++ [spotlight_vulnerabilities](spotlight-vulnerabilities) - Vulnerabilities
++ [user_management](user-management) - User administration
 
 ### Only available via the Uber class
-+ [d4c_registration](d4c-registration.md)
-+ [cspm_registration](cspm-registration.md)
-+ [installation_tokens](installation-tokens.md)
-+ [custom_ioa](custom-ioa.md)
-+ [malquery](malquery.md)
-+ [ioa_exclusions](ioa-exclusions.md)
-+ [ml_exclusions](ml-exclusions.md)
-+ [sensor_visibility_exclusions](sensor-visibility-exclusions.md)
-+ [sample_uploads](sample-uploads.md)
-+ [quick_scan](quick-scan.md)
-+ [sensor_download](sensor-download.md)
++ [d4c_registration](d4c-registration)
++ [cspm_registration](cspm-registration)
++ [installation_tokens](installation-tokens)
++ [custom_ioa](custom-ioa)
++ [malquery](malquery)
++ [ioa_exclusions](ioa-exclusions)
++ [ml_exclusions](ml-exclusions)
++ [sensor_visibility_exclusions](sensor-visibility-exclusions)
++ [sample_uploads](sample-uploads)
++ [quick_scan](quick-scan)
++ [sensor_download](sensor-download)
 
 
 ## Installation
