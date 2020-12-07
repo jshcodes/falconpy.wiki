@@ -2,6 +2,9 @@
 ## GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +27,9 @@ falcon.deauthenticate()
 ## UpdateDetectsByIdsV2
 Modify the state, assignee, and visibility of detections
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +52,9 @@ falcon.deauthenticate()
 ## GetDetectSummaries
 View information about detections
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +77,8 @@ falcon.deauthenticate()
 ## QueryDetects
 Search for detection IDs that match a given query
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

@@ -2,6 +2,9 @@
 ## GetScansAggregates
 Get scans aggregations as specified via json in request body.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +27,8 @@ falcon.deauthenticate()
 ## GetScans
 Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +51,8 @@ falcon.deauthenticate()
 ## ScanSamples
 Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +75,8 @@ falcon.deauthenticate()
 ## QuerySubmissionsMixin0
 Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

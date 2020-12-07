@@ -2,6 +2,8 @@
 ## BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -31,6 +33,8 @@ falcon.deauthenticate()
 ## RTR-CheckAdminCommandStatus
 Get status of an executed RTR administrator command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -59,6 +63,8 @@ falcon.deauthenticate()
 ## RTR-ExecuteAdminCommand
 Execute a RTR administrator command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -81,6 +87,8 @@ falcon.deauthenticate()
 ## RTR-GetPut-Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -103,6 +111,9 @@ falcon.deauthenticate()
 ## RTR-CreatePut-Files
 Upload a new put-file to use for the RTR `put` command.
 
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -121,13 +132,21 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-CreatePut-Files', data={}, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+PAYLOAD={
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string',
+}
+
+response = falcon.command('RTR-CreatePut-Files', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
 print(response)
 falcon.deauthenticate()
 ```
 ## RTR-DeletePut-Files
 Delete a put-file based on the ID given.  Can only delete one file at a time.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -150,6 +169,8 @@ falcon.deauthenticate()
 ## RTR-GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -172,6 +193,9 @@ falcon.deauthenticate()
 ## RTR-CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -193,13 +217,27 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-CreateScripts', data={}, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+PAYLOAD={
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string',
+    'permission_type': 'string',
+    'content': 'string',
+    'platform': [
+       'string',
+       'string'
+    ],
+}
+
+response = falcon.command('RTR-CreateScripts', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
 print(response)
 falcon.deauthenticate()
 ```
 ## RTR-DeleteScripts
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -222,6 +260,9 @@ falcon.deauthenticate()
 ## RTR-UpdateScripts
 Upload a new scripts to replace an existing one.
 
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -244,13 +285,28 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('RTR-UpdateScripts', data={}, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+PAYLOAD={
+    'id': 'string',
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string',
+    'permission_type': 'string',
+    'content': 'string',
+    'platform': [
+       'string',
+       'string'
+    ],
+}
+
+response = falcon.command('RTR-UpdateScripts', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
 print(response)
 falcon.deauthenticate()
 ```
 ## RTR-ListPut-Files
 Get a list of put-file ID's that are available to the user for the `put` command.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -283,6 +339,8 @@ falcon.deauthenticate()
 ## RTR-ListScripts
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

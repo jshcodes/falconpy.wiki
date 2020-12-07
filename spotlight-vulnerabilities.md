@@ -2,6 +2,8 @@
 ## getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## queryVulnerabilities
 Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

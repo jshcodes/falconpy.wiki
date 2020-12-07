@@ -2,6 +2,8 @@
 ## RTR-AggregateSessions
 Get aggregates on session data.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## BatchActiveResponderCmd
 Batch executes a RTR active-responder command across the hosts mapped to the given batch ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -53,6 +57,8 @@ falcon.deauthenticate()
 ## BatchCmd
 Batch executes a RTR read-only command across the hosts mapped to the given batch ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -82,6 +88,8 @@ falcon.deauthenticate()
 ## BatchGetCmdStatus
 Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -112,6 +120,8 @@ falcon.deauthenticate()
 ## BatchGetCmd
 Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -141,6 +151,8 @@ falcon.deauthenticate()
 ## BatchInitSessions
 Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -170,6 +182,8 @@ falcon.deauthenticate()
 ## BatchRefreshSessions
 Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -199,6 +213,8 @@ falcon.deauthenticate()
 ## RTR-CheckActiveResponderCommandStatus
 Get status of an executed active-responder command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -227,6 +243,8 @@ falcon.deauthenticate()
 ## RTR-ExecuteActiveResponderCommand
 Execute an active responder command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -249,6 +267,8 @@ falcon.deauthenticate()
 ## RTR-CheckCommandStatus
 Get status of an executed command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -277,6 +297,8 @@ falcon.deauthenticate()
 ## RTR-ExecuteCommand
 Execute a command on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -299,6 +321,8 @@ falcon.deauthenticate()
 ## RTR-GetExtractedFileContents
 Get RTR extracted file contents for specified session and sha256.
 
+#### Content-Type
+- Produces: _application/x-7z-compressed_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -329,6 +353,8 @@ falcon.deauthenticate()
 ## RTR-ListFiles
 Get a list of files for the specified RTR session.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -355,6 +381,8 @@ falcon.deauthenticate()
 ## RTR-DeleteFile
 Delete a RTR session file.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -372,7 +400,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'session_id': 'string',
+    'session_id': 'string'
 }
 
 response = falcon.command('RTR-DeleteFile', parameters=PARAMS, ids='comma delimit')
@@ -382,6 +410,8 @@ falcon.deauthenticate()
 ## RTR-ListQueuedSessions
 Get queued session metadata by session ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -404,6 +434,8 @@ falcon.deauthenticate()
 ## RTR-DeleteQueuedSession
 Delete a queued session command
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -432,6 +464,8 @@ falcon.deauthenticate()
 ## RTR-PulseSession
 Refresh a session timeout on a single host.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -454,6 +488,8 @@ falcon.deauthenticate()
 ## RTR-ListSessions
 Get session metadata by session id.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -476,6 +512,8 @@ falcon.deauthenticate()
 ## RTR-InitSession
 Initialize a new session with the RTR cloud.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -498,6 +536,8 @@ falcon.deauthenticate()
 ## RTR-DeleteSession
 Delete a session.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -524,6 +564,8 @@ falcon.deauthenticate()
 ## RTR-ListAllSessions
 Get a list of session_ids.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

@@ -2,6 +2,9 @@
 ## GetCSPMAzureAccount
 Return information about Azure account registration
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -19,7 +22,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'scan-type': 'string',
+    'scan-type': 'string'
 }
 
 response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids='comma delimit')
@@ -29,6 +32,9 @@ falcon.deauthenticate()
 ## CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -51,6 +57,9 @@ falcon.deauthenticate()
 ## UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -77,9 +86,10 @@ falcon.deauthenticate()
 ## GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -98,9 +108,11 @@ falcon.deauthenticate()
 ## GetCSPMAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -119,6 +131,9 @@ falcon.deauthenticate()
 ## GetCSPMCGPAccount
 Returns information about the current status of an GCP account.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -136,7 +151,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'scan-type': 'string',
+    'scan-type': 'string'
 }
 
 response = falcon.command('GetCSPMCGPAccount', parameters=PARAMS, ids='comma delimit')
@@ -146,6 +161,9 @@ falcon.deauthenticate()
 ## CreateCSPMGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -168,9 +186,10 @@ falcon.deauthenticate()
 ## GetCSPMGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -189,9 +208,11 @@ falcon.deauthenticate()
 ## GetCSPMGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python

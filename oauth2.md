@@ -2,6 +2,9 @@
 ## oauth2RevokeToken
 Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan.
 
+#### Content-Type
+- Consumes: _application/x-www-form-urlencoded_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -17,13 +20,20 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('oauth2RevokeToken', data={})
+PAYLOAD={
+    'token': 'string'
+}
+
+response = falcon.command('oauth2RevokeToken', data=PAYLOAD)
 print(response)
 falcon.deauthenticate()
 ```
 ## oauth2AccessToken
 Generate an OAuth2 access token
 
+#### Content-Type
+- Consumes: _application/x-www-form-urlencoded_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -41,7 +51,13 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('oauth2AccessToken', data={})
+PAYLOAD={
+    'client_id': 'string',
+    'client_secret': 'string',
+    'member_cid': 'string'
+}
+
+response = falcon.command('oauth2AccessToken', data=PAYLOAD)
 print(response)
 falcon.deauthenticate()
 ```

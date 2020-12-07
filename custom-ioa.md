@@ -2,6 +2,8 @@
 ## get-patterns
 Get pattern severities by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## get-platformsMixin0
 Get platforms by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +50,8 @@ falcon.deauthenticate()
 ## get-rule-groupsMixin0
 Get rule groups by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +74,9 @@ falcon.deauthenticate()
 ## create-rule-groupMixin0
 Create a rule group for a platform with a name and an optional description. Returns the rule group.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -91,6 +100,8 @@ falcon.deauthenticate()
 ## delete-rule-groupsMixin0
 Delete rule groups by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -109,7 +120,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers={}, ids='comma delimit')
@@ -119,6 +130,9 @@ falcon.deauthenticate()
 ## update-rule-groupMixin0
 Update a rule group. The following properties can be modified: name, description, enabled.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -142,6 +156,8 @@ falcon.deauthenticate()
 ## get-rule-types
 Get rule types by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -164,6 +180,9 @@ falcon.deauthenticate()
 ## get-rules-get
 Get rules by ID and optionally version in the following format: `ID[:version]`.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -186,6 +205,8 @@ falcon.deauthenticate()
 ## get-rulesMixin0
 Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -208,6 +229,9 @@ falcon.deauthenticate()
 ## create-rule
 Create a rule within a rule group. Returns the rule.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -231,6 +255,8 @@ falcon.deauthenticate()
 ## delete-rules
 Delete rules from a rule group by ID.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -251,7 +277,7 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'rule_group_id': 'string',
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('delete-rules', parameters=PARAMS, headers={}, ids='comma delimit')
@@ -261,6 +287,9 @@ falcon.deauthenticate()
 ## update-rules
 Update rules within a rule group. Return the updated rules.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -284,6 +313,9 @@ falcon.deauthenticate()
 ## validate
 Validates field values and checks for matches if a test string is provided.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -306,6 +338,8 @@ falcon.deauthenticate()
 ## query-patterns
 Get all pattern severity IDs.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -334,6 +368,8 @@ falcon.deauthenticate()
 ## query-platformsMixin0
 Get all platform IDs.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -362,6 +398,8 @@ falcon.deauthenticate()
 ## query-rule-groups-full
 Find all rule groups matching the query with optional filter.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -396,6 +434,8 @@ falcon.deauthenticate()
 ## query-rule-groupsMixin0
 Finds all rule group IDs matching the query with optional filter.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -430,6 +470,8 @@ falcon.deauthenticate()
 ## query-rule-types
 Get all rule type IDs.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -458,6 +500,8 @@ falcon.deauthenticate()
 ## query-rulesMixin0
 Finds all rule IDs matching the query with optional filter.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

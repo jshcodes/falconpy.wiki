@@ -2,6 +2,8 @@
 ## queryCombinedDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -36,6 +38,8 @@ falcon.deauthenticate()
 ## queryCombinedDeviceControlPolicies
 Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +72,8 @@ falcon.deauthenticate()
 ## performDeviceControlPoliciesAction
 Perform the specified action on the Device Control Policies specified in the request
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -95,6 +101,8 @@ falcon.deauthenticate()
 ## setDeviceControlPoliciesPrecedence
 Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -117,6 +125,8 @@ falcon.deauthenticate()
 ## getDeviceControlPolicies
 Retrieve a set of Device Control Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -139,6 +149,8 @@ falcon.deauthenticate()
 ## createDeviceControlPolicies
 Create Device Control Policies by specifying details about the policy to create
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -161,6 +173,8 @@ falcon.deauthenticate()
 ## deleteDeviceControlPolicies
 Delete a set of Device Control Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -183,6 +197,8 @@ falcon.deauthenticate()
 ## updateDeviceControlPolicies
 Update Device Control Policies by specifying the ID of the policy and details to update
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -205,6 +221,8 @@ falcon.deauthenticate()
 ## queryDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -239,6 +257,8 @@ falcon.deauthenticate()
 ## queryDeviceControlPolicies
 Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

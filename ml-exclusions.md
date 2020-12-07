@@ -2,6 +2,8 @@
 ## getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## createMLExclusionsV1
 Create the ML exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +50,8 @@ falcon.deauthenticate()
 ## deleteMLExclusionsV1
 Delete the ML exclusions by id
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -63,7 +69,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('deleteMLExclusionsV1', parameters=PARAMS, ids='comma delimit')
@@ -73,6 +79,8 @@ falcon.deauthenticate()
 ## updateMLExclusionsV1
 Update the ML exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

@@ -2,6 +2,9 @@
 ## GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,10 +27,13 @@ falcon = FalconSDK.APIHarness(creds={
 
 PARAMS={
     'scan-type': 'string',
-    'organization-ids': [ array ],
+    'organization-ids': [
+       'string',
+       'string'
+    ],
     'status': 'string',
     'limit': integer,
-    'offset': integer,
+    'offset': integer
 }
 
 response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
@@ -37,6 +43,9 @@ falcon.deauthenticate()
 ## CreateCSPMAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -59,6 +68,9 @@ falcon.deauthenticate()
 ## DeleteCSPMAwsAccount
 Deletes an existing AWS account or organization in our system.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -76,7 +88,10 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'organization-ids': [ array ],
+    'organization-ids': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
@@ -86,9 +101,11 @@ falcon.deauthenticate()
 ## GetCSPMAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -107,9 +124,10 @@ falcon.deauthenticate()
 ## GetCSPMAwsAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -128,6 +146,9 @@ falcon.deauthenticate()
 ## GetCSPMAzureAccount
 Return information about Azure account registration
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -151,7 +172,7 @@ PARAMS={
     'scan-type': 'string',
     'status': 'string',
     'limit': integer,
-    'offset': integer,
+    'offset': integer
 }
 
 response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids='comma delimit')
@@ -161,6 +182,9 @@ falcon.deauthenticate()
 ## CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -183,6 +207,9 @@ falcon.deauthenticate()
 ## DeleteCSPMAzureAccount
 Deletes an Azure subscription from the system.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -205,6 +232,9 @@ falcon.deauthenticate()
 ## UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -234,6 +264,8 @@ falcon.deauthenticate()
 ## GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -260,6 +292,9 @@ falcon.deauthenticate()
 ## GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -282,6 +317,9 @@ falcon.deauthenticate()
 ## GetCSPMPolicySettings
 Returns information about current policy settings.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -310,6 +348,9 @@ falcon.deauthenticate()
 ## UpdateCSPMPolicySettings
 Updates a policy setting - can be used to override policy severity or to disable a policy entirely.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -332,6 +373,9 @@ falcon.deauthenticate()
 ## GetCSPMScanSchedule
 Returns scan schedule configuration for one or more cloud platforms.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -348,7 +392,10 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'cloud-platform': [ array ]
+    'cloud-platform': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('GetCSPMScanSchedule', parameters=PARAMS)
@@ -358,6 +405,9 @@ falcon.deauthenticate()
 ## UpdateCSPMScanSchedule
 Updates scan schedule configuration for one or more cloud platforms.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

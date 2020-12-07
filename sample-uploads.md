@@ -2,6 +2,9 @@
 ## GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
 
+#### Content-Type
+- Consumes: _*/*_
+- Produces: _application/octet-stream_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -20,7 +23,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'password_protected': 'string',
+    'password_protected': 'string'
 }
 
 response = falcon.command('GetSampleV3', parameters=PARAMS, headers={}, ids='comma delimit')
@@ -30,6 +33,9 @@ falcon.deauthenticate()
 ## UploadSampleV3
 Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint.
 
+#### Content-Type
+- Consumes: _application/octet-stream_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -53,15 +59,22 @@ falcon = FalconSDK.APIHarness(creds={
 PARAMS={
     'file_name': 'string',
     'comment': 'string',
+    'is_confidential': boolean
 }
 
-response = falcon.command('UploadSampleV3', parameters=PARAMS, body={}, data={}, headers={})
+PAYLOAD={
+}
+
+response = falcon.command('UploadSampleV3', parameters=PARAMS, body={}, data=PAYLOAD, headers={})
 print(response)
 falcon.deauthenticate()
 ```
 ## DeleteSampleV3
 Removes a sample, including file, meta and submissions from the collection
 
+#### Content-Type
+- Consumes: _*/*_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

@@ -2,6 +2,8 @@
 ## revealUninstallToken
 Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## queryCombinedSensorUpdateBuilds
 Retrieve available builds for use with Sensor Update Policies
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -50,6 +54,8 @@ falcon.deauthenticate()
 ## queryCombinedSensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -84,6 +90,8 @@ falcon.deauthenticate()
 ## queryCombinedSensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -116,6 +124,8 @@ falcon.deauthenticate()
 ## queryCombinedSensorUpdatePoliciesV2
 Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -148,6 +158,8 @@ falcon.deauthenticate()
 ## performSensorUpdatePoliciesAction
 Perform the specified action on the Sensor Update Policies specified in the request
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -175,6 +187,8 @@ falcon.deauthenticate()
 ## setSensorUpdatePoliciesPrecedence
 Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -197,6 +211,8 @@ falcon.deauthenticate()
 ## getSensorUpdatePolicies
 Retrieve a set of Sensor Update Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -219,6 +235,8 @@ falcon.deauthenticate()
 ## createSensorUpdatePolicies
 Create Sensor Update Policies by specifying details about the policy to create
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -241,6 +259,8 @@ falcon.deauthenticate()
 ## deleteSensorUpdatePolicies
 Delete a set of Sensor Update Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -263,6 +283,8 @@ falcon.deauthenticate()
 ## updateSensorUpdatePolicies
 Update Sensor Update Policies by specifying the ID of the policy and details to update
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -285,6 +307,8 @@ falcon.deauthenticate()
 ## getSensorUpdatePoliciesV2
 Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -307,6 +331,8 @@ falcon.deauthenticate()
 ## createSensorUpdatePoliciesV2
 Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -329,6 +355,8 @@ falcon.deauthenticate()
 ## updateSensorUpdatePoliciesV2
 Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -351,6 +379,8 @@ falcon.deauthenticate()
 ## querySensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -385,6 +415,8 @@ falcon.deauthenticate()
 ## querySensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

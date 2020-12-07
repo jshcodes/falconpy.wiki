@@ -2,6 +2,8 @@
 ## QueryIntelActorEntities
 Get info about actors that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -28,7 +30,10 @@ PARAMS={
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
-    'fields': [ array ]
+    'fields': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('QueryIntelActorEntities', parameters=PARAMS)
@@ -38,6 +43,8 @@ falcon.deauthenticate()
 ## QueryIntelIndicatorEntities
 Get info about indicators that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -64,6 +71,7 @@ PARAMS={
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
+    'include_deleted': boolean
 }
 
 response = falcon.command('QueryIntelIndicatorEntities', parameters=PARAMS)
@@ -73,6 +81,8 @@ falcon.deauthenticate()
 ## QueryIntelReportEntities
 Get info about reports that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -99,7 +109,10 @@ PARAMS={
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
-    'fields': [ array ]
+    'fields': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('QueryIntelReportEntities', parameters=PARAMS)
@@ -109,6 +122,8 @@ falcon.deauthenticate()
 ## GetIntelActorEntities
 Retrieve specific actors using their actor IDs.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -126,7 +141,10 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'fields': [ array ],
+    'fields': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids='comma delimit')
@@ -136,6 +154,9 @@ falcon.deauthenticate()
 ## GetIntelIndicatorEntities
 Retrieve specific indicators using their indicator IDs.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -158,6 +179,8 @@ falcon.deauthenticate()
 ## GetIntelReportPDF
 Return a Report PDF attachment
 
+#### Content-Type
+- Produces: _application/octet-stream_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -184,6 +207,8 @@ falcon.deauthenticate()
 ## GetIntelReportEntities
 Retrieve specific reports using their report IDs.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -201,7 +226,10 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'fields': [ array ],
+    'fields': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids='comma delimit')
@@ -211,6 +239,8 @@ falcon.deauthenticate()
 ## GetIntelRuleFile
 Download earlier rule sets.
 
+#### Content-Type
+- Produces: _application/zip_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -240,6 +270,8 @@ falcon.deauthenticate()
 ## GetLatestIntelRuleFile
 Download the latest rule set.
 
+#### Content-Type
+- Produces: _application/zip_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -269,6 +301,8 @@ falcon.deauthenticate()
 ## GetIntelRuleEntities
 Retrieve details for rule sets for the specified ids.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -291,6 +325,8 @@ falcon.deauthenticate()
 ## QueryIntelActorIds
 Get actor IDs that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -325,6 +361,8 @@ falcon.deauthenticate()
 ## QueryIntelIndicatorIds
 Get indicators IDs that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -351,6 +389,7 @@ PARAMS={
     'sort': 'string',
     'filter': 'string',
     'q': 'string',
+    'include_deleted': boolean
 }
 
 response = falcon.command('QueryIntelIndicatorIds', parameters=PARAMS)
@@ -360,6 +399,8 @@ falcon.deauthenticate()
 ## QueryIntelReportIds
 Get report IDs that match provided FQL filters.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -394,6 +435,8 @@ falcon.deauthenticate()
 ## QueryIntelRuleIds
 Search for rule IDs that match provided filter criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -422,10 +465,19 @@ PARAMS={
     'offset': integer,
     'limit': integer,
     'sort': 'string',
-    'name': [ array ],
+    'name': [
+       'string',
+       'string'
+    ],
     'type': 'string',
-    'description': [ array ],
-    'tags': [ array ],
+    'description': [
+       'string',
+       'string'
+    ],
+    'tags': [
+       'string',
+       'string'
+    ],
     'min_created_date': integer,
     'max_created_date': 'string',
     'q': 'string'

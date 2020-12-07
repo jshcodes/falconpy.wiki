@@ -2,6 +2,8 @@
 ## queryCombinedPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -36,6 +38,8 @@ falcon.deauthenticate()
 ## queryCombinedPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +72,8 @@ falcon.deauthenticate()
 ## performPreventionPoliciesAction
 Perform the specified action on the Prevention Policies specified in the request
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -95,6 +101,8 @@ falcon.deauthenticate()
 ## setPreventionPoliciesPrecedence
 Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -117,6 +125,8 @@ falcon.deauthenticate()
 ## getPreventionPolicies
 Retrieve a set of Prevention Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -139,6 +149,8 @@ falcon.deauthenticate()
 ## createPreventionPolicies
 Create Prevention Policies by specifying details about the policy to create
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -161,6 +173,8 @@ falcon.deauthenticate()
 ## deletePreventionPolicies
 Delete a set of Prevention Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -183,6 +197,8 @@ falcon.deauthenticate()
 ## updatePreventionPolicies
 Update Prevention Policies by specifying the ID of the policy and details to update
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -205,6 +221,8 @@ falcon.deauthenticate()
 ## queryPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -239,6 +257,8 @@ falcon.deauthenticate()
 ## queryPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

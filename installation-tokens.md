@@ -2,6 +2,9 @@
 ## audit-events-read
 Gets the details of one or more audit events by id.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,9 +27,11 @@ falcon.deauthenticate()
 ## customer-settings-read
 Check current installation token settings.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -45,6 +50,9 @@ falcon.deauthenticate()
 ## tokens-read
 Gets the details of one or more tokens by id.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -67,6 +75,9 @@ falcon.deauthenticate()
 ## tokens-create
 Creates a token.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -89,6 +100,8 @@ falcon.deauthenticate()
 ## tokens-delete
 Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -111,6 +124,9 @@ falcon.deauthenticate()
 ## tokens-update
 Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -134,6 +150,9 @@ falcon.deauthenticate()
 ## audit-events-query
 Search for audit events by providing an FQL filter and paging details.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -166,6 +185,9 @@ falcon.deauthenticate()
 ## tokens-query
 Search for tokens by providing an FQL filter and paging details.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

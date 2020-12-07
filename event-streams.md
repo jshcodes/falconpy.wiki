@@ -2,6 +2,9 @@
 ## refreshActiveStreamSession
 Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,13 +27,18 @@ PARAMS={
     'appId': 'string'
 }
 
-response = falcon.command('refreshActiveStreamSession', parameters=PARAMS)
+PARTITION = 0   #Refresh the partition we are working with
+
+response = falcon.command('refreshActiveStreamSession', parameters=PARAMS, partition=PARTITION)
 print(response)
 falcon.deauthenticate()
 ```
 ## listAvailableStreamsOAuth2
 Discover all event streams in your environment
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

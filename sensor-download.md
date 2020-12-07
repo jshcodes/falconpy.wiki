@@ -2,6 +2,9 @@
 ## GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -34,6 +37,9 @@ falcon.deauthenticate()
 ## DownloadSensorInstallerById
 Download sensor installer by SHA256 ID
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -60,6 +66,9 @@ falcon.deauthenticate()
 ## GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -82,9 +91,11 @@ falcon.deauthenticate()
 ## GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -103,6 +114,9 @@ falcon.deauthenticate()
 ## GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

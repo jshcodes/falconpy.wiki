@@ -2,6 +2,9 @@
 ## DevicesCount
 Number of hosts in your customer account that have observed a given custom IOC
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -30,6 +33,9 @@ falcon.deauthenticate()
 ## GetIOC
 Get an IOC by providing a type and value
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -58,6 +64,9 @@ falcon.deauthenticate()
 ## CreateIOC
 Create a new IOC
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -80,6 +89,9 @@ falcon.deauthenticate()
 ## DeleteIOC
 Delete an IOC by providing a type and value
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -108,6 +120,9 @@ falcon.deauthenticate()
 ## UpdateIOC
 Update an IOC by providing a type and value
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -137,6 +152,9 @@ falcon.deauthenticate()
 ## DevicesRanOn
 Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -169,6 +187,9 @@ falcon.deauthenticate()
 ## QueryIOCs
 Search the custom IOCs in your customer account
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -213,6 +234,9 @@ falcon.deauthenticate()
 ## ProcessesRanOn
 Search for processes associated with a custom IOC
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -247,6 +271,8 @@ falcon.deauthenticate()
 ## entities.processes
 For the provided ProcessID retrieve the process details
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

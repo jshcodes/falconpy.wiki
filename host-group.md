@@ -2,6 +2,8 @@
 ## queryCombinedGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -36,6 +38,8 @@ falcon.deauthenticate()
 ## queryCombinedHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Groups which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +72,8 @@ falcon.deauthenticate()
 ## performGroupAction
 Perform the specified action on the Host Groups specified in the request
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -95,6 +101,8 @@ falcon.deauthenticate()
 ## getHostGroups
 Retrieve a set of Host Groups by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -117,6 +125,8 @@ falcon.deauthenticate()
 ## createHostGroups
 Create Host Groups by specifying details about the group to create
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -139,6 +149,8 @@ falcon.deauthenticate()
 ## deleteHostGroups
 Delete a set of Host Groups by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -161,6 +173,8 @@ falcon.deauthenticate()
 ## updateHostGroups
 Update Host Groups by specifying the ID of the group and details to update
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -183,6 +197,8 @@ falcon.deauthenticate()
 ## queryGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -217,6 +233,8 @@ falcon.deauthenticate()
 ## queryHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

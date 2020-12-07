@@ -2,6 +2,9 @@
 ## PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -29,6 +32,8 @@ falcon.deauthenticate()
 ## GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -51,6 +56,8 @@ falcon.deauthenticate()
 ## QueryHiddenDevices
 Retrieve hidden hosts that match the provided filter criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -83,6 +90,8 @@ falcon.deauthenticate()
 ## QueryDevicesByFilterScroll
 Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit)
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -115,6 +124,8 @@ falcon.deauthenticate()
 ## QueryDevicesByFilter
 Search for hosts in your environment by platform, hostname, IP, and other criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

@@ -2,6 +2,8 @@
 ## getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## createIOAExclusionsV1
 Create the IOA exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +50,8 @@ falcon.deauthenticate()
 ## deleteIOAExclusionsV1
 Delete the IOA exclusions by id
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -63,7 +69,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('deleteIOAExclusionsV1', parameters=PARAMS, ids='comma delimit')
@@ -73,6 +79,8 @@ falcon.deauthenticate()
 ## updateIOAExclusionsV1
 Update the IOA exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

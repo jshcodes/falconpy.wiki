@@ -2,6 +2,9 @@
 ## QueryAWSAccounts
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -34,9 +37,11 @@ falcon.deauthenticate()
 ## GetAWSSettings
 Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -55,6 +60,9 @@ falcon.deauthenticate()
 ## GetAWSAccounts
 Retrieve a set of AWS Accounts by specifying their IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -77,6 +85,9 @@ falcon.deauthenticate()
 ## ProvisionAWSAccounts
 Provision AWS Accounts by specifying details about the accounts to provision
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -104,6 +115,9 @@ falcon.deauthenticate()
 ## DeleteAWSAccounts
 Delete a set of AWS Accounts by specifying their IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -126,6 +140,9 @@ falcon.deauthenticate()
 ## UpdateAWSAccounts
 Update AWS Accounts by specifying the ID of the account and details to update
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -148,6 +165,9 @@ falcon.deauthenticate()
 ## CreateOrUpdateAWSSettings
 Create or update Global Settings which are applicable to all provisioned AWS accounts
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -170,6 +190,9 @@ falcon.deauthenticate()
 ## VerifyAWSAccountAccess
 Performs an Access Verification check on the specified AWS Account IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -192,6 +215,9 @@ falcon.deauthenticate()
 ## QueryAWSAccountsForIDs
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

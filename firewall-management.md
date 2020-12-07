@@ -2,6 +2,8 @@
 ## aggregate-events
 Aggregate events for customer
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## aggregate-policy-rules
 Aggregate rules within a policy for customer
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +50,8 @@ falcon.deauthenticate()
 ## aggregate-rule-groups
 Aggregate rule groups for customer
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +74,8 @@ falcon.deauthenticate()
 ## aggregate-rules
 Aggregate rules for customer
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -90,6 +98,8 @@ falcon.deauthenticate()
 ## get-events
 Get events entities by ID and optionally version
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -112,6 +122,8 @@ falcon.deauthenticate()
 ## get-firewall-fields
 Get the firewall field specifications by ID
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -134,6 +146,8 @@ falcon.deauthenticate()
 ## get-platforms
 Get platforms by ID, e.g., windows or mac or droid
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -156,6 +170,8 @@ falcon.deauthenticate()
 ## get-policy-containers
 Get policy container entities by policy ID
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -178,6 +194,9 @@ falcon.deauthenticate()
 ## update-policy-container
 Update an identified policy container
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -201,6 +220,8 @@ falcon.deauthenticate()
 ## get-rule-groups
 Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -223,6 +244,9 @@ falcon.deauthenticate()
 ## create-rule-group
 Create new rule group on a platform for a customer with a name and description, and return the ID
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -255,6 +279,8 @@ falcon.deauthenticate()
 ## delete-rule-groups
 Delete rule group entities by ID
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -273,7 +299,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('delete-rule-groups', parameters=PARAMS, headers={}, ids='comma delimit')
@@ -283,6 +309,9 @@ falcon.deauthenticate()
 ## update-rule-group
 Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -311,6 +340,8 @@ falcon.deauthenticate()
 ## get-rules
 Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string)
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -333,6 +364,8 @@ falcon.deauthenticate()
 ## query-events
 Find all event IDs matching the query with filter
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -369,6 +402,8 @@ falcon.deauthenticate()
 ## query-firewall-fields
 Get the firewall field specification IDs for the provided platform
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -399,6 +434,8 @@ falcon.deauthenticate()
 ## query-platforms
 Get the list of platform names
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -427,6 +464,8 @@ falcon.deauthenticate()
 ## query-policy-rules
 Find all firewall rule IDs matching the query with filter, and return them in precedence order
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -463,6 +502,8 @@ falcon.deauthenticate()
 ## query-rule-groups
 Find all rule group IDs matching the query with filter
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -499,6 +540,8 @@ falcon.deauthenticate()
 ## query-rules
 Find all rule IDs matching the query with filter
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

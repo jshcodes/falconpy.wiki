@@ -2,6 +2,9 @@
 ## CrowdScore
 Query environment wide CrowdScore and return the entity data
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -34,6 +37,9 @@ falcon.deauthenticate()
 ## GetBehaviors
 Get details on behaviors by providing behavior IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -56,6 +62,9 @@ falcon.deauthenticate()
 ## PerformIncidentAction
 Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -78,6 +87,9 @@ falcon.deauthenticate()
 ## GetIncidents
 Get details on incidents by providing incident IDs
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -100,6 +112,9 @@ falcon.deauthenticate()
 ## QueryBehaviors
 Search for behaviors by providing an FQL filter, sorting, and paging details
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -132,6 +147,9 @@ falcon.deauthenticate()
 ## QueryIncidents
 Search for incidents by providing an FQL filter, sorting, and paging details
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

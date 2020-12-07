@@ -2,6 +2,8 @@
 ## GetArtifacts
 Download IOC packs, PCAP files, and other analysis artifacts.
 
+#### Content-Type
+- Produces: _*/*_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -31,6 +33,8 @@ falcon.deauthenticate()
 ## GetSummaryReports
 Get a short summary version of a sandbox report.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -53,6 +57,8 @@ falcon.deauthenticate()
 ## GetReports
 Get a full sandbox report.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -75,6 +81,8 @@ falcon.deauthenticate()
 ## DeleteReport
 Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -97,6 +105,8 @@ falcon.deauthenticate()
 ## GetSubmissions
 Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -119,6 +129,8 @@ falcon.deauthenticate()
 ## Submit
 Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -141,6 +153,8 @@ falcon.deauthenticate()
 ## QueryReports
 Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -173,6 +187,8 @@ falcon.deauthenticate()
 ## QuerySubmissions
 Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria.
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -205,6 +221,9 @@ falcon.deauthenticate()
 ## GetSampleV2
 Retrieves the file associated with the given ID (SHA256)
 
+#### Content-Type
+- Consumes: _*/*_
+- Produces: _application/octet-stream_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -223,7 +242,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'password_protected': 'string',
+    'password_protected': 'string'
 }
 
 response = falcon.command('GetSampleV2', parameters=PARAMS, headers={}, ids='comma delimit')
@@ -233,6 +252,9 @@ falcon.deauthenticate()
 ## UploadSampleV2
 Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file.
 
+#### Content-Type
+- Consumes: _application/octet-stream_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -256,15 +278,22 @@ falcon = FalconSDK.APIHarness(creds={
 PARAMS={
     'file_name': 'string',
     'comment': 'string',
+    'is_confidential': boolean
 }
 
-response = falcon.command('UploadSampleV2', parameters=PARAMS, body={}, data={}, headers={})
+PAYLOAD={
+}
+
+response = falcon.command('UploadSampleV2', parameters=PARAMS, body={}, data=PAYLOAD, headers={})
 print(response)
 falcon.deauthenticate()
 ```
 ## DeleteSampleV2
 Removes a sample, including file, meta and submissions from the collection
 
+#### Content-Type
+- Consumes: _*/*_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -288,6 +317,9 @@ falcon.deauthenticate()
 ## QuerySampleV1
 Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

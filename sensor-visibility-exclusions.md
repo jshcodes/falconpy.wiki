@@ -2,6 +2,8 @@
 ## getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +26,8 @@ falcon.deauthenticate()
 ## createSVExclusionsV1
 Create the sensor visibility exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -46,6 +50,8 @@ falcon.deauthenticate()
 ## deleteSensorVisibilityExclusionsV1
 Delete the sensor visibility exclusions by id
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -63,7 +69,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'comment': 'string',
+    'comment': 'string'
 }
 
 response = falcon.command('deleteSensorVisibilityExclusionsV1', parameters=PARAMS, ids='comma delimit')
@@ -73,6 +79,8 @@ falcon.deauthenticate()
 ## updateSensorVisibilityExclusionsV1
 Update the sensor visibility exclusions
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

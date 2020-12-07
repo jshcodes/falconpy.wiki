@@ -2,6 +2,8 @@
 ## queryCombinedFirewallPolicyMembers
 Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -36,6 +38,8 @@ falcon.deauthenticate()
 ## queryCombinedFirewallPolicies
 Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,6 +72,8 @@ falcon.deauthenticate()
 ## performFirewallPoliciesAction
 Perform the specified action on the Firewall Policies specified in the request
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -95,6 +101,8 @@ falcon.deauthenticate()
 ## setFirewallPoliciesPrecedence
 Sets the precedence of Firewall Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -117,6 +125,8 @@ falcon.deauthenticate()
 ## getFirewallPolicies
 Retrieve a set of Firewall Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -139,6 +149,8 @@ falcon.deauthenticate()
 ## createFirewallPolicies
 Create Firewall Policies by specifying details about the policy to create
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -166,6 +178,8 @@ falcon.deauthenticate()
 ## deleteFirewallPolicies
 Delete a set of Firewall Policies by specifying their IDs
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -188,6 +202,8 @@ falcon.deauthenticate()
 ## updateFirewallPolicies
 Update Firewall Policies by specifying the ID of the policy and details to update
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -210,6 +226,8 @@ falcon.deauthenticate()
 ## queryFirewallPolicyMembers
 Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -244,6 +262,8 @@ falcon.deauthenticate()
 ## queryFirewallPolicies
 Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria
 
+#### Content-Type
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |

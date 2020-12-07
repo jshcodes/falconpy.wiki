@@ -2,6 +2,9 @@
 ## GetRoles
 Get info about a role
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -24,6 +27,9 @@ falcon.deauthenticate()
 ## GrantUserRoleIds
 Assign one or more roles to a user
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -51,6 +57,9 @@ falcon.deauthenticate()
 ## RevokeUserRoleIds
 Revoke one or more roles from a user
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -68,7 +77,7 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'user_uuid': 'string',
+    'user_uuid': 'string'
 }
 
 response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids='comma delimit')
@@ -78,9 +87,11 @@ falcon.deauthenticate()
 ## GetAvailableRoleIds
 Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -99,6 +110,9 @@ falcon.deauthenticate()
 ## GetUserRoleIds
 Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -125,6 +139,9 @@ falcon.deauthenticate()
 ## RetrieveUser
 Get info about a user
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -147,6 +164,9 @@ falcon.deauthenticate()
 ## CreateUser
 Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -169,6 +189,9 @@ falcon.deauthenticate()
 ## DeleteUser
 Delete a user permanently
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -195,6 +218,9 @@ falcon.deauthenticate()
 ## UpdateUser
 Modify an existing user's first or last name
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -222,9 +248,11 @@ falcon.deauthenticate()
 ## RetrieveEmailsByCID
 List the usernames (usually an email address) for all users in your customer account
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -243,9 +271,11 @@ falcon.deauthenticate()
 ## RetrieveUserUUIDsByCID
 List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`.
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
+No parameters
 #### Usage
 ##### Uber class example
 ```python
@@ -264,6 +294,9 @@ falcon.deauthenticate()
 ## RetrieveUserUUID
 Get a user's ID by providing a username (usually an email address)
 
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -280,7 +313,10 @@ falcon = FalconSDK.APIHarness(creds={
 )
 
 PARAMS={
-    'uid': [ array ]
+    'uid': [
+       'string',
+       'string'
+    ]
 }
 
 response = falcon.command('RetrieveUserUUID', parameters=PARAMS)
