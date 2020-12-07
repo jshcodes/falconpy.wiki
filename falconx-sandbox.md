@@ -564,14 +564,17 @@ if token:
         'Body Payload': 'See body description above'
     }
 
+    FILE = open('testfile.jpg', 'r')
+
     PAYLOAD = {
+        'upfile': FILE
     }
 
     HEADERS = {
         'X-CS-USERUUID': 'string'
     }
 
-    response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
+    response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, content_type='application/octet-stream', headers=HEADERS)
     print(response)
 
     authorization.revoke(token=token)
@@ -596,14 +599,17 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
+FILE = open('testfile.jpg', 'r')
+
 PAYLOAD = {
+    'upfile': FILE
 }
 
 HEADERS = {
     'X-CS-USERUUID': 'string'
 }
 
-response = falcon.command('UploadSampleV2', parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
+response = falcon.command('UploadSampleV2', parameters=PARAMS, body=BODY, data=PAYLOAD, content_type='application/octet-stream', headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
