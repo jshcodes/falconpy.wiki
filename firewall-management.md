@@ -1,4 +1,4 @@
-# Firewall Management
+# The Firewall Management service collection
 ## aggregate-events
 Aggregate events for customer
 

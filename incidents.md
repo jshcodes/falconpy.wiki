@@ -1,4 +1,4 @@
-# Incidents
+# The Incidents service collection
 ## CrowdScore
 Query environment wide CrowdScore and return the entity data
 

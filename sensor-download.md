@@ -1,4 +1,4 @@
-# Sensor Download
+# The Sensor Download service collection
 ## GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
 

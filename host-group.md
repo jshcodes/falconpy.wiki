@@ -1,4 +1,4 @@
-# Host Group
+# The Host Group service collection
 ## queryCombinedGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 

@@ -1,4 +1,4 @@
-# Intel
+# The Intel service collection
 ## QueryIntelActorEntities
 Get info about actors that match provided FQL filters.
 

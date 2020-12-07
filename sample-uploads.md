@@ -1,4 +1,4 @@
-# Sample Uploads
+# The Sample Uploads service collection
 ## GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
 

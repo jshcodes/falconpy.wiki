@@ -1,4 +1,4 @@
-# Custom IOA
+# The Custom IOA service collection
 ## get-patterns
 Get pattern severities by ID.
 

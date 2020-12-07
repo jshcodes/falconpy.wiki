@@ -1,4 +1,4 @@
-# Falconx Sandbox
+# The Falconx Sandbox service collection
 ## GetArtifacts
 Download IOC packs, PCAP files, and other analysis artifacts.
 

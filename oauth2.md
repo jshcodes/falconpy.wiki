@@ -1,4 +1,4 @@
-# OAuth2
+# The OAuth2 service collection
 ## oauth2RevokeToken
 Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan.
 

@@ -1,4 +1,4 @@
-# Event Streams
+# The Event Streams service collection
 ## refreshActiveStreamSession
 Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response.
 
