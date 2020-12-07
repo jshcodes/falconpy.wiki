@@ -94,7 +94,11 @@ PARAMS = {
     'action_name': 'string'
 }
 
-response = falcon.command('performPreventionPoliciesAction', parameters=PARAMS, body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('performPreventionPoliciesAction', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -118,7 +122,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('setPreventionPoliciesPrecedence', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('setPreventionPoliciesPrecedence', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -142,7 +150,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('getPreventionPolicies', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('getPreventionPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -166,7 +176,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('createPreventionPolicies', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('createPreventionPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -190,7 +204,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('deletePreventionPolicies', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('deletePreventionPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -214,7 +230,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('updatePreventionPolicies', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('updatePreventionPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

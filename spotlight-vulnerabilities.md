@@ -9,6 +9,31 @@ Get details on vulnerabilities by providing one or more IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | One or more vulnerability IDs (max: 400). Find vulnerability IDs with GET /spotlight/queries/vulnerabilities/v1 |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import spotlight_vulnerabilities as FalconSV
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconSV.Sensor_Vulnerabilities(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.getVulnerabilities(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -19,7 +44,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('getVulnerabilities', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('getVulnerabilities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -36,6 +63,36 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 | | __sort__ | query | _string_ | Sort vulnerabilities by their properties. Common sort options include:  <ul><li>created_timestamp|desc</li><li>closed_timestamp|asc</li></ul> |
 | :white_check_mark: | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). Wildcards * are unsupported.   Common filter options include:  <ul><li>created_timestamp:>'2019-11-25T22:36:12Z'</li><li>closed_timestamp:>'2019-11-25T22:36:12Z'</li><li>aid:'8e7656b27d8c49a34a1af416424d6231'</li></ul> |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import spotlight_vulnerabilities as FalconSV
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconSV.Sensor_Vulnerabilities(access_token=token)
+
+    PARAMS = {
+        'after': 'string',
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.queryVulnerabilities(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

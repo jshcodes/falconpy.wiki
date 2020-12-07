@@ -42,7 +42,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('PostMalQueryFuzzySearchV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PostMalQueryFuzzySearchV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -66,7 +70,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetMalQueryDownloadV1', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetMalQueryDownloadV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -90,7 +96,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetMalQueryMetadataV1', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetMalQueryMetadataV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -114,7 +122,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetMalQueryRequestV1', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetMalQueryRequestV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -138,7 +148,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetMalQueryEntitiesSamplesFetchV1', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetMalQueryEntitiesSamplesFetchV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -163,7 +175,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('PostMalQueryEntitiesSamplesMultidownloadV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PostMalQueryEntitiesSamplesMultidownloadV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -188,7 +204,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('PostMalQueryExactSearchV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PostMalQueryExactSearchV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -213,7 +233,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('PostMalQueryHuntV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PostMalQueryHuntV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

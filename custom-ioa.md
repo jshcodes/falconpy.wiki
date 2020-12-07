@@ -19,7 +19,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-patterns', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('get-patterns', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -43,7 +45,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-platformsMixin0', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('get-platformsMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -67,7 +71,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-rule-groupsMixin0', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('get-rule-groupsMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -93,7 +99,15 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('create-rule-groupMixin0', body={}, headers={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+response = falcon.command('create-rule-groupMixin0', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -123,7 +137,13 @@ PARAMS = {
     'comment': 'string'
 }
 
-response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers={}, ids='comma delimit')
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers=HEADERS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -149,7 +169,15 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('update-rule-groupMixin0', body={}, headers={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+response = falcon.command('update-rule-groupMixin0', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -173,7 +201,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-rule-types', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('get-rule-types', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -198,7 +228,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-rules-get', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('get-rules-get', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -222,7 +256,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('get-rulesMixin0', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('get-rulesMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -248,7 +284,15 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('create-rule', body={}, headers={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+response = falcon.command('create-rule', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -280,7 +324,13 @@ PARAMS = {
     'comment': 'string'
 }
 
-response = falcon.command('delete-rules', parameters=PARAMS, headers={}, ids='comma delimit')
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('delete-rules', parameters=PARAMS, headers=HEADERS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -306,7 +356,15 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('update-rules', body={}, headers={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
+
+response = falcon.command('update-rules', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -331,7 +389,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('validate', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('validate', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

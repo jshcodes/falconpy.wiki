@@ -13,6 +13,36 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 | | __sort__ | query | _string_ | The property to sort by (e.g. alias.desc or state.asc) |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    PARAMS = {
+        'limit': integer,
+        'offset': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.QueryAWSAccounts(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -43,6 +73,29 @@ Retrieve a set of Global Settings which are applicable to all provisioned AWS ac
 #### Parameters
 No parameters
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    response = falcon.GetAWSSettings()
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -68,6 +121,31 @@ Retrieve a set of AWS Accounts by specifying their IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to retrieve details |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.GetAWSAccounts(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -78,7 +156,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetAWSAccounts', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetAWSAccounts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -94,6 +174,37 @@ Provision AWS Accounts by specifying details about the accounts to provision
 | | __mode__ | query | _string_ | Mode for provisioning. Allowed values are `manual` or `cloudformation`. Defaults to manual if not defined. |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    PARAMS = {
+        'mode': 'string'
+    }
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.ProvisionAWSAccounts(parameters=PARAMS, body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -108,7 +219,11 @@ PARAMS = {
     'mode': 'string'
 }
 
-response = falcon.command('ProvisionAWSAccounts', parameters=PARAMS, body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('ProvisionAWSAccounts', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -123,6 +238,31 @@ Delete a set of AWS Accounts by specifying their IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to remove |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.DeleteAWSAccounts(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -133,7 +273,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DeleteAWSAccounts', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('DeleteAWSAccounts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -148,6 +290,33 @@ Update AWS Accounts by specifying the ID of the account and details to update
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.UpdateAWSAccounts(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -158,7 +327,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('UpdateAWSAccounts', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('UpdateAWSAccounts', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -173,6 +346,33 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.CreateOrUpdateAWSSettings(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -183,7 +383,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('CreateOrUpdateAWSSettings', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('CreateOrUpdateAWSSettings', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -198,6 +402,31 @@ Performs an Access Verification check on the specified AWS Account IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to verify access on |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.VerifyAWSAccountAccess(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -208,7 +437,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('VerifyAWSAccountAccess', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('VerifyAWSAccountAccess', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -226,6 +457,36 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 | | __sort__ | query | _string_ | The property to sort by (e.g. alias.desc or state.asc) |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import cloud_connect_aws as FalconAWS
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+
+    PARAMS = {
+        'limit': integer,
+        'offset': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.QueryAWSAccountsForIDs(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

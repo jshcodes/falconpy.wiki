@@ -19,7 +19,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('revealUninstallToken', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('revealUninstallToken', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -180,7 +184,11 @@ PARAMS = {
     'action_name': 'string'
 }
 
-response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS, body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -204,7 +212,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('setSensorUpdatePoliciesPrecedence', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('setSensorUpdatePoliciesPrecedence', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -228,7 +240,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('getSensorUpdatePolicies', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('getSensorUpdatePolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -252,7 +266,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('createSensorUpdatePolicies', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('createSensorUpdatePolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -276,7 +294,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('deleteSensorUpdatePolicies', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('deleteSensorUpdatePolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -300,7 +320,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('updateSensorUpdatePolicies', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('updateSensorUpdatePolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -324,7 +348,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('getSensorUpdatePoliciesV2', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('getSensorUpdatePoliciesV2', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -348,7 +374,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('createSensorUpdatePoliciesV2', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('createSensorUpdatePoliciesV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -372,7 +402,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('updateSensorUpdatePoliciesV2', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('updateSensorUpdatePoliciesV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

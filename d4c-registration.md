@@ -25,7 +25,9 @@ PARAMS = {
     'scan-type': 'string'
 }
 
-response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -50,7 +52,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('CreateCSPMAzureAccount', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('CreateCSPMAzureAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -154,7 +160,9 @@ PARAMS = {
     'scan-type': 'string'
 }
 
-response = falcon.command('GetCSPMCGPAccount', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetCSPMCGPAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -179,7 +187,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('CreateCSPMGCPAccount', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('CreateCSPMGCPAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

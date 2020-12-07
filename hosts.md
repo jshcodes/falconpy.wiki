@@ -11,6 +11,37 @@ Take various actions on the hosts in your environment. Contain or lift containme
 | :white_check_mark: | __action_name__ | query | _string_ | Specify one of these actions:  - `contain` - This action contains the host, which stops any network communications to locations other than the CrowdStrike cloud and IPs specified in your [containment policy](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#containmentpolicy) - `lift_containment`: This action lifts containment on the host, which returns its network communications to normal - `hide_host`: This action will delete a host. After the host is deleted, no new detections for that host will be reported via UI or APIs - `unhide_host`: This action will restore a host. Detection reporting will resume after the host is restored |
 | :white_check_mark: | __body__ | body | _string_ | The host agent ID (AID) of the host you want to contain. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import hosts as FalconHosts
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconHosts.Hosts(access_token=token)
+
+    PARAMS = {
+        'action_name': 'string'
+    }
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.PerformActionV2(parameters=PARAMS, body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -25,7 +56,11 @@ PARAMS = {
     'action_name': 'string'
 }
 
-response = falcon.command('PerformActionV2', parameters=PARAMS, body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PerformActionV2', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -39,6 +74,31 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The host agentIDs used to get details on |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import hosts as FalconHosts
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconHosts.Hosts(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.GetDeviceDetails(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -49,7 +109,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetDeviceDetails', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetDeviceDetails', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -66,6 +128,36 @@ Retrieve hidden hosts that match the provided filter criteria.
 | | __sort__ | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import hosts as FalconHosts
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconHosts.Hosts(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.QueryHiddenDevices(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -100,6 +192,36 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 | | __sort__ | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import hosts as FalconHosts
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconHosts.Hosts(access_token=token)
+
+    PARAMS = {
+        'offset': 'string',
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.QueryDevicesByFilterScroll(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -134,6 +256,36 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 | | __sort__ | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
 | | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import hosts as FalconHosts
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconHosts.Hosts(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string'
+    }
+
+    response = falcon.QueryDevicesByFilter(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

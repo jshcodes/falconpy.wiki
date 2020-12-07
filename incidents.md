@@ -13,6 +13,36 @@ Query environment wide CrowdScore and return the entity data
 | | __limit__ | query | _integer_ | The maximum records to return. [1-2500] |
 | | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    PARAMS = {
+        'filter': 'string',
+        'offset': 'string',
+        'limit': integer,
+        'sort': 'string'
+    }
+
+    response = falcon.CrowdScore(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -45,6 +75,33 @@ Get details on behaviors by providing behavior IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.GetBehaviors(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -55,7 +112,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetBehaviors', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetBehaviors', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -70,6 +131,33 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.PerformIncidentAction(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -80,7 +168,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('PerformIncidentAction', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PerformIncidentAction', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -95,6 +187,33 @@ Get details on incidents by providing incident IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.GetIncidents(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -105,7 +224,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIncidents', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetIncidents', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -123,6 +246,36 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 | | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
 | | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    PARAMS = {
+        'filter': 'string',
+        'offset': 'string',
+        'limit': integer,
+        'sort': 'string'
+    }
+
+    response = falcon.QueryBehaviors(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -158,6 +311,36 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import incidents as FalconIncidents
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIncidents.Incidents(access_token=token)
+
+    PARAMS = {
+        'sort': 'string',
+        'filter': 'string',
+        'offset': 'string',
+        'limit': integer
+    }
+
+    response = falcon.QueryIncidents(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

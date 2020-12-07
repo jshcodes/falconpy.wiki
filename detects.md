@@ -20,7 +20,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetAggregateDetects', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetAggregateDetects', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -45,7 +49,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('UpdateDetectsByIdsV2', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('UpdateDetectsByIdsV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -70,7 +78,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetDetectSummaries', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetDetectSummaries', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

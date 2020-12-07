@@ -20,7 +20,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('audit-events-read', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('audit-events-read', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -68,7 +70,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('tokens-read', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('tokens-read', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -93,7 +97,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('tokens-create', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('tokens-create', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -117,7 +125,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('tokens-delete', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('tokens-delete', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -143,7 +153,13 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('tokens-update', body={}, ids='comma delimit')
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('tokens-update', body=BODY, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```

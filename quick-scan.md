@@ -20,7 +20,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetScansAggregates', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetScansAggregates', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -44,7 +48,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetScans', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetScans', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -68,7 +74,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('ScanSamples', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('ScanSamples', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

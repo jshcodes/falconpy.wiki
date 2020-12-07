@@ -14,6 +14,41 @@ Get info about actors that match provided FQL filters.
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string',
+        'fields':     [
+           'string',
+           'string'
+    ]
+    }
+
+    response = falcon.QueryIntelActorEntities(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -55,6 +90,38 @@ Get info about indicators that match provided FQL filters.
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 | | __include_deleted__ | query | _boolean_ | If true, include both published and deleted indicators in the response. Defaults to false. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string',
+        'include_deleted': boolean
+    }
+
+    response = falcon.QueryIntelIndicatorEntities(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -93,6 +160,41 @@ Get info about reports that match provided FQL filters.
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string',
+        'fields':     [
+           'string',
+           'string'
+    ]
+    }
+
+    response = falcon.QueryIntelReportEntities(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -130,6 +232,38 @@ Retrieve specific actors using their actor IDs.
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the actors you want to retrieve. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'fields':     [
+           'string',
+           'string'
+    ]
+    }
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.GetIntelActorEntities(parameters=PARAMS, ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -147,7 +281,9 @@ PARAMS = {
     ]
 }
 
-response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -162,6 +298,33 @@ Retrieve specific indicators using their indicator IDs.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    BODY = {
+        'Body Payload': 'See body description above'
+    }
+
+    response = falcon.GetIntelIndicatorEntities(body=BODY)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -172,7 +335,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIntelIndicatorEntities', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('GetIntelIndicatorEntities', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -186,6 +353,33 @@ Return a Report PDF attachment
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | The ID of the report you want to download as a PDF. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'id': 'string'
+    }
+
+    response = falcon.GetIntelReportPDF(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -215,6 +409,38 @@ Retrieve specific reports using their report IDs.
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the reports you want to retrieve. |
 | | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'fields':     [
+           'string',
+           'string'
+    ]
+    }
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.GetIntelReportEntities(parameters=PARAMS, ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -232,7 +458,9 @@ PARAMS = {
     ]
 }
 
-response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -248,6 +476,38 @@ Download earlier rule sets.
 | :white_check_mark: | __id__ | query | _integer_ | The ID of the rule set. |
 | | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are zip and gzip. Defaults to zip. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'id': integer,
+        'format': 'string'
+    }
+
+    HEADERS = {
+        'Accept': 'string'
+    }
+
+    response = falcon.GetIntelRuleFile(parameters=PARAMS, headers=HEADERS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -263,7 +523,11 @@ PARAMS = {
     'format': 'string'
 }
 
-response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers={})
+HEADERS = {
+    'Accept': 'string'
+}
+
+response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -279,6 +543,38 @@ Download the latest rule set.
 | :white_check_mark: | __type__ | query | _string_ | The rule news report type. Accepted values:  snort-suricata-master  snort-suricata-update  snort-suricata-changelog  yara-master  yara-update  yara-changelog  common-event-format  netwitness |
 | | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are zip and gzip. Defaults to zip. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'type': 'string',
+        'format': 'string'
+    }
+
+    HEADERS = {
+        'Accept': 'string'
+    }
+
+    response = falcon.GetLatestIntelRuleFile(parameters=PARAMS, headers=HEADERS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -294,7 +590,11 @@ PARAMS = {
     'format': 'string'
 }
 
-response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers={})
+HEADERS = {
+    'Accept': 'string'
+}
+
+response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -308,6 +608,31 @@ Retrieve details for rule sets for the specified ids.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The ids of rules to return. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    IDS = 'ID1,ID2,ID3'
+
+    response = falcon.GetIntelRuleEntities(ids=IDS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -318,7 +643,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetIntelRuleEntities', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetIntelRuleEntities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -336,6 +663,37 @@ Get actor IDs that match provided FQL filters.
 | | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string'
+    }
+
+    response = falcon.QueryIntelActorIds(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -373,6 +731,38 @@ Get indicators IDs that match provided FQL filters.
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 | | __include_deleted__ | query | _boolean_ | If true, include both published and deleted indicators in the response. Defaults to false. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string',
+        'include_deleted': boolean
+    }
+
+    response = falcon.QueryIntelIndicatorIds(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -410,6 +800,37 @@ Get report IDs that match provided FQL filters.
 | | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'filter': 'string',
+        'q': 'string'
+    }
+
+    response = falcon.QueryIntelReportIds(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -451,6 +872,51 @@ Search for rule IDs that match provided filter criteria.
 | | __max_created_date__ | query | _string_ | Filter results to those created on or before a certain date. |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 #### Usage
+##### Service class example
+```python
+from falconpy import oauth2 as FalconAuth
+from falconpy import intel as FalconIntel
+
+authorization = FalconAuth.OAuth2(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+try:
+     token = authorization.token()['body']['access_token']
+except:
+     token = False
+
+if token:
+    falcon = FalconIntel.Intel(access_token=token)
+
+    PARAMS = {
+        'offset': integer,
+        'limit': integer,
+        'sort': 'string',
+        'name':     [
+           'string',
+           'string'
+    ],
+        'type': 'string',
+        'description':     [
+           'string',
+           'string'
+    ],
+        'tags':     [
+           'string',
+           'string'
+    ],
+        'min_created_date': integer,
+        'max_created_date': 'string',
+        'q': 'string'
+    }
+
+    response = falcon.QueryIntelRuleIds(parameters=PARAMS)
+    print(response)
+
+    authorization.revoke(token=token)
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

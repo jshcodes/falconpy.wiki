@@ -84,7 +84,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetSensorInstallersEntities', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetSensorInstallersEntities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```

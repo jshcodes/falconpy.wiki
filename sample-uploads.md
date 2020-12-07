@@ -26,7 +26,13 @@ PARAMS = {
     'password_protected': 'string'
 }
 
-response = falcon.command('GetSampleV3', parameters=PARAMS, headers={}, ids='comma delimit')
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetSampleV3', parameters=PARAMS, headers=HEADERS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -62,10 +68,18 @@ PARAMS = {
     'is_confidential': boolean
 }
 
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
 PAYLOAD = {
 }
 
-response = falcon.command('UploadSampleV3', parameters=PARAMS, body={}, data=PAYLOAD, headers={})
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
+
+response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -91,7 +105,13 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DeleteSampleV3', headers={}, ids='comma delimit')
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('DeleteSampleV3', headers=HEADERS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```

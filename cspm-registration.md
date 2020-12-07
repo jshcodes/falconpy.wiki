@@ -36,7 +36,9 @@ PARAMS = {
     'offset': integer
 }
 
-response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -61,7 +63,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('CreateCSPMAwsAccount', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('CreateCSPMAwsAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -94,7 +100,9 @@ PARAMS = {
     ]
 }
 
-response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -175,7 +183,9 @@ PARAMS = {
     'offset': integer
 }
 
-response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -200,7 +210,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('CreateCSPMAzureAccount', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('CreateCSPMAzureAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -225,7 +239,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('DeleteCSPMAzureAccount', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('DeleteCSPMAzureAccount', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -257,7 +273,11 @@ PARAMS = {
     'tenant-id': 'string'
 }
 
-response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -310,7 +330,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('GetCSPMPolicy', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('GetCSPMPolicy', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -366,7 +388,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('UpdateCSPMPolicySettings', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('UpdateCSPMPolicySettings', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -423,7 +449,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('UpdateCSPMScanSchedule', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('UpdateCSPMScanSchedule', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```

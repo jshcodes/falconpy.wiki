@@ -19,7 +19,9 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('getSensorVisibilityExclusionsV1', ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('getSensorVisibilityExclusionsV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -43,7 +45,11 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('createSVExclusionsV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('createSVExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -72,7 +78,9 @@ PARAMS = {
     'comment': 'string'
 }
 
-response = falcon.command('deleteSensorVisibilityExclusionsV1', parameters=PARAMS, ids='comma delimit')
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.command('deleteSensorVisibilityExclusionsV1', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -96,7 +104,45 @@ falcon = FalconSDK.APIHarness(creds={
    }
 )
 
-response = falcon.command('updateSensorVisibilityExclusionsV1', body={})
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('updateSensorVisibilityExclusionsV1', body=BODY)
+print(response)
+falcon.deauthenticate()
+```
+## querySensorVisibilityExclusionsV1
+Search for sensor visibility exclusions.
+
+#### Content-Type
+- Produces: _application/json_
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __filter__ | query | _string_ | The filter expression that should be used to limit the results. |
+| | __offset__ | query | _integer_ | The offset to start retrieving records from |
+| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
+| | __sort__ | query | _string_ | The sort expression that should be used to sort the results. |
+#### Usage
+##### Uber class example
+```python
+from falconpy import api_complete as FalconSDK
+
+falcon = FalconSDK.APIHarness(creds={
+      'client_id': falcon_client_id,
+      'client_secret': falcon_client_secret
+   }
+)
+
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.command('querySensorVisibilityExclusionsV1', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
