@@ -96,6 +96,7 @@ from falconpy import cloud_connect_aws as FalconAWS
 falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
 account_list = falcon.QueryAWSAccounts(parameters={ "limit" : "100" })
 print(account_list)
+authorization.revoke(token=token)
 ```
 
 #### Example result
