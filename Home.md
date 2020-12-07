@@ -282,7 +282,7 @@ falcon.deauthenticate()
 }
 ```
 
-Authorization status and the token are still available via the class as constants.
+Authorization status and the token are still available via the Uber class as constants.
 ```python
 from falconpy import api_complete as FalconSDK
 falcon = FalconSDK.APIHarness(creds={
