@@ -1,4 +1,4 @@
-# The D4C Registration service collection
+# Using the D4C Registration service collection
 ## GetCSPMAzureAccount
 Return information about Azure account registration
 

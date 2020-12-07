@@ -1,4 +1,4 @@
-# The User Management service collection
+# Using the User Management service collection
 ## GetRoles
 Get info about a role
 

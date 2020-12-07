@@ -1,4 +1,4 @@
-# The Cloud Connect AWS service collection
+# Using the Cloud Connect AWS service collection
 ## QueryAWSAccounts
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 

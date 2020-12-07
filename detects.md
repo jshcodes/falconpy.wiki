@@ -1,4 +1,4 @@
-# The Detects service collection
+# Using the Detects service collection
 ## GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 

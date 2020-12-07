@@ -1,4 +1,4 @@
-# The Malquery service collection
+# Using the Malquery service collection
 ## GetMalQueryQuotasV1
 Get information about search and download quotas in your environment
 

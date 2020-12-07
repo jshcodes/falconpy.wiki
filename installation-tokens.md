@@ -1,4 +1,4 @@
-# The Installation Tokens service collection
+# Using the Installation Tokens service collection
 ## audit-events-read
 Gets the details of one or more audit events by id.
 

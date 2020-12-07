@@ -1,4 +1,4 @@
-# The Prevention Policies service collection
+# Using the Prevention Policies service collection
 ## queryCombinedPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 

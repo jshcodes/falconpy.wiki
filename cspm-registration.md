@@ -1,4 +1,4 @@
-# The CSPM Registration service collection
+# Using the CSPM Registration service collection
 ## GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 

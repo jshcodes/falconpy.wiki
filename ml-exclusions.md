@@ -1,4 +1,4 @@
-# The ML Exclusions service collection
+# Using the ML Exclusions service collection
 ## getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 

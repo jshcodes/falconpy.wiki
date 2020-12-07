@@ -1,4 +1,4 @@
-# The IOA Exclusions service collection
+# Using the IOA Exclusions service collection
 ## getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 

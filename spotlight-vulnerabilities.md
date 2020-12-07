@@ -1,4 +1,4 @@
-# The Spotlight Vulnerabilities service collection
+# Using the Spotlight Vulnerabilities service collection
 ## getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 

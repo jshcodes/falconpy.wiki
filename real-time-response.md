@@ -1,4 +1,4 @@
-# The Real Time Response service collection
+# Using the Real Time Response service collection
 ## RTR-AggregateSessions
 Get aggregates on session data.
 
