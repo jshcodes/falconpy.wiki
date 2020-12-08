@@ -24,38 +24,42 @@ There are currently 19 service classes defined that provide an interface to indi
 > Customers needing to access service collections that are not covered by one of the existing service classes 
 > may make use of the Uber class in order to access these service collections.
 
-+ [cloud_connect_aws](cloud-connect-aws) - Amazon Web Services
-+ [detects](detects) - Detections
-+ [device_control_policies](device-control-policies) - Device Control
-+ [event_streams](event-streams) - Event Streams
-+ [falconx_sandbox](falconx-sandbox) - The Falcon Sandbox
-+ [firewall_management](firewall-management) - Firewall administration
-+ [firewall_policies](firewall-policies) - Firewall policy management
-+ [host_group](host-group) - Host groups
-+ [hosts](hosts) - Hosts
-+ [incidents](incidents) - Incidents
-+ [intel](intel) - Threat Intel
-+ [iocs](iocs) - Indicators of Compromise
-+ [oauth2](oauth2) - OAuth2 authentication
-+ [prevention_policy](prevention-policy) - Prevention policies
-+ [real_time_response_admin](real-time-response-admin) - Real time response administration
-+ [real_time_response](real-time-response) - Real time response
-+ [sensor_update_policy](sensor-update-policy) - Sensor policy management
-+ [spotlight_vulnerabilities](spotlight-vulnerabilities) - Vulnerabilities
-+ [user_management](user-management) - User administration
+| Service Collection | Purpose |
+| :--- | :--- |
+| [cloud_connect_aws](cloud-connect-aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
+| [detects](detects) | CrowdStrike Detections API |
+| [device_control_policies](device-control-policies) | CrowdStrike Device Control API |
+| [event_streams](event-streams) | CrowdStrike Event Streams API |
+| [falconx_sandbox](falconx-sandbox) | CrowdStrike Falcon Sandbox API |
+| [firewall_management](firewall-management) | CrowdStrike Firewall Management API |
+| [firewall_policies](firewall-policies) | CrowdStrike Firewall Policy Management API |
+| [host_group](host-group) | CrowdStrike Host Groups API |
+| [hosts](hosts) | CrowdStrike Hosts API |
+| [incidents](incidents) | CrowdStrike Incidents and Detection Monitoring API |
+| [intel](intel) | CrowdStrike Threat Intel API |
+| [iocs](iocs) | CrowdStrike Custom Indicators of Compromise API |
+| [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
+| [prevention_policy](prevention-policy) | CrowdStrike Prevention Policy API |
+| [real_time_response_admin](real-time-response-admin) | CrowdStrike Real Time Response (RTR) Administration API |
+| [real_time_response](real-time-response) | CrowdStrike Real Time Response (RTR) API |
+| [sensor_update_policy](sensor-update-policy) | CrowdStrike Sensor Policy Management API |
+| [spotlight_vulnerabilities](spotlight-vulnerabilities) | CrowdStrike Spotlight API |
+| [user_management](user-management) | CrowdStrike User and Roles API |
 
 ### Service collections only available via the Uber class
-+ [d4c_registration](d4c-registration) - Azure Cloud / Google Cloud Platform
-+ [cspm_registration](cspm-registration) - CSPM Registration
-+ [installation_tokens](installation-tokens) - Installation token management
-+ [custom_ioa](custom-ioa) - Custom Indicators of Attack
-+ [malquery](malquery) - Malquery
-+ [ioa_exclusions](ioa-exclusions) - Indicators of Attack exclusions
-+ [ml_exclusions](ml-exclusions) - Machine Learning exclusions
-+ [sensor_visibility_exclusions](sensor-visibility-exclusions) - Sensor Visibility exclusions
-+ [sample_uploads](sample-uploads) - Sample uploads
-+ [quick_scan](quick-scan) - Quick scan
-+ [sensor_download](sensor-download) - Sensor download
+| Service Collection | Purpose |
+| :--- | :--- |
+| [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
+| [cspm_registration](cspm-registration) | CrowdStrike Falcon Horizon API |
+| [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
+| [custom_ioa](custom-ioa) | CrowdStrike Custom Indicators of Attack API |
+| [malquery](malquery) | CrowdStrike Malquery API |
+| [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
+| [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
+| [sensor_visibility_exclusions](sensor-visibility-exclusions) | CrowdStrike Sensor Visibility Exclusions API |
+| [sample_uploads](sample-uploads) | CrowdStrike Sample Uploads API |
+| [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
+| [sensor_download](sensor-download) | CrowdStrike Sensor Download API |
 
 ## Installation
 ![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)
