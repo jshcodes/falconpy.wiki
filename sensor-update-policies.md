@@ -1,6 +1,25 @@
 # Using the Sensor Update Policies service collection
 ![Uber class only](image/uber-only.png)
-## revealUninstallToken
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [revealUninstallToken](#revealuninstalltoken) | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
+| [queryCombinedSensorUpdateBuilds](#querycombinedsensorupdatebuilds) | Retrieve available builds for use with Sensor Update Policies |
+| [queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| [queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2) | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| [performSensorUpdatePoliciesAction](#performsensorupdatepoliciesaction) | Perform the specified action on the Sensor Update Policies specified in the request |
+| [setSensorUpdatePoliciesPrecedence](#setsensorupdatepoliciesprecedence) | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| [getSensorUpdatePolicies](#getsensorupdatepolicies) | Retrieve a set of Sensor Update Policies by specifying their IDs |
+| [createSensorUpdatePolicies](#createsensorupdatepolicies) | Create Sensor Update Policies by specifying details about the policy to create |
+| [deleteSensorUpdatePolicies](#deletesensorupdatepolicies) | Delete a set of Sensor Update Policies by specifying their IDs |
+| [updateSensorUpdatePolicies](#updatesensorupdatepolicies) | Update Sensor Update Policies by specifying the ID of the policy and details to update |
+| [getSensorUpdatePoliciesV2](#getsensorupdatepoliciesv2) | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
+| [createSensorUpdatePoliciesV2](#createsensorupdatepoliciesv2) | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
+| [updateSensorUpdatePoliciesV2](#updatesensorupdatepoliciesv2) | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
+| [querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [querySensorUpdatePolicies](#querysensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+### revealUninstallToken
 Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
 
 #### Content-Type
@@ -28,7 +47,7 @@ response = falcon.command('revealUninstallToken', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedSensorUpdateBuilds
+### queryCombinedSensorUpdateBuilds
 Retrieve available builds for use with Sensor Update Policies
 
 #### Content-Type
@@ -56,7 +75,7 @@ response = falcon.command('queryCombinedSensorUpdateBuilds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedSensorUpdatePolicyMembers
+### queryCombinedSensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
@@ -92,7 +111,7 @@ response = falcon.command('queryCombinedSensorUpdatePolicyMembers', parameters=P
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedSensorUpdatePolicies
+### queryCombinedSensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### Content-Type
@@ -126,7 +145,7 @@ response = falcon.command('queryCombinedSensorUpdatePolicies', parameters=PARAMS
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedSensorUpdatePoliciesV2
+### queryCombinedSensorUpdatePoliciesV2
 Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### Content-Type
@@ -160,7 +179,7 @@ response = falcon.command('queryCombinedSensorUpdatePoliciesV2', parameters=PARA
 print(response)
 falcon.deauthenticate()
 ```
-## performSensorUpdatePoliciesAction
+### performSensorUpdatePoliciesAction
 Perform the specified action on the Sensor Update Policies specified in the request
 
 #### Content-Type
@@ -193,7 +212,7 @@ response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS
 print(response)
 falcon.deauthenticate()
 ```
-## setSensorUpdatePoliciesPrecedence
+### setSensorUpdatePoliciesPrecedence
 Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
 #### Content-Type
@@ -221,7 +240,7 @@ response = falcon.command('setSensorUpdatePoliciesPrecedence', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## getSensorUpdatePolicies
+### getSensorUpdatePolicies
 Retrieve a set of Sensor Update Policies by specifying their IDs
 
 #### Content-Type
@@ -247,7 +266,7 @@ response = falcon.command('getSensorUpdatePolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createSensorUpdatePolicies
+### createSensorUpdatePolicies
 Create Sensor Update Policies by specifying details about the policy to create
 
 #### Content-Type
@@ -275,7 +294,7 @@ response = falcon.command('createSensorUpdatePolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteSensorUpdatePolicies
+### deleteSensorUpdatePolicies
 Delete a set of Sensor Update Policies by specifying their IDs
 
 #### Content-Type
@@ -301,7 +320,7 @@ response = falcon.command('deleteSensorUpdatePolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updateSensorUpdatePolicies
+### updateSensorUpdatePolicies
 Update Sensor Update Policies by specifying the ID of the policy and details to update
 
 #### Content-Type
@@ -329,7 +348,7 @@ response = falcon.command('updateSensorUpdatePolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## getSensorUpdatePoliciesV2
+### getSensorUpdatePoliciesV2
 Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs
 
 #### Content-Type
@@ -355,7 +374,7 @@ response = falcon.command('getSensorUpdatePoliciesV2', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createSensorUpdatePoliciesV2
+### createSensorUpdatePoliciesV2
 Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection
 
 #### Content-Type
@@ -383,7 +402,7 @@ response = falcon.command('createSensorUpdatePoliciesV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## updateSensorUpdatePoliciesV2
+### updateSensorUpdatePoliciesV2
 Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection
 
 #### Content-Type
@@ -411,7 +430,7 @@ response = falcon.command('updateSensorUpdatePoliciesV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## querySensorUpdatePolicyMembers
+### querySensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
@@ -447,7 +466,7 @@ response = falcon.command('querySensorUpdatePolicyMembers', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## querySensorUpdatePolicies
+### querySensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
 
 #### Content-Type

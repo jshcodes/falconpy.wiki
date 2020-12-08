@@ -1,6 +1,14 @@
 # Using the Sensor Visibility Exclusions service collection
 ![Uber class only](image/uber-only.png)
-## getSensorVisibilityExclusionsV1
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [getSensorVisibilityExclusionsV1](#getsensorvisibilityexclusionsv1) | Get a set of Sensor Visibility Exclusions by specifying their IDs |
+| [createSVExclusionsV1](#createsvexclusionsv1) | Create the sensor visibility exclusions |
+| [deleteSensorVisibilityExclusionsV1](#deletesensorvisibilityexclusionsv1) | Delete the sensor visibility exclusions by id |
+| [updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1) | Update the sensor visibility exclusions |
+| [querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1) | Search for sensor visibility exclusions. |
+### getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 
 #### Content-Type
@@ -26,7 +34,7 @@ response = falcon.command('getSensorVisibilityExclusionsV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createSVExclusionsV1
+### createSVExclusionsV1
 Create the sensor visibility exclusions
 
 #### Content-Type
@@ -54,7 +62,7 @@ response = falcon.command('createSVExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteSensorVisibilityExclusionsV1
+### deleteSensorVisibilityExclusionsV1
 Delete the sensor visibility exclusions by id
 
 #### Content-Type
@@ -85,7 +93,7 @@ response = falcon.command('deleteSensorVisibilityExclusionsV1', parameters=PARAM
 print(response)
 falcon.deauthenticate()
 ```
-## updateSensorVisibilityExclusionsV1
+### updateSensorVisibilityExclusionsV1
 Update the sensor visibility exclusions
 
 #### Content-Type
@@ -113,7 +121,7 @@ response = falcon.command('updateSensorVisibilityExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## querySensorVisibilityExclusionsV1
+### querySensorVisibilityExclusionsV1
 Search for sensor visibility exclusions.
 
 #### Content-Type

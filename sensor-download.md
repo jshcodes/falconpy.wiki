@@ -1,6 +1,14 @@
 # Using the Sensor Download service collection
 ![Uber class only](image/uber-only.png)
-## GetCombinedSensorInstallersByQuery
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetCombinedSensorInstallersByQuery](#getcombinedsensorinstallersbyquery) | Get sensor installer details by provided query |
+| [DownloadSensorInstallerById](#downloadsensorinstallerbyid) | Download sensor installer by SHA256 ID |
+| [GetSensorInstallersEntities](#getsensorinstallersentities) | Get sensor installer details by provided SHA256 IDs |
+| [GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery) | Get CCID to use with sensor installers |
+| [GetSensorInstallersByQuery](#getsensorinstallersbyquery) | Get sensor installer IDs by provided query |
+### GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
 
 #### Content-Type
@@ -35,7 +43,7 @@ response = falcon.command('GetCombinedSensorInstallersByQuery', parameters=PARAM
 print(response)
 falcon.deauthenticate()
 ```
-## DownloadSensorInstallerById
+### DownloadSensorInstallerById
 Download sensor installer by SHA256 ID
 
 #### Content-Type
@@ -64,7 +72,7 @@ response = falcon.command('DownloadSensorInstallerById', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetSensorInstallersEntities
+### GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
 #### Content-Type
@@ -91,7 +99,7 @@ response = falcon.command('GetSensorInstallersEntities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetSensorInstallersCCIDByQuery
+### GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
 #### Content-Type
@@ -114,7 +122,7 @@ response = falcon.command('GetSensorInstallersCCIDByQuery')
 print(response)
 falcon.deauthenticate()
 ```
-## GetSensorInstallersByQuery
+### GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
 
 #### Content-Type

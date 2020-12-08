@@ -1,5 +1,17 @@
 # Using the IOCs service collection
-## DevicesCount
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [DevicesCount](#devicescount) | Number of hosts in your customer account that have observed a given custom IOC |
+| [GetIOC](#getioc) | Get an IOC by providing a type and value |
+| [CreateIOC](#createioc) | Create a new IOC |
+| [DeleteIOC](#deleteioc) | Delete an IOC by providing a type and value |
+| [UpdateIOC](#updateioc) | Update an IOC by providing a type and value |
+| [DevicesRanOn](#devicesranon) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| [QueryIOCs](#queryiocs) | Search the custom IOCs in your customer account |
+| [ProcessesRanOn](#processesranon) | Search for processes associated with a custom IOC |
+| [entities.processes](#entities.processes) | For the provided ProcessID retrieve the process details |
+### DevicesCount
 Number of hosts in your customer account that have observed a given custom IOC
 
 #### Content-Type
@@ -58,7 +70,7 @@ response = falcon.command('DevicesCount', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIOC
+### GetIOC
 Get an IOC by providing a type and value
 
 #### Content-Type
@@ -117,7 +129,7 @@ response = falcon.command('GetIOC', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateIOC
+### CreateIOC
 Create a new IOC
 
 #### Content-Type
@@ -173,7 +185,7 @@ response = falcon.command('CreateIOC', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteIOC
+### DeleteIOC
 Delete an IOC by providing a type and value
 
 #### Content-Type
@@ -232,7 +244,7 @@ response = falcon.command('DeleteIOC', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateIOC
+### UpdateIOC
 Update an IOC by providing a type and value
 
 #### Content-Type
@@ -300,7 +312,7 @@ response = falcon.command('UpdateIOC', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DevicesRanOn
+### DevicesRanOn
 Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1
 
 #### Content-Type
@@ -365,7 +377,7 @@ response = falcon.command('DevicesRanOn', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIOCs
+### QueryIOCs
 Search the custom IOCs in your customer account
 
 #### Content-Type
@@ -448,7 +460,7 @@ response = falcon.command('QueryIOCs', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## ProcessesRanOn
+### ProcessesRanOn
 Search for processes associated with a custom IOC
 
 #### Content-Type
@@ -516,7 +528,7 @@ response = falcon.command('ProcessesRanOn', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## entities.processes
+### entities.processes
 For the provided ProcessID retrieve the process details
 
 #### Content-Type

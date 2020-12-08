@@ -1,5 +1,20 @@
 # Using the Falconx Sandbox service collection
-## GetArtifacts
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetArtifacts](#getartifacts) | Download IOC packs, PCAP files, and other analysis artifacts. |
+| [GetSummaryReports](#getsummaryreports) | Get a short summary version of a sandbox report. |
+| [GetReports](#getreports) | Get a full sandbox report. |
+| [DeleteReport](#deletereport) | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
+| [GetSubmissions](#getsubmissions) | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
+| [Submit](#submit) | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
+| [QueryReports](#queryreports) | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
+| [QuerySubmissions](#querysubmissions) | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
+| [GetSampleV2](#getsamplev2) | Retrieves the file associated with the given ID (SHA256) |
+| [UploadSampleV2](#uploadsamplev2) | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
+| [DeleteSampleV2](#deletesamplev2) | Removes a sample, including file, meta and submissions from the collection |
+| [QuerySampleV1](#querysamplev1) | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
+### GetArtifacts
 Download IOC packs, PCAP files, and other analysis artifacts.
 
 #### Parameters
@@ -64,7 +79,7 @@ response = falcon.command('GetArtifacts', parameters=PARAMS, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetSummaryReports
+### GetSummaryReports
 Get a short summary version of a sandbox report.
 
 #### Content-Type
@@ -115,7 +130,7 @@ response = falcon.command('GetSummaryReports', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetReports
+### GetReports
 Get a full sandbox report.
 
 #### Content-Type
@@ -166,7 +181,7 @@ response = falcon.command('GetReports', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteReport
+### DeleteReport
 Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint.
 
 #### Content-Type
@@ -217,7 +232,7 @@ response = falcon.command('DeleteReport', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetSubmissions
+### GetSubmissions
 Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
 #### Content-Type
@@ -268,7 +283,7 @@ response = falcon.command('GetSubmissions', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## Submit
+### Submit
 Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
 #### Content-Type
@@ -323,7 +338,7 @@ response = falcon.command('Submit', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryReports
+### QueryReports
 Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria.
 
 #### Content-Type
@@ -387,7 +402,7 @@ response = falcon.command('QueryReports', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QuerySubmissions
+### QuerySubmissions
 Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria.
 
 #### Content-Type
@@ -451,7 +466,7 @@ response = falcon.command('QuerySubmissions', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetSampleV2
+### GetSampleV2
 Retrieves the file associated with the given ID (SHA256)
 
 #### Content-Type
@@ -520,7 +535,7 @@ response = falcon.command('GetSampleV2', parameters=PARAMS, headers=HEADERS, ids
 print(response)
 falcon.deauthenticate()
 ```
-## UploadSampleV2
+### UploadSampleV2
 Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file.
 
 #### Content-Type
@@ -564,17 +579,11 @@ if token:
         'Body Payload': 'See body description above'
     }
 
-    FILE = open('testfile.jpg', 'r')
-
-    PAYLOAD = {
-        'upfile': FILE
-    }
-
     HEADERS = {
         'X-CS-USERUUID': 'string'
     }
 
-    response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, content_type='application/octet-stream', headers=HEADERS)
+    response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
     print(response)
 
     authorization.revoke(token=token)
@@ -599,21 +608,15 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-FILE = open('testfile.jpg', 'r')
-
-PAYLOAD = {
-    'upfile': FILE
-}
-
 HEADERS = {
     'X-CS-USERUUID': 'string'
 }
 
-response = falcon.command('UploadSampleV2', parameters=PARAMS, body=BODY, data=PAYLOAD, content_type='application/octet-stream', headers=HEADERS)
+response = falcon.command('UploadSampleV2', parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteSampleV2
+### DeleteSampleV2
 Removes a sample, including file, meta and submissions from the collection
 
 #### Content-Type
@@ -673,7 +676,7 @@ response = falcon.command('DeleteSampleV2', headers=HEADERS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## QuerySampleV1
+### QuerySampleV1
 Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200
 
 #### Content-Type

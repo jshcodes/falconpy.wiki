@@ -1,6 +1,12 @@
 # Using the Sample Uploads service collection
 ![Uber class only](image/uber-only.png)
-## GetSampleV3
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetSampleV3](#getsamplev3) | Retrieves the file associated with the given ID (SHA256) |
+| [UploadSampleV3](#uploadsamplev3) | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
+| [DeleteSampleV3](#deletesamplev3) | Removes a sample, including file, meta and submissions from the collection |
+### GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
 
 #### Content-Type
@@ -36,7 +42,7 @@ response = falcon.command('GetSampleV3', parameters=PARAMS, headers=HEADERS, ids
 print(response)
 falcon.deauthenticate()
 ```
-## UploadSampleV3
+### UploadSampleV3
 Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint.
 
 #### Content-Type
@@ -72,21 +78,15 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-FILE = open('testfile.jpg', 'r')
-
-PAYLOAD = {
-    'upfile': FILE
-}
-
 HEADERS = {
     'X-CS-USERUUID': 'string'
 }
 
-response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, content_type='application/octet-stream', headers=HEADERS)
+response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteSampleV3
+### DeleteSampleV3
 Removes a sample, including file, meta and submissions from the collection
 
 #### Content-Type

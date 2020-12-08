@@ -1,6 +1,18 @@
 # Using the Malquery service collection
 ![Uber class only](image/uber-only.png)
-## GetMalQueryQuotasV1
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetMalQueryQuotasV1](#getmalqueryquotasv1) | Get information about search and download quotas in your environment |
+| [PostMalQueryFuzzySearchV1](#postmalqueryfuzzysearchv1) | Search Falcon MalQuery quickly, but with more potential for false positives. Search for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. |
+| [GetMalQueryDownloadV1](#getmalquerydownloadv1) | Download a file indexed by MalQuery. Specify the file using its SHA256. Only one file is supported at this time |
+| [GetMalQueryMetadataV1](#getmalquerymetadatav1) | Retrieve indexed files metadata by their hash |
+| [GetMalQueryRequestV1](#getmalqueryrequestv1) | Check the status and results of an asynchronous request, such as hunt or exact-search. Supports a single request id at this time. |
+| [GetMalQueryEntitiesSamplesFetchV1](#getmalqueryentitiessamplesfetchv1) | Fetch a zip archive with password 'infected' containing the samples. Call this once the /entities/samples-multidownload request has finished processing |
+| [PostMalQueryEntitiesSamplesMultidownloadV1](#postmalqueryentitiessamplesmultidownloadv1) | Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip |
+| [PostMalQueryExactSearchV1](#postmalqueryexactsearchv1) | Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint |
+| [PostMalQueryHuntV1](#postmalqueryhuntv1) | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
+### GetMalQueryQuotasV1
 Get information about search and download quotas in your environment
 
 #### Content-Type
@@ -22,7 +34,7 @@ response = falcon.command('GetMalQueryQuotasV1')
 print(response)
 falcon.deauthenticate()
 ```
-## PostMalQueryFuzzySearchV1
+### PostMalQueryFuzzySearchV1
 Search Falcon MalQuery quickly, but with more potential for false positives. Search for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity.
 
 #### Content-Type
@@ -51,7 +63,7 @@ response = falcon.command('PostMalQueryFuzzySearchV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetMalQueryDownloadV1
+### GetMalQueryDownloadV1
 Download a file indexed by MalQuery. Specify the file using its SHA256. Only one file is supported at this time
 
 #### Content-Type
@@ -77,7 +89,7 @@ response = falcon.command('GetMalQueryDownloadV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetMalQueryMetadataV1
+### GetMalQueryMetadataV1
 Retrieve indexed files metadata by their hash
 
 #### Content-Type
@@ -103,7 +115,7 @@ response = falcon.command('GetMalQueryMetadataV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetMalQueryRequestV1
+### GetMalQueryRequestV1
 Check the status and results of an asynchronous request, such as hunt or exact-search. Supports a single request id at this time.
 
 #### Content-Type
@@ -129,7 +141,7 @@ response = falcon.command('GetMalQueryRequestV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetMalQueryEntitiesSamplesFetchV1
+### GetMalQueryEntitiesSamplesFetchV1
 Fetch a zip archive with password 'infected' containing the samples. Call this once the /entities/samples-multidownload request has finished processing
 
 #### Content-Type
@@ -155,7 +167,7 @@ response = falcon.command('GetMalQueryEntitiesSamplesFetchV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## PostMalQueryEntitiesSamplesMultidownloadV1
+### PostMalQueryEntitiesSamplesMultidownloadV1
 Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip
 
 #### Content-Type
@@ -184,7 +196,7 @@ response = falcon.command('PostMalQueryEntitiesSamplesMultidownloadV1', body=BOD
 print(response)
 falcon.deauthenticate()
 ```
-## PostMalQueryExactSearchV1
+### PostMalQueryExactSearchV1
 Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint
 
 #### Content-Type
@@ -213,7 +225,7 @@ response = falcon.command('PostMalQueryExactSearchV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## PostMalQueryHuntV1
+### PostMalQueryHuntV1
 Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint
 
 #### Content-Type

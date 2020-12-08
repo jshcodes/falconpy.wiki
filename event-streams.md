@@ -1,5 +1,10 @@
 # Using the Event Streams service collection
-## refreshActiveStreamSession
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [refreshActiveStreamSession](#refreshactivestreamsession) | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
+| [listAvailableStreamsOAuth2](#listavailablestreamsoauth2) | Discover all event streams in your environment |
+### refreshActiveStreamSession
 Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response.
 
 #### Content-Type
@@ -63,7 +68,7 @@ response = falcon.command('refreshActiveStreamSession', parameters=PARAMS, parti
 print(response)
 falcon.deauthenticate()
 ```
-## listAvailableStreamsOAuth2
+### listAvailableStreamsOAuth2
 Discover all event streams in your environment
 
 #### Content-Type

@@ -1,5 +1,10 @@
 # Using the OAuth2 service collection
-## oauth2RevokeToken
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [oauth2RevokeToken](#oauth2revoketoken) | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
+| [oauth2AccessToken](#oauth2accesstoken) | Generate an OAuth2 access token |
+### oauth2RevokeToken
 Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan.
 
 #### Content-Type
@@ -55,7 +60,7 @@ response = falcon.command('oauth2RevokeToken', data=PAYLOAD)
 print(response)
 falcon.deauthenticate()
 ```
-## oauth2AccessToken
+### oauth2AccessToken
 Generate an OAuth2 access token
 
 #### Content-Type

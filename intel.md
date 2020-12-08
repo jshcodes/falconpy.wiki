@@ -1,5 +1,22 @@
 # Using the Intel service collection
-## QueryIntelActorEntities
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [QueryIntelActorEntities](#queryintelactorentities) | Get info about actors that match provided FQL filters. |
+| [QueryIntelIndicatorEntities](#queryintelindicatorentities) | Get info about indicators that match provided FQL filters. |
+| [QueryIntelReportEntities](#queryintelreportentities) | Get info about reports that match provided FQL filters. |
+| [GetIntelActorEntities](#getintelactorentities) | Retrieve specific actors using their actor IDs. |
+| [GetIntelIndicatorEntities](#getintelindicatorentities) | Retrieve specific indicators using their indicator IDs. |
+| [GetIntelReportPDF](#getintelreportpdf) | Return a Report PDF attachment |
+| [GetIntelReportEntities](#getintelreportentities) | Retrieve specific reports using their report IDs. |
+| [GetIntelRuleFile](#getintelrulefile) | Download earlier rule sets. |
+| [GetLatestIntelRuleFile](#getlatestintelrulefile) | Download the latest rule set. |
+| [GetIntelRuleEntities](#getintelruleentities) | Retrieve details for rule sets for the specified ids. |
+| [QueryIntelActorIds](#queryintelactorids) | Get actor IDs that match provided FQL filters. |
+| [QueryIntelIndicatorIds](#queryintelindicatorids) | Get indicators IDs that match provided FQL filters. |
+| [QueryIntelReportIds](#queryintelreportids) | Get report IDs that match provided FQL filters. |
+| [QueryIntelRuleIds](#queryintelruleids) | Search for rule IDs that match provided filter criteria. |
+### QueryIntelActorEntities
 Get info about actors that match provided FQL filters.
 
 #### Content-Type
@@ -75,7 +92,7 @@ response = falcon.command('QueryIntelActorEntities', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelIndicatorEntities
+### QueryIntelIndicatorEntities
 Get info about indicators that match provided FQL filters.
 
 #### Content-Type
@@ -145,7 +162,7 @@ response = falcon.command('QueryIntelIndicatorEntities', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelReportEntities
+### QueryIntelReportEntities
 Get info about reports that match provided FQL filters.
 
 #### Content-Type
@@ -221,7 +238,7 @@ response = falcon.command('QueryIntelReportEntities', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelActorEntities
+### GetIntelActorEntities
 Retrieve specific actors using their actor IDs.
 
 #### Content-Type
@@ -287,7 +304,7 @@ response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelIndicatorEntities
+### GetIntelIndicatorEntities
 Retrieve specific indicators using their indicator IDs.
 
 #### Content-Type
@@ -343,7 +360,7 @@ response = falcon.command('GetIntelIndicatorEntities', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelReportPDF
+### GetIntelReportPDF
 Return a Report PDF attachment
 
 #### Content-Type
@@ -398,7 +415,7 @@ response = falcon.command('GetIntelReportPDF', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelReportEntities
+### GetIntelReportEntities
 Retrieve specific reports using their report IDs.
 
 #### Content-Type
@@ -464,7 +481,7 @@ response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelRuleFile
+### GetIntelRuleFile
 Download earlier rule sets.
 
 #### Content-Type
@@ -531,7 +548,7 @@ response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers=HEADERS
 print(response)
 falcon.deauthenticate()
 ```
-## GetLatestIntelRuleFile
+### GetLatestIntelRuleFile
 Download the latest rule set.
 
 #### Content-Type
@@ -598,7 +615,7 @@ response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers=H
 print(response)
 falcon.deauthenticate()
 ```
-## GetIntelRuleEntities
+### GetIntelRuleEntities
 Retrieve details for rule sets for the specified ids.
 
 #### Content-Type
@@ -649,7 +666,7 @@ response = falcon.command('GetIntelRuleEntities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelActorIds
+### QueryIntelActorIds
 Get actor IDs that match provided FQL filters.
 
 #### Content-Type
@@ -716,7 +733,7 @@ response = falcon.command('QueryIntelActorIds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelIndicatorIds
+### QueryIntelIndicatorIds
 Get indicators IDs that match provided FQL filters.
 
 #### Content-Type
@@ -786,7 +803,7 @@ response = falcon.command('QueryIntelIndicatorIds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelReportIds
+### QueryIntelReportIds
 Get report IDs that match provided FQL filters.
 
 #### Content-Type
@@ -853,7 +870,7 @@ response = falcon.command('QueryIntelReportIds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIntelRuleIds
+### QueryIntelRuleIds
 Search for rule IDs that match provided filter criteria.
 
 #### Content-Type

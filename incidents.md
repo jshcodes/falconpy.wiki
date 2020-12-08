@@ -1,5 +1,14 @@
 # Using the Incidents service collection
-## CrowdScore
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [CrowdScore](#crowdscore) | Query environment wide CrowdScore and return the entity data |
+| [GetBehaviors](#getbehaviors) | Get details on behaviors by providing behavior IDs |
+| [PerformIncidentAction](#performincidentaction) | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description |
+| [GetIncidents](#getincidents) | Get details on incidents by providing incident IDs |
+| [QueryBehaviors](#querybehaviors) | Search for behaviors by providing an FQL filter, sorting, and paging details |
+| [QueryIncidents](#queryincidents) | Search for incidents by providing an FQL filter, sorting, and paging details |
+### CrowdScore
 Query environment wide CrowdScore and return the entity data
 
 #### Content-Type
@@ -64,7 +73,7 @@ response = falcon.command('CrowdScore', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetBehaviors
+### GetBehaviors
 Get details on behaviors by providing behavior IDs
 
 #### Content-Type
@@ -120,7 +129,7 @@ response = falcon.command('GetBehaviors', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## PerformIncidentAction
+### PerformIncidentAction
 Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description
 
 #### Content-Type
@@ -176,7 +185,7 @@ response = falcon.command('PerformIncidentAction', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetIncidents
+### GetIncidents
 Get details on incidents by providing incident IDs
 
 #### Content-Type
@@ -232,7 +241,7 @@ response = falcon.command('GetIncidents', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryBehaviors
+### QueryBehaviors
 Search for behaviors by providing an FQL filter, sorting, and paging details
 
 #### Content-Type
@@ -297,7 +306,7 @@ response = falcon.command('QueryBehaviors', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryIncidents
+### QueryIncidents
 Search for incidents by providing an FQL filter, sorting, and paging details
 
 #### Content-Type

@@ -1,6 +1,14 @@
 # Using the ML Exclusions service collection
 ![Uber class only](image/uber-only.png)
-## getMLExclusionsV1
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [getMLExclusionsV1](#getmlexclusionsv1) | Get a set of ML Exclusions by specifying their IDs |
+| [createMLExclusionsV1](#createmlexclusionsv1) | Create the ML exclusions |
+| [deleteMLExclusionsV1](#deletemlexclusionsv1) | Delete the ML exclusions by id |
+| [updateMLExclusionsV1](#updatemlexclusionsv1) | Update the ML exclusions |
+| [queryMLExclusionsV1](#querymlexclusionsv1) | Search for ML exclusions. |
+### getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 
 #### Content-Type
@@ -26,7 +34,7 @@ response = falcon.command('getMLExclusionsV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createMLExclusionsV1
+### createMLExclusionsV1
 Create the ML exclusions
 
 #### Content-Type
@@ -54,7 +62,7 @@ response = falcon.command('createMLExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteMLExclusionsV1
+### deleteMLExclusionsV1
 Delete the ML exclusions by id
 
 #### Content-Type
@@ -85,7 +93,7 @@ response = falcon.command('deleteMLExclusionsV1', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updateMLExclusionsV1
+### updateMLExclusionsV1
 Update the ML exclusions
 
 #### Content-Type
@@ -113,7 +121,7 @@ response = falcon.command('updateMLExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryMLExclusionsV1
+### queryMLExclusionsV1
 Search for ML exclusions.
 
 #### Content-Type

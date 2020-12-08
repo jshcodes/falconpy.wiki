@@ -1,5 +1,17 @@
 # Using the Cloud Connect AWS service collection
-## QueryAWSAccounts
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [QueryAWSAccounts](#queryawsaccounts) | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| [GetAWSSettings](#getawssettings) | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
+| [GetAWSAccounts](#getawsaccounts) | Retrieve a set of AWS Accounts by specifying their IDs |
+| [ProvisionAWSAccounts](#provisionawsaccounts) | Provision AWS Accounts by specifying details about the accounts to provision |
+| [DeleteAWSAccounts](#deleteawsaccounts) | Delete a set of AWS Accounts by specifying their IDs |
+| [UpdateAWSAccounts](#updateawsaccounts) | Update AWS Accounts by specifying the ID of the account and details to update |
+| [CreateOrUpdateAWSSettings](#createorupdateawssettings) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
+| [VerifyAWSAccountAccess](#verifyawsaccountaccess) | Performs an Access Verification check on the specified AWS Account IDs |
+| [QueryAWSAccountsForIDs](#queryawsaccountsforids) | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+### QueryAWSAccounts
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 
 #### Content-Type
@@ -64,7 +76,7 @@ response = falcon.command('QueryAWSAccounts', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetAWSSettings
+### GetAWSSettings
 Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts
 
 #### Content-Type
@@ -110,7 +122,7 @@ response = falcon.command('GetAWSSettings')
 print(response)
 falcon.deauthenticate()
 ```
-## GetAWSAccounts
+### GetAWSAccounts
 Retrieve a set of AWS Accounts by specifying their IDs
 
 #### Content-Type
@@ -162,7 +174,7 @@ response = falcon.command('GetAWSAccounts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## ProvisionAWSAccounts
+### ProvisionAWSAccounts
 Provision AWS Accounts by specifying details about the accounts to provision
 
 #### Content-Type
@@ -227,7 +239,7 @@ response = falcon.command('ProvisionAWSAccounts', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteAWSAccounts
+### DeleteAWSAccounts
 Delete a set of AWS Accounts by specifying their IDs
 
 #### Content-Type
@@ -279,7 +291,7 @@ response = falcon.command('DeleteAWSAccounts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateAWSAccounts
+### UpdateAWSAccounts
 Update AWS Accounts by specifying the ID of the account and details to update
 
 #### Content-Type
@@ -335,7 +347,7 @@ response = falcon.command('UpdateAWSAccounts', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateOrUpdateAWSSettings
+### CreateOrUpdateAWSSettings
 Create or update Global Settings which are applicable to all provisioned AWS accounts
 
 #### Content-Type
@@ -391,7 +403,7 @@ response = falcon.command('CreateOrUpdateAWSSettings', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## VerifyAWSAccountAccess
+### VerifyAWSAccountAccess
 Performs an Access Verification check on the specified AWS Account IDs
 
 #### Content-Type
@@ -443,7 +455,7 @@ response = falcon.command('VerifyAWSAccountAccess', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryAWSAccountsForIDs
+### QueryAWSAccountsForIDs
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
 
 #### Content-Type

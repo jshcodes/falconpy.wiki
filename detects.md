@@ -1,6 +1,13 @@
 # Using the Detects service collection
 ![Uber class only](image/uber-only.png)
-## GetAggregateDetects
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetAggregateDetects](#getaggregatedetects) | Get detect aggregates as specified via json in request body. |
+| [UpdateDetectsByIdsV2](#updatedetectsbyidsv2) | Modify the state, assignee, and visibility of detections |
+| [GetDetectSummaries](#getdetectsummaries) | View information about detections |
+| [QueryDetects](#querydetects) | Search for detection IDs that match a given query |
+### GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 
 #### Content-Type
@@ -29,7 +36,7 @@ response = falcon.command('GetAggregateDetects', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateDetectsByIdsV2
+### UpdateDetectsByIdsV2
 Modify the state, assignee, and visibility of detections
 
 #### Content-Type
@@ -58,7 +65,7 @@ response = falcon.command('UpdateDetectsByIdsV2', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetDetectSummaries
+### GetDetectSummaries
 View information about detections
 
 #### Content-Type
@@ -87,7 +94,7 @@ response = falcon.command('GetDetectSummaries', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryDetects
+### QueryDetects
 Search for detection IDs that match a given query
 
 #### Content-Type

@@ -1,6 +1,18 @@
 # Using the D4C Registration service collection
 ![Uber class only](image/uber-only.png)
-## GetCSPMAzureAccount
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
+| [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| [GetCSPMAzureUserScripts](#getcspmazureuserscripts) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
+| [GetCSPMCGPAccount](#getcspmcgpaccount) | Returns information about the current status of an GCP account. |
+| [CreateCSPMGCPAccount](#createcspmgcpaccount) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| [GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| [GetCSPMGCPUserScripts](#getcspmgcpuserscripts) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
+### GetCSPMAzureAccount
 Return information about Azure account registration
 
 #### Content-Type
@@ -32,7 +44,7 @@ response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateCSPMAzureAccount
+### CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
 #### Content-Type
@@ -61,7 +73,7 @@ response = falcon.command('CreateCSPMAzureAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateCSPMAzureAccountClientID
+### UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
 #### Content-Type
@@ -90,7 +102,7 @@ response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAzureUserScriptsAttachment
+### GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
 #### Content-Type
@@ -112,7 +124,7 @@ response = falcon.command('GetCSPMAzureUserScriptsAttachment')
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAzureUserScripts
+### GetCSPMAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
 
 #### Content-Type
@@ -135,7 +147,7 @@ response = falcon.command('GetCSPMAzureUserScripts')
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMCGPAccount
+### GetCSPMCGPAccount
 Returns information about the current status of an GCP account.
 
 #### Content-Type
@@ -167,7 +179,7 @@ response = falcon.command('GetCSPMCGPAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateCSPMGCPAccount
+### CreateCSPMGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
 
 #### Content-Type
@@ -196,7 +208,7 @@ response = falcon.command('CreateCSPMGCPAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMGCPUserScriptsAttachment
+### GetCSPMGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
 #### Content-Type
@@ -218,7 +230,7 @@ response = falcon.command('GetCSPMGCPUserScriptsAttachment')
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMGCPUserScripts
+### GetCSPMGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment
 
 #### Content-Type

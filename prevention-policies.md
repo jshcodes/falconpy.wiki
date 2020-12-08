@@ -1,6 +1,19 @@
 # Using the Prevention Policies service collection
 ![Uber class only](image/uber-only.png)
-## queryCombinedPreventionPolicyMembers
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [queryCombinedPreventionPolicyMembers](#querycombinedpreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [queryCombinedPreventionPolicies](#querycombinedpreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
+| [performPreventionPoliciesAction](#performpreventionpoliciesaction) | Perform the specified action on the Prevention Policies specified in the request |
+| [setPreventionPoliciesPrecedence](#setpreventionpoliciesprecedence) | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| [getPreventionPolicies](#getpreventionpolicies) | Retrieve a set of Prevention Policies by specifying their IDs |
+| [createPreventionPolicies](#createpreventionpolicies) | Create Prevention Policies by specifying details about the policy to create |
+| [deletePreventionPolicies](#deletepreventionpolicies) | Delete a set of Prevention Policies by specifying their IDs |
+| [updatePreventionPolicies](#updatepreventionpolicies) | Update Prevention Policies by specifying the ID of the policy and details to update |
+| [queryPreventionPolicyMembers](#querypreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [queryPreventionPolicies](#querypreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+### queryCombinedPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
@@ -36,7 +49,7 @@ response = falcon.command('queryCombinedPreventionPolicyMembers', parameters=PAR
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedPreventionPolicies
+### queryCombinedPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria
 
 #### Content-Type
@@ -70,7 +83,7 @@ response = falcon.command('queryCombinedPreventionPolicies', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## performPreventionPoliciesAction
+### performPreventionPoliciesAction
 Perform the specified action on the Prevention Policies specified in the request
 
 #### Content-Type
@@ -103,7 +116,7 @@ response = falcon.command('performPreventionPoliciesAction', parameters=PARAMS, 
 print(response)
 falcon.deauthenticate()
 ```
-## setPreventionPoliciesPrecedence
+### setPreventionPoliciesPrecedence
 Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
 #### Content-Type
@@ -131,7 +144,7 @@ response = falcon.command('setPreventionPoliciesPrecedence', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## getPreventionPolicies
+### getPreventionPolicies
 Retrieve a set of Prevention Policies by specifying their IDs
 
 #### Content-Type
@@ -157,7 +170,7 @@ response = falcon.command('getPreventionPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createPreventionPolicies
+### createPreventionPolicies
 Create Prevention Policies by specifying details about the policy to create
 
 #### Content-Type
@@ -185,7 +198,7 @@ response = falcon.command('createPreventionPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deletePreventionPolicies
+### deletePreventionPolicies
 Delete a set of Prevention Policies by specifying their IDs
 
 #### Content-Type
@@ -211,7 +224,7 @@ response = falcon.command('deletePreventionPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updatePreventionPolicies
+### updatePreventionPolicies
 Update Prevention Policies by specifying the ID of the policy and details to update
 
 #### Content-Type
@@ -239,7 +252,7 @@ response = falcon.command('updatePreventionPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryPreventionPolicyMembers
+### queryPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
@@ -275,7 +288,7 @@ response = falcon.command('queryPreventionPolicyMembers', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryPreventionPolicies
+### queryPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria
 
 #### Content-Type

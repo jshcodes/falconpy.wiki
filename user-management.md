@@ -1,5 +1,20 @@
 # Using the User Management service collection
-## GetRoles
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetRoles](#getroles) | Get info about a role |
+| [GrantUserRoleIds](#grantuserroleids) | Assign one or more roles to a user |
+| [RevokeUserRoleIds](#revokeuserroleids) | Revoke one or more roles from a user |
+| [GetAvailableRoleIds](#getavailableroleids) | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| [GetUserRoleIds](#getuserroleids) | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| [RetrieveUser](#retrieveuser) | Get info about a user |
+| [CreateUser](#createuser) | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
+| [DeleteUser](#deleteuser) | Delete a user permanently |
+| [UpdateUser](#updateuser) | Modify an existing user's first or last name |
+| [RetrieveEmailsByCID](#retrieveemailsbycid) | List the usernames (usually an email address) for all users in your customer account |
+| [RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid) | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
+| [RetrieveUserUUID](#retrieveuseruuid) | Get a user's ID by providing a username (usually an email address) |
+### GetRoles
 Get info about a role
 
 #### Content-Type
@@ -51,7 +66,7 @@ response = falcon.command('GetRoles', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GrantUserRoleIds
+### GrantUserRoleIds
 Assign one or more roles to a user
 
 #### Content-Type
@@ -116,7 +131,7 @@ response = falcon.command('GrantUserRoleIds', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RevokeUserRoleIds
+### RevokeUserRoleIds
 Revoke one or more roles from a user
 
 #### Content-Type
@@ -177,7 +192,7 @@ response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetAvailableRoleIds
+### GetAvailableRoleIds
 Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
 #### Content-Type
@@ -223,7 +238,7 @@ response = falcon.command('GetAvailableRoleIds')
 print(response)
 falcon.deauthenticate()
 ```
-## GetUserRoleIds
+### GetUserRoleIds
 Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
 #### Content-Type
@@ -279,7 +294,7 @@ response = falcon.command('GetUserRoleIds', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RetrieveUser
+### RetrieveUser
 Get info about a user
 
 #### Content-Type
@@ -331,7 +346,7 @@ response = falcon.command('RetrieveUser', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateUser
+### CreateUser
 Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1
 
 #### Content-Type
@@ -387,7 +402,7 @@ response = falcon.command('CreateUser', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteUser
+### DeleteUser
 Delete a user permanently
 
 #### Content-Type
@@ -443,7 +458,7 @@ response = falcon.command('DeleteUser', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateUser
+### UpdateUser
 Modify an existing user's first or last name
 
 #### Content-Type
@@ -508,7 +523,7 @@ response = falcon.command('UpdateUser', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RetrieveEmailsByCID
+### RetrieveEmailsByCID
 List the usernames (usually an email address) for all users in your customer account
 
 #### Content-Type
@@ -554,7 +569,7 @@ response = falcon.command('RetrieveEmailsByCID')
 print(response)
 falcon.deauthenticate()
 ```
-## RetrieveUserUUIDsByCID
+### RetrieveUserUUIDsByCID
 List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`.
 
 #### Content-Type
@@ -600,7 +615,7 @@ response = falcon.command('RetrieveUserUUIDsByCID')
 print(response)
 falcon.deauthenticate()
 ```
-## RetrieveUserUUID
+### RetrieveUserUUID
 Get a user's ID by providing a username (usually an email address)
 
 #### Content-Type

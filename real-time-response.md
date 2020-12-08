@@ -1,5 +1,29 @@
 # Using the Real Time Response service collection
-## RTR-AggregateSessions
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [RTR-AggregateSessions](#rtr-aggregatesessions) | Get aggregates on session data. |
+| [BatchActiveResponderCmd](#batchactiverespondercmd) | Batch executes a RTR active-responder command across the hosts mapped to the given batch ID. |
+| [BatchCmd](#batchcmd) | Batch executes a RTR read-only command across the hosts mapped to the given batch ID. |
+| [BatchGetCmdStatus](#batchgetcmdstatus) | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
+| [BatchGetCmd](#batchgetcmd) | Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results. |
+| [BatchInitSessions](#batchinitsessions) | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
+| [BatchRefreshSessions](#batchrefreshsessions) | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
+| [RTR-CheckActiveResponderCommandStatus](#rtr-checkactiverespondercommandstatus) | Get status of an executed active-responder command on a single host. |
+| [RTR-ExecuteActiveResponderCommand](#rtr-executeactiverespondercommand) | Execute an active responder command on a single host. |
+| [RTR-CheckCommandStatus](#rtr-checkcommandstatus) | Get status of an executed command on a single host. |
+| [RTR-ExecuteCommand](#rtr-executecommand) | Execute a command on a single host. |
+| [RTR-GetExtractedFileContents](#rtr-getextractedfilecontents) | Get RTR extracted file contents for specified session and sha256. |
+| [RTR-ListFiles](#rtr-listfiles) | Get a list of files for the specified RTR session. |
+| [RTR-DeleteFile](#rtr-deletefile) | Delete a RTR session file. |
+| [RTR-ListQueuedSessions](#rtr-listqueuedsessions) | Get queued session metadata by session ID. |
+| [RTR-DeleteQueuedSession](#rtr-deletequeuedsession) | Delete a queued session command |
+| [RTR-PulseSession](#rtr-pulsesession) | Refresh a session timeout on a single host. |
+| [RTR-ListSessions](#rtr-listsessions) | Get session metadata by session id. |
+| [RTR-InitSession](#rtr-initsession) | Initialize a new session with the RTR cloud. |
+| [RTR-DeleteSession](#rtr-deletesession) | Delete a session. |
+| [RTR-ListAllSessions](#rtr-listallsessions) | Get a list of session_ids. |
+### RTR-AggregateSessions
 Get aggregates on session data.
 
 #### Content-Type
@@ -54,7 +78,7 @@ response = falcon.command('RTR-AggregateSessions', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## BatchActiveResponderCmd
+### BatchActiveResponderCmd
 Batch executes a RTR active-responder command across the hosts mapped to the given batch ID.
 
 #### Content-Type
@@ -121,7 +145,7 @@ response = falcon.command('BatchActiveResponderCmd', parameters=PARAMS, body=BOD
 print(response)
 falcon.deauthenticate()
 ```
-## BatchCmd
+### BatchCmd
 Batch executes a RTR read-only command across the hosts mapped to the given batch ID.
 
 #### Content-Type
@@ -188,7 +212,7 @@ response = falcon.command('BatchCmd', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## BatchGetCmdStatus
+### BatchGetCmdStatus
 Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing.
 
 #### Content-Type
@@ -249,7 +273,7 @@ response = falcon.command('BatchGetCmdStatus', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## BatchGetCmd
+### BatchGetCmd
 Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results.
 
 #### Content-Type
@@ -316,7 +340,7 @@ response = falcon.command('BatchGetCmd', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## BatchInitSessions
+### BatchInitSessions
 Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host.
 
 #### Content-Type
@@ -383,7 +407,7 @@ response = falcon.command('BatchInitSessions', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## BatchRefreshSessions
+### BatchRefreshSessions
 Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed.
 
 #### Content-Type
@@ -450,7 +474,7 @@ response = falcon.command('BatchRefreshSessions', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-CheckActiveResponderCommandStatus
+### RTR-CheckActiveResponderCommandStatus
 Get status of an executed active-responder command on a single host.
 
 #### Content-Type
@@ -508,7 +532,7 @@ response = falcon.command('RTR-CheckActiveResponderCommandStatus', parameters=PA
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ExecuteActiveResponderCommand
+### RTR-ExecuteActiveResponderCommand
 Execute an active responder command on a single host.
 
 #### Content-Type
@@ -563,7 +587,7 @@ response = falcon.command('RTR-ExecuteActiveResponderCommand', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-CheckCommandStatus
+### RTR-CheckCommandStatus
 Get status of an executed command on a single host.
 
 #### Content-Type
@@ -621,7 +645,7 @@ response = falcon.command('RTR-CheckCommandStatus', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ExecuteCommand
+### RTR-ExecuteCommand
 Execute a command on a single host.
 
 #### Content-Type
@@ -676,7 +700,7 @@ response = falcon.command('RTR-ExecuteCommand', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-GetExtractedFileContents
+### RTR-GetExtractedFileContents
 Get RTR extracted file contents for specified session and sha256.
 
 #### Content-Type
@@ -737,7 +761,7 @@ response = falcon.command('RTR-GetExtractedFileContents', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListFiles
+### RTR-ListFiles
 Get a list of files for the specified RTR session.
 
 #### Content-Type
@@ -792,7 +816,7 @@ response = falcon.command('RTR-ListFiles', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-DeleteFile
+### RTR-DeleteFile
 Delete a RTR session file.
 
 #### Content-Type
@@ -852,7 +876,7 @@ response = falcon.command('RTR-DeleteFile', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListQueuedSessions
+### RTR-ListQueuedSessions
 Get queued session metadata by session ID.
 
 #### Content-Type
@@ -907,7 +931,7 @@ response = falcon.command('RTR-ListQueuedSessions', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-DeleteQueuedSession
+### RTR-DeleteQueuedSession
 Delete a queued session command
 
 #### Content-Type
@@ -965,7 +989,7 @@ response = falcon.command('RTR-DeleteQueuedSession', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-PulseSession
+### RTR-PulseSession
 Refresh a session timeout on a single host.
 
 #### Content-Type
@@ -1020,7 +1044,7 @@ response = falcon.command('RTR-PulseSession', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListSessions
+### RTR-ListSessions
 Get session metadata by session id.
 
 #### Content-Type
@@ -1075,7 +1099,7 @@ response = falcon.command('RTR-ListSessions', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-InitSession
+### RTR-InitSession
 Initialize a new session with the RTR cloud.
 
 #### Content-Type
@@ -1130,7 +1154,7 @@ response = falcon.command('RTR-InitSession', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-DeleteSession
+### RTR-DeleteSession
 Delete a session.
 
 #### Content-Type
@@ -1185,7 +1209,7 @@ response = falcon.command('RTR-DeleteSession', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListAllSessions
+### RTR-ListAllSessions
 Get a list of session_ids.
 
 #### Content-Type

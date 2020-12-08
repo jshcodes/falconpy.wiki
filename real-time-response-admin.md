@@ -1,5 +1,20 @@
 # Using the Real Time Response Admin service collection
-## BatchAdminCmd
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [BatchAdminCmd](#batchadmincmd) | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
+| [RTR-CheckAdminCommandStatus](#rtr-checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
+| [RTR-ExecuteAdminCommand](#rtr-executeadmincommand) | Execute a RTR administrator command on a single host. |
+| [RTR-GetPut-Files](#rtr-getput-files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| [RTR-CreatePut-Files](#rtr-createput-files) | Upload a new put-file to use for the RTR `put` command. |
+| [RTR-DeletePut-Files](#rtr-deleteput-files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| [RTR-GetScripts](#rtr-getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| [RTR-CreateScripts](#rtr-createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
+| [RTR-DeleteScripts](#rtr-deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| [RTR-UpdateScripts](#rtr-updatescripts) | Upload a new scripts to replace an existing one. |
+| [RTR-ListPut-Files](#rtr-listput-files) | Get a list of put-file ID's that are available to the user for the `put` command. |
+| [RTR-ListScripts](#rtr-listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+### BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
 #### Content-Type
@@ -66,7 +81,7 @@ response = falcon.command('BatchAdminCmd', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-CheckAdminCommandStatus
+### RTR-CheckAdminCommandStatus
 Get status of an executed RTR administrator command on a single host.
 
 #### Content-Type
@@ -124,7 +139,7 @@ response = falcon.command('RTR-CheckAdminCommandStatus', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ExecuteAdminCommand
+### RTR-ExecuteAdminCommand
 Execute a RTR administrator command on a single host.
 
 #### Content-Type
@@ -179,7 +194,7 @@ response = falcon.command('RTR-ExecuteAdminCommand', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-GetPut-Files
+### RTR-GetPut-Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 #### Content-Type
@@ -230,7 +245,7 @@ response = falcon.command('RTR-GetPut-Files', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-CreatePut-Files
+### RTR-CreatePut-Files
 Upload a new put-file to use for the RTR `put` command.
 
 #### Content-Type
@@ -268,7 +283,7 @@ if token:
         'comments_for_audit_log': 'string'
     }
 
-    response = falcon.RTR-CreatePut-Files(data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+    response = falcon.RTR-CreatePut-Files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
     print(response)
 
     authorization.revoke(token=token)
@@ -289,11 +304,11 @@ PAYLOAD = {
     'comments_for_audit_log': 'string'
 }
 
-response = falcon.command('RTR-CreatePut-Files', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+response = falcon.command('RTR-CreatePut-Files', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-DeletePut-Files
+### RTR-DeletePut-Files
 Delete a put-file based on the ID given.  Can only delete one file at a time.
 
 #### Content-Type
@@ -344,7 +359,7 @@ response = falcon.command('RTR-DeletePut-Files', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-GetScripts
+### RTR-GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
 #### Content-Type
@@ -395,7 +410,7 @@ response = falcon.command('RTR-GetScripts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-CreateScripts
+### RTR-CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
 #### Content-Type
@@ -442,7 +457,7 @@ if token:
     ]
     }
 
-    response = falcon.RTR-CreateScripts(data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+    response = falcon.RTR-CreateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
     print(response)
 
     authorization.revoke(token=token)
@@ -469,11 +484,11 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command('RTR-CreateScripts', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+response = falcon.command('RTR-CreateScripts', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-DeleteScripts
+### RTR-DeleteScripts
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
 
 #### Content-Type
@@ -524,7 +539,7 @@ response = falcon.command('RTR-DeleteScripts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-UpdateScripts
+### RTR-UpdateScripts
 Upload a new scripts to replace an existing one.
 
 #### Content-Type
@@ -573,7 +588,7 @@ if token:
     ]
     }
 
-    response = falcon.RTR-UpdateScripts(data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+    response = falcon.RTR-UpdateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
     print(response)
 
     authorization.revoke(token=token)
@@ -601,11 +616,11 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command('RTR-UpdateScripts', data=PAYLOAD, files=[('file', ('filename', _file_handle_, 'Content-Type'))])
+response = falcon.command('RTR-UpdateScripts', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListPut-Files
+### RTR-ListPut-Files
 Get a list of put-file ID's that are available to the user for the `put` command.
 
 #### Content-Type
@@ -669,7 +684,7 @@ response = falcon.command('RTR-ListPut-Files', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## RTR-ListScripts
+### RTR-ListScripts
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
 
 #### Content-Type

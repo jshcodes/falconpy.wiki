@@ -1,5 +1,17 @@
 # Using the Host Group service collection
-## queryCombinedGroupMembers
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [queryCombinedGroupMembers](#querycombinedgroupmembers) | Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [queryCombinedHostGroups](#querycombinedhostgroups) | Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Groups which match the filter criteria |
+| [performGroupAction](#performgroupaction) | Perform the specified action on the Host Groups specified in the request |
+| [getHostGroups](#gethostgroups) | Retrieve a set of Host Groups by specifying their IDs |
+| [createHostGroups](#createhostgroups) | Create Host Groups by specifying details about the group to create |
+| [deleteHostGroups](#deletehostgroups) | Delete a set of Host Groups by specifying their IDs |
+| [updateHostGroups](#updatehostgroups) | Update Host Groups by specifying the ID of the group and details to update |
+| [queryGroupMembers](#querygroupmembers) | Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [queryHostGroups](#queryhostgroups) | Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
+### queryCombinedGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
@@ -66,7 +78,7 @@ response = falcon.command('queryCombinedGroupMembers', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedHostGroups
+### queryCombinedHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Groups which match the filter criteria
 
 #### Content-Type
@@ -130,7 +142,7 @@ response = falcon.command('queryCombinedHostGroups', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## performGroupAction
+### performGroupAction
 Perform the specified action on the Host Groups specified in the request
 
 #### Content-Type
@@ -194,7 +206,7 @@ response = falcon.command('performGroupAction', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## getHostGroups
+### getHostGroups
 Retrieve a set of Host Groups by specifying their IDs
 
 #### Content-Type
@@ -245,7 +257,7 @@ response = falcon.command('getHostGroups', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createHostGroups
+### createHostGroups
 Create Host Groups by specifying details about the group to create
 
 #### Content-Type
@@ -300,7 +312,7 @@ response = falcon.command('createHostGroups', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteHostGroups
+### deleteHostGroups
 Delete a set of Host Groups by specifying their IDs
 
 #### Content-Type
@@ -351,7 +363,7 @@ response = falcon.command('deleteHostGroups', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updateHostGroups
+### updateHostGroups
 Update Host Groups by specifying the ID of the group and details to update
 
 #### Content-Type
@@ -406,7 +418,7 @@ response = falcon.command('updateHostGroups', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryGroupMembers
+### queryGroupMembers
 Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
@@ -473,7 +485,7 @@ response = falcon.command('queryGroupMembers', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryHostGroups
+### queryHostGroups
 Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria
 
 #### Content-Type

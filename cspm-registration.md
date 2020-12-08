@@ -1,6 +1,24 @@
 # Using the CSPM Registration service collection
 ![Uber class only](image/uber-only.png)
-## GetCSPMAwsAccount
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetCSPMAwsAccount](#getcspmawsaccount) | Returns information about the current status of an AWS account. |
+| [CreateCSPMAwsAccount](#createcspmawsaccount) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| [DeleteCSPMAwsAccount](#deletecspmawsaccount) | Deletes an existing AWS account or organization in our system. |
+| [GetCSPMAwsConsoleSetupURLs](#getcspmawsconsolesetupurls) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| [GetCSPMAwsAccountScriptsAttachment](#getcspmawsaccountscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
+| [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
+| [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| [DeleteCSPMAzureAccount](#deletecspmazureaccount) | Deletes an Azure subscription from the system. |
+| [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| [GetCSPMPolicy](#getcspmpolicy) | Given a policy ID, returns detailed policy information. |
+| [GetCSPMPolicySettings](#getcspmpolicysettings) | Returns information about current policy settings. |
+| [UpdateCSPMPolicySettings](#updatecspmpolicysettings) | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
+| [GetCSPMScanSchedule](#getcspmscanschedule) | Returns scan schedule configuration for one or more cloud platforms. |
+| [UpdateCSPMScanSchedule](#updatecspmscanschedule) | Updates scan schedule configuration for one or more cloud platforms. |
+### GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 
 #### Content-Type
@@ -43,7 +61,7 @@ response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateCSPMAwsAccount
+### CreateCSPMAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
 #### Content-Type
@@ -72,7 +90,7 @@ response = falcon.command('CreateCSPMAwsAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteCSPMAwsAccount
+### DeleteCSPMAwsAccount
 Deletes an existing AWS account or organization in our system.
 
 #### Content-Type
@@ -107,7 +125,7 @@ response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAwsConsoleSetupURLs
+### GetCSPMAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
 #### Content-Type
@@ -130,7 +148,7 @@ response = falcon.command('GetCSPMAwsConsoleSetupURLs')
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAwsAccountScriptsAttachment
+### GetCSPMAwsAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
 
 #### Content-Type
@@ -152,7 +170,7 @@ response = falcon.command('GetCSPMAwsAccountScriptsAttachment')
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAzureAccount
+### GetCSPMAzureAccount
 Return information about Azure account registration
 
 #### Content-Type
@@ -190,7 +208,7 @@ response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## CreateCSPMAzureAccount
+### CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
 #### Content-Type
@@ -219,7 +237,7 @@ response = falcon.command('CreateCSPMAzureAccount', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## DeleteCSPMAzureAccount
+### DeleteCSPMAzureAccount
 Deletes an Azure subscription from the system.
 
 #### Content-Type
@@ -246,7 +264,7 @@ response = falcon.command('DeleteCSPMAzureAccount', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateCSPMAzureAccountClientID
+### UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
 #### Content-Type
@@ -282,7 +300,7 @@ response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, b
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMAzureUserScriptsAttachment
+### GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
 #### Content-Type
@@ -310,7 +328,7 @@ response = falcon.command('GetCSPMAzureUserScriptsAttachment', parameters=PARAMS
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMPolicy
+### GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
 
 #### Content-Type
@@ -337,7 +355,7 @@ response = falcon.command('GetCSPMPolicy', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMPolicySettings
+### GetCSPMPolicySettings
 Returns information about current policy settings.
 
 #### Content-Type
@@ -368,7 +386,7 @@ response = falcon.command('GetCSPMPolicySettings', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateCSPMPolicySettings
+### UpdateCSPMPolicySettings
 Updates a policy setting - can be used to override policy severity or to disable a policy entirely.
 
 #### Content-Type
@@ -397,7 +415,7 @@ response = falcon.command('UpdateCSPMPolicySettings', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetCSPMScanSchedule
+### GetCSPMScanSchedule
 Returns scan schedule configuration for one or more cloud platforms.
 
 #### Content-Type
@@ -429,7 +447,7 @@ response = falcon.command('GetCSPMScanSchedule', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## UpdateCSPMScanSchedule
+### UpdateCSPMScanSchedule
 Updates scan schedule configuration for one or more cloud platforms.
 
 #### Content-Type

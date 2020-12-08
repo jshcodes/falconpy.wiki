@@ -1,6 +1,14 @@
 # Using the IOA Exclusions service collection
 ![Uber class only](image/uber-only.png)
-## getIOAExclusionsV1
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [getIOAExclusionsV1](#getioaexclusionsv1) | Get a set of IOA Exclusions by specifying their IDs |
+| [createIOAExclusionsV1](#createioaexclusionsv1) | Create the IOA exclusions |
+| [deleteIOAExclusionsV1](#deleteioaexclusionsv1) | Delete the IOA exclusions by id |
+| [updateIOAExclusionsV1](#updateioaexclusionsv1) | Update the IOA exclusions |
+| [queryIOAExclusionsV1](#queryioaexclusionsv1) | Search for IOA exclusions. |
+### getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 
 #### Content-Type
@@ -26,7 +34,7 @@ response = falcon.command('getIOAExclusionsV1', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createIOAExclusionsV1
+### createIOAExclusionsV1
 Create the IOA exclusions
 
 #### Content-Type
@@ -54,7 +62,7 @@ response = falcon.command('createIOAExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteIOAExclusionsV1
+### deleteIOAExclusionsV1
 Delete the IOA exclusions by id
 
 #### Content-Type
@@ -85,7 +93,7 @@ response = falcon.command('deleteIOAExclusionsV1', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updateIOAExclusionsV1
+### updateIOAExclusionsV1
 Update the IOA exclusions
 
 #### Content-Type
@@ -113,7 +121,7 @@ response = falcon.command('updateIOAExclusionsV1', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryIOAExclusionsV1
+### queryIOAExclusionsV1
 Search for IOA exclusions.
 
 #### Content-Type

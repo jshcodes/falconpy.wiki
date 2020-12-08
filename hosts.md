@@ -1,5 +1,13 @@
 # Using the Hosts service collection
-## PerformActionV2
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [PerformActionV2](#performactionv2) | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
+| [GetDeviceDetails](#getdevicedetails) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
+| [QueryHiddenDevices](#queryhiddendevices) | Retrieve hidden hosts that match the provided filter criteria. |
+| [QueryDevicesByFilterScroll](#querydevicesbyfilterscroll) | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
+| [QueryDevicesByFilter](#querydevicesbyfilter) | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
+### PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
 
 #### Content-Type
@@ -64,7 +72,7 @@ response = falcon.command('PerformActionV2', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetDeviceDetails
+### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API
 
 #### Content-Type
@@ -115,7 +123,7 @@ response = falcon.command('GetDeviceDetails', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryHiddenDevices
+### QueryHiddenDevices
 Retrieve hidden hosts that match the provided filter criteria.
 
 #### Content-Type
@@ -179,7 +187,7 @@ response = falcon.command('QueryHiddenDevices', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryDevicesByFilterScroll
+### QueryDevicesByFilterScroll
 Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit)
 
 #### Content-Type
@@ -243,7 +251,7 @@ response = falcon.command('QueryDevicesByFilterScroll', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## QueryDevicesByFilter
+### QueryDevicesByFilter
 Search for hosts in your environment by platform, hostname, IP, and other criteria.
 
 #### Content-Type

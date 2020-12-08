@@ -1,6 +1,13 @@
 # Using the Quick Scan service collection
 ![Uber class only](image/uber-only.png)
-## GetScansAggregates
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [GetScansAggregates](#getscansaggregates) | Get scans aggregations as specified via json in request body. |
+| [GetScans](#getscans) | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
+| [ScanSamples](#scansamples) | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
+| [QuerySubmissionsMixin0](#querysubmissionsmixin0) | Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+### GetScansAggregates
 Get scans aggregations as specified via json in request body.
 
 #### Content-Type
@@ -29,7 +36,7 @@ response = falcon.command('GetScansAggregates', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## GetScans
+### GetScans
 Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
 #### Content-Type
@@ -55,7 +62,7 @@ response = falcon.command('GetScans', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## ScanSamples
+### ScanSamples
 Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
 #### Content-Type
@@ -83,7 +90,7 @@ response = falcon.command('ScanSamples', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## QuerySubmissionsMixin0
+### QuerySubmissionsMixin0
 Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria.
 
 #### Content-Type

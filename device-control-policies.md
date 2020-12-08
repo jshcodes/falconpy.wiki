@@ -1,5 +1,18 @@
 # Using the Device Control Policies service collection
-## queryCombinedDeviceControlPolicyMembers
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [queryCombinedDeviceControlPolicyMembers](#querycombineddevicecontrolpolicymembers) | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [queryCombinedDeviceControlPolicies](#querycombineddevicecontrolpolicies) | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
+| [performDeviceControlPoliciesAction](#performdevicecontrolpoliciesaction) | Perform the specified action on the Device Control Policies specified in the request |
+| [setDeviceControlPoliciesPrecedence](#setdevicecontrolpoliciesprecedence) | Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| [getDeviceControlPolicies](#getdevicecontrolpolicies) | Retrieve a set of Device Control Policies by specifying their IDs |
+| [createDeviceControlPolicies](#createdevicecontrolpolicies) | Create Device Control Policies by specifying details about the policy to create |
+| [deleteDeviceControlPolicies](#deletedevicecontrolpolicies) | Delete a set of Device Control Policies by specifying their IDs |
+| [updateDeviceControlPolicies](#updatedevicecontrolpolicies) | Update Device Control Policies by specifying the ID of the policy and details to update |
+| [queryDeviceControlPolicyMembers](#querydevicecontrolpolicymembers) | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [queryDeviceControlPolicies](#querydevicecontrolpolicies) | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
+### queryCombinedDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
@@ -66,7 +79,7 @@ response = falcon.command('queryCombinedDeviceControlPolicyMembers', parameters=
 print(response)
 falcon.deauthenticate()
 ```
-## queryCombinedDeviceControlPolicies
+### queryCombinedDeviceControlPolicies
 Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria
 
 #### Content-Type
@@ -130,7 +143,7 @@ response = falcon.command('queryCombinedDeviceControlPolicies', parameters=PARAM
 print(response)
 falcon.deauthenticate()
 ```
-## performDeviceControlPoliciesAction
+### performDeviceControlPoliciesAction
 Perform the specified action on the Device Control Policies specified in the request
 
 #### Content-Type
@@ -194,7 +207,7 @@ response = falcon.command('performDeviceControlPoliciesAction', parameters=PARAM
 print(response)
 falcon.deauthenticate()
 ```
-## setDeviceControlPoliciesPrecedence
+### setDeviceControlPoliciesPrecedence
 Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
 #### Content-Type
@@ -249,7 +262,7 @@ response = falcon.command('setDeviceControlPoliciesPrecedence', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## getDeviceControlPolicies
+### getDeviceControlPolicies
 Retrieve a set of Device Control Policies by specifying their IDs
 
 #### Content-Type
@@ -300,7 +313,7 @@ response = falcon.command('getDeviceControlPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## createDeviceControlPolicies
+### createDeviceControlPolicies
 Create Device Control Policies by specifying details about the policy to create
 
 #### Content-Type
@@ -355,7 +368,7 @@ response = falcon.command('createDeviceControlPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## deleteDeviceControlPolicies
+### deleteDeviceControlPolicies
 Delete a set of Device Control Policies by specifying their IDs
 
 #### Content-Type
@@ -406,7 +419,7 @@ response = falcon.command('deleteDeviceControlPolicies', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## updateDeviceControlPolicies
+### updateDeviceControlPolicies
 Update Device Control Policies by specifying the ID of the policy and details to update
 
 #### Content-Type
@@ -461,7 +474,7 @@ response = falcon.command('updateDeviceControlPolicies', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-## queryDeviceControlPolicyMembers
+### queryDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
@@ -528,7 +541,7 @@ response = falcon.command('queryDeviceControlPolicyMembers', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryDeviceControlPolicies
+### queryDeviceControlPolicies
 Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria
 
 #### Content-Type

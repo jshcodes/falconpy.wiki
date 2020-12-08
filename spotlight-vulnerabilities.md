@@ -1,5 +1,10 @@
 # Using the Spotlight Vulnerabilities service collection
-## getVulnerabilities
+## Table of Contents
+| API Function | Description |
+| :--- | :--- |
+| [getVulnerabilities](#getvulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
+| [queryVulnerabilities](#queryvulnerabilities) | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+### getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 
 #### Content-Type
@@ -50,7 +55,7 @@ response = falcon.command('getVulnerabilities', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-## queryVulnerabilities
+### queryVulnerabilities
 Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria
 
 #### Content-Type
