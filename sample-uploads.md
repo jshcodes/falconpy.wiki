@@ -78,11 +78,14 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
+FILENAME = 'testfile.jpg'
+PAYLOAD = open(FILENAME, 'rb').read()
+
 HEADERS = {
     'X-CS-USERUUID': 'string'
 }
 
-response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, headers=HEADERS)
+response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, file_name=FILENAME, content_type='application/octet-stream', headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
