@@ -1,5 +1,5 @@
 # Using the Detects service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
