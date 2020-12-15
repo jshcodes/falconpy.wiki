@@ -19,7 +19,6 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 ##### Service class example
 ```python
 from falconpy import oauth2 as FalconAuth
-from falconpy import oauth2 as FalconAuth
 
 authorization = FalconAuth.OAuth2(creds={
      'client_id': falcon_client_id,
@@ -76,7 +75,6 @@ Generate an OAuth2 access token
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import oauth2 as FalconAuth
 
 authorization = FalconAuth.OAuth2(creds={
