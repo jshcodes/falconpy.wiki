@@ -87,7 +87,7 @@ authorization = FalconAuth.OAuth2(creds={
     }
 )
 try:
-    token = authorized.token()["body"]["access_token"]
+    token = authorization.token()["body"]["access_token"]
 except:
     token = False
 ```
