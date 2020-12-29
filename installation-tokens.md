@@ -3,15 +3,15 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [audit-events-read](#audit-events-read) | Gets the details of one or more audit events by id. |
-| [customer-settings-read](#customer-settings-read) | Check current installation token settings. |
-| [tokens-read](#tokens-read) | Gets the details of one or more tokens by id. |
-| [tokens-create](#tokens-create) | Creates a token. |
-| [tokens-delete](#tokens-delete) | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
-| [tokens-update](#tokens-update) | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| [audit-events-query](#audit-events-query) | Search for audit events by providing an FQL filter and paging details. |
-| [tokens-query](#tokens-query) | Search for tokens by providing an FQL filter and paging details. |
-### audit-events-read
+| [audit_events_read](#audit-events-read) | Gets the details of one or more audit events by id. |
+| [customer_settings_read](#customer-settings-read) | Check current installation token settings. |
+| [tokens_read](#tokens-read) | Gets the details of one or more tokens by id. |
+| [tokens_create](#tokens-create) | Creates a token. |
+| [tokens_delete](#tokens-delete) | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
+| [tokens_update](#tokens-update) | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
+| [audit_events_query](#audit-events-query) | Search for audit events by providing an FQL filter and paging details. |
+| [tokens_query](#tokens-query) | Search for tokens by providing an FQL filter and paging details. |
+### audit_events_read
 Gets the details of one or more audit events by id.
 
 #### Content-Type
@@ -38,7 +38,7 @@ response = falcon.command('audit-events-read', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### customer-settings-read
+### customer_settings_read
 Check current installation token settings.
 
 #### Content-Type
@@ -61,7 +61,7 @@ response = falcon.command('customer-settings-read')
 print(response)
 falcon.deauthenticate()
 ```
-### tokens-read
+### tokens_read
 Gets the details of one or more tokens by id.
 
 #### Content-Type
@@ -88,7 +88,7 @@ response = falcon.command('tokens-read', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### tokens-create
+### tokens_create
 Creates a token.
 
 #### Content-Type
@@ -117,7 +117,7 @@ response = falcon.command('tokens-create', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### tokens-delete
+### tokens_delete
 Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead.
 
 #### Content-Type
@@ -143,7 +143,7 @@ response = falcon.command('tokens-delete', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### tokens-update
+### tokens_update
 Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore.
 
 #### Content-Type
@@ -175,7 +175,7 @@ response = falcon.command('tokens-update', body=BODY, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### audit-events-query
+### audit_events_query
 Search for audit events by providing an FQL filter and paging details.
 
 #### Content-Type
@@ -210,7 +210,7 @@ response = falcon.command('audit-events-query', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### tokens-query
+### tokens_query
 Search for tokens by providing an FQL filter and paging details.
 
 #### Content-Type

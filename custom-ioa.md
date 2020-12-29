@@ -3,26 +3,26 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [get-patterns](#get-patterns) | Get pattern severities by ID. |
-| [get-platformsMixin0](#get-platformsmixin0) | Get platforms by ID. |
-| [get-rule-groupsMixin0](#get-rule-groupsmixin0) | Get rule groups by ID. |
-| [create-rule-groupMixin0](#create-rule-groupmixin0) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
-| [delete-rule-groupsMixin0](#delete-rule-groupsmixin0) | Delete rule groups by ID. |
-| [update-rule-groupMixin0](#update-rule-groupmixin0) | Update a rule group. The following properties can be modified: name, description, enabled. |
-| [get-rule-types](#get-rule-types) | Get rule types by ID. |
-| [get-rules-get](#get-rules-get) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
-| [get-rulesMixin0](#get-rulesmixin0) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
-| [create-rule](#create-rule) | Create a rule within a rule group. Returns the rule. |
-| [delete-rules](#delete-rules) | Delete rules from a rule group by ID. |
-| [update-rules](#update-rules) | Update rules within a rule group. Return the updated rules. |
+| [get_patterns](#get-patterns) | Get pattern severities by ID. |
+| [get_platformsMixin0](#get-platformsmixin0) | Get platforms by ID. |
+| [get_rule_groupsMixin0](#get-rule-groupsmixin0) | Get rule groups by ID. |
+| [create_rule_groupMixin0](#create-rule-groupmixin0) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
+| [delete_rule_groupsMixin0](#delete-rule-groupsmixin0) | Delete rule groups by ID. |
+| [update_rule_groupMixin0](#update-rule-groupmixin0) | Update a rule group. The following properties can be modified: name, description, enabled. |
+| [get_rule_types](#get-rule-types) | Get rule types by ID. |
+| [get_rules_get](#get-rules-get) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
+| [get_rulesMixin0](#get-rulesmixin0) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
+| [create_rule](#create-rule) | Create a rule within a rule group. Returns the rule. |
+| [delete_rules](#delete-rules) | Delete rules from a rule group by ID. |
+| [update_rules](#update-rules) | Update rules within a rule group. Return the updated rules. |
 | [validate](#validate) | Validates field values and checks for matches if a test string is provided. |
-| [query-patterns](#query-patterns) | Get all pattern severity IDs. |
-| [query-platformsMixin0](#query-platformsmixin0) | Get all platform IDs. |
-| [query-rule-groups-full](#query-rule-groups-full) | Find all rule groups matching the query with optional filter. |
-| [query-rule-groupsMixin0](#query-rule-groupsmixin0) | Finds all rule group IDs matching the query with optional filter. |
-| [query-rule-types](#query-rule-types) | Get all rule type IDs. |
-| [query-rulesMixin0](#query-rulesmixin0) | Finds all rule IDs matching the query with optional filter. |
-### get-patterns
+| [query_patterns](#query-patterns) | Get all pattern severity IDs. |
+| [query_platformsMixin0](#query-platformsmixin0) | Get all platform IDs. |
+| [query_rule_groups_full](#query-rule-groups-full) | Find all rule groups matching the query with optional filter. |
+| [query_rule_groupsMixin0](#query-rule-groupsmixin0) | Finds all rule group IDs matching the query with optional filter. |
+| [query_rule_types](#query-rule-types) | Get all rule type IDs. |
+| [query_rulesMixin0](#query-rulesmixin0) | Finds all rule IDs matching the query with optional filter. |
+### get_patterns
 Get pattern severities by ID.
 
 #### Content-Type
@@ -48,7 +48,7 @@ response = falcon.command('get-patterns', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-platformsMixin0
+### get_platformsMixin0
 Get platforms by ID.
 
 #### Content-Type
@@ -74,7 +74,7 @@ response = falcon.command('get-platformsMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-rule-groupsMixin0
+### get_rule_groupsMixin0
 Get rule groups by ID.
 
 #### Content-Type
@@ -100,7 +100,7 @@ response = falcon.command('get-rule-groupsMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### create-rule-groupMixin0
+### create_rule_groupMixin0
 Create a rule group for a platform with a name and an optional description. Returns the rule group.
 
 #### Content-Type
@@ -134,7 +134,7 @@ response = falcon.command('create-rule-groupMixin0', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-### delete-rule-groupsMixin0
+### delete_rule_groupsMixin0
 Delete rule groups by ID.
 
 #### Content-Type
@@ -170,7 +170,7 @@ response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers
 print(response)
 falcon.deauthenticate()
 ```
-### update-rule-groupMixin0
+### update_rule_groupMixin0
 Update a rule group. The following properties can be modified: name, description, enabled.
 
 #### Content-Type
@@ -204,7 +204,7 @@ response = falcon.command('update-rule-groupMixin0', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-rule-types
+### get_rule_types
 Get rule types by ID.
 
 #### Content-Type
@@ -230,7 +230,7 @@ response = falcon.command('get-rule-types', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-rules-get
+### get_rules_get
 Get rules by ID and optionally version in the following format: `ID[:version]`.
 
 #### Content-Type
@@ -259,7 +259,7 @@ response = falcon.command('get-rules-get', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### get-rulesMixin0
+### get_rulesMixin0
 Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size.
 
 #### Content-Type
@@ -285,7 +285,7 @@ response = falcon.command('get-rulesMixin0', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### create-rule
+### create_rule
 Create a rule within a rule group. Returns the rule.
 
 #### Content-Type
@@ -319,7 +319,7 @@ response = falcon.command('create-rule', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-### delete-rules
+### delete_rules
 Delete rules from a rule group by ID.
 
 #### Content-Type
@@ -357,7 +357,7 @@ response = falcon.command('delete-rules', parameters=PARAMS, headers=HEADERS, id
 print(response)
 falcon.deauthenticate()
 ```
-### update-rules
+### update_rules
 Update rules within a rule group. Return the updated rules.
 
 #### Content-Type
@@ -420,7 +420,7 @@ response = falcon.command('validate', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### query-patterns
+### query_patterns
 Get all pattern severity IDs.
 
 #### Content-Type
@@ -450,7 +450,7 @@ response = falcon.command('query-patterns', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-platformsMixin0
+### query_platformsMixin0
 Get all platform IDs.
 
 #### Content-Type
@@ -480,7 +480,7 @@ response = falcon.command('query-platformsMixin0', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rule-groups-full
+### query_rule_groups_full
 Find all rule groups matching the query with optional filter.
 
 #### Content-Type
@@ -516,7 +516,7 @@ response = falcon.command('query-rule-groups-full', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rule-groupsMixin0
+### query_rule_groupsMixin0
 Finds all rule group IDs matching the query with optional filter.
 
 #### Content-Type
@@ -552,7 +552,7 @@ response = falcon.command('query-rule-groupsMixin0', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rule-types
+### query_rule_types
 Get all rule type IDs.
 
 #### Content-Type
@@ -582,7 +582,7 @@ response = falcon.command('query-rule-types', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rulesMixin0
+### query_rulesMixin0
 Finds all rule IDs matching the query with optional filter.
 
 #### Content-Type

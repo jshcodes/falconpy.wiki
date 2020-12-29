@@ -4,17 +4,17 @@
 | API Function | Description |
 | :--- | :--- |
 | [BatchAdminCmd](#batchadmincmd) | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
-| [RTR-CheckAdminCommandStatus](#rtr-checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
-| [RTR-ExecuteAdminCommand](#rtr-executeadmincommand) | Execute a RTR administrator command on a single host. |
-| [RTR-GetPut-Files](#rtr-getput-files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
-| [RTR-CreatePut-Files](#rtr-createput-files) | Upload a new put-file to use for the RTR `put` command. |
-| [RTR-DeletePut-Files](#rtr-deleteput-files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
-| [RTR-GetScripts](#rtr-getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| [RTR-CreateScripts](#rtr-createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
-| [RTR-DeleteScripts](#rtr-deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
-| [RTR-UpdateScripts](#rtr-updatescripts) | Upload a new scripts to replace an existing one. |
-| [RTR-ListPut-Files](#rtr-listput-files) | Get a list of put-file ID's that are available to the user for the `put` command. |
-| [RTR-ListScripts](#rtr-listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+| [RTR_CheckAdminCommandStatus](#rtr-checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
+| [RTR_ExecuteAdminCommand](#rtr-executeadmincommand) | Execute a RTR administrator command on a single host. |
+| [RTR_GetPut_Files](#rtr-getput-files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| [RTR_CreatePut_Files](#rtr-createput-files) | Upload a new put-file to use for the RTR `put` command. |
+| [RTR_DeletePut_Files](#rtr-deleteput-files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| [RTR_GetScripts](#rtr-getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| [RTR_CreateScripts](#rtr-createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
+| [RTR_DeleteScripts](#rtr-deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| [RTR_UpdateScripts](#rtr-updatescripts) | Upload a new scripts to replace an existing one. |
+| [RTR_ListPut_Files](#rtr-listput-files) | Get a list of put-file ID's that are available to the user for the `put` command. |
+| [RTR_ListScripts](#rtr-listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 ### BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
@@ -82,7 +82,7 @@ response = falcon.command('BatchAdminCmd', parameters=PARAMS, body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-CheckAdminCommandStatus
+### RTR_CheckAdminCommandStatus
 Get status of an executed RTR administrator command on a single host.
 
 #### Content-Type
@@ -140,7 +140,7 @@ response = falcon.command('RTR-CheckAdminCommandStatus', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-ExecuteAdminCommand
+### RTR_ExecuteAdminCommand
 Execute a RTR administrator command on a single host.
 
 #### Content-Type
@@ -195,7 +195,7 @@ response = falcon.command('RTR-ExecuteAdminCommand', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-GetPut-Files
+### RTR_GetPut_Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 #### Content-Type
@@ -246,7 +246,7 @@ response = falcon.command('RTR-GetPut-Files', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-CreatePut-Files
+### RTR_CreatePut_Files
 Upload a new put-file to use for the RTR `put` command.
 
 #### Content-Type
@@ -309,7 +309,7 @@ response = falcon.command('RTR-CreatePut-Files', data=PAYLOAD, files=[('file', (
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-DeletePut-Files
+### RTR_DeletePut_Files
 Delete a put-file based on the ID given.  Can only delete one file at a time.
 
 #### Content-Type
@@ -360,7 +360,7 @@ response = falcon.command('RTR-DeletePut-Files', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-GetScripts
+### RTR_GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
 #### Content-Type
@@ -411,7 +411,7 @@ response = falcon.command('RTR-GetScripts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-CreateScripts
+### RTR_CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
 #### Content-Type
@@ -489,7 +489,7 @@ response = falcon.command('RTR-CreateScripts', data=PAYLOAD, files=[('file', ('t
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-DeleteScripts
+### RTR_DeleteScripts
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
 
 #### Content-Type
@@ -540,7 +540,7 @@ response = falcon.command('RTR-DeleteScripts', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-UpdateScripts
+### RTR_UpdateScripts
 Upload a new scripts to replace an existing one.
 
 #### Content-Type
@@ -621,7 +621,7 @@ response = falcon.command('RTR-UpdateScripts', data=PAYLOAD, files=[('file', ('t
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-ListPut-Files
+### RTR_ListPut_Files
 Get a list of put-file ID's that are available to the user for the `put` command.
 
 #### Content-Type
@@ -685,7 +685,7 @@ response = falcon.command('RTR-ListPut-Files', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### RTR-ListScripts
+### RTR_ListScripts
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
 
 #### Content-Type

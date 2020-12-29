@@ -11,7 +11,7 @@
 | [DevicesRanOn](#devicesranon) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | [QueryIOCs](#queryiocs) | Search the custom IOCs in your customer account |
 | [ProcessesRanOn](#processesranon) | Search for processes associated with a custom IOC |
-| [entities.processes](#entities.processes) | For the provided ProcessID retrieve the process details |
+| [entities_processes](#entities.processes) | For the provided ProcessID retrieve the process details |
 ### DevicesCount
 Number of hosts in your customer account that have observed a given custom IOC
 
@@ -529,7 +529,7 @@ response = falcon.command('ProcessesRanOn', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### entities.processes
+### entities_processes
 For the provided ProcessID retrieve the process details
 
 #### Content-Type

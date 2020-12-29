@@ -3,27 +3,27 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [aggregate-events](#aggregate-events) | Aggregate events for customer |
-| [aggregate-policy-rules](#aggregate-policy-rules) | Aggregate rules within a policy for customer |
-| [aggregate-rule-groups](#aggregate-rule-groups) | Aggregate rule groups for customer |
-| [aggregate-rules](#aggregate-rules) | Aggregate rules for customer |
-| [get-events](#get-events) | Get events entities by ID and optionally version |
-| [get-firewall-fields](#get-firewall-fields) | Get the firewall field specifications by ID |
-| [get-platforms](#get-platforms) | Get platforms by ID, e.g., windows or mac or droid |
-| [get-policy-containers](#get-policy-containers) | Get policy container entities by policy ID |
-| [update-policy-container](#update-policy-container) | Update an identified policy container |
-| [get-rule-groups](#get-rule-groups) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
-| [create-rule-group](#create-rule-group) | Create new rule group on a platform for a customer with a name and description, and return the ID |
-| [delete-rule-groups](#delete-rule-groups) | Delete rule group entities by ID |
-| [update-rule-group](#update-rule-group) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
-| [get-rules](#get-rules) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
-| [query-events](#query-events) | Find all event IDs matching the query with filter |
-| [query-firewall-fields](#query-firewall-fields) | Get the firewall field specification IDs for the provided platform |
-| [query-platforms](#query-platforms) | Get the list of platform names |
-| [query-policy-rules](#query-policy-rules) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
-| [query-rule-groups](#query-rule-groups) | Find all rule group IDs matching the query with filter |
-| [query-rules](#query-rules) | Find all rule IDs matching the query with filter |
-### aggregate-events
+| [aggregate_events](#aggregate-events) | Aggregate events for customer |
+| [aggregate_policy_rules](#aggregate-policy-rules) | Aggregate rules within a policy for customer |
+| [aggregate_rule_groups](#aggregate-rule-groups) | Aggregate rule groups for customer |
+| [aggregate_rules](#aggregate-rules) | Aggregate rules for customer |
+| [get_events](#get-events) | Get events entities by ID and optionally version |
+| [get_firewall_fields](#get-firewall-fields) | Get the firewall field specifications by ID |
+| [get_platforms](#get-platforms) | Get platforms by ID, e.g., windows or mac or droid |
+| [get_policy_containers](#get-policy-containers) | Get policy container entities by policy ID |
+| [update_policy_container](#update-policy-container) | Update an identified policy container |
+| [get_rule_groups](#get-rule-groups) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
+| [create_rule_group](#create-rule-group) | Create new rule group on a platform for a customer with a name and description, and return the ID |
+| [delete_rule_groups](#delete-rule-groups) | Delete rule group entities by ID |
+| [update_rule_group](#update-rule-group) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| [get_rules](#get-rules) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| [query_events](#query-events) | Find all event IDs matching the query with filter |
+| [query_firewall_fields](#query-firewall-fields) | Get the firewall field specification IDs for the provided platform |
+| [query_platforms](#query-platforms) | Get the list of platform names |
+| [query_policy_rules](#query-policy-rules) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
+| [query_rule_groups](#query-rule-groups) | Find all rule group IDs matching the query with filter |
+| [query_rules](#query-rules) | Find all rule IDs matching the query with filter |
+### aggregate_events
 Aggregate events for customer
 
 #### Content-Type
@@ -78,7 +78,7 @@ response = falcon.command('aggregate-events', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### aggregate-policy-rules
+### aggregate_policy_rules
 Aggregate rules within a policy for customer
 
 #### Content-Type
@@ -133,7 +133,7 @@ response = falcon.command('aggregate-policy-rules', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### aggregate-rule-groups
+### aggregate_rule_groups
 Aggregate rule groups for customer
 
 #### Content-Type
@@ -188,7 +188,7 @@ response = falcon.command('aggregate-rule-groups', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### aggregate-rules
+### aggregate_rules
 Aggregate rules for customer
 
 #### Content-Type
@@ -243,7 +243,7 @@ response = falcon.command('aggregate-rules', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
-### get-events
+### get_events
 Get events entities by ID and optionally version
 
 #### Content-Type
@@ -294,7 +294,7 @@ response = falcon.command('get-events', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-firewall-fields
+### get_firewall_fields
 Get the firewall field specifications by ID
 
 #### Content-Type
@@ -345,7 +345,7 @@ response = falcon.command('get-firewall-fields', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-platforms
+### get_platforms
 Get platforms by ID, e.g., windows or mac or droid
 
 #### Content-Type
@@ -396,7 +396,7 @@ response = falcon.command('get-platforms', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-policy-containers
+### get_policy_containers
 Get policy container entities by policy ID
 
 #### Content-Type
@@ -447,7 +447,7 @@ response = falcon.command('get-policy-containers', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### update-policy-container
+### update_policy_container
 Update an identified policy container
 
 #### Content-Type
@@ -512,7 +512,7 @@ response = falcon.command('update-policy-container', body=BODY, headers=HEADERS)
 print(response)
 falcon.deauthenticate()
 ```
-### get-rule-groups
+### get_rule_groups
 Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order.
 
 #### Content-Type
@@ -563,7 +563,7 @@ response = falcon.command('get-rule-groups', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### create-rule-group
+### create_rule_group
 Create new rule group on a platform for a customer with a name and description, and return the ID
 
 #### Content-Type
@@ -643,7 +643,7 @@ response = falcon.command('create-rule-group', parameters=PARAMS, body=BODY, hea
 print(response)
 falcon.deauthenticate()
 ```
-### delete-rule-groups
+### delete_rule_groups
 Delete rule group entities by ID
 
 #### Content-Type
@@ -712,7 +712,7 @@ response = falcon.command('delete-rule-groups', parameters=PARAMS, headers=HEADE
 print(response)
 falcon.deauthenticate()
 ```
-### update-rule-group
+### update_rule_group
 Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
 
 #### Content-Type
@@ -786,7 +786,7 @@ response = falcon.command('update-rule-group', parameters=PARAMS, body=BODY, hea
 print(response)
 falcon.deauthenticate()
 ```
-### get-rules
+### get_rules
 Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string)
 
 #### Content-Type
@@ -837,7 +837,7 @@ response = falcon.command('get-rules', ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-events
+### query_events
 Find all event IDs matching the query with filter
 
 #### Content-Type
@@ -907,7 +907,7 @@ response = falcon.command('query-events', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-firewall-fields
+### query_firewall_fields
 Get the firewall field specification IDs for the provided platform
 
 #### Content-Type
@@ -968,7 +968,7 @@ response = falcon.command('query-firewall-fields', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-platforms
+### query_platforms
 Get the list of platform names
 
 #### Content-Type
@@ -1026,7 +1026,7 @@ response = falcon.command('query-platforms', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-policy-rules
+### query_policy_rules
 Find all firewall rule IDs matching the query with filter, and return them in precedence order
 
 #### Content-Type
@@ -1096,7 +1096,7 @@ response = falcon.command('query-policy-rules', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rule-groups
+### query_rule_groups
 Find all rule group IDs matching the query with filter
 
 #### Content-Type
@@ -1166,7 +1166,7 @@ response = falcon.command('query-rule-groups', parameters=PARAMS)
 print(response)
 falcon.deauthenticate()
 ```
-### query-rules
+### query_rules
 Find all rule IDs matching the query with filter
 
 #### Content-Type
