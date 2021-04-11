@@ -27,6 +27,8 @@ There are currently 19 service classes defined that provide an interface to indi
 | Service Collection | Purpose |
 | :--- | :--- |
 | [cloud_connect_aws](cloud-connect-aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
+| [cspm_registration](cspm-registration) | CrowdStrike Falcon Horizon API |
+| [custom_ioa](custom-ioa) | CrowdStrike Custom Indicators of Attack API |
 | [detects](detects) | CrowdStrike Detections API |
 | [device_control_policies](device-control-policies) | CrowdStrike Device Control API |
 | [event_streams](event-streams) | CrowdStrike Event Streams API |
@@ -39,9 +41,12 @@ There are currently 19 service classes defined that provide an interface to indi
 | [intel](intel) | CrowdStrike Threat Intel API |
 | [iocs](iocs) | CrowdStrike Custom Indicators of Compromise API |
 | [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
-| [prevention_policy](prevention-policy) | CrowdStrike Prevention Policy API |
+| [prevention_policy](prevention-policies) | CrowdStrike Prevention Policy API |
+| [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
 | [real_time_response_admin](real-time-response-admin) | CrowdStrike Real Time Response (RTR) Administration API |
 | [real_time_response](real-time-response) | CrowdStrike Real Time Response (RTR) API |
+| [sample_uploads](sample-uploads) | CrowdStrike Sample Uploads API |
+| [sensor_download](sensor-download) | CrowdStrike Sensor Download API |
 | [sensor_update_policy](sensor-update-policy) | CrowdStrike Sensor Policy Management API |
 | [spotlight_vulnerabilities](spotlight-vulnerabilities) | CrowdStrike Spotlight API |
 | [user_management](user-management) | CrowdStrike User and Roles API |
@@ -50,16 +55,16 @@ There are currently 19 service classes defined that provide an interface to indi
 | Service Collection | Purpose |
 | :--- | :--- |
 | [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
-| [cspm_registration](cspm-registration) | CrowdStrike Falcon Horizon API |
 | [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
-| [custom_ioa](custom-ioa) | CrowdStrike Custom Indicators of Attack API |
+| [falcon_complete_dashboard](falcon-complete-dashboard)
+| [falcon_flight_control](mssp) (MSSP)
+| [falcon_overwatch_dashboard](overwatch-dashboard)
 | [malquery](malquery) | CrowdStrike Malquery API |
 | [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
 | [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
 | [sensor_visibility_exclusions](sensor-visibility-exclusions) | CrowdStrike Sensor Visibility Exclusions API |
-| [sample_uploads](sample-uploads) | CrowdStrike Sample Uploads API |
-| [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
-| [sensor_download](sensor-download) | CrowdStrike Sensor Download API |
+| [zero_trust_assessment](zero-trust-assessment) | CrowdStrike Zero Trust Assessment API |
+
 
 ## Installation
 ![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)
