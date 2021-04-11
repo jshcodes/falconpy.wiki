@@ -78,10 +78,10 @@ More details regarding installation can be found at [Installation, Upgrading and
 ## Basic usage
 The following two examples show interaction with the Cloud Connect AWS service collection using the service class and the uber class.
 For more detailed examples, please review the service collection wiki pages and the [samples collection](samples).
-If you still have questions, feel free to reach out to us on the [discussion board](discussion)
+If you still have questions, feel free to reach out to us on the [discussion board](discussion).
 + [Basic Service Class usage](Basic-Service-Class-Usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
-- [Samples](samples)
+- [Samples](../samples)
 
 ## CrowdStrike FalconPy is completely _free_
 ![PyPI - License](https://img.shields.io/pypi/l/crowdstrike-falconpy)
