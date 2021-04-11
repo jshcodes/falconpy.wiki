@@ -4,17 +4,17 @@
 | API Function | Description |
 | :--- | :--- |
 | [BatchAdminCmd](#batchadmincmd) | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
-| [RTR_CheckAdminCommandStatus](#rtr-checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
-| [RTR_ExecuteAdminCommand](#rtr-executeadmincommand) | Execute a RTR administrator command on a single host. |
-| [RTR_GetPut_Files](#rtr-getput-files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
-| [RTR_CreatePut_Files](#rtr-createput-files) | Upload a new put-file to use for the RTR `put` command. |
-| [RTR_DeletePut_Files](#rtr-deleteput-files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
-| [RTR_GetScripts](#rtr-getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| [RTR_CreateScripts](#rtr-createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
-| [RTR_DeleteScripts](#rtr-deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
-| [RTR_UpdateScripts](#rtr-updatescripts) | Upload a new scripts to replace an existing one. |
-| [RTR_ListPut_Files](#rtr-listput-files) | Get a list of put-file ID's that are available to the user for the `put` command. |
-| [RTR_ListScripts](#rtr-listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+| [RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
+| [RTR_ExecuteAdminCommand](#rtr_executeadmincommand) | Execute a RTR administrator command on a single host. |
+| [RTR_GetPut_Files](#rtr_getput_files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| [RTR_CreatePut_Files](#rtr_createput_files) | Upload a new put-file to use for the RTR `put` command. |
+| [RTR_DeletePut_Files](#rtr_deleteput_files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| [RTR_GetScripts](#rtr_getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| [RTR_CreateScripts](#rtr_createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
+| [RTR_DeleteScripts](#rtr_deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| [RTR_UpdateScripts](#rtr_updatescripts) | Upload a new scripts to replace an existing one. |
+| [RTR_ListPut_Files](#rtr_listput_files) | Get a list of put-file ID's that are available to the user for the `put` command. |
+| [RTR_ListScripts](#rtr_listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 ### BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
@@ -29,35 +29,25 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchAdminCmd(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchAdminCmd(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -95,31 +85,21 @@ Get status of an executed RTR administrator command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'cloud_request_id': 'string',
+    'sequence_id': integer
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_CheckAdminCommandStatus(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'cloud_request_id': 'string',
-        'sequence_id': integer
-    }
-
-    response = falcon.RTR-CheckAdminCommandStatus(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -152,30 +132,20 @@ Execute a RTR administrator command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_ExecuteAdminCommand(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-ExecuteAdminCommand(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -207,28 +177,18 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_GetPut_Files(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RTR-GetPut-Files(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -262,32 +222,22 @@ Upload a new put-file to use for the RTR `put` command.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PAYLOAD = {
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string'
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_CreatePut_Files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+print(response)
 
-    PAYLOAD = {
-        'description': 'string',
-        'name': 'string',
-        'comments_for_audit_log': 'string'
-    }
-
-    response = falcon.RTR-CreatePut-Files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -321,28 +271,18 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_DeletePut_Files(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RTR-DeletePut-Files(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -372,28 +312,18 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_GetScripts(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RTR-GetScripts(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -430,38 +360,28 @@ Upload a new custom-script to use for the RTR `runscript` command.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
-
-    PAYLOAD = {
-        'description': 'string',
-        'name': 'string',
-        'comments_for_audit_log': 'string',
-        'permission_type': 'string',
-        'content': 'string',
-        'platform':     [
-           'string',
-           'string'
+PAYLOAD = {
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string',
+    'permission_type': 'string',
+    'content': 'string',
+    'platform': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    response = falcon.RTR-CreateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
-    print(response)
+response = falcon.RTR_CreateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -501,28 +421,18 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_DeleteScripts(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RTR-DeleteScripts(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -560,39 +470,29 @@ Upload a new scripts to replace an existing one.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
-
-    PAYLOAD = {
-        'id': 'string',
-        'description': 'string',
-        'name': 'string',
-        'comments_for_audit_log': 'string',
-        'permission_type': 'string',
-        'content': 'string',
-        'platform':     [
-           'string',
-           'string'
+PAYLOAD = {
+    'id': 'string',
+    'description': 'string',
+    'name': 'string',
+    'comments_for_audit_log': 'string',
+    'permission_type': 'string',
+    'content': 'string',
+    'platform': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    response = falcon.RTR-UpdateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
-    print(response)
+response = falcon.RTR_UpdateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -636,33 +536,23 @@ Get a list of put-file ID's that are available to the user for the `put` command
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_ListPut_Files(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': 'string',
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.RTR-ListPut-Files(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -700,33 +590,23 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response_admin as FalconRTRAdmin
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTRAdmin.Real_Time_Response_Admin(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconRTRAdmin.Real_Time_Response_Admin(access_token=token)
+response = falcon.RTR_ListScripts(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': 'string',
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.RTR-ListScripts(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

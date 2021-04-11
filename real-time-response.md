@@ -3,27 +3,27 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [RTR_AggregateSessions](#rtr-aggregatesessions) | Get aggregates on session data. |
+| [RTR_AggregateSessions](#rtr_aggregatesessions) | Get aggregates on session data. |
 | [BatchActiveResponderCmd](#batchactiverespondercmd) | Batch executes a RTR active-responder command across the hosts mapped to the given batch ID. |
 | [BatchCmd](#batchcmd) | Batch executes a RTR read-only command across the hosts mapped to the given batch ID. |
 | [BatchGetCmdStatus](#batchgetcmdstatus) | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
 | [BatchGetCmd](#batchgetcmd) | Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results. |
 | [BatchInitSessions](#batchinitsessions) | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
 | [BatchRefreshSessions](#batchrefreshsessions) | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
-| [RTR_CheckActiveResponderCommandStatus](#rtr-checkactiverespondercommandstatus) | Get status of an executed active-responder command on a single host. |
-| [RTR_ExecuteActiveResponderCommand](#rtr-executeactiverespondercommand) | Execute an active responder command on a single host. |
-| [RTR_CheckCommandStatus](#rtr-checkcommandstatus) | Get status of an executed command on a single host. |
-| [RTR_ExecuteCommand](#rtr-executecommand) | Execute a command on a single host. |
-| [RTR_GetExtractedFileContents](#rtr-getextractedfilecontents) | Get RTR extracted file contents for specified session and sha256. |
-| [RTR_ListFiles](#rtr-listfiles) | Get a list of files for the specified RTR session. |
-| [RTR_DeleteFile](#rtr-deletefile) | Delete a RTR session file. |
-| [RTR_ListQueuedSessions](#rtr-listqueuedsessions) | Get queued session metadata by session ID. |
-| [RTR_DeleteQueuedSession](#rtr-deletequeuedsession) | Delete a queued session command |
-| [RTR_PulseSession](#rtr-pulsesession) | Refresh a session timeout on a single host. |
-| [RTR_ListSessions](#rtr-listsessions) | Get session metadata by session id. |
-| [RTR_InitSession](#rtr-initsession) | Initialize a new session with the RTR cloud. |
-| [RTR_DeleteSession](#rtr-deletesession) | Delete a session. |
-| [RTR_ListAllSessions](#rtr-listallsessions) | Get a list of session_ids. |
+| [RTR_CheckActiveResponderCommandStatus](#rtr_checkactiverespondercommandstatus) | Get status of an executed active-responder command on a single host. |
+| [RTR_ExecuteActiveResponderCommand](#rtr_executeactiverespondercommand) | Execute an active responder command on a single host. |
+| [RTR_CheckCommandStatus](#rtr_checkcommandstatus) | Get status of an executed command on a single host. |
+| [RTR_ExecuteCommand](#rtr_executecommand) | Execute a command on a single host. |
+| [RTR_GetExtractedFileContents](#rtr_getextractedfilecontents) | Get RTR extracted file contents for specified session and sha256. |
+| [RTR_ListFiles](#rtr_listfiles) | Get a list of files for the specified RTR session. |
+| [RTR_DeleteFile](#rtr_deletefile) | Delete a RTR session file. |
+| [RTR_ListQueuedSessions](#rtr_listqueuedsessions) | Get queued session metadata by session ID. |
+| [RTR_DeleteQueuedSession](#rtr_deletequeuedsession) | Delete a queued session command |
+| [RTR_PulseSession](#rtr_pulsesession) | Refresh a session timeout on a single host. |
+| [RTR_ListSessions](#rtr_listsessions) | Get session metadata by session id. |
+| [RTR_InitSession](#rtr_initsession) | Initialize a new session with the RTR cloud. |
+| [RTR_DeleteSession](#rtr_deletesession) | Delete a session. |
+| [RTR_ListAllSessions](#rtr_listallsessions) | Get a list of session_ids. |
 ### RTR_AggregateSessions
 Get aggregates on session data.
 
@@ -36,30 +36,20 @@ Get aggregates on session data.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_AggregateSessions(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-AggregateSessions(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -93,35 +83,25 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchActiveResponderCmd(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchActiveResponderCmd(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -160,35 +140,25 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchCmd(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchCmd(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -227,32 +197,22 @@ Retrieves the status of the specified batch get command.  Will return successful
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string',
+    'batch_get_cmd_req_id': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.BatchGetCmdStatus(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string',
-        'batch_get_cmd_req_id': 'string'
-    }
-
-    response = falcon.BatchGetCmdStatus(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -288,35 +248,25 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchGetCmd(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchGetCmd(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -355,35 +305,25 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchInitSessions(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchInitSessions(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -422,35 +362,25 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'timeout': integer,
+    'timeout_duration': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'timeout': integer,
-        'timeout_duration': 'string'
-    }
+response = falcon.BatchRefreshSessions(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.BatchRefreshSessions(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -488,31 +418,21 @@ Get status of an executed active-responder command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'cloud_request_id': 'string',
+    'sequence_id': integer
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_CheckActiveResponderCommandStatus(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'cloud_request_id': 'string',
-        'sequence_id': integer
-    }
-
-    response = falcon.RTR-CheckActiveResponderCommandStatus(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -545,30 +465,20 @@ Execute an active responder command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ExecuteActiveResponderCommand(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-ExecuteActiveResponderCommand(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -601,31 +511,21 @@ Get status of an executed command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'cloud_request_id': 'string',
+    'sequence_id': integer
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_CheckCommandStatus(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'cloud_request_id': 'string',
-        'sequence_id': integer
-    }
-
-    response = falcon.RTR-CheckCommandStatus(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -658,30 +558,20 @@ Execute a command on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ExecuteCommand(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-ExecuteCommand(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -715,32 +605,22 @@ Get RTR extracted file contents for specified session and sha256.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'session_id': 'string',
+    'sha256': 'string',
+    'filename': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_GetExtractedFileContents(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'session_id': 'string',
-        'sha256': 'string',
-        'filename': 'string'
-    }
-
-    response = falcon.RTR-GetExtractedFileContents(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -774,30 +654,20 @@ Get a list of files for the specified RTR session.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'session_id': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ListFiles(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'session_id': 'string'
-    }
-
-    response = falcon.RTR-ListFiles(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -830,32 +700,22 @@ Delete a RTR session file.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'session_id': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+IDS = 'ID1,ID2,ID3'
 
-    PARAMS = {
-        'session_id': 'string'
-    }
+response = falcon.RTR_DeleteFile(parameters=PARAMS, ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RTR-DeleteFile(parameters=PARAMS, ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -889,30 +749,20 @@ Get queued session metadata by session ID.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ListQueuedSessions(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-ListQueuedSessions(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -945,31 +795,21 @@ Delete a queued session command
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'session_id': 'string',
+    'cloud_request_id': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_DeleteQueuedSession(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'session_id': 'string',
-        'cloud_request_id': 'string'
-    }
-
-    response = falcon.RTR-DeleteQueuedSession(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1002,30 +842,20 @@ Refresh a session timeout on a single host.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_PulseSession(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-PulseSession(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1057,30 +887,20 @@ Get session metadata by session id.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ListSessions(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-ListSessions(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1112,30 +932,20 @@ Initialize a new session with the RTR cloud.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_InitSession(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.RTR-InitSession(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1167,30 +977,20 @@ Delete a session.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'session_id': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_DeleteSession(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'session_id': 'string'
-    }
-
-    response = falcon.RTR-DeleteSession(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1225,33 +1025,23 @@ Get a list of session_ids.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import real_time_response as FalconRTR
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconRTR.Real_Time_Response(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
 
-if token:
-    falcon = FalconRTR.Real_Time_Response(access_token=token)
+response = falcon.RTR_ListAllSessions(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': 'string',
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string'
-    }
-
-    response = falcon.RTR-ListAllSessions(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

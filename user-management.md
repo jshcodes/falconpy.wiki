@@ -28,28 +28,18 @@ Get info about a role
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+response = falcon.GetRoles(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetRoles(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -81,34 +71,24 @@ Assign one or more roles to a user
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'user_uuid': 'string'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'user_uuid': 'string'
-    }
+response = falcon.GrantUserRoleIds(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.GrantUserRoleIds(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -146,32 +126,22 @@ Revoke one or more roles from a user
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'user_uuid': 'string'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+IDS = 'ID1,ID2,ID3'
 
-    PARAMS = {
-        'user_uuid': 'string'
-    }
+response = falcon.RevokeUserRoleIds(parameters=PARAMS, ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RevokeUserRoleIds(parameters=PARAMS, ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -204,26 +174,16 @@ No parameters
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+response = falcon.GetAvailableRoleIds()
+print(response)
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
-
-    response = falcon.GetAvailableRoleIds()
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -252,30 +212,20 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'user_uuid': 'string'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+response = falcon.GetUserRoleIds(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'user_uuid': 'string'
-    }
-
-    response = falcon.GetUserRoleIds(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -308,28 +258,18 @@ Get info about a user
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+response = falcon.RetrieveUser(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.RetrieveUser(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -360,30 +300,20 @@ Create a new user. After creating a user, assign one or more roles with POST /us
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+response = falcon.CreateUser(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.CreateUser(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -416,30 +346,20 @@ Delete a user permanently
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'user_uuid': 'string'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+response = falcon.DeleteUser(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'user_uuid': 'string'
-    }
-
-    response = falcon.DeleteUser(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -473,34 +393,24 @@ Modify an existing user's first or last name
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'user_uuid': 'string'
+}
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'user_uuid': 'string'
-    }
+response = falcon.UpdateUser(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.UpdateUser(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -535,26 +445,16 @@ No parameters
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+response = falcon.RetrieveEmailsByCID()
+print(response)
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
-
-    response = falcon.RetrieveEmailsByCID()
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -581,26 +481,16 @@ No parameters
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+response = falcon.RetrieveUserUUIDsByCID()
+print(response)
 
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
-
-    response = falcon.RetrieveUserUUIDsByCID()
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -629,33 +519,23 @@ Get a user's ID by providing a username (usually an email address)
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import user_management as FalconUsers
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconUsers.User_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconUsers.User_Management(access_token=token)
-
-    PARAMS = {
-        'uid':     [
-           'string',
-           'string'
+PARAMS = {
+    'uid': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    response = falcon.RetrieveUserUUID(parameters=PARAMS)
-    print(response)
+response = falcon.RetrieveUserUUID(parameters=PARAMS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

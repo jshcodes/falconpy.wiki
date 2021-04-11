@@ -29,34 +29,24 @@ Search for members of a Device Control Policy in your environment by providing a
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.queryCombinedDeviceControlPolicyMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedDeviceControlPolicyMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -95,33 +85,23 @@ Search for Device Control Policies in your environment by providing an FQL filte
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.queryCombinedDeviceControlPolicies(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedDeviceControlPolicies(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -157,34 +137,24 @@ Perform the specified action on the Device Control Policies specified in the req
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'action_name': 'string'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'action_name': 'string'
-    }
+response = falcon.performDeviceControlPoliciesAction(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.performDeviceControlPoliciesAction(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -220,30 +190,20 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.setDeviceControlPoliciesPrecedence(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.setDeviceControlPoliciesPrecedence(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -275,28 +235,18 @@ Retrieve a set of Device Control Policies by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.getDeviceControlPolicies(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.getDeviceControlPolicies(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -326,30 +276,20 @@ Create Device Control Policies by specifying details about the policy to create
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.createDeviceControlPolicies(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.createDeviceControlPolicies(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -381,28 +321,18 @@ Delete a set of Device Control Policies by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.deleteDeviceControlPolicies(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.deleteDeviceControlPolicies(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -432,30 +362,20 @@ Update Device Control Policies by specifying the ID of the policy and details to
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.updateDeviceControlPolicies(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.updateDeviceControlPolicies(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -491,34 +411,24 @@ Search for members of a Device Control Policy in your environment by providing a
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.queryDeviceControlPolicyMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryDeviceControlPolicyMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -557,33 +467,23 @@ Search for Device Control Policies in your environment by providing an FQL filte
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import device_control_policies as FalconDCP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDCP.Device_Control_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconDCP.Device_Control_Policies(access_token=token)
+response = falcon.queryDeviceControlPolicies(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryDeviceControlPolicies(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

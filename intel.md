@@ -34,38 +34,28 @@ Get info about actors that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
-
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'fields':     [
-           'string',
-           'string'
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'fields': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    response = falcon.QueryIntelActorEntities(parameters=PARAMS)
-    print(response)
+response = falcon.QueryIntelActorEntities(parameters=PARAMS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -110,35 +100,25 @@ Get info about indicators that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'include_deleted': boolean
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.QueryIntelIndicatorEntities(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'include_deleted': boolean
-    }
-
-    response = falcon.QueryIntelIndicatorEntities(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -180,38 +160,28 @@ Get info about reports that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
-
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'fields':     [
-           'string',
-           'string'
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'fields': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    response = falcon.QueryIntelReportEntities(parameters=PARAMS)
-    print(response)
+response = falcon.QueryIntelReportEntities(parameters=PARAMS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -252,35 +222,25 @@ Retrieve specific actors using their actor IDs.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
-
-    PARAMS = {
-        'fields':     [
-           'string',
-           'string'
+PARAMS = {
+    'fields': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    IDS = 'ID1,ID2,ID3'
+IDS = 'ID1,ID2,ID3'
 
-    response = falcon.GetIntelActorEntities(parameters=PARAMS, ids=IDS)
-    print(response)
+response = falcon.GetIntelActorEntities(parameters=PARAMS, ids=IDS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -318,30 +278,20 @@ Retrieve specific indicators using their indicator IDs.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.GetIntelIndicatorEntities(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.GetIntelIndicatorEntities(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -373,30 +323,20 @@ Return a Report PDF attachment
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.GetIntelReportPDF(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string'
-    }
-
-    response = falcon.GetIntelReportPDF(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -429,35 +369,25 @@ Retrieve specific reports using their report IDs.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
-
-    PARAMS = {
-        'fields':     [
-           'string',
-           'string'
+PARAMS = {
+    'fields': [
+       'string',
+       'string'
     ]
-    }
+}
 
-    IDS = 'ID1,ID2,ID3'
+IDS = 'ID1,ID2,ID3'
 
-    response = falcon.GetIntelReportEntities(parameters=PARAMS, ids=IDS)
-    print(response)
+response = falcon.GetIntelReportEntities(parameters=PARAMS, ids=IDS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -496,35 +426,25 @@ Download earlier rule sets.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': integer,
+    'format': 'string'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+HEADERS = {
+    'Accept': 'string'
+}
 
-    PARAMS = {
-        'id': integer,
-        'format': 'string'
-    }
+response = falcon.GetIntelRuleFile(parameters=PARAMS, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'Accept': 'string'
-    }
-
-    response = falcon.GetIntelRuleFile(parameters=PARAMS, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -563,35 +483,25 @@ Download the latest rule set.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'format': 'string'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+HEADERS = {
+    'Accept': 'string'
+}
 
-    PARAMS = {
-        'type': 'string',
-        'format': 'string'
-    }
+response = falcon.GetLatestIntelRuleFile(parameters=PARAMS, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'Accept': 'string'
-    }
-
-    response = falcon.GetLatestIntelRuleFile(parameters=PARAMS, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -628,28 +538,18 @@ Retrieve details for rule sets for the specified ids.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.GetIntelRuleEntities(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetIntelRuleEntities(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -683,34 +583,24 @@ Get actor IDs that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.QueryIntelActorIds(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string'
-    }
-
-    response = falcon.QueryIntelActorIds(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -751,35 +641,25 @@ Get indicators IDs that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'include_deleted': boolean
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.QueryIntelIndicatorIds(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'include_deleted': boolean
-    }
-
-    response = falcon.QueryIntelIndicatorIds(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -820,34 +700,24 @@ Get report IDs that match provided FQL filters.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string'
+}
 
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
+response = falcon.QueryIntelReportIds(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string'
-    }
-
-    response = falcon.QueryIntelReportIds(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -892,48 +762,38 @@ Search for rule IDs that match provided filter criteria.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import intel as FalconIntel
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIntel.Intel(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
-
-if token:
-    falcon = FalconIntel.Intel(access_token=token)
-
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'name':     [
-           'string',
-           'string'
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'name': [
+       'string',
+       'string'
     ],
-        'type': 'string',
-        'description':     [
-           'string',
-           'string'
+    'type': 'string',
+    'description': [
+       'string',
+       'string'
     ],
-        'tags':     [
-           'string',
-           'string'
+    'tags': [
+       'string',
+       'string'
     ],
-        'min_created_date': integer,
-        'max_created_date': 'string',
-        'q': 'string'
-    }
+    'min_created_date': integer,
+    'max_created_date': 'string',
+    'q': 'string'
+}
 
-    response = falcon.QueryIntelRuleIds(parameters=PARAMS)
-    print(response)
+response = falcon.QueryIntelRuleIds(parameters=PARAMS)
+print(response)
 
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

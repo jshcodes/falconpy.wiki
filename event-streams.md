@@ -20,33 +20,23 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import event_streams as FalconES
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconES.Event_Streams(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'action_name': 'string',
+    'appId': 'string'
+}
 
-if token:
-    falcon = FalconES.Event_Streams(access_token=token)
+PARTITION = 0   #Refresh the partition we are working with
 
-    PARAMS = {
-        'action_name': 'string',
-        'appId': 'string'
-    }
+response = falcon.refreshActiveStreamSession(parameters=PARAMS, partition=PARTITION)
+print(response)
 
-    PARTITION = 0   #Refresh the partition we are working with
-
-    response = falcon.refreshActiveStreamSession(parameters=PARAMS, partition=PARTITION)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -83,31 +73,21 @@ Discover all event streams in your environment
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import event_streams as FalconES
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconES.Event_Streams(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'appId': 'string',
+    'format': 'string'
+}
 
-if token:
-    falcon = FalconES.Event_Streams(access_token=token)
+response = falcon.listAvailableStreamsOAuth2(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'appId': 'string',
-        'format': 'string'
-    }
-
-    response = falcon.listAvailableStreamsOAuth2(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

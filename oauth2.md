@@ -20,27 +20,18 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 ```python
 from falconpy import oauth2 as FalconAuth
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconAuth.OAuth2(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PAYLOAD = {
+    'token': 'string'
+}
 
-if token:
-    falcon = FalconAuth.OAuth2(access_token=token)
+response = falcon.oauth2RevokeToken(data=PAYLOAD)
+print(response)
 
-    PAYLOAD = {
-        'token': 'string'
-    }
-
-    response = falcon.oauth2RevokeToken(data=PAYLOAD)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -77,29 +68,20 @@ Generate an OAuth2 access token
 ```python
 from falconpy import oauth2 as FalconAuth
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconAuth.OAuth2(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PAYLOAD = {
+    'client_id': 'string',
+    'client_secret': 'string',
+    'member_cid': 'string'
+}
 
-if token:
-    falcon = FalconAuth.OAuth2(access_token=token)
+response = falcon.oauth2AccessToken(data=PAYLOAD)
+print(response)
 
-    PAYLOAD = {
-        'client_id': 'string',
-        'client_secret': 'string',
-        'member_cid': 'string'
-    }
-
-    response = falcon.oauth2AccessToken(data=PAYLOAD)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

@@ -1,5 +1,5 @@
 # Using the Sensor Download service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
@@ -22,6 +22,26 @@ Get sensor installer details by provided query
 | | __sort__ | query | _string_ | Sort items using their properties. Common sort options include:  <ul><li>version|asc</li><li>release_date|desc</li></ul> |
 | | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). An asterisk wildcard * includes all results.  Common filter options include: <ul><li>platform:"windows"</li><li>version:>"5.2"</li></ul> |
 #### Usage
+##### Service class example
+```python
+from falconpy import sensor_download as FalconSensor
+
+falcon = FalconSensor.Sensor_Download(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.GetCombinedSensorInstallersByQuery(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -54,6 +74,23 @@ Download sensor installer by SHA256 ID
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | SHA256 of the installer to download |
 #### Usage
+##### Service class example
+```python
+from falconpy import sensor_download as FalconSensor
+
+falcon = FalconSensor.Sensor_Download(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'id': 'string'
+}
+
+response = falcon.DownloadSensorInstallerById(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -83,6 +120,21 @@ Get sensor installer details by provided SHA256 IDs
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the installers |
 #### Usage
+##### Service class example
+```python
+from falconpy import sensor_download as FalconSensor
+
+falcon = FalconSensor.Sensor_Download(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.GetSensorInstallersEntities(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -108,6 +160,19 @@ Get CCID to use with sensor installers
 #### Parameters
 No parameters
 #### Usage
+##### Service class example
+```python
+from falconpy import sensor_download as FalconSensor
+
+falcon = FalconSensor.Sensor_Download(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+response = falcon.GetSensorInstallersCCIDByQuery()
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -136,6 +201,26 @@ Get sensor installer IDs by provided query
 | | __sort__ | query | _string_ | Sort items using their properties. Common sort options include:  <ul><li>version|asc</li><li>release_date|desc</li></ul> |
 | | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). An asterisk wildcard * includes all results.  Common filter options include: <ul><li>platform:"windows"</li><li>version:>"5.2"</li></ul> |
 #### Usage
+##### Service class example
+```python
+from falconpy import sensor_download as FalconSensor
+
+falcon = FalconSensor.Sensor_Download(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
+
+response = falcon.GetSensorInstallersByQuery(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

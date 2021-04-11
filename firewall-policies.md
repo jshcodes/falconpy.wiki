@@ -29,34 +29,24 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.queryCombinedFirewallPolicyMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedFirewallPolicyMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -95,33 +85,23 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.queryCombinedFirewallPolicies(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedFirewallPolicies(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -157,34 +137,24 @@ Perform the specified action on the Firewall Policies specified in the request
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'action_name': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'action_name': 'string'
-    }
+response = falcon.performFirewallPoliciesAction(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.performFirewallPoliciesAction(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -220,30 +190,20 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.setFirewallPoliciesPrecedence(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.setFirewallPoliciesPrecedence(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -275,28 +235,18 @@ Retrieve a set of Firewall Policies by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.getFirewallPolicies(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.getFirewallPolicies(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -327,34 +277,24 @@ Create Firewall Policies by specifying details about the policy to create
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'clone_id': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'clone_id': 'string'
-    }
+response = falcon.createFirewallPolicies(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.createFirewallPolicies(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -390,28 +330,18 @@ Delete a set of Firewall Policies by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.deleteFirewallPolicies(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.deleteFirewallPolicies(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -441,30 +371,20 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.updateFirewallPolicies(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.updateFirewallPolicies(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -500,34 +420,24 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.queryFirewallPolicyMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryFirewallPolicyMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -566,33 +476,23 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_policies as FalconFP
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFP.Firewall_Policies(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconFP.Firewall_Policies(access_token=token)
+response = falcon.queryFirewallPolicies(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryFirewallPolicies(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

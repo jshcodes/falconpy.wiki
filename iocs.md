@@ -11,7 +11,7 @@
 | [DevicesRanOn](#devicesranon) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | [QueryIOCs](#queryiocs) | Search the custom IOCs in your customer account |
 | [ProcessesRanOn](#processesranon) | Search for processes associated with a custom IOC |
-| [entities_processes](#entities.processes) | For the provided ProcessID retrieve the process details |
+| [entities_processes](#entities_processes) | For the provided ProcessID retrieve the process details |
 ### DevicesCount
 Number of hosts in your customer account that have observed a given custom IOC
 
@@ -26,31 +26,21 @@ Number of hosts in your customer account that have observed a given custom IOC
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.DevicesCount(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string'
-    }
-
-    response = falcon.DevicesCount(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -85,31 +75,21 @@ Get an IOC by providing a type and value
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.GetIOC(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string'
-    }
-
-    response = falcon.GetIOC(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -143,30 +123,20 @@ Create a new IOC
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.CreateIOC(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.CreateIOC(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -200,31 +170,21 @@ Delete an IOC by providing a type and value
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.DeleteIOC(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string'
-    }
-
-    response = falcon.DeleteIOC(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -260,35 +220,25 @@ Update an IOC by providing a type and value
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string'
-    }
+response = falcon.UpdateIOC(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.UpdateIOC(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -329,33 +279,23 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string',
+    'limit': 'string',
+    'offset': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.DevicesRanOn(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string',
-        'limit': 'string',
-        'offset': 'string'
-    }
-
-    response = falcon.DevicesRanOn(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -400,39 +340,29 @@ Search the custom IOCs in your customer account
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'types': 'string',
+    'values': 'string',
+    'from.expiration_timestamp': 'string',
+    'to.expiration_timestamp': 'string',
+    'policies': 'string',
+    'sources': 'string',
+    'share_levels': 'string',
+    'created_by': 'string',
+    'deleted_by': 'string',
+    'include_deleted': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.QueryIOCs(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'types': 'string',
-        'values': 'string',
-        'from.expiration_timestamp': 'string',
-        'to.expiration_timestamp': 'string',
-        'policies': 'string',
-        'sources': 'string',
-        'share_levels': 'string',
-        'created_by': 'string',
-        'deleted_by': 'string',
-        'include_deleted': 'string'
-    }
-
-    response = falcon.QueryIOCs(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -478,34 +408,24 @@ Search for processes associated with a custom IOC
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'type': 'string',
+    'value': 'string',
+    'device_id': 'string',
+    'limit': 'string',
+    'offset': 'string'
+}
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.ProcessesRanOn(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'type': 'string',
-        'value': 'string',
-        'device_id': 'string',
-        'limit': 'string',
-        'offset': 'string'
-    }
-
-    response = falcon.ProcessesRanOn(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -541,28 +461,18 @@ For the provided ProcessID retrieve the process details
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import iocs as FalconIOCs
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconIOCs.Iocs(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconIOCs.Iocs(access_token=token)
+response = falcon.entities_processes(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.entities.processes(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

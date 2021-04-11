@@ -28,34 +28,24 @@ Search for members of a Host Group in your environment by providing an FQL filte
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.queryCombinedGroupMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedGroupMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -94,33 +84,23 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.queryCombinedHostGroups(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryCombinedHostGroups(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -156,34 +136,24 @@ Perform the specified action on the Host Groups specified in the request
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'action_name': 'string'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'action_name': 'string'
-    }
+response = falcon.performGroupAction(parameters=PARAMS, body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.performGroupAction(parameters=PARAMS, body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -219,28 +189,18 @@ Retrieve a set of Host Groups by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.getHostGroups(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.getHostGroups(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -270,30 +230,20 @@ Create Host Groups by specifying details about the group to create
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.createHostGroups(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.createHostGroups(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -325,28 +275,18 @@ Delete a set of Host Groups by specifying their IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.deleteHostGroups(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.deleteHostGroups(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -376,30 +316,20 @@ Update Host Groups by specifying the ID of the group and details to update
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.updateHostGroups(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.updateHostGroups(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -435,34 +365,24 @@ Search for members of a Host Group in your environment by providing an FQL filte
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.queryGroupMembers(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryGroupMembers(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -501,33 +421,23 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import host_group as FalconHG
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconHG.Host_Group(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconHG.Host_Group(access_token=token)
+response = falcon.queryHostGroups(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.queryHostGroups(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

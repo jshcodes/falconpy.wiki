@@ -3,14 +3,14 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [audit_events_read](#audit-events-read) | Gets the details of one or more audit events by id. |
-| [customer_settings_read](#customer-settings-read) | Check current installation token settings. |
-| [tokens_read](#tokens-read) | Gets the details of one or more tokens by id. |
-| [tokens_create](#tokens-create) | Creates a token. |
-| [tokens_delete](#tokens-delete) | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
-| [tokens_update](#tokens-update) | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| [audit_events_query](#audit-events-query) | Search for audit events by providing an FQL filter and paging details. |
-| [tokens_query](#tokens-query) | Search for tokens by providing an FQL filter and paging details. |
+| [audit_events_read](#audit_events_read) | Gets the details of one or more audit events by id. |
+| [customer_settings_read](#customer_settings_read) | Check current installation token settings. |
+| [tokens_read](#tokens_read) | Gets the details of one or more tokens by id. |
+| [tokens_create](#tokens_create) | Creates a token. |
+| [tokens_delete](#tokens_delete) | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
+| [tokens_update](#tokens_update) | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
+| [audit_events_query](#audit_events_query) | Search for audit events by providing an FQL filter and paging details. |
+| [tokens_query](#tokens_query) | Search for tokens by providing an FQL filter and paging details. |
 ### audit_events_read
 Gets the details of one or more audit events by id.
 

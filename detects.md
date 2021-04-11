@@ -20,30 +20,20 @@ Get detect aggregates as specified via json in request body.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import detects as FalconDetects
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDetects.Detects(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDetects.Detects(access_token=token)
+response = falcon.GetAggregateDetects(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.GetAggregateDetects(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -76,30 +66,20 @@ Modify the state, assignee, and visibility of detections
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import detects as FalconDetects
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDetects.Detects(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDetects.Detects(access_token=token)
+response = falcon.UpdateDetectsByIdsV2(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.UpdateDetectsByIdsV2(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -132,30 +112,20 @@ View information about detections
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import detects as FalconDetects
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDetects.Detects(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconDetects.Detects(access_token=token)
+response = falcon.GetDetectSummaries(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.GetDetectSummaries(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -191,34 +161,24 @@ Search for detection IDs that match a given query
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import detects as FalconDetects
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconDetects.Detects(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string'
+}
 
-if token:
-    falcon = FalconDetects.Detects(access_token=token)
+response = falcon.QueryDetects(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': integer,
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string'
-    }
-
-    response = falcon.QueryDetects(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

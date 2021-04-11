@@ -27,35 +27,25 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'name': 'string'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+HEADERS = {
+    'Accept-Encoding': 'string'
+}
 
-    PARAMS = {
-        'id': 'string',
-        'name': 'string'
-    }
+response = falcon.GetArtifacts(parameters=PARAMS, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'Accept-Encoding': 'string'
-    }
-
-    response = falcon.GetArtifacts(parameters=PARAMS, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -92,28 +82,18 @@ Get a short summary version of a sandbox report.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.GetSummaryReports(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetSummaryReports(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -143,28 +123,18 @@ Get a full sandbox report.
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.GetReports(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetReports(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -194,28 +164,18 @@ Delete report based on the report ID. Operation can be checked for success by po
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.DeleteReport(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.DeleteReport(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -245,28 +205,18 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.GetSubmissions(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetSubmissions(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -296,30 +246,20 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.Submit(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.Submit(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -354,33 +294,23 @@ Find sandbox reports by providing an FQL filter and paging details. Returns a se
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.QueryReports(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': 'string',
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.QueryReports(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -418,33 +348,23 @@ Find submission IDs for uploaded files by providing an FQL filter and paging det
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+response = falcon.QuerySubmissions(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'filter': 'string',
-        'offset': 'string',
-        'limit': integer,
-        'sort': 'string'
-    }
-
-    response = falcon.QuerySubmissions(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -481,36 +401,26 @@ Retrieves the file associated with the given ID (SHA256)
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'password_protected': 'string'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
 
-    PARAMS = {
-        'password_protected': 'string'
-    }
+IDS = 'ID1,ID2,ID3'
 
-    HEADERS = {
-        'X-CS-USERUUID': 'string'
-    }
+response = falcon.GetSampleV2(parameters=PARAMS, headers=HEADERS, ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.GetSampleV2(parameters=PARAMS, headers=HEADERS, ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -554,43 +464,33 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'file_name': 'string',
+    'comment': 'string',
+    'is_confidential': boolean
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'file_name': 'string',
-        'comment': 'string',
-        'is_confidential': boolean
-    }
+FILENAME = 'testfile.jpg'
+PAYLOAD = open(FILENAME, 'rb').read()
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
 
-    FILENAME = 'testfile.jpg'
-    PAYLOAD = open(FILENAME, 'rb').read()
+response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, file_name=FILENAME, content_type='application/octet-stream', headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'X-CS-USERUUID': 'string'
-    }
-
-    response = falcon.UploadSampleV2(parameters=PARAMS, body=BODY, data=PAYLOAD, file_name=FILENAME, content_type='application/octet-stream', headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -636,32 +536,22 @@ Removes a sample, including file, meta and submissions from the collection
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+IDS = 'ID1,ID2,ID3'
 
-    HEADERS = {
-        'X-CS-USERUUID': 'string'
-    }
+response = falcon.DeleteSampleV2(headers=HEADERS, ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.DeleteSampleV2(headers=HEADERS, ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -697,34 +587,24 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconX.FalconX_Sandbox(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+HEADERS = {
+    'X-CS-USERUUID': 'string'
+}
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
+response = falcon.QuerySampleV1(body=BODY, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'X-CS-USERUUID': 'string'
-    }
-
-    response = falcon.QuerySampleV1(body=BODY, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

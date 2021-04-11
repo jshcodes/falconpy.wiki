@@ -17,28 +17,18 @@ Get details on vulnerabilities by providing one or more IDs
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import spotlight_vulnerabilities as FalconSV
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconSV.Sensor_Vulnerabilities(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconSV.Sensor_Vulnerabilities(access_token=token)
+response = falcon.getVulnerabilities(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.getVulnerabilities(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -71,33 +61,23 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import spotlight_vulnerabilities as FalconSV
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconSV.Sensor_Vulnerabilities(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'after': 'string',
+    'limit': integer,
+    'sort': 'string',
+    'filter': 'string'
+}
 
-if token:
-    falcon = FalconSV.Sensor_Vulnerabilities(access_token=token)
+response = falcon.queryVulnerabilities(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'after': 'string',
-        'limit': integer,
-        'sort': 'string',
-        'filter': 'string'
-    }
-
-    response = falcon.queryVulnerabilities(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python

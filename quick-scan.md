@@ -1,5 +1,5 @@
 # Using the Quick Scan service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
@@ -18,6 +18,23 @@ Get scans aggregations as specified via json in request body.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import quick_scan as FalconScan
+
+falcon = FalconScan.Quick_Scan(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.GetScansAggregates(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -46,6 +63,21 @@ Check the status of a volume scan. Time required for analysis increases with the
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ID of a submitted scan |
 #### Usage
+##### Service class example
+```python
+from falconpy import quick_scan as FalconScan
+
+falcon = FalconScan.Quick_Scan(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.GetScans(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -72,6 +104,23 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Submit a batch of SHA256s for ml scanning. The samples must have been previously uploaded through `/samples/entities/samples/v3` |
 #### Usage
+##### Service class example
+```python
+from falconpy import quick_scan as FalconScan
+
+falcon = FalconScan.Quick_Scan(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.ScanSamples(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -103,6 +152,26 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 | | __limit__ | query | _integer_ | Maximum number of volume IDs to return. Max: 5000. |
 | | __sort__ | query | _string_ | Sort order: `asc` or `desc`. |
 #### Usage
+##### Service class example
+```python
+from falconpy import quick_scan as FalconScan
+
+falcon = FalconScan.Quick_Scan(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'filter': 'string',
+    'offset': 'string',
+    'limit': integer,
+    'sort': 'string'
+}
+
+response = falcon.QuerySubmissionsMixin0(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

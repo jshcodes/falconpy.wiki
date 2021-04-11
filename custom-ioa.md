@@ -1,27 +1,27 @@
 # Using the Custom IOA service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [get_patterns](#get-patterns) | Get pattern severities by ID. |
-| [get_platformsMixin0](#get-platformsmixin0) | Get platforms by ID. |
-| [get_rule_groupsMixin0](#get-rule-groupsmixin0) | Get rule groups by ID. |
-| [create_rule_groupMixin0](#create-rule-groupmixin0) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
-| [delete_rule_groupsMixin0](#delete-rule-groupsmixin0) | Delete rule groups by ID. |
-| [update_rule_groupMixin0](#update-rule-groupmixin0) | Update a rule group. The following properties can be modified: name, description, enabled. |
-| [get_rule_types](#get-rule-types) | Get rule types by ID. |
-| [get_rules_get](#get-rules-get) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
-| [get_rulesMixin0](#get-rulesmixin0) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
-| [create_rule](#create-rule) | Create a rule within a rule group. Returns the rule. |
-| [delete_rules](#delete-rules) | Delete rules from a rule group by ID. |
-| [update_rules](#update-rules) | Update rules within a rule group. Return the updated rules. |
+| [get_patterns](#get_patterns) | Get pattern severities by ID. |
+| [get_platformsMixin0](#get_platformsmixin0) | Get platforms by ID. |
+| [get_rule_groupsMixin0](#get_rule_groupsmixin0) | Get rule groups by ID. |
+| [create_rule_groupMixin0](#create_rule_groupmixin0) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
+| [delete_rule_groupsMixin0](#delete_rule_groupsmixin0) | Delete rule groups by ID. |
+| [update_rule_groupMixin0](#update_rule_groupmixin0) | Update a rule group. The following properties can be modified: name, description, enabled. |
+| [get_rule_types](#get_rule_types) | Get rule types by ID. |
+| [get_rules_get](#get_rules_get) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
+| [get_rulesMixin0](#get_rulesmixin0) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
+| [create_rule](#create_rule) | Create a rule within a rule group. Returns the rule. |
+| [delete_rules](#delete_rules) | Delete rules from a rule group by ID. |
+| [update_rules](#update_rules) | Update rules within a rule group. Return the updated rules. |
 | [validate](#validate) | Validates field values and checks for matches if a test string is provided. |
-| [query_patterns](#query-patterns) | Get all pattern severity IDs. |
-| [query_platformsMixin0](#query-platformsmixin0) | Get all platform IDs. |
-| [query_rule_groups_full](#query-rule-groups-full) | Find all rule groups matching the query with optional filter. |
-| [query_rule_groupsMixin0](#query-rule-groupsmixin0) | Finds all rule group IDs matching the query with optional filter. |
-| [query_rule_types](#query-rule-types) | Get all rule type IDs. |
-| [query_rulesMixin0](#query-rulesmixin0) | Finds all rule IDs matching the query with optional filter. |
+| [query_patterns](#query_patterns) | Get all pattern severity IDs. |
+| [query_platformsMixin0](#query_platformsmixin0) | Get all platform IDs. |
+| [query_rule_groups_full](#query_rule_groups_full) | Find all rule groups matching the query with optional filter. |
+| [query_rule_groupsMixin0](#query_rule_groupsmixin0) | Finds all rule group IDs matching the query with optional filter. |
+| [query_rule_types](#query_rule_types) | Get all rule type IDs. |
+| [query_rulesMixin0](#query_rulesmixin0) | Finds all rule IDs matching the query with optional filter. |
 ### get_patterns
 Get pattern severities by ID.
 
@@ -32,6 +32,21 @@ Get pattern severities by ID.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.get_patterns(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -58,6 +73,21 @@ Get platforms by ID.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.get_platformsMixin0(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -84,6 +114,21 @@ Get rule groups by ID.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.get_rule_groupsMixin0(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -109,9 +154,25 @@ Create a rule group for a platform with a name and an optional description. Retu
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_rule_groupMixin0(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -126,11 +187,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
-response = falcon.command('create-rule-groupMixin0', body=BODY, headers=HEADERS)
+response = falcon.command('create-rule-groupMixin0', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -142,10 +199,28 @@ Delete rule groups by ID.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | | __comment__ | query | _string_ | Explains why the entity is being deleted |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'comment': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.delete_rule_groupsMixin0(parameters=PARAMS, ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -160,13 +235,9 @@ PARAMS = {
     'comment': 'string'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
 IDS = 'ID1,ID2,ID3'
 
-response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, headers=HEADERS, ids=IDS)
+response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -179,9 +250,25 @@ Update a rule group. The following properties can be modified: name, description
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_rule_groupMixin0(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -196,11 +283,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
-response = falcon.command('update-rule-groupMixin0', body=BODY, headers=HEADERS)
+response = falcon.command('update-rule-groupMixin0', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -214,6 +297,21 @@ Get rule types by ID.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.get_rule_types(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -241,6 +339,23 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | The "ids" field contains a list of the rules to retrieve. |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.get_rules_get(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -269,6 +384,21 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.get_rulesMixin0(ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -294,9 +424,25 @@ Create a rule within a rule group. Returns the rule.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_rule(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -311,11 +457,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
-response = falcon.command('create-rule', body=BODY, headers=HEADERS)
+response = falcon.command('create-rule', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -327,11 +469,30 @@ Delete rules from a rule group by ID.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __rule_group_id__ | query | _string_ | The parent rule group |
 | | __comment__ | query | _string_ | Explains why the entity is being deleted |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'rule_group_id': 'string',
+    'comment': 'string'
+}
+
+IDS = 'ID1,ID2,ID3'
+
+response = falcon.delete_rules(parameters=PARAMS, ids=IDS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -347,13 +508,9 @@ PARAMS = {
     'comment': 'string'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
 IDS = 'ID1,ID2,ID3'
 
-response = falcon.command('delete-rules', parameters=PARAMS, headers=HEADERS, ids=IDS)
+response = falcon.command('delete-rules', parameters=PARAMS, ids=IDS)
 print(response)
 falcon.deauthenticate()
 ```
@@ -366,9 +523,25 @@ Update rules within a rule group. Return the updated rules.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __X-CS-USERNAME__ | header | _string_ | The user ID |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_rules(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -383,11 +556,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-HEADERS = {
-    'X-CS-USERNAME': 'string'
-}
-
-response = falcon.command('update-rules', body=BODY, headers=HEADERS)
+response = falcon.command('update-rules', body=BODY)
 print(response)
 falcon.deauthenticate()
 ```
@@ -402,6 +571,23 @@ Validates field values and checks for matches if a test string is provided.
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.validate(body=BODY)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -431,6 +617,24 @@ Get all pattern severity IDs.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_patterns(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -461,6 +665,24 @@ Get all platform IDs.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_platformsMixin0(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -494,6 +716,27 @@ Find all rule groups matching the query with optional filter.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_rule_groups_full(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -530,6 +773,27 @@ Finds all rule group IDs matching the query with optional filter.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_rule_groupsMixin0(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -563,6 +827,24 @@ Get all rule type IDs.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_rule_types(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK
@@ -596,6 +878,27 @@ Finds all rule IDs matching the query with optional filter.
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
 | | __limit__ | query | _integer_ | Number of IDs to return |
 #### Usage
+##### Service class example
+```python
+from falconpy import custom_ioa as FalconIOA
+
+falcon = FalconIOA.Custom_IOA(creds={
+     'client_id': falcon_client_id,
+     'client_secret': falcon_client_secret
+})
+
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
+
+response = falcon.query_rulesMixin0(parameters=PARAMS)
+print(response)
+
+```
 ##### Uber class example
 ```python
 from falconpy import api_complete as FalconSDK

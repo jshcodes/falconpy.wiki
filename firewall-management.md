@@ -3,26 +3,26 @@
 ## Table of Contents
 | API Function | Description |
 | :--- | :--- |
-| [aggregate_events](#aggregate-events) | Aggregate events for customer |
-| [aggregate_policy_rules](#aggregate-policy-rules) | Aggregate rules within a policy for customer |
-| [aggregate_rule_groups](#aggregate-rule-groups) | Aggregate rule groups for customer |
-| [aggregate_rules](#aggregate-rules) | Aggregate rules for customer |
-| [get_events](#get-events) | Get events entities by ID and optionally version |
-| [get_firewall_fields](#get-firewall-fields) | Get the firewall field specifications by ID |
-| [get_platforms](#get-platforms) | Get platforms by ID, e.g., windows or mac or droid |
-| [get_policy_containers](#get-policy-containers) | Get policy container entities by policy ID |
-| [update_policy_container](#update-policy-container) | Update an identified policy container |
-| [get_rule_groups](#get-rule-groups) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
-| [create_rule_group](#create-rule-group) | Create new rule group on a platform for a customer with a name and description, and return the ID |
-| [delete_rule_groups](#delete-rule-groups) | Delete rule group entities by ID |
-| [update_rule_group](#update-rule-group) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
-| [get_rules](#get-rules) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
-| [query_events](#query-events) | Find all event IDs matching the query with filter |
-| [query_firewall_fields](#query-firewall-fields) | Get the firewall field specification IDs for the provided platform |
-| [query_platforms](#query-platforms) | Get the list of platform names |
-| [query_policy_rules](#query-policy-rules) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
-| [query_rule_groups](#query-rule-groups) | Find all rule group IDs matching the query with filter |
-| [query_rules](#query-rules) | Find all rule IDs matching the query with filter |
+| [aggregate_events](#aggregate_events) | Aggregate events for customer |
+| [aggregate_policy_rules](#aggregate_policy_rules) | Aggregate rules within a policy for customer |
+| [aggregate_rule_groups](#aggregate_rule_groups) | Aggregate rule groups for customer |
+| [aggregate_rules](#aggregate_rules) | Aggregate rules for customer |
+| [get_events](#get_events) | Get events entities by ID and optionally version |
+| [get_firewall_fields](#get_firewall_fields) | Get the firewall field specifications by ID |
+| [get_platforms](#get_platforms) | Get platforms by ID, e.g., windows or mac or droid |
+| [get_policy_containers](#get_policy_containers) | Get policy container entities by policy ID |
+| [update_policy_container](#update_policy_container) | Update an identified policy container |
+| [get_rule_groups](#get_rule_groups) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
+| [create_rule_group](#create_rule_group) | Create new rule group on a platform for a customer with a name and description, and return the ID |
+| [delete_rule_groups](#delete_rule_groups) | Delete rule group entities by ID |
+| [update_rule_group](#update_rule_group) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| [get_rules](#get_rules) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| [query_events](#query_events) | Find all event IDs matching the query with filter |
+| [query_firewall_fields](#query_firewall_fields) | Get the firewall field specification IDs for the provided platform |
+| [query_platforms](#query_platforms) | Get the list of platform names |
+| [query_policy_rules](#query_policy_rules) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
+| [query_rule_groups](#query_rule_groups) | Find all rule group IDs matching the query with filter |
+| [query_rules](#query_rules) | Find all rule IDs matching the query with filter |
 ### aggregate_events
 Aggregate events for customer
 
@@ -35,30 +35,20 @@ Aggregate events for customer
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.aggregate_events(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.aggregate-events(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -90,30 +80,20 @@ Aggregate rules within a policy for customer
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.aggregate_policy_rules(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.aggregate-policy-rules(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -145,30 +125,20 @@ Aggregate rule groups for customer
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.aggregate_rule_groups(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.aggregate-rule-groups(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -200,30 +170,20 @@ Aggregate rules for customer
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.aggregate_rules(body=BODY)
+print(response)
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
-
-    response = falcon.aggregate-rules(body=BODY)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -255,28 +215,18 @@ Get events entities by ID and optionally version
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_events(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-events(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -306,28 +256,18 @@ Get the firewall field specifications by ID
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_firewall_fields(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-firewall-fields(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -357,28 +297,18 @@ Get platforms by ID, e.g., windows or mac or droid
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_platforms(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-platforms(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -408,28 +338,18 @@ Get policy container entities by policy ID
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_policy_containers(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-policy-containers(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -461,34 +381,24 @@ Update an identified policy container
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
+response = falcon.update_policy_container(body=BODY, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'X-CS-USERNAME': 'string'
-    }
-
-    response = falcon.update-policy-container(body=BODY, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -524,28 +434,18 @@ Get rule group entities by ID. These groups do not contain their rule entites, j
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_rule_groups(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-rule-groups(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -580,40 +480,30 @@ Create new rule group on a platform for a customer with a name and description, 
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'clone_id': 'string',
+    'library': 'string',
+    'comment': 'string'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'clone_id': 'string',
-        'library': 'string',
-        'comment': 'string'
-    }
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
+response = falcon.create_rule_group(parameters=PARAMS, body=BODY, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'X-CS-USERNAME': 'string'
-    }
-
-    response = falcon.create-rule-group(parameters=PARAMS, body=BODY, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -657,36 +547,26 @@ Delete rule group entities by ID
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'comment': 'string'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
 
-    PARAMS = {
-        'comment': 'string'
-    }
+IDS = 'ID1,ID2,ID3'
 
-    HEADERS = {
-        'X-CS-USERNAME': 'string'
-    }
+response = falcon.delete_rule_groups(parameters=PARAMS, headers=HEADERS, ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.delete-rule-groups(parameters=PARAMS, headers=HEADERS, ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -727,38 +607,28 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'comment': 'string'
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+BODY = {
+    'Body Payload': 'See body description above'
+}
 
-    PARAMS = {
-        'comment': 'string'
-    }
+HEADERS = {
+    'X-CS-USERNAME': 'string'
+}
 
-    BODY = {
-        'Body Payload': 'See body description above'
-    }
+response = falcon.update_rule_group(parameters=PARAMS, body=BODY, headers=HEADERS)
+print(response)
 
-    HEADERS = {
-        'X-CS-USERNAME': 'string'
-    }
-
-    response = falcon.update-rule-group(parameters=PARAMS, body=BODY, headers=HEADERS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -798,28 +668,18 @@ Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+IDS = 'ID1,ID2,ID3'
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.get_rules(ids=IDS)
+print(response)
 
-    IDS = 'ID1,ID2,ID3'
-
-    response = falcon.get-rules(ids=IDS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -854,35 +714,25 @@ Find all event IDs matching the query with filter
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'after': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_events(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'offset': 'string',
-        'after': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-events(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -921,32 +771,22 @@ Get the firewall field specification IDs for the provided platform
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'platform_id': 'string',
+    'offset': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_firewall_fields(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'platform_id': 'string',
-        'offset': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-firewall-fields(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -981,31 +821,21 @@ Get the list of platform names
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'offset': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_platforms(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'offset': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-platforms(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1043,35 +873,25 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'id': 'string',
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_policy_rules(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'id': 'string',
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'offset': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-policy-rules(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1113,35 +933,25 @@ Find all rule group IDs matching the query with filter
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'after': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_rule_groups(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'offset': 'string',
-        'after': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-rule-groups(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
@@ -1183,35 +993,25 @@ Find all rule IDs matching the query with filter
 #### Usage
 ##### Service class example
 ```python
-from falconpy import oauth2 as FalconAuth
 from falconpy import firewall_management as FalconFM
 
-authorization = FalconAuth.OAuth2(creds={
+falcon = FalconFM.Firewall_Management(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
-try:
-     token = authorization.token()['body']['access_token']
-except:
-     token = False
+PARAMS = {
+    'sort': 'string',
+    'filter': 'string',
+    'q': 'string',
+    'offset': 'string',
+    'after': 'string',
+    'limit': integer
+}
 
-if token:
-    falcon = FalconFM.Firewall_Management(access_token=token)
+response = falcon.query_rules(parameters=PARAMS)
+print(response)
 
-    PARAMS = {
-        'sort': 'string',
-        'filter': 'string',
-        'q': 'string',
-        'offset': 'string',
-        'after': 'string',
-        'limit': integer
-    }
-
-    response = falcon.query-rules(parameters=PARAMS)
-    print(response)
-
-    authorization.revoke(token=token)
 ```
 ##### Uber class example
 ```python
