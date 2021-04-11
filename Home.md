@@ -75,7 +75,7 @@ There are currently 19 service classes defined that provide an interface to indi
 
 FalconPy is available on PyPI:
 ```bash
-$ python -m pip install crowdstrike-falconpy
+$ python3 -m pip install crowdstrike-falconpy
 ```
 
 ## Basic usage
