@@ -4,7 +4,7 @@
 | [Cloud Connect AWS](#Cloud-Connect-AWS) | [D4C Registration](#D4C-Registration) | [CSPM Registration](#CSPM-Registration) | [Detects](#Detects) |
 | [Host Group](#Host-Group) | [Hosts](#Hosts) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falconx Sandbox](#Falconx-Sandbox) |
 | [Firewall Management](#Firewall-Management) | [Incidents](#Incidents) | [IOCs](#IOCs) | [Installation Tokens](#Installation-Tokens) |
-| [Intel](#Intel) | [Custom IOA](#Custom-IOA) | [Malquery](#Malquery) | [MSSP (Flight Control)](#MSSP-(Flight-Control)) |
+| [Intel](#Intel) | [Custom IOA](#Custom-IOA) | [Malquery](#Malquery) | [MSSP (Flight Control)](#MSSP-Flight-Control) |
 | [OAuth2](#OAuth2) | [Overwatch Dashboard](#Overwatch-Dashboard) | [Device Control Policies](#Device-Control-Policies) | [Firewall Policies](#Firewall-Policies) |
 | [Prevention Policies](#Prevention-Policies) | [Sensor Update Policies](#Sensor-Update-Policies) | [IOA Exclusions](#IOA-Exclusions) | [ML Exclusions](#ML-Exclusions) |
 | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) | [Real Time Response](#Real-Time-Response) | [Real Time Response Admin](#Real-Time-Response-Admin) | [Sample Uploads](#Sample-Uploads) |
