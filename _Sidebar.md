@@ -1,10 +1,10 @@
 * [Home](Home)
 * [Authenticating](Authenticating-to-the-API)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
-* [API Operations](Operations)
+* __API Operations__
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
-* [Service Collections](Service-Collections)
+* __Service Collections__
     + [Cloud Connect AWS](Cloud-Connect-AWS)
     + [CPSM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
@@ -39,3 +39,6 @@
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
+* Usage Examples
+    + [Basic Service Class usage](Basic-Service-Class-usage)
+    + [Basic Uber Class usage](Basic-Uber-Class-usage)
