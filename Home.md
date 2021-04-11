@@ -56,9 +56,9 @@ There are currently 19 service classes defined that provide an interface to indi
 | :--- | :--- |
 | [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
 | [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
-| [falcon_complete_dashboard](falcon-complete-dashboard)
-| [falcon_flight_control](mssp) (MSSP)
-| [falcon_overwatch_dashboard](overwatch-dashboard)
+| [falcon_complete_dashboard](falcon-complete-dashboard) | CrowdStrike Falcon Complete Dashboard API |
+| [MSSP](mssp) (MSSP) | CrowdStrike Falcon Flight Control API |
+| [falcon_overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
 | [malquery](malquery) | CrowdStrike Malquery API |
 | [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
 | [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
