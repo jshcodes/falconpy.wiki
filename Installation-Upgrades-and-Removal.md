@@ -39,7 +39,7 @@ or:
 $ pip3 install crowdstrike-falconpy --upgrade
 ```
 
-## Upgrading the Bleeding Edge version
+## Upgrading to the Bleeding Edge version
 To upgrade to the Bleeding Edge version you can use the following command:
 ```shell
 $ python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy --upgrade
