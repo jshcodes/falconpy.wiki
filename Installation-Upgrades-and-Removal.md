@@ -1,3 +1,5 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 # Installation, Upgrades & Removal
 ![PyPI - Status](https://img.shields.io/pypi/status/crowdstrike-falconpy)
 ![PyPI](https://img.shields.io/pypi/v/crowdstrike-falconpy)
