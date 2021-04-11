@@ -2,6 +2,7 @@
 * [Authenticating](Authenticating-to-the-API)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
 * [Operations](Operations)
+    + [Alphabetical list of all Operations](All-Operations)
     + [All Operations by Collection](Operations-by-Collection)
 * [Service Collections](Service-Collections)
     + [Cloud Connect AWS](Cloud-Connect-AWS)
