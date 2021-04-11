@@ -1,5 +1,7 @@
 * [Home](Home)
+* [Discussions Board](../discussions)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
+* [Samples Collection](../samples)
 * __API Operations__
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
@@ -40,5 +42,5 @@
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __Using FalconPy__
     + [Authenticating](Authenticating-to-the-API)
-    + [Basic Service Class usage](Basic-Service-Class-usage)
-    + [Basic Uber Class usage](Basic-Uber-Class-usage)
+    + [Service Class usage basics](Basic-Service-Class-usage)
+    + [Uber Class usage basics](Basic-Uber-Class-usage)
