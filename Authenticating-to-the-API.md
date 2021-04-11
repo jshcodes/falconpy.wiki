@@ -11,7 +11,7 @@ and supports multiple methods of providing your API credentials.
 * [Legacy Authentication](#legacy-authentication)
 
 ## Credential Authentication
-As of [version 0.4.0](releases/tag/v0.4.0), `Credential Authentication` is the standard method used for authenticating.
+As of [version 0.4.0](../releases/tag/v0.4.0), `Credential Authentication` is the standard method used for authenticating.
 + This method is supported in Service Classes and the Uber class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
@@ -69,7 +69,7 @@ print(json.dumps(falconDetects.QueryDetects(), indent=4))
 ```
 
 ## Legacy Authentication
-Prior to [version 0.4.0](releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
+Prior to [version 0.4.0](../releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires
 the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 + Legacy Authentication is only supported in __Service Classes__.
