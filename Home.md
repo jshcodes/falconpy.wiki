@@ -73,10 +73,7 @@ There are currently 24 service classes defined that provide an interface to indi
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/crowdstrike-falconpy)
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/crowdstrike-falconpy)
 
-FalconPy is available on PyPI:
-```bash
-$ python3 -m pip install crowdstrike-falconpy
-```
+More details regarding installation can be found at [Installation, Upgrading and Removal](Installation-Upgrades-and-Removal).
 
 ## Basic usage
 The following two examples show interaction with the Cloud Connect AWS service collection using the service class and the uber class.
