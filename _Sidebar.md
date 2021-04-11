@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Authenticating](Authenticating-to-the-API)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
-* [Operations] (Operations)
+* [Operations](Operations)
 * [Service Collections](Service-Collections)
     + [Cloud Connect AWS](Cloud-Connect-AWS)
     + [CPSM Registration](CSPM-Registration)
