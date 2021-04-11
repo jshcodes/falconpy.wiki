@@ -18,9 +18,9 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 > Examples for interacting with service classes are shown when available. Uber class examples are shown for all operations.
 
 ### Service collections with available service classes
-There are currently 19 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
+There are currently 24 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
-> There are 11 additional service classes planned that will cover remaining available service collections. 
+> There are 10 additional service classes planned that will cover remaining available service collections. 
 > Customers needing to access service collections that are not covered by one of the existing service classes 
 > may make use of the Uber class in order to access these service collections.
 
