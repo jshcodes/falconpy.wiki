@@ -49,6 +49,7 @@ authentication object to other Service Classes, allowing developers to easily au
 to multiple API service collection with the same token.
 + Object Authentication is only supported in __Service Classes__.
 
+### Example (Cloud Connect AWS and Detects)
 ```python
 
 from falconpy import oauth2 as FalconAuth
@@ -76,7 +77,7 @@ the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 + This method of authentication __cannot__ automatically authenticate your first request.
 + Developers _can_ authenticate to multiple Service Classes using the same token utilizing this method.
 
-### Service Class Example 
+### Example (FalconX Sandbox)
 ```python
 from falconpy import oauth2 as FalconAuth
 from falconpy import falconx_sandbox as FalconX
