@@ -1,3 +1,4 @@
+# Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
 | [Cloud Connect AWS](#Cloud-Connect-AWS) | [D4C Registration](#D4C-Registration) | [CSPM Registration](#CSPM-Registration) | [Detects](#Detects) |
@@ -11,6 +12,7 @@
 | [User Management](#User-Management) | [Zero Trust Assessment](#Zero-Trust-Assessment) | | |
 
 
+# All Operations by Service Collection
 
 ## Cloud Connect AWS
 | Operation ID | Description |
