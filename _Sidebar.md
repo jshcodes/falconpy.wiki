@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Authenticating](Authenticating-to-the-API)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
 * __API Operations__
     + [Alphabetical listing](All-Operations)
@@ -39,6 +38,7 @@
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
-* __Usage Examples__
+* __Using FalconPy__
+    + [Authenticating](Authenticating-to-the-API)
     + [Basic Service Class usage](Basic-Service-Class-usage)
     + [Basic Uber Class usage](Basic-Uber-Class-usage)
