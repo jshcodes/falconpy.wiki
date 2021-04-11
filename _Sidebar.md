@@ -39,6 +39,6 @@
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
-* Usage Examples
+* __Usage Examples__
     + [Basic Service Class usage](Basic-Service-Class-usage)
     + [Basic Uber Class usage](Basic-Uber-Class-usage)
