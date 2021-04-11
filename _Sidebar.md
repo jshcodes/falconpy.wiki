@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Discussions Board](../discussions)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
-* [Samples Collection](../samples)
+* [Samples Collection](../tree/main/samples)
 * __API Operations__
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
