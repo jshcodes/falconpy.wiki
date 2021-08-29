@@ -1,0 +1,452 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
+# Using the Ioc service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
+## Table of Contents
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [indicator_combined](#indicator_combined_v1) | [indicator_combined_v1](#indicator_combined_v1) | Get Combined for Indicators. |
+| [indicator_get](#indicator_get_v1) | [indicator_get_v1](#indicator_get_v1) | Get Indicators by ids. |
+| [indicator_create](#indicator_create_v1) | [indicator_create_v1](#indicator_create_v1) | Create Indicators. |
+| [indicator_delete](#indicator_delete_v1) | [indicator_delete_v1](#indicator_delete_v1) | Delete Indicators by ids. |
+| [indicator_update](#indicator_update_v1) | [indicator_update_v1](#indicator_update_v1) | Update Indicators. |
+| [indicator_search](#indicator_search_v1) | [indicator_search_v1](#indicator_search_v1) | Search for Indicators. |
+
+
+### indicator_combined_v1
+Get Combined for Indicators.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __filter__ | query | _string_ | The filter expression that should be used to limit the results. |
+| | __offset__ | query | _integer_ | The offset to start retrieving records from. Offset and After params are mutually exclusive. If none provided then scrolling will be used by default. To access more than 10k iocs, use the 'after' parameter instead of 'offset'. |
+| | __limit__ | query | _integer_ | The maximum records to return. |
+| | __sort__ | query | _string_ | The sort expression that should be used to sort the results. |
+| | __after__ | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an 'after' token. On subsequent requests, provide the 'after' token from the previous response to continue from that place in the results. To access more than 10k indicators, use the 'after' parameter instead of 'offset'. |
+| | __from_parent__ | query | _boolean_ | The filter for returning either only indicators for the request customer or its MSSP parents |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+response = falcon.indicator_combined(filter='string',
+                                     offset=integer,
+                                     limit=integer,
+                                     sort='string',
+                                     after='string',
+                                     from_parent=boolean
+                                     )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+response = falcon.indicator_combined_v1(filter='string',
+                                        offset=integer,
+                                        limit=integer,
+                                        sort='string',
+                                        after='string',
+                                        from_parent=boolean
+                                        )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'after': 'string',
+    'from_parent': boolean
+}
+
+response = falcon.command('indicator.combined.v1', parameters=PARAMS)
+print(response)
+```
+
+### indicator_get_v1
+Get Indicators by ids.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __ids__ | query | array (_string_) | The ids of the Indicators to retrieve |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.indicator_get(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.indicator_get_v1(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('indicator.get.v1', ids=id_list)
+print(response)
+```
+
+### indicator_create_v1
+Create Indicators.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __retrodetects__ | query | _bool_ | Whether to submit to retrodetects |
+| | __ignore_warnings__ | query | _bool_ | Set to true to ignore warnings and add all IOCs |
+| :white_check_mark: | __body__ | body | _string_ 
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.indicator_create(retrodetects='string', ignore_warnings='string', body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.indicator_create_v1(retrodetects='string', ignore_warnings='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'retrodetects': ,
+    'ignore_warnings': 
+}
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('indicator.create.v1', parameters=PARAMS, body=BODY)
+print(response)
+```
+
+### indicator_delete_v1
+Delete Indicators by ids.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __filter__ | query | _string_ | The FQL expression to delete Indicators in bulk. If both 'filter' and 'ids' are provided, then filter takes precedence and ignores ids. |
+| | __ids__ | query | array (_string_) | The ids of the Indicators to delete. If both 'filter' and 'ids' are provided, then filter takes precedence and ignores ids |
+| | __comment__ | query | _string_ | The comment why these indicators were deleted |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.indicator_delete(filter='string', comment='string', ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.indicator_delete_v1(filter='string', comment='string', ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'filter': 'string',
+    'comment': 'string'
+}
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('indicator.delete.v1', parameters=PARAMS, ids=id_list)
+print(response)
+```
+
+### indicator_update_v1
+Update Indicators.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __retrodetects__ | query | _bool_ | Whether to submit to retrodetects |
+| | __ignore_warnings__ | query | _bool_ | Set to true to ignore warnings and add all IOCs |
+| :white_check_mark: | __body__ | body | _string_ 
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.indicator_update(retrodetects='string', ignore_warnings='string', body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.indicator_update_v1(retrodetects='string', ignore_warnings='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'retrodetects': ,
+    'ignore_warnings': 
+}
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('indicator.update.v1', parameters=PARAMS, body=BODY)
+print(response)
+```
+
+### indicator_search_v1
+Search for Indicators.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __filter__ | query | _string_ | The filter expression that should be used to limit the results. |
+| | __offset__ | query | _integer_ | The offset to start retrieving records from. Offset and After params are mutually exclusive. If none provided then scrolling will be used by default. To access more than 10k iocs, use the 'after' parameter instead of 'offset'. |
+| | __limit__ | query | _integer_ | The maximum records to return. |
+| | __sort__ | query | _string_ | The sort expression that should be used to sort the results. |
+| | __after__ | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an 'after' token. On subsequent requests, provide the 'after' token from the previous response to continue from that place in the results. To access more than 10k indicators, use the 'after' parameter instead of 'offset'. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+response = falcon.indicator_search(filter='string',
+                                   offset=integer,
+                                   limit=integer,
+                                   sort='string',
+                                   after='string'
+                                   )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=falcon_client_id,
+             client_secret=falcon_client_secret
+             )
+
+response = falcon.indicator_search_v1(filter='string',
+                                      offset=integer,
+                                      limit=integer,
+                                      sort='string',
+                                      after='string'
+                                      )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'filter': 'string',
+    'offset': integer,
+    'limit': integer,
+    'sort': 'string',
+    'after': 'string'
+}
+
+response = falcon.command('indicator.search.v1', parameters=PARAMS)
+print(response)
+```
+

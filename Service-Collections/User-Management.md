@@ -1,106 +1,146 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the User Management service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [GetRoles](#getroles) | Get info about a role |
-| [GrantUserRoleIds](#grantuserroleids) | Assign one or more roles to a user |
-| [RevokeUserRoleIds](#revokeuserroleids) | Revoke one or more roles from a user |
-| [GetAvailableRoleIds](#getavailableroleids) | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| [GetUserRoleIds](#getuserroleids) | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| [RetrieveUser](#retrieveuser) | Get info about a user |
-| [CreateUser](#createuser) | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
-| [DeleteUser](#deleteuser) | Delete a user permanently |
-| [UpdateUser](#updateuser) | Modify an existing user's first or last name |
-| [RetrieveEmailsByCID](#retrieveemailsbycid) | List the usernames (usually an email address) for all users in your customer account |
-| [RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid) | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
-| [RetrieveUserUUID](#retrieveuseruuid) | Get a user's ID by providing a username (usually an email address) |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_roles](#getroles) | [GetRoles](#getroles) | Get info about a role |
+| [grant_user_role_ids](#grantuserroleids) | [GrantUserRoleIds](#grantuserroleids) | Assign one or more roles to a user |
+| [revoke_user_role_ids](#revokeuserroleids) | [RevokeUserRoleIds](#revokeuserroleids) | Revoke one or more roles from a user |
+| [get_available_role_ids](#getavailableroleids) | [GetAvailableRoleIds](#getavailableroleids) | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| [get_user_role_ids](#getuserroleids) | [GetUserRoleIds](#getuserroleids) | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| [retrieve_user](#retrieveuser) | [RetrieveUser](#retrieveuser) | Get info about a user |
+| [create_user](#createuser) | [CreateUser](#createuser) | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
+| [delete_user](#deleteuser) | [DeleteUser](#deleteuser) | Delete a user permanently |
+| [update_user](#updateuser) | [UpdateUser](#updateuser) | Modify an existing user's first or last name |
+| [retrieve_emails_by_cid](#retrieveemailsbycid) | [RetrieveEmailsByCID](#retrieveemailsbycid) | List the usernames (usually an email address) for all users in your customer account |
+| [retrieve_user_uuids_by_cid](#retrieveuseruuidsbycid) | [RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid) | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
+| [retrieve_user_uuid](#retrieveuseruuid) | [RetrieveUserUUID](#retrieveuseruuid) | Get a user's ID by providing a username (usually an email address) |
+
+
 ### GetRoles
 Get info about a role
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ID of a role. Find a role ID from `/customer/queries/roles/v1` or `/users/queries/roles/v1`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetRoles(ids=IDS)
+response = falcon.get_roles(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetRoles(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetRoles', ids=IDS)
+response = falcon.command('GetRoles', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GrantUserRoleIds
 Assign one or more roles to a user
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __user_uuid__ | query | _string_ | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
 | :white_check_mark: | __body__ | body | _string_ | Role ID(s) of the role you want to assign |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
-
-PARAMS = {
-    'user_uuid': 'string'
-}
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 BODY = {
     'Body Payload': 'See body description above'
 }
 
-response = falcon.GrantUserRoleIds(parameters=PARAMS, body=BODY)
+response = falcon.grant_user_role_ids(user_uuid='string', body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.GrantUserRoleIds(user_uuid='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'user_uuid': 'string'
@@ -112,132 +152,176 @@ BODY = {
 
 response = falcon.command('GrantUserRoleIds', parameters=PARAMS, body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### RevokeUserRoleIds
 Revoke one or more roles from a user
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __user_uuid__ | query | _string_ | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
 | :white_check_mark: | __ids__ | query | array (_string_) | One or more role IDs to revoke. Find a role's ID from `/users/queries/roles/v1`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-PARAMS = {
-    'user_uuid': 'string'
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.RevokeUserRoleIds(parameters=PARAMS, ids=IDS)
+response = falcon.revoke_user_role_ids(user_uuid='string', ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.RevokeUserRoleIds(user_uuid='string', ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'user_uuid': 'string'
 }
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids=IDS)
+response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetAvailableRoleIds
 Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 No parameters
 #### Usage
-##### Service class example
-```python
-from falconpy import user_management as FalconUsers
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.get_available_role_ids()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 response = falcon.GetAvailableRoleIds()
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 response = falcon.command('GetAvailableRoleIds')
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetUserRoleIds
 Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __user_uuid__ | query | _string_ | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-PARAMS = {
-    'user_uuid': 'string'
-}
-
-response = falcon.GetUserRoleIds(parameters=PARAMS)
+response = falcon.get_user_role_ids(user_uuid='string')
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.GetUserRoleIds(user_uuid='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'user_uuid': 'string'
@@ -245,69 +329,109 @@ PARAMS = {
 
 response = falcon.command('GetUserRoleIds', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### RetrieveUser
 Get info about a user
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.RetrieveUser(ids=IDS)
+response = falcon.retrieve_user(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.RetrieveUser(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RetrieveUser', ids=IDS)
+response = falcon.command('RetrieveUser', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### CreateUser
 Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Attributes for this user. `uid` (required) is the user's email address, which is their username in Falcon.  Optional attributes:  <ul><li>`firstName`</li><li>`lastName`</li><li>`password`</li></ul>  As a best practice, we recommend omitting `password`. If single sign-on is enabled for your customer account, the `password` attribute is ignored. If single sign-on is not enabled, we send a user activation request to their email address when you create the user with no `password`. The user should use the activation email to set their own password. |
-#### Usage
-##### Service class example
-```python
-from falconpy import user_management as FalconUsers
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_user(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -317,15 +441,15 @@ response = falcon.CreateUser(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -333,45 +457,58 @@ BODY = {
 
 response = falcon.command('CreateUser', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### DeleteUser
 Delete a user permanently
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __user_uuid__ | query | _string_ | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-PARAMS = {
-    'user_uuid': 'string'
-}
-
-response = falcon.DeleteUser(parameters=PARAMS)
+response = falcon.delete_user(user_uuid='string')
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.DeleteUser(user_uuid='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'user_uuid': 'string'
@@ -379,50 +516,67 @@ PARAMS = {
 
 response = falcon.command('DeleteUser', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### UpdateUser
 Modify an existing user's first or last name
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __user_uuid__ | query | _string_ | ID of a user. Find a user's ID from `/users/entities/user/v1`. |
 | :white_check_mark: | __body__ | body | _string_ | Attributes for this user. All attributes (shown below) are optional. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
-
-PARAMS = {
-    'user_uuid': 'string'
-}
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 BODY = {
     'Body Payload': 'See body description above'
 }
 
-response = falcon.UpdateUser(parameters=PARAMS, body=BODY)
+response = falcon.update_user(user_uuid='string', body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.UpdateUser(user_uuid='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'user_uuid': 'string'
@@ -434,120 +588,162 @@ BODY = {
 
 response = falcon.command('UpdateUser', parameters=PARAMS, body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### RetrieveEmailsByCID
 List the usernames (usually an email address) for all users in your customer account
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 No parameters
 #### Usage
-##### Service class example
-```python
-from falconpy import user_management as FalconUsers
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.retrieve_emails_by_cid()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 response = falcon.RetrieveEmailsByCID()
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 response = falcon.command('RetrieveEmailsByCID')
 print(response)
-falcon.deauthenticate()
 ```
+
 ### RetrieveUserUUIDsByCID
 List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 No parameters
 #### Usage
-##### Service class example
-```python
-from falconpy import user_management as FalconUsers
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.retrieve_user_uuids_by_cid()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
 response = falcon.RetrieveUserUUIDsByCID()
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 response = falcon.command('RetrieveUserUUIDsByCID')
 print(response)
-falcon.deauthenticate()
 ```
+
 ### RetrieveUserUUID
 Get a user's ID by providing a username (usually an email address)
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __uid__ | query | array (_string_) | A username. This is usually the user's email address, but may vary based on your configuration. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import user_management as FalconUsers
+from falconpy.user_management import UserManagement
 
-falcon = FalconUsers.User_Management(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
 
-PARAMS = {
-    'uid': [
-       'string',
-       'string'
-    ]
-}
-
-response = falcon.RetrieveUserUUID(parameters=PARAMS)
+response = falcon.retrieve_user_uuid(uid=['string', 'string'])
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.user_management import UserManagement
+
+falcon = UserManagement(client_id=falcon_client_id,
+                        client_secret=falcon_client_secret
+                        )
+
+response = falcon.RetrieveUserUUID(uid=['string', 'string'])
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'uid': [
@@ -558,5 +754,5 @@ PARAMS = {
 
 response = falcon.command('RetrieveUserUUID', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+

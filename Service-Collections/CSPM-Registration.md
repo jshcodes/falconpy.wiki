@@ -1,31 +1,40 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the CSPM Registration service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [GetCSPMAwsAccount](#getcspmawsaccount) | Returns information about the current status of an AWS account. |
-| [CreateCSPMAwsAccount](#createcspmawsaccount) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
-| [DeleteCSPMAwsAccount](#deletecspmawsaccount) | Deletes an existing AWS account or organization in our system. |
-| [GetCSPMAwsConsoleSetupURLs](#getcspmawsconsolesetupurls) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
-| [GetCSPMAwsAccountScriptsAttachment](#getcspmawsaccountscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
-| [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
-| [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
-| [DeleteCSPMAzureAccount](#deletecspmazureaccount) | Deletes an Azure subscription from the system. |
-| [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
-| [GetCSPMPolicy](#getcspmpolicy) | Given a policy ID, returns detailed policy information. |
-| [GetCSPMPolicySettings](#getcspmpolicysettings) | Returns information about current policy settings. |
-| [UpdateCSPMPolicySettings](#updatecspmpolicysettings) | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
-| [GetCSPMScanSchedule](#getcspmscanschedule) | Returns scan schedule configuration for one or more cloud platforms. |
-| [UpdateCSPMScanSchedule](#updatecspmscanschedule) | Updates scan schedule configuration for one or more cloud platforms. |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_aws_account](#getcspmawsaccount) | [GetCSPMAwsAccount](#getcspmawsaccount) | Returns information about the current status of an AWS account. |
+| [create_aws_account](#createcspmawsaccount) | [CreateCSPMAwsAccount](#createcspmawsaccount) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| [delete_aws_account](#deletecspmawsaccount) | [DeleteCSPMAwsAccount](#deletecspmawsaccount) | Deletes an existing AWS account or organization in our system. |
+| [update_aws_account](#patchcspmawsaccount) | [PatchCSPMAwsAccount](#patchcspmawsaccount) | Patches a existing account in our system for a customer. |
+| [get_aws_console_setup_urls](#getcspmawsconsolesetupurls) | [GetCSPMAwsConsoleSetupURLs](#getcspmawsconsolesetupurls) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| [get_aws_account_scripts_attachment](#getcspmawsaccountscriptsattachment) | [GetCSPMAwsAccountScriptsAttachment](#getcspmawsaccountscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
+| [get_azure_account](#getcspmazureaccount) | [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
+| [create_azure_account](#createcspmazureaccount) | [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| [delete_azure_account](#deletecspmazureaccount) | [DeleteCSPMAzureAccount](#deletecspmazureaccount) | Deletes an Azure subscription from the system. |
+| [update_azure_account_client_id](#updatecspmazureaccountclientid) | [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| [update_azure_tenant_default_subscription_id](#updatecspmazuretenantdefaultsubscriptionid) | [UpdateCSPMAzureTenantDefaultSubscriptionID](#updatecspmazuretenantdefaultsubscriptionid) | Update an Azure default subscription_id in our system for given tenant_id |
+| [get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment) | [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| [get_ioa_events](#getioaevents) | [GetIOAEvents](#getioaevents) | For CSPM IOA events, gets list of IOA events. |
+| [get_ioa_users](#getioausers) | [GetIOAUsers](#getioausers) | For CSPM IOA users, gets list of IOA users. |
+| [get_policy](#getcspmpolicy) | [GetCSPMPolicy](#getcspmpolicy) | Given a policy ID, returns detailed policy information. |
+| [get_policy_settings](#getcspmpolicysettings) | [GetCSPMPolicySettings](#getcspmpolicysettings) | Returns information about current policy settings. |
+| [update_policy_settings](#updatecspmpolicysettings) | [UpdateCSPMPolicySettings](#updatecspmpolicysettings) | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
+| [get_scan_schedule](#getcspmscanschedule) | [GetCSPMScanSchedule](#getcspmscanschedule) | Returns scan schedule configuration for one or more cloud platforms. |
+| [update_scan_schedule](#updatecspmscanschedule) | [UpdateCSPMScanSchedule](#updatecspmscanschedule) | Updates scan schedule configuration for one or more cloud platforms. |
+
+
 ### GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -35,42 +44,64 @@ Returns information about the current status of an AWS account.
 | | __status__ | query | _string_ | Account status to filter results by. |
 | | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
+| | __group_by__ | query | _string_ | Field to group by. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'scan-type': 'string',
-    'organization-ids': [
-       'string',
-       'string'
-    ],
-    'status': 'string',
-    'limit': integer,
-    'offset': integer
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.GetCSPMAwsAccount(parameters=PARAMS, ids=IDS)
+response = falcon.get_aws_account(scan-type='string',
+                                  organization-ids=['string', 'string'],
+                                  status='string',
+                                  limit=integer,
+                                  offset=integer,
+                                  group_by='string',
+                                  ids=id_list
+                                  )
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMAwsAccount(scan-type='string',
+                                    organization-ids=['string', 'string'],
+                                    status='string',
+                                    limit=integer,
+                                    offset=integer,
+                                    group_by='string',
+                                    ids=id_list
+                                    )
+print(response)
+
+```
+
 ##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'scan-type': 'string',
@@ -80,34 +111,56 @@ PARAMS = {
     ],
     'status': 'string',
     'limit': integer,
-    'offset': integer
+    'offset': integer,
+    'group_by': 'string'
 }
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids=IDS)
+response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### CreateCSPMAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_aws_account(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -117,15 +170,15 @@ response = falcon.CreateCSPMAwsAccount(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -133,51 +186,63 @@ BODY = {
 
 response = falcon.command('CreateCSPMAwsAccount', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### DeleteCSPMAwsAccount
 Deletes an existing AWS account or organization in our system.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __ids__ | query | array (_string_) | AWS account IDs to remove |
 | | __organization-ids__ | query | array (_string_) | AWS organization IDs to remove |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'organization-ids': [
-       'string',
-       'string'
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.DeleteCSPMAwsAccount(parameters=PARAMS, ids=IDS)
+response = falcon.delete_aws_account(organization-ids=['string', 'string'], ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteCSPMAwsAccount(organization-ids=['string', 'string'], ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'organization-ids': [
@@ -186,89 +251,189 @@ PARAMS = {
     ]
 }
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids=IDS)
+response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
+### PatchCSPMAwsAccount
+Patches a existing account in our system for a customer.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __body__ | body | _string_ 
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_aws_account(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.PatchCSPMAwsAccount(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.command('PatchCSPMAwsAccount', body=BODY)
+print(response)
+```
+
 ### GetCSPMAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 No parameters
 #### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.get_aws_console_setup_urls()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 response = falcon.GetCSPMAwsConsoleSetupURLs()
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 response = falcon.command('GetCSPMAwsConsoleSetupURLs')
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetCSPMAwsAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 No parameters
 #### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.get_aws_account_scripts_attachment()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 response = falcon.GetCSPMAwsAccountScriptsAttachment()
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 response = falcon.command('GetCSPMAwsAccountScriptsAttachment')
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetCSPMAzureAccount
 Return information about Azure account registration
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -277,38 +442,59 @@ Return information about Azure account registration
 | | __status__ | query | _string_ | Account status to filter results by. |
 | | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'scan-type': 'string',
-    'status': 'string',
-    'limit': integer,
-    'offset': integer
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.GetCSPMAzureAccount(parameters=PARAMS, ids=IDS)
+response = falcon.get_azure_account(scan-type='string',
+                                    status='string',
+                                    limit=integer,
+                                    offset=integer,
+                                    ids=id_list
+                                    )
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMAzureAccount(scan-type='string',
+                                      status='string',
+                                      limit=integer,
+                                      offset=integer,
+                                      ids=id_list
+                                      )
+print(response)
+
+```
+
 ##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'scan-type': 'string',
@@ -317,31 +503,52 @@ PARAMS = {
     'offset': integer
 }
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=IDS)
+response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_azure_account(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -351,15 +558,15 @@ response = falcon.CreateCSPMAzureAccount(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -367,94 +574,129 @@ BODY = {
 
 response = falcon.command('CreateCSPMAzureAccount', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### DeleteCSPMAzureAccount
 Deletes an Azure subscription from the system.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | Azure subscription IDs to remove |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.DeleteCSPMAzureAccount(ids=IDS)
+response = falcon.delete_azure_account(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteCSPMAzureAccount(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteCSPMAzureAccount', ids=IDS)
+response = falcon.command('DeleteCSPMAzureAccount', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __id__ | query | _string_ | ClientID to use for the Service Principal associated with the customer's Azure account |
 | | __tenant-id__ | query | _string_ | Tenant ID to update client ID for. Required if multiple tenants are registered. |
 | :white_check_mark: | __body__ | body | _string_ | This is a placeholder only. Please ignore this field. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
-
-PARAMS = {
-    'id': 'string',
-    'tenant-id': 'string'
-}
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 BODY = {
     'Body Payload': 'See body description above'
 }
 
-response = falcon.UpdateCSPMAzureAccountClientID(parameters=PARAMS, body=BODY)
+response = falcon.update_azure_account_client_id(id='string', tenant-id='string', body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.UpdateCSPMAzureAccountClientID(id='string', tenant-id='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'id': 'string',
@@ -467,44 +709,117 @@ BODY = {
 
 response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
+### UpdateCSPMAzureTenantDefaultSubscriptionID
+Update an Azure default subscription_id in our system for given tenant_id
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| | __tenant-id__ | query | _string_ | Tenant ID to update client ID for. Required if multiple tenants are registered. |
+| :white_check_mark: | __subscription_id__ | query | _string_ | Default Subscription ID to patch for all subscriptions belonged to a tenant. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.update_azure_tenant_default_subscription_id(tenant-id='string', subscription_id='string')
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant-id='string', subscription_id='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'tenant-id': 'string',
+    'subscription_id': 'string'
+}
+
+response = falcon.command('UpdateCSPMAzureTenantDefaultSubscriptionID', parameters=PARAMS)
+print(response)
+```
+
 ### GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __tenant-id__ | query | _string_ | Tenant ID to generate script for. Defaults to most recently registered tenant. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'tenant-id': 'string'
-}
-
-response = falcon.GetCSPMAzureUserScriptsAttachment(parameters=PARAMS)
+response = falcon.get_azure_user_scripts_attachment(tenant-id='string')
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.GetCSPMAzureUserScriptsAttachment(tenant-id='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'tenant-id': 'string'
@@ -512,118 +827,363 @@ PARAMS = {
 
 response = falcon.command('GetCSPMAzureUserScriptsAttachment', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
+### GetIOAEvents
+For CSPM IOA events, gets list of IOA events.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __policy_id__ | query | _string_ | Policy ID |
+| :white_check_mark: | __cloud_provider__ | query | _string_ | Cloud Provider (e.g.: aws|azure|gcp) |
+| | __account_id__ | query | _string_ | Cloud account ID (e.g.: AWS accountID, Azure subscriptionID) |
+| | __aws_account_id__ | query | _string_ | AWS accountID |
+| | __azure_subscription_id__ | query | _string_ | Azure subscription ID |
+| | __azure_tenant_id__ | query | _string_ | Azure tenant ID |
+| | __user_ids__ | query | array (_string_) | user IDs |
+| | __state__ | query | _string_ | state |
+| | __offset__ | query | _integer_ | Starting index of overall result set from which to return events. |
+| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.get_ioa_events(policy_id='string',
+                                 cloud_provider='string',
+                                 account_id='string',
+                                 aws_account_id='string',
+                                 azure_subscription_id='string',
+                                 azure_tenant_id='string',
+                                 user_ids=['string', 'string'],
+                                 state='string',
+                                 offset=integer,
+                                 limit=integer
+                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.GetIOAEvents(policy_id='string',
+                               cloud_provider='string',
+                               account_id='string',
+                               aws_account_id='string',
+                               azure_subscription_id='string',
+                               azure_tenant_id='string',
+                               user_ids=['string', 'string'],
+                               state='string',
+                               offset=integer,
+                               limit=integer
+                               )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'policy_id': 'string',
+    'cloud_provider': 'string',
+    'account_id': 'string',
+    'aws_account_id': 'string',
+    'azure_subscription_id': 'string',
+    'azure_tenant_id': 'string',
+    'user_ids': [
+       'string',
+       'string'
+    ],
+    'state': 'string',
+    'offset': integer,
+    'limit': integer
+}
+
+response = falcon.command('GetIOAEvents', parameters=PARAMS)
+print(response)
+```
+
+### GetIOAUsers
+For CSPM IOA users, gets list of IOA users.
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __policy_id__ | query | _string_ | Policy ID |
+| | __state__ | query | _string_ | state |
+| :white_check_mark: | __cloud_provider__ | query | _string_ | Cloud Provider (e.g.: aws|azure|gcp) |
+| | __account_id__ | query | _string_ | Cloud account ID (e.g.: AWS accountID, Azure subscriptionID) |
+| | __aws_account_id__ | query | _string_ | AWS accountID |
+| | __azure_subscription_id__ | query | _string_ | Azure subscription ID |
+| | __azure_tenant_id__ | query | _string_ | Azure tenant ID |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.get_ioa_users(policy_id='string',
+                                state='string',
+                                cloud_provider='string',
+                                account_id='string',
+                                aws_account_id='string',
+                                azure_subscription_id='string',
+                                azure_tenant_id='string'
+                                )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.GetIOAUsers(policy_id='string',
+                              state='string',
+                              cloud_provider='string',
+                              account_id='string',
+                              aws_account_id='string',
+                              azure_subscription_id='string',
+                              azure_tenant_id='string'
+                              )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+PARAMS = {
+    'policy_id': 'string',
+    'state': 'string',
+    'cloud_provider': 'string',
+    'account_id': 'string',
+    'aws_account_id': 'string',
+    'azure_subscription_id': 'string',
+    'azure_tenant_id': 'string'
+}
+
+response = falcon.command('GetIOAUsers', parameters=PARAMS)
+print(response)
+```
+
 ### GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | _string_ | Policy ID |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMPolicy(ids=IDS)
+response = falcon.get_policy(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMPolicy(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMPolicy', ids=IDS)
+response = falcon.command('GetCSPMPolicy', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetCSPMPolicySettings
 Returns information about current policy settings.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __service__ | query | _string_ | Service type to filter policy settings by. |
+| | __service__ | query | _string_ | Service type to filter policy settings by. |
 | | __policy-id__ | query | _string_ | Policy ID |
+| | __cloud-platform__ | query | _string_ | Cloud Platform (e.g.: aws|azure|gcp) |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'service': 'string',
-    'policy-id': 'string'
-}
-
-response = falcon.GetCSPMPolicySettings(parameters=PARAMS)
+response = falcon.get_policy_settings(service='string',
+                                      policy-id='string',
+                                      cloud-platform='string'
+                                      )
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.GetCSPMPolicySettings(service='string',
+                                        policy-id='string',
+                                        cloud-platform='string'
+                                        )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'service': 'string',
-    'policy-id': 'string'
+    'policy-id': 'string',
+    'cloud-platform': 'string'
 }
 
 response = falcon.command('GetCSPMPolicySettings', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### UpdateCSPMPolicySettings
 Updates a policy setting - can be used to override policy severity or to disable a policy entirely.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_policy_settings(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -633,15 +1193,15 @@ response = falcon.UpdateCSPMPolicySettings(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -649,48 +1209,58 @@ BODY = {
 
 response = falcon.command('UpdateCSPMPolicySettings', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetCSPMScanSchedule
 Returns scan schedule configuration for one or more cloud platforms.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __cloud-platform__ | query | array (_string_) | Cloud Platform |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import cspm_registration as FalconCSPM
+from falconpy.cspm_registration import CSPMRegistration
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-PARAMS = {
-    'cloud-platform': [
-       'string',
-       'string'
-    ]
-}
-
-response = falcon.GetCSPMScanSchedule(parameters=PARAMS)
+response = falcon.get_scan_schedule(cloud-platform=['string', 'string'])
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.GetCSPMScanSchedule(cloud-platform=['string', 'string'])
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'cloud-platform': [
@@ -701,27 +1271,48 @@ PARAMS = {
 
 response = falcon.command('GetCSPMScanSchedule', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### UpdateCSPMScanSchedule
 Updates scan schedule configuration for one or more cloud platforms.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Service class example
-```python
-from falconpy import cspm_registration as FalconCSPM
 
-falcon = FalconCSPM.CSPM_Registration(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_scan_schedule(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.cspm_registration import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -731,15 +1322,15 @@ response = falcon.UpdateCSPMScanSchedule(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -747,5 +1338,5 @@ BODY = {
 
 response = falcon.command('UpdateCSPMScanSchedule', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+

@@ -1,0 +1,63 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
+# Using the Falcon Container service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
+## Table of Contents
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_credentials](#getcredentials) | [GetCredentials](#getcredentials) | Gets the registry credentials |
+
+
+### GetCredentials
+Gets the registry credentials
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Parameters
+No parameters
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.falcon_container import FalconContainer
+
+falcon = FalconContainer(client_id=falcon_client_id,
+                         client_secret=falcon_client_secret
+                         )
+
+response = falcon.get_credentials()
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.falcon_container import FalconContainer
+
+falcon = FalconContainer(client_id=falcon_client_id,
+                         client_secret=falcon_client_secret
+                         )
+
+response = falcon.GetCredentials()
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+response = falcon.command('GetCredentials')
+print(response)
+```
+

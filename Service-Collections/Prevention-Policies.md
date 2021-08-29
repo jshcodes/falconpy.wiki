@@ -1,25 +1,30 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Prevention Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [queryCombinedPreventionPolicyMembers](#querycombinedpreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| [queryCombinedPreventionPolicies](#querycombinedpreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
-| [performPreventionPoliciesAction](#performpreventionpoliciesaction) | Perform the specified action on the Prevention Policies specified in the request |
-| [setPreventionPoliciesPrecedence](#setpreventionpoliciesprecedence) | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| [getPreventionPolicies](#getpreventionpolicies) | Retrieve a set of Prevention Policies by specifying their IDs |
-| [createPreventionPolicies](#createpreventionpolicies) | Create Prevention Policies by specifying details about the policy to create |
-| [deletePreventionPolicies](#deletepreventionpolicies) | Delete a set of Prevention Policies by specifying their IDs |
-| [updatePreventionPolicies](#updatepreventionpolicies) | Update Prevention Policies by specifying the ID of the policy and details to update |
-| [queryPreventionPolicyMembers](#querypreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| [queryPreventionPolicies](#querypreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [query_combined_policy_members](#querycombinedpreventionpolicymembers) | [queryCombinedPreventionPolicyMembers](#querycombinedpreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [query_combined_policies](#querycombinedpreventionpolicies) | [queryCombinedPreventionPolicies](#querycombinedpreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
+| [perform_policies_action](#performpreventionpoliciesaction) | [performPreventionPoliciesAction](#performpreventionpoliciesaction) | Perform the specified action on the Prevention Policies specified in the request |
+| [set_policies_precedence](#setpreventionpoliciesprecedence) | [setPreventionPoliciesPrecedence](#setpreventionpoliciesprecedence) | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| [get_policies](#getpreventionpolicies) | [getPreventionPolicies](#getpreventionpolicies) | Retrieve a set of Prevention Policies by specifying their IDs |
+| [create_policies](#createpreventionpolicies) | [createPreventionPolicies](#createpreventionpolicies) | Create Prevention Policies by specifying details about the policy to create |
+| [delete_policies](#deletepreventionpolicies) | [deletePreventionPolicies](#deletepreventionpolicies) | Delete a set of Prevention Policies by specifying their IDs |
+| [update_policies](#updatepreventionpolicies) | [updatePreventionPolicies](#updatepreventionpolicies) | Update Prevention Policies by specifying the ID of the policy and details to update |
+| [query_policy_members](#querypreventionpolicymembers) | [queryPreventionPolicyMembers](#querypreventionpolicymembers) | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [query_policies](#querypreventionpolicies) | [queryPreventionPolicies](#querypreventionpolicies) | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+
+
 ### queryCombinedPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -28,16 +33,55 @@ Search for members of a Prevention Policy in your environment by providing an FQ
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.query_combined_policy_members(id='string',
+                                                filter='string',
+                                                offset=integer,
+                                                limit=integer,
+                                                sort='string'
+                                                )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.queryCombinedPreventionPolicyMembers(id='string',
+                                                       filter='string',
+                                                       offset=integer,
+                                                       limit=integer,
+                                                       sort='string'
+                                                       )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'id': 'string',
@@ -49,13 +93,14 @@ PARAMS = {
 
 response = falcon.command('queryCombinedPreventionPolicyMembers', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryCombinedPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -63,16 +108,53 @@ Search for Prevention Policies in your environment by providing an FQL filter an
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.query_combined_policies(filter='string',
+                                          offset=integer,
+                                          limit=integer,
+                                          sort='string'
+                                          )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.queryCombinedPreventionPolicies(filter='string',
+                                                  offset=integer,
+                                                  limit=integer,
+                                                  sort='string'
+                                                  )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -83,28 +165,66 @@ PARAMS = {
 
 response = falcon.command('queryCombinedPreventionPolicies', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### performPreventionPoliciesAction
 Perform the specified action on the Prevention Policies specified in the request
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.perform_policies_action(action_name='string', body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.performPreventionPoliciesAction(action_name='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'action_name': 'string'
@@ -116,27 +236,65 @@ BODY = {
 
 response = falcon.command('performPreventionPoliciesAction', parameters=PARAMS, body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### setPreventionPoliciesPrecedence
 Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.set_policies_precedence(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.setPreventionPoliciesPrecedence(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -144,53 +302,125 @@ BODY = {
 
 response = falcon.command('setPreventionPoliciesPrecedence', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### getPreventionPolicies
 Retrieve a set of Prevention Policies by specifying their IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Prevention Policies to return |
+
 #### Usage
-##### Uber class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.prevention_policy import PreventionPolicy
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getPreventionPolicies', ids=IDS)
+response = falcon.get_policies(ids=id_list)
 print(response)
-falcon.deauthenticate()
+
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getPreventionPolicies(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('getPreventionPolicies', ids=id_list)
+print(response)
+```
+
 ### createPreventionPolicies
 Create Prevention Policies by specifying details about the policy to create
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_policies(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.createPreventionPolicies(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -198,53 +428,125 @@ BODY = {
 
 response = falcon.command('createPreventionPolicies', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### deletePreventionPolicies
 Delete a set of Prevention Policies by specifying their IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Prevention Policies to delete |
+
 #### Usage
-##### Uber class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.prevention_policy import PreventionPolicy
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deletePreventionPolicies', ids=IDS)
+response = falcon.delete_policies(ids=id_list)
 print(response)
-falcon.deauthenticate()
+
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.deletePreventionPolicies(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('deletePreventionPolicies', ids=id_list)
+print(response)
+```
+
 ### updatePreventionPolicies
 Update Prevention Policies by specifying the ID of the policy and details to update
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_policies(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.updatePreventionPolicies(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -252,13 +554,14 @@ BODY = {
 
 response = falcon.command('updatePreventionPolicies', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -267,16 +570,55 @@ Search for members of a Prevention Policy in your environment by providing an FQ
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.query_policy_members(id='string',
+                                       filter='string',
+                                       offset=integer,
+                                       limit=integer,
+                                       sort='string'
+                                       )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.queryPreventionPolicyMembers(id='string',
+                                               filter='string',
+                                               offset=integer,
+                                               limit=integer,
+                                               sort='string'
+                                               )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'id': 'string',
@@ -288,13 +630,14 @@ PARAMS = {
 
 response = falcon.command('queryPreventionPolicyMembers', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryPreventionPolicies
 Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -302,16 +645,53 @@ Search for Prevention Policies in your environment by providing an FQL filter an
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.query_policies(filter='string',
+                                 offset=integer,
+                                 limit=integer,
+                                 sort='string'
+                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.prevention_policy import PreventionPolicy
+
+falcon = PreventionPolicy(client_id=falcon_client_id,
+                          client_secret=falcon_client_secret
+                          )
+
+response = falcon.queryPreventionPolicies(filter='string',
+                                          offset=integer,
+                                          limit=integer,
+                                          sort='string'
+                                          )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -322,5 +702,5 @@ PARAMS = {
 
 response = falcon.command('queryPreventionPolicies', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+

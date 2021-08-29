@@ -1,35 +1,69 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Overwatch Dashboard service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts) | Get the total number of detections pushed across all customers |
-| [AggregatesEventsCollections](#aggregateseventscollections) | Get OverWatch detection event collection info by providing an aggregate query |
-| [AggregatesEvents](#aggregatesevents) | Get aggregate OverWatch detection event info by providing an aggregate query |
-| [AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts) | Get the total number of incidents pushed across all customers |
-| [AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts) | Get the total number of OverWatch events across all customers |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [aggregates_detections_global_counts](#aggregatesdetectionsglobalcounts) | [AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts) | Get the total number of detections pushed across all customers |
+| [aggregates_events_collections](#aggregateseventscollections) | [AggregatesEventsCollections](#aggregateseventscollections) | Get OverWatch detection event collection info by providing an aggregate query |
+| [aggregates_events](#aggregatesevents) | [AggregatesEvents](#aggregatesevents) | Get aggregate OverWatch detection event info by providing an aggregate query |
+| [aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts) | [AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts) | Get the total number of incidents pushed across all customers |
+| [aggregates_events_global_counts](#aggregatesoweventsglobalcounts) | [AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts) | Get the total number of OverWatch events across all customers |
+
+
 ### AggregatesDetectionsGlobalCounts
 Get the total number of detections pushed across all customers
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __filter__ | query | _string_ | An FQL filter string |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.aggregates_detections_global_counts(filter='string')
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.AggregatesDetectionsGlobalCounts(filter='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string'
@@ -37,28 +71,66 @@ PARAMS = {
 
 response = falcon.command('AggregatesDetectionsGlobalCounts', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### AggregatesEventsCollections
 Get OverWatch detection event collection info by providing an aggregate query
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.aggregates_events_collections(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.AggregatesEventsCollections(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -66,28 +138,66 @@ BODY = {
 
 response = falcon.command('AggregatesEventsCollections', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### AggregatesEvents
 Get aggregate OverWatch detection event info by providing an aggregate query
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.aggregates_events(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.AggregatesEvents(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -95,28 +205,58 @@ BODY = {
 
 response = falcon.command('AggregatesEvents', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### AggregatesIncidentsGlobalCounts
 Get the total number of incidents pushed across all customers
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __filter__ | query | _string_ | An FQL filter string |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.aggregates_incidents_global_counts(filter='string')
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.AggregatesIncidentsGlobalCounts(filter='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string'
@@ -124,28 +264,58 @@ PARAMS = {
 
 response = falcon.command('AggregatesIncidentsGlobalCounts', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### AggregatesOWEventsGlobalCounts
 Get the total number of OverWatch events across all customers
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __filter__ | query | _string_ | An FQL filter string |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.aggregates_events_global_counts(filter='string')
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.overwatch_dashboard import OverwatchDashboard
+
+falcon = OverwatchDashboard(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.AggregatesOWEventsGlobalCounts(filter='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string'
@@ -153,5 +323,5 @@ PARAMS = {
 
 response = falcon.command('AggregatesOWEventsGlobalCounts', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+

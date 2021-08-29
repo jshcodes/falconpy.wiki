@@ -1,33 +1,58 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Quick Scan service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [GetScansAggregates](#getscansaggregates) | Get scans aggregations as specified via json in request body. |
-| [GetScans](#getscans) | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
-| [ScanSamples](#scansamples) | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
-| [QuerySubmissionsMixin0](#querysubmissionsmixin0) | Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_scans_aggregates](#getscansaggregates) | [GetScansAggregates](#getscansaggregates) | Get scans aggregations as specified via json in request body. |
+| [get_scans](#getscans) | [GetScans](#getscans) | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
+| [scan_samples](#scansamples) | [ScanSamples](#scansamples) | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
+| [query_submissions](#querysubmissionsmixin0) | [QuerySubmissionsMixin0](#querysubmissionsmixin0) | Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+
+
 ### GetScansAggregates
 Get scans aggregations as specified via json in request body.
 
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Service class example
-```python
-from falconpy import quick_scan as FalconScan
 
-falcon = FalconScan.Quick_Scan(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.get_scans_aggregates(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -37,15 +62,15 @@ response = falcon.GetScansAggregates(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -53,67 +78,107 @@ BODY = {
 
 response = falcon.command('GetScansAggregates', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### GetScans
 Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | ID of a submitted scan |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import quick_scan as FalconScan
+from falconpy.quick_scan import QuickScan
 
-falcon = FalconScan.Quick_Scan(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetScans(ids=IDS)
+response = falcon.get_scans(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetScans(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetScans', ids=IDS)
+response = falcon.command('GetScans', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### ScanSamples
 Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | Submit a batch of SHA256s for ml scanning. The samples must have been previously uploaded through `/samples/entities/samples/v3` |
-#### Usage
-##### Service class example
-```python
-from falconpy import quick_scan as FalconScan
 
-falcon = FalconScan.Quick_Scan(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.scan_samples(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -123,15 +188,15 @@ response = falcon.ScanSamples(body=BODY)
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -139,13 +204,14 @@ BODY = {
 
 response = falcon.command('ScanSamples', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### QuerySubmissionsMixin0
 Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria.
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -153,36 +219,53 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 | | __offset__ | query | _string_ | The offset to start retrieving submissions from. |
 | | __limit__ | query | _integer_ | Maximum number of volume IDs to return. Max: 5000. |
 | | __sort__ | query | _string_ | Sort order: `asc` or `desc`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import quick_scan as FalconScan
+from falconpy.quick_scan import QuickScan
 
-falcon = FalconScan.Quick_Scan(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
 
-PARAMS = {
-    'filter': 'string',
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string'
-}
-
-response = falcon.QuerySubmissionsMixin0(parameters=PARAMS)
+response = falcon.query_submissions(filter='string',
+                                    offset='string',
+                                    limit=integer,
+                                    sort='string'
+                                    )
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.quick_scan import QuickScan
+
+falcon = QuickScan(client_id=falcon_client_id,
+                   client_secret=falcon_client_secret
+                   )
+
+response = falcon.QuerySubmissionsMixin0(filter='string',
+                                         offset='string',
+                                         limit=integer,
+                                         sort='string'
+                                         )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -193,5 +276,5 @@ PARAMS = {
 
 response = falcon.command('QuerySubmissionsMixin0', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+

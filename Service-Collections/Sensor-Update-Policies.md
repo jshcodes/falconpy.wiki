@@ -1,45 +1,87 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Sensor Update Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-X%20No-red.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [revealUninstallToken](#revealuninstalltoken) | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
-| [queryCombinedSensorUpdateBuilds](#querycombinedsensorupdatebuilds) | Retrieve available builds for use with Sensor Update Policies |
-| [queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| [queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| [queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2) | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| [performSensorUpdatePoliciesAction](#performsensorupdatepoliciesaction) | Perform the specified action on the Sensor Update Policies specified in the request |
-| [setSensorUpdatePoliciesPrecedence](#setsensorupdatepoliciesprecedence) | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| [getSensorUpdatePolicies](#getsensorupdatepolicies) | Retrieve a set of Sensor Update Policies by specifying their IDs |
-| [createSensorUpdatePolicies](#createsensorupdatepolicies) | Create Sensor Update Policies by specifying details about the policy to create |
-| [deleteSensorUpdatePolicies](#deletesensorupdatepolicies) | Delete a set of Sensor Update Policies by specifying their IDs |
-| [updateSensorUpdatePolicies](#updatesensorupdatepolicies) | Update Sensor Update Policies by specifying the ID of the policy and details to update |
-| [getSensorUpdatePoliciesV2](#getsensorupdatepoliciesv2) | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
-| [createSensorUpdatePoliciesV2](#createsensorupdatepoliciesv2) | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
-| [updateSensorUpdatePoliciesV2](#updatesensorupdatepoliciesv2) | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
-| [querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| [querySensorUpdatePolicies](#querysensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [reveal_uninstall_token](#revealuninstalltoken) | [revealUninstallToken](#revealuninstalltoken) | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
+| [query_combined_builds](#querycombinedsensorupdatebuilds) | [queryCombinedSensorUpdateBuilds](#querycombinedsensorupdatebuilds) | Retrieve available builds for use with Sensor Update Policies |
+| [query_combined_policy_members](#querycombinedsensorupdatepolicymembers) | [queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| [query_combined_policies](#querycombinedsensorupdatepolicies) | [queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| [query_combined_policies_v2](#querycombinedsensorupdatepoliciesv2) | [queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2) | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| [perform_policies_action](#performsensorupdatepoliciesaction) | [performSensorUpdatePoliciesAction](#performsensorupdatepoliciesaction) | Perform the specified action on the Sensor Update Policies specified in the request |
+| [set_policies_precedence](#setsensorupdatepoliciesprecedence) | [setSensorUpdatePoliciesPrecedence](#setsensorupdatepoliciesprecedence) | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| [get_policies](#getsensorupdatepolicies) | [getSensorUpdatePolicies](#getsensorupdatepolicies) | Retrieve a set of Sensor Update Policies by specifying their IDs |
+| [create_policies](#createsensorupdatepolicies) | [createSensorUpdatePolicies](#createsensorupdatepolicies) | Create Sensor Update Policies by specifying details about the policy to create |
+| [delete_policies](#deletesensorupdatepolicies) | [deleteSensorUpdatePolicies](#deletesensorupdatepolicies) | Delete a set of Sensor Update Policies by specifying their IDs |
+| [update_policies](#updatesensorupdatepolicies) | [updateSensorUpdatePolicies](#updatesensorupdatepolicies) | Update Sensor Update Policies by specifying the ID of the policy and details to update |
+| [get_policies_v2](#getsensorupdatepoliciesv2) | [getSensorUpdatePoliciesV2](#getsensorupdatepoliciesv2) | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
+| [create_policies_v2](#createsensorupdatepoliciesv2) | [createSensorUpdatePoliciesV2](#createsensorupdatepoliciesv2) | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
+| [update_policies_v2](#updatesensorupdatepoliciesv2) | [updateSensorUpdatePoliciesV2](#updatesensorupdatepoliciesv2) | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
+| [query_policy_members](#querysensorupdatepolicymembers) | [querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers) | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| [query_policies](#querysensorupdatepolicies) | [querySensorUpdatePolicies](#querysensorupdatepolicies) | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+
+
 ### revealUninstallToken
 Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.reveal_uninstall_token(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.revealUninstallToken(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -47,27 +89,57 @@ BODY = {
 
 response = falcon.command('revealUninstallToken', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryCombinedSensorUpdateBuilds
 Retrieve available builds for use with Sensor Update Policies
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __platform__ | query | _string_ | The platform to return builds for |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_combined_builds(platform='string')
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.queryCombinedSensorUpdateBuilds(platform='string')
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'platform': 'string'
@@ -75,13 +147,14 @@ PARAMS = {
 
 response = falcon.command('queryCombinedSensorUpdateBuilds', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryCombinedSensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -90,16 +163,55 @@ Search for members of a Sensor Update Policy in your environment by providing an
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_combined_policy_members(id='string',
+                                                filter='string',
+                                                offset=integer,
+                                                limit=integer,
+                                                sort='string'
+                                                )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.queryCombinedSensorUpdatePolicyMembers(id='string',
+                                                         filter='string',
+                                                         offset=integer,
+                                                         limit=integer,
+                                                         sort='string'
+                                                         )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'id': 'string',
@@ -111,13 +223,14 @@ PARAMS = {
 
 response = falcon.command('queryCombinedSensorUpdatePolicyMembers', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryCombinedSensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -125,16 +238,53 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_combined_policies(filter='string',
+                                          offset=integer,
+                                          limit=integer,
+                                          sort='string'
+                                          )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.queryCombinedSensorUpdatePolicies(filter='string',
+                                                    offset=integer,
+                                                    limit=integer,
+                                                    sort='string'
+                                                    )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -145,13 +295,14 @@ PARAMS = {
 
 response = falcon.command('queryCombinedSensorUpdatePolicies', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryCombinedSensorUpdatePoliciesV2
 Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -159,16 +310,53 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_combined_policies_v2(filter='string',
+                                             offset=integer,
+                                             limit=integer,
+                                             sort='string'
+                                             )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.queryCombinedSensorUpdatePoliciesV2(filter='string',
+                                                      offset=integer,
+                                                      limit=integer,
+                                                      sort='string'
+                                                      )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -179,28 +367,66 @@ PARAMS = {
 
 response = falcon.command('queryCombinedSensorUpdatePoliciesV2', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### performSensorUpdatePoliciesAction
 Perform the specified action on the Sensor Update Policies specified in the request
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.perform_policies_action(action_name='string', body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.performSensorUpdatePoliciesAction(action_name='string', body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'action_name': 'string'
@@ -212,27 +438,65 @@ BODY = {
 
 response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS, body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### setSensorUpdatePoliciesPrecedence
 Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.set_policies_precedence(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.setSensorUpdatePoliciesPrecedence(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -240,53 +504,125 @@ BODY = {
 
 response = falcon.command('setSensorUpdatePoliciesPrecedence', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### getSensorUpdatePolicies
 Retrieve a set of Sensor Update Policies by specifying their IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to return |
+
 #### Usage
-##### Uber class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getSensorUpdatePolicies', ids=IDS)
+response = falcon.get_policies(ids=id_list)
 print(response)
-falcon.deauthenticate()
+
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getSensorUpdatePolicies(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('getSensorUpdatePolicies', ids=id_list)
+print(response)
+```
+
 ### createSensorUpdatePolicies
 Create Sensor Update Policies by specifying details about the policy to create
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_policies(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.createSensorUpdatePolicies(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -294,53 +630,125 @@ BODY = {
 
 response = falcon.command('createSensorUpdatePolicies', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### deleteSensorUpdatePolicies
 Delete a set of Sensor Update Policies by specifying their IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to delete |
+
 #### Usage
-##### Uber class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deleteSensorUpdatePolicies', ids=IDS)
+response = falcon.delete_policies(ids=id_list)
 print(response)
-falcon.deauthenticate()
+
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.deleteSensorUpdatePolicies(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('deleteSensorUpdatePolicies', ids=id_list)
+print(response)
+```
+
 ### updateSensorUpdatePolicies
 Update Sensor Update Policies by specifying the ID of the policy and details to update
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_policies(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.updateSensorUpdatePolicies(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -348,53 +756,125 @@ BODY = {
 
 response = falcon.command('updateSensorUpdatePolicies', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### getSensorUpdatePoliciesV2
 Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to return |
+
 #### Usage
-##### Uber class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getSensorUpdatePoliciesV2', ids=IDS)
+response = falcon.get_policies_v2(ids=id_list)
 print(response)
-falcon.deauthenticate()
+
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getSensorUpdatePoliciesV2(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('getSensorUpdatePoliciesV2', ids=id_list)
+print(response)
+```
+
 ### createSensorUpdatePoliciesV2
 Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.create_policies_v2(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.createSensorUpdatePoliciesV2(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -402,27 +882,65 @@ BODY = {
 
 response = falcon.command('createSensorUpdatePoliciesV2', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### updateSensorUpdatePoliciesV2
 Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ 
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.update_policies_v2(body=BODY)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+BODY = {
+    'Body Payload': 'See body description above'
+}
+
+response = falcon.updateSensorUpdatePoliciesV2(body=BODY)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 BODY = {
     'Body Payload': 'See body description above'
@@ -430,13 +948,14 @@ BODY = {
 
 response = falcon.command('updateSensorUpdatePoliciesV2', body=BODY)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### querySensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -445,16 +964,55 @@ Search for members of a Sensor Update Policy in your environment by providing an
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_policy_members(id='string',
+                                       filter='string',
+                                       offset=integer,
+                                       limit=integer,
+                                       sort='string'
+                                       )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.querySensorUpdatePolicyMembers(id='string',
+                                                 filter='string',
+                                                 offset=integer,
+                                                 limit=integer,
+                                                 sort='string'
+                                                 )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'id': 'string',
@@ -466,13 +1024,14 @@ PARAMS = {
 
 response = falcon.command('querySensorUpdatePolicyMembers', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### querySensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -480,16 +1039,53 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 | | __offset__ | query | _integer_ | The offset to start retrieving records from |
 | | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
 | | __sort__ | query | _string_ | The property to sort by |
-#### Usage
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.query_policies(filter='string',
+                                 offset=integer,
+                                 limit=integer,
+                                 sort='string'
+                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sensor_update_policies import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id=falcon_client_id,
+                            client_secret=falcon_client_secret
+                            )
+
+response = falcon.querySensorUpdatePolicies(filter='string',
+                                            offset=integer,
+                                            limit=integer,
+                                            sort='string'
+                                            )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'filter': 'string',
@@ -500,5 +1096,5 @@ PARAMS = {
 
 response = falcon.command('querySensorUpdatePolicies', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+

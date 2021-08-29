@@ -1,196 +1,215 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Sample Uploads service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [GetSampleV3](#getsamplev3) | Retrieves the file associated with the given ID (SHA256) |
-| [UploadSampleV3](#uploadsamplev3) | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
-| [DeleteSampleV3](#deletesamplev3) | Removes a sample, including file, meta and submissions from the collection |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_sample](#getsamplev3) | [GetSampleV3](#getsamplev3) | Retrieves the file associated with the given ID (SHA256) |
+| [upload_sample](#uploadsamplev3) | [UploadSampleV3](#uploadsamplev3) | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
+| [delete_sample](#deletesamplev3) | [DeleteSampleV3](#deletesamplev3) | Removes a sample, including file, meta and submissions from the collection |
+
+
 ### GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
 
 #### Content-Type
 - Produces: _application/octet-stream_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
-| | __password_protected__ | query | _string_ | Flag whether the sample should be zipped and password protected with pass='infected' |
+| | __password_protected__ | query | _boolean_ | Flag whether the sample should be zipped and password protected with pass='infected' |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import sample_uploads as FalconSamples
+from falconpy.sample_uploads import SampleUploads
 
-falcon = FalconSamples.Sample_Uploads(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
 
-PARAMS = {
-    'password_protected': 'string'
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
-
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.GetSampleV3(parameters=PARAMS, headers=HEADERS, ids=IDS)
+response = falcon.get_sample(password_protected=boolean, ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sample_uploads import SampleUploads
+
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetSampleV3(password_protected=boolean, ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
-    'password_protected': 'string'
+    'password_protected': boolean
 }
 
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.command('GetSampleV3', parameters=PARAMS, headers=HEADERS, ids=IDS)
+response = falcon.command('GetSampleV3', parameters=PARAMS, ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### UploadSampleV3
 Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint.
 
 #### Content-Type
-- Consumes: _application/octet-stream_
+- Consumes: _multipart/form-data_
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X-CS-USERUUID__ | header | _string_ | User UUID |
-| :white_check_mark: | __body__ | body | _string_ | Content of the uploaded sample in binary format. For example, use `--data-binary @$FILE_PATH` when using cURL. Max file size: 100 MB.  Accepted file formats:  - Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc. - Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` - PDF - APK - Executable JAR - Windows script component: `.sct` - Windows shortcut: `.lnk` - Windows help: `.chm` - HTML application: `.hta` - Windows script file: `.wsf` - Javascript: `.js` - Visual Basic: `.vbs`,  `.vbe` - Shockwave Flash: `.swf` - Perl: `.pl` - Powershell: `.ps1`, `.psd1`, `.psm1` - Scalable vector graphics: `.svg` - Python: `.py` - Linux ELF executables - Email files: MIME RFC 822 `.eml`, Outlook `.msg`. |
-| :white_check_mark: | __upfile__ | formData | _file_ | The binary file. |
-| :white_check_mark: | __file_name__ | query | _string_ | Name of the file. |
-| | __comment__ | query | _string_ | A descriptive comment to identify the file for other users. |
-| | __is_confidential__ | query | _boolean_ | Defines visibility of this file in Falcon MalQuery, either via the API or the Falcon console.  - `true`: File is only shown to users within your customer account - `false`: File can be seen by other CrowdStrike customers   Default: `true`. |
+| :white_check_mark: | __sample__ | formData | _file_ | Content of the uploaded sample in binary format. For example, use `--data-binary @$FILE_PATH` when using cURL. Max file size: 256 MB.  Accepted file formats:  - Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc. - Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` - PDF - APK - Executable JAR - Windows script component: `.sct` - Windows shortcut: `.lnk` - Windows help: `.chm` - HTML application: `.hta` - Windows script file: `.wsf` - Javascript: `.js` - Visual Basic: `.vbs`,  `.vbe` - Shockwave Flash: `.swf` - Perl: `.pl` - Powershell: `.ps1`, `.psd1`, `.psm1` - Scalable vector graphics: `.svg` - Python: `.py` - Linux ELF executables - Email files: MIME RFC 822 `.eml`, Outlook `.msg`. |
+| :white_check_mark: | __file_name__ | formData | _string_ | Name of the file. |
+| | __comment__ | formData | _string_ | A descriptive comment to identify the file for other users. |
+| | __is_confidential__ | formData | _boolean_ | Defines visibility of this file in Falcon MalQuery, either via the API or the Falcon console.  - `true`: File is only shown to users within your customer account - `false`: File can be seen by other CrowdStrike customers   Default: `true`. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import sample_uploads as FalconSamples
+from falconpy.sample_uploads import SampleUploads
 
-falcon = FalconSamples.Sample_Uploads(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
 
-PARAMS = {
+PAYLOAD = {
     'file_name': 'string',
     'comment': 'string',
     'is_confidential': boolean
 }
 
-BODY = {
-    'Body Payload': 'See body description above'
-}
-
-FILENAME = 'testfile.jpg'
-PAYLOAD = open(FILENAME, 'rb').read()
-
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
-
-response = falcon.UploadSampleV3(parameters=PARAMS, body=BODY, data=PAYLOAD, file_name=FILENAME, content_type='application/octet-stream', headers=HEADERS)
+response = falcon.upload_sample(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sample_uploads import SampleUploads
+
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
+
+PAYLOAD = {
+    'file_name': 'string',
+    'comment': 'string',
+    'is_confidential': boolean
+}
+
+response = falcon.UploadSampleV3(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-PARAMS = {
+PAYLOAD = {
     'file_name': 'string',
     'comment': 'string',
     'is_confidential': boolean
 }
 
-BODY = {
-    'Body Payload': 'See body description above'
-}
-
-FILENAME = 'testfile.jpg'
-PAYLOAD = open(FILENAME, 'rb').read()
-
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
-
-response = falcon.command('UploadSampleV3', parameters=PARAMS, body=BODY, data=PAYLOAD, file_name=FILENAME, content_type='application/octet-stream', headers=HEADERS)
+response = falcon.command('UploadSampleV3', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
-falcon.deauthenticate()
 ```
+
 ### DeleteSampleV3
 Removes a sample, including file, meta and submissions from the collection
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X-CS-USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import sample_uploads as FalconSamples
+from falconpy.sample_uploads import SampleUploads
 
-falcon = FalconSamples.Sample_Uploads(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
 
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.DeleteSampleV3(headers=HEADERS, ids=IDS)
+response = falcon.delete_sample(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.sample_uploads import SampleUploads
+
+falcon = SampleUploads(client_id=falcon_client_id,
+                       client_secret=falcon_client_secret
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteSampleV3(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-HEADERS = {
-    'X-CS-USERUUID': 'string'
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-IDS = 'ID1,ID2,ID3'
-
-response = falcon.command('DeleteSampleV3', headers=HEADERS, ids=IDS)
+response = falcon.command('DeleteSampleV3', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+

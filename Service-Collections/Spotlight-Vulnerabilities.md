@@ -1,58 +1,143 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
 # Using the Spotlight Vulnerabilities service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+
 ## Table of Contents
-| API Function | Description |
-| :--- | :--- |
-| [getVulnerabilities](#getvulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
-| [queryVulnerabilities](#queryvulnerabilities) | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+| Method | Operation ID | Description |
+| :--- | :--- | :--- |
+| [get_remediations_v2](#getremediationsv2) | [getRemediationsV2](#getremediationsv2) | Get details on remediation by providing one or more IDs |
+| [get_vulnerabilities](#getvulnerabilities) | [getVulnerabilities](#getvulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
+| [query_vulnerabilities](#queryvulnerabilities) | [queryVulnerabilities](#queryvulnerabilities) | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+
+
+### getRemediationsV2
+Get details on remediation by providing one or more IDs
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __ids__ | query | array (_string_) | One or more remediation IDs |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_remediations_v2(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getRemediationsV2(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command('getRemediationsV2', ids=id_list)
+print(response)
+```
+
 ### getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | One or more vulnerability IDs (max: 400). Find vulnerability IDs with GET /spotlight/queries/vulnerabilities/v1 |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import spotlight_vulnerabilities as FalconSV
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = FalconSV.Sensor_Vulnerabilities(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.getVulnerabilities(ids=IDS)
+response = falcon.get_vulnerabilities(ids=id_list)
 print(response)
 
 ```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getVulnerabilities(ids=id_list)
+print(response)
+
+```
+
 ##### Uber class example
+
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
-IDS = 'ID1,ID2,ID3'
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getVulnerabilities', ids=IDS)
+response = falcon.command('getVulnerabilities', ids=id_list)
 print(response)
-falcon.deauthenticate()
 ```
+
 ### queryVulnerabilities
 Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria
 
 #### Content-Type
 - Produces: _application/json_
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -60,36 +145,53 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 | | __limit__ | query | _integer_ | The number of items to return in this response (default: 100, max: 400). Use with the after parameter to manage pagination of results. |
 | | __sort__ | query | _string_ | Sort vulnerabilities by their properties. Common sort options include:  <ul><li>created_timestamp|desc</li><li>closed_timestamp|asc</li></ul> |
 | :white_check_mark: | __filter__ | query | _string_ | Filter items using a query in Falcon Query Language (FQL). Wildcards * are unsupported.   Common filter options include:  <ul><li>created_timestamp:>'2019-11-25T22:36:12Z'</li><li>closed_timestamp:>'2019-11-25T22:36:12Z'</li><li>aid:'8e7656b27d8c49a34a1af416424d6231'</li></ul> |
+
 #### Usage
-##### Service class example
+
+##### Service class example (PEP8 syntax)
+
 ```python
-from falconpy import spotlight_vulnerabilities as FalconSV
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = FalconSV.Sensor_Vulnerabilities(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
 
-PARAMS = {
-    'after': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
-}
-
-response = falcon.queryVulnerabilities(parameters=PARAMS)
+response = falcon.query_vulnerabilities(after='string',
+                                        limit=integer,
+                                        sort='string',
+                                        filter='string'
+                                        )
 print(response)
 
 ```
-##### Uber class example
-```python
-from falconpy import api_complete as FalconSDK
 
-falcon = FalconSDK.APIHarness(creds={
-      'client_id': falcon_client_id,
-      'client_secret': falcon_client_secret
-   }
-)
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+
+falcon = SensorVulnerabilities(client_id=falcon_client_id,
+                               client_secret=falcon_client_secret
+                               )
+
+response = falcon.queryVulnerabilities(after='string',
+                                       limit=integer,
+                                       sort='string',
+                                       filter='string'
+                                       )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id=falcon_client_id,
+                    client_secret=falcon_client_secret
+                    )
 
 PARAMS = {
     'after': 'string',
@@ -100,5 +202,5 @@ PARAMS = {
 
 response = falcon.command('queryVulnerabilities', parameters=PARAMS)
 print(response)
-falcon.deauthenticate()
 ```
+
