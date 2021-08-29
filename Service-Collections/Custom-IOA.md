@@ -43,7 +43,7 @@ Get pattern severities by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -59,7 +59,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -75,7 +75,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -103,7 +103,7 @@ Get platforms by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -119,7 +119,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -135,7 +135,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -163,7 +163,7 @@ Get rule groups by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -179,7 +179,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -195,7 +195,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -224,7 +224,7 @@ Create a rule group for a platform with a name and an optional description. Retu
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -242,7 +242,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -260,7 +260,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -291,7 +291,7 @@ Delete rule groups by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -307,7 +307,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -323,7 +323,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -356,7 +356,7 @@ Update a rule group. The following properties can be modified: name, description
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -374,7 +374,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -392,7 +392,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -422,7 +422,7 @@ Get rule types by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -438,7 +438,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -454,7 +454,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -483,7 +483,7 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -501,7 +501,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -519,7 +519,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -549,7 +549,7 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -565,7 +565,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -581,7 +581,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -610,7 +610,7 @@ Create a rule within a rule group. Returns the rule.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -628,7 +628,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -646,7 +646,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -678,7 +678,7 @@ Delete rules from a rule group by ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -694,7 +694,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -710,7 +710,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -744,7 +744,7 @@ Update rules within a rule group. Return the updated rules.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -762,7 +762,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -780,7 +780,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -811,7 +811,7 @@ Validates field values and checks for matches if a test string is provided.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -829,7 +829,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -847,7 +847,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -878,7 +878,7 @@ Get all pattern severity IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -892,7 +892,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -906,7 +906,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -938,7 +938,7 @@ Get all platform IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -952,7 +952,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -966,7 +966,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1001,7 +1001,7 @@ Find all rule groups matching the query with optional filter.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1020,7 +1020,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1039,7 +1039,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1077,7 +1077,7 @@ Finds all rule group IDs matching the query with optional filter.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1096,7 +1096,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1115,7 +1115,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1150,7 +1150,7 @@ Get all rule type IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1164,7 +1164,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1178,7 +1178,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1213,7 +1213,7 @@ Finds all rule IDs matching the query with optional filter.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1232,7 +1232,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.custom_ioa import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
@@ -1251,7 +1251,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

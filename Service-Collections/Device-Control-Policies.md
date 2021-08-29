@@ -38,7 +38,7 @@ Search for members of a Device Control Policy in your environment by providing a
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -57,7 +57,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -76,7 +76,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -113,7 +113,7 @@ Search for Device Control Policies in your environment by providing an FQL filte
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -131,7 +131,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -149,7 +149,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -183,7 +183,7 @@ Perform the specified action on the Device Control Policies specified in the req
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -201,7 +201,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -219,7 +219,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -253,7 +253,7 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -271,7 +271,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -289,7 +289,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -319,7 +319,7 @@ Retrieve a set of Device Control Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -335,7 +335,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -351,7 +351,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -379,7 +379,7 @@ Create Device Control Policies by specifying details about the policy to create
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -397,7 +397,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -415,7 +415,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -445,7 +445,7 @@ Delete a set of Device Control Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -461,7 +461,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -477,7 +477,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -505,7 +505,7 @@ Update Device Control Policies by specifying the ID of the policy and details to
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -523,7 +523,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -541,7 +541,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -575,7 +575,7 @@ Search for members of a Device Control Policy in your environment by providing a
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -594,7 +594,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -613,7 +613,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -650,7 +650,7 @@ Search for Device Control Policies in your environment by providing an FQL filte
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -668,7 +668,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
@@ -686,7 +686,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

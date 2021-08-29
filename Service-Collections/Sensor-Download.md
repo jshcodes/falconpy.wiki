@@ -33,7 +33,7 @@ Get sensor installer details by provided query
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -51,7 +51,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -69,7 +69,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -103,7 +103,7 @@ Download sensor installer by SHA256 ID
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -117,7 +117,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -131,7 +131,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -162,7 +162,7 @@ Get sensor installer details by provided SHA256 IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -178,7 +178,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -194,7 +194,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -220,7 +220,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -234,7 +234,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -248,7 +248,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -278,7 +278,7 @@ Get sensor installer IDs by provided query
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -296,7 +296,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_download import SensorDownload
 
 falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
@@ -314,7 +314,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

@@ -29,7 +29,7 @@ Get a set of IOA Exclusions by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -45,7 +45,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -61,7 +61,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -89,7 +89,7 @@ Create the IOA exclusions
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -107,7 +107,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -125,7 +125,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -156,7 +156,7 @@ Delete the IOA exclusions by id
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -172,7 +172,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -188,7 +188,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -220,7 +220,7 @@ Update the IOA exclusions
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -238,7 +238,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -256,7 +256,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -289,7 +289,7 @@ Search for IOA exclusions.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -307,7 +307,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.ioa_exclusions import IOAExclusions
 
 falcon = IOAExclusions(client_id="API_CLIENT_ID_HERE",
@@ -325,7 +325,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

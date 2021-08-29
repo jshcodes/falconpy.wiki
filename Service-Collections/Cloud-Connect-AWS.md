@@ -37,7 +37,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -55,7 +55,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -73,7 +73,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -104,7 +104,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -118,7 +118,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -132,7 +132,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -159,7 +159,7 @@ Retrieve a set of AWS Accounts by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -175,7 +175,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -191,7 +191,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -221,7 +221,7 @@ Provision AWS Accounts by specifying details about the accounts to provision
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -239,7 +239,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -257,7 +257,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -292,7 +292,7 @@ Delete a set of AWS Accounts by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -308,7 +308,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -324,7 +324,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -353,7 +353,7 @@ Update AWS Accounts by specifying the ID of the account and details to update
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -371,7 +371,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -389,7 +389,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -420,7 +420,7 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -438,7 +438,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -456,7 +456,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -487,7 +487,7 @@ Performs an Access Verification check on the specified AWS Account IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -503,7 +503,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -519,7 +519,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -551,7 +551,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -569,7 +569,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
@@ -587,7 +587,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

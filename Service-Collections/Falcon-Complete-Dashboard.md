@@ -39,7 +39,7 @@ Retrieve aggregate allowlist ticket values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -57,7 +57,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -75,7 +75,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -106,7 +106,7 @@ Retrieve aggregate blocklist ticket values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -124,7 +124,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -142,7 +142,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -173,7 +173,7 @@ Retrieve aggregate detection values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -191,7 +191,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -209,7 +209,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -240,7 +240,7 @@ Retrieve aggregate host/devices count based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -258,7 +258,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -276,7 +276,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -307,7 +307,7 @@ Retrieve aggregate escalation ticket values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -325,7 +325,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -343,7 +343,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -374,7 +374,7 @@ Retrieve aggregate incident values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -392,7 +392,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -410,7 +410,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -441,7 +441,7 @@ Retrieve aggregate remediation ticket values based on the matched filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -459,7 +459,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -477,7 +477,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -511,7 +511,7 @@ Retrieve allowlist tickets that match the provided filter criteria with scrollin
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -529,7 +529,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -547,7 +547,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -584,7 +584,7 @@ Retrieve block listtickets that match the provided filter criteria with scrollin
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -602,7 +602,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -620,7 +620,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -657,7 +657,7 @@ Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolli
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -675,7 +675,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -693,7 +693,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -730,7 +730,7 @@ Retrieve device count collection Ids that match the provided FQL filter, criteri
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -748,7 +748,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -766,7 +766,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -803,7 +803,7 @@ Retrieve escalation tickets that match the provided filter criteria with scrolli
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -821,7 +821,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -839,7 +839,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -876,7 +876,7 @@ Retrieve incidents that match the provided filter criteria with scrolling enable
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -894,7 +894,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -912,7 +912,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -949,7 +949,7 @@ Retrieve remediation tickets that match the provided filter criteria with scroll
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -967,7 +967,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
@@ -985,7 +985,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

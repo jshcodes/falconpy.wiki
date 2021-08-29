@@ -29,7 +29,7 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.event_streams import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
@@ -45,7 +45,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.event_streams import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
@@ -61,7 +61,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -96,7 +96,7 @@ Discover all event streams in your environment
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.event_streams import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
@@ -110,7 +110,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.event_streams import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
@@ -124,7 +124,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

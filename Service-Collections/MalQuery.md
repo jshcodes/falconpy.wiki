@@ -30,7 +30,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -44,7 +44,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -58,7 +58,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -85,7 +85,7 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -103,7 +103,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -121,7 +121,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -151,7 +151,7 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -167,7 +167,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -183,7 +183,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -211,7 +211,7 @@ Retrieve indexed files metadata by their hash
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -227,7 +227,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -243,7 +243,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -271,7 +271,7 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -287,7 +287,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -303,7 +303,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -331,7 +331,7 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -347,7 +347,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -363,7 +363,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -392,7 +392,7 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -410,7 +410,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -428,7 +428,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -459,7 +459,7 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -477,7 +477,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -495,7 +495,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -526,7 +526,7 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -544,7 +544,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.malquery import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
@@ -562,7 +562,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

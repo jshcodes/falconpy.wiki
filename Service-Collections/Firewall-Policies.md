@@ -38,7 +38,7 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -57,7 +57,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -76,7 +76,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -113,7 +113,7 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -131,7 +131,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -149,7 +149,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -183,7 +183,7 @@ Perform the specified action on the Firewall Policies specified in the request
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -201,7 +201,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -219,7 +219,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -253,7 +253,7 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -271,7 +271,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -289,7 +289,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -319,7 +319,7 @@ Retrieve a set of Firewall Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -335,7 +335,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -351,7 +351,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -380,7 +380,7 @@ Create Firewall Policies by specifying details about the policy to create
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -398,7 +398,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -416,7 +416,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -450,7 +450,7 @@ Delete a set of Firewall Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -466,7 +466,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -482,7 +482,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -510,7 +510,7 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -528,7 +528,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -546,7 +546,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -580,7 +580,7 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -599,7 +599,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -618,7 +618,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -655,7 +655,7 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -673,7 +673,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_policies import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
@@ -691,7 +691,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

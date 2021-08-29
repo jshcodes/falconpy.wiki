@@ -40,7 +40,7 @@ Reveals an uninstall token for a specific device. To retrieve the bulk maintenan
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -58,7 +58,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -76,7 +76,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -106,7 +106,7 @@ Retrieve available builds for use with Sensor Update Policies
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -120,7 +120,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -134,7 +134,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -168,7 +168,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -187,7 +187,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -206,7 +206,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -243,7 +243,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -261,7 +261,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -279,7 +279,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -315,7 +315,7 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -333,7 +333,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -351,7 +351,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -385,7 +385,7 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -403,7 +403,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -421,7 +421,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -455,7 +455,7 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -473,7 +473,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -491,7 +491,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -521,7 +521,7 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -537,7 +537,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -553,7 +553,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -581,7 +581,7 @@ Create Sensor Update Policies by specifying details about the policy to create
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -599,7 +599,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -617,7 +617,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -647,7 +647,7 @@ Delete a set of Sensor Update Policies by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -663,7 +663,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -679,7 +679,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -707,7 +707,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -725,7 +725,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -743,7 +743,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -773,7 +773,7 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -789,7 +789,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -805,7 +805,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -833,7 +833,7 @@ Create Sensor Update Policies by specifying details about the policy to create w
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -851,7 +851,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -869,7 +869,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -899,7 +899,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -917,7 +917,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -935,7 +935,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -969,7 +969,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -988,7 +988,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -1007,7 +1007,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1044,7 +1044,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -1062,7 +1062,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
@@ -1080,7 +1080,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

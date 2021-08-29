@@ -45,7 +45,7 @@ Get aggregates on session data.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -63,7 +63,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -81,7 +81,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -113,7 +113,7 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -131,7 +131,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -149,7 +149,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -186,7 +186,7 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -204,7 +204,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -222,7 +222,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -259,7 +259,7 @@ Retrieves the status of the specified batch get command.  Will return successful
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -276,7 +276,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -293,7 +293,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -327,7 +327,7 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -345,7 +345,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -363,7 +363,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -400,7 +400,7 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -418,7 +418,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -436,7 +436,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -473,7 +473,7 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -491,7 +491,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -509,7 +509,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -545,7 +545,7 @@ Get status of an executed active-responder command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -559,7 +559,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -573,7 +573,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -604,7 +604,7 @@ Execute an active responder command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -622,7 +622,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -640,7 +640,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -671,7 +671,7 @@ Get status of an executed command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -685,7 +685,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -699,7 +699,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -730,7 +730,7 @@ Execute a command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -748,7 +748,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -766,7 +766,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -798,7 +798,7 @@ Get RTR extracted file contents for specified session and sha256.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -815,7 +815,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -832,7 +832,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -864,7 +864,7 @@ Get a list of files for the specified RTR session.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -878,7 +878,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -892,7 +892,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -923,7 +923,7 @@ Delete a RTR session file.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -939,7 +939,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -955,7 +955,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -987,7 +987,7 @@ Get queued session metadata by session ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1005,7 +1005,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1023,7 +1023,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1054,7 +1054,7 @@ Delete a queued session command
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1068,7 +1068,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1082,7 +1082,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1113,7 +1113,7 @@ Refresh a session timeout on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1131,7 +1131,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1149,7 +1149,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1179,7 +1179,7 @@ Get session metadata by session id.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1197,7 +1197,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1215,7 +1215,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1245,7 +1245,7 @@ Initialize a new session with the RTR cloud.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1263,7 +1263,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1281,7 +1281,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1311,7 +1311,7 @@ Delete a session.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1325,7 +1325,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1339,7 +1339,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1372,7 +1372,7 @@ Get a list of session_ids.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1390,7 +1390,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
@@ -1408,7 +1408,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

@@ -28,7 +28,7 @@ Retrieves the file associated with the given ID (SHA256)
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -44,7 +44,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -60,7 +60,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -96,7 +96,7 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -116,7 +116,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -136,7 +136,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -168,7 +168,7 @@ Removes a sample, including file, meta and submissions from the collection
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -184,7 +184,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.sample_uploads import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
@@ -200,7 +200,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

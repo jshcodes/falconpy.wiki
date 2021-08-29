@@ -37,7 +37,7 @@ Search for members of a Host Group in your environment by providing an FQL filte
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -56,7 +56,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -75,7 +75,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -112,7 +112,7 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -130,7 +130,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -148,7 +148,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -182,7 +182,7 @@ Perform the specified action on the Host Groups specified in the request
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -200,7 +200,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -218,7 +218,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -252,7 +252,7 @@ Retrieve a set of Host Groups by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -268,7 +268,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -284,7 +284,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -312,7 +312,7 @@ Create Host Groups by specifying details about the group to create
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -330,7 +330,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -348,7 +348,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -378,7 +378,7 @@ Delete a set of Host Groups by specifying their IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -394,7 +394,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -410,7 +410,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -438,7 +438,7 @@ Update Host Groups by specifying the ID of the group and details to update
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -456,7 +456,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -474,7 +474,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -508,7 +508,7 @@ Search for members of a Host Group in your environment by providing an FQL filte
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -527,7 +527,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -546,7 +546,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -583,7 +583,7 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -601,7 +601,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.host_group import HostGroup
 
 falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
@@ -619,7 +619,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

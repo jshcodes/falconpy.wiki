@@ -50,7 +50,7 @@ Returns information about the current status of an AWS account.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -73,7 +73,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -96,7 +96,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -137,7 +137,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -155,7 +155,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -173,7 +173,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -205,7 +205,7 @@ Deletes an existing AWS account or organization in our system.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -221,7 +221,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -237,7 +237,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -273,7 +273,7 @@ Patches a existing account in our system for a customer.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -291,7 +291,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -309,7 +309,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -337,7 +337,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -351,7 +351,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -365,7 +365,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -388,7 +388,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -402,7 +402,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -416,7 +416,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -447,7 +447,7 @@ Return information about Azure account registration
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -468,7 +468,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -489,7 +489,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -525,7 +525,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -543,7 +543,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -561,7 +561,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -592,7 +592,7 @@ Deletes an Azure subscription from the system.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -608,7 +608,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -624,7 +624,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -655,7 +655,7 @@ Update an Azure service account in our system by with the user-created client_id
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -673,7 +673,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -691,7 +691,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -727,7 +727,7 @@ Update an Azure default subscription_id in our system for given tenant_id
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -741,7 +741,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -755,7 +755,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -786,7 +786,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -800,7 +800,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -814,7 +814,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -854,7 +854,7 @@ For CSPM IOA events, gets list of IOA events.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -878,7 +878,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -902,7 +902,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -951,7 +951,7 @@ For CSPM IOA users, gets list of IOA users.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -972,7 +972,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -993,7 +993,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1030,7 +1030,7 @@ Given a policy ID, returns detailed policy information.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1046,7 +1046,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1062,7 +1062,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1093,7 +1093,7 @@ Returns information about current policy settings.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1110,7 +1110,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1127,7 +1127,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1160,7 +1160,7 @@ Updates a policy setting - can be used to override policy severity or to disable
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1178,7 +1178,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1196,7 +1196,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1227,7 +1227,7 @@ Returns scan schedule configuration for one or more cloud platforms.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1241,7 +1241,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1255,7 +1255,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1289,7 +1289,7 @@ Updates scan schedule configuration for one or more cloud platforms.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1307,7 +1307,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.cspm_registration import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
@@ -1325,7 +1325,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

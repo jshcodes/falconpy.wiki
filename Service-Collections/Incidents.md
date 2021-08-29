@@ -34,7 +34,7 @@ Query environment wide CrowdScore and return the entity data
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -52,7 +52,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -70,7 +70,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -104,7 +104,7 @@ Get details on behaviors by providing behavior IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -122,7 +122,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -140,7 +140,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -171,7 +171,7 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -189,7 +189,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -207,7 +207,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -238,7 +238,7 @@ Get details on incidents by providing incident IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -256,7 +256,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -274,7 +274,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -308,7 +308,7 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -326,7 +326,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -344,7 +344,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -381,7 +381,7 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -399,7 +399,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.incidents import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
@@ -417,7 +417,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

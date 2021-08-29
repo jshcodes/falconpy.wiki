@@ -38,7 +38,7 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -56,7 +56,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -74,7 +74,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -110,7 +110,7 @@ Get status of an executed RTR administrator command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -124,7 +124,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -138,7 +138,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -169,7 +169,7 @@ Execute a RTR administrator command on a single host.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -187,7 +187,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -205,7 +205,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -235,7 +235,7 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -251,7 +251,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -267,7 +267,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -299,7 +299,7 @@ Upload a new put-file to use for the RTR `put` command.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -319,7 +319,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -339,7 +339,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -371,7 +371,7 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -387,7 +387,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -403,7 +403,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -431,7 +431,7 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -447,7 +447,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -463,7 +463,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -498,7 +498,7 @@ Upload a new custom-script to use for the RTR `runscript` command.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -524,7 +524,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -550,7 +550,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -588,7 +588,7 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -604,7 +604,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -620,7 +620,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -656,7 +656,7 @@ Upload a new scripts to replace an existing one.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -683,7 +683,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -710,7 +710,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -752,7 +752,7 @@ Get a list of put-file ID's that are available to the user for the `put` command
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -770,7 +770,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -788,7 +788,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -824,7 +824,7 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -842,7 +842,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
@@ -860,7 +860,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

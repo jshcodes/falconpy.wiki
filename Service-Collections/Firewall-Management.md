@@ -44,7 +44,7 @@ Aggregate events for customer
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -62,7 +62,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -92,7 +92,7 @@ Aggregate rules within a policy for customer
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -110,7 +110,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -140,7 +140,7 @@ Aggregate rule groups for customer
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -158,7 +158,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -188,7 +188,7 @@ Aggregate rules for customer
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -206,7 +206,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -236,7 +236,7 @@ Get events entities by ID and optionally version
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -252,7 +252,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -280,7 +280,7 @@ Get the firewall field specifications by ID
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -296,7 +296,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -324,7 +324,7 @@ Get platforms by ID, e.g., windows or mac or droid
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -340,7 +340,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -368,7 +368,7 @@ Get policy container entities by policy ID
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -384,7 +384,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -413,7 +413,7 @@ Update an identified policy container
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -431,7 +431,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -461,7 +461,7 @@ Get rule group entities by ID. These groups do not contain their rule entites, j
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -477,7 +477,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -509,7 +509,7 @@ Create new rule group on a platform for a customer with a name and description, 
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -530,7 +530,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -567,7 +567,7 @@ Delete rule group entities by ID
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -583,7 +583,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -617,7 +617,7 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -635,7 +635,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -669,7 +669,7 @@ Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -685,7 +685,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -718,7 +718,7 @@ Find all event IDs matching the query with filter
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -738,7 +738,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -775,7 +775,7 @@ Get the firewall field specification IDs for the provided platform
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -792,7 +792,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -825,7 +825,7 @@ Get the list of platform names
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -839,7 +839,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -875,7 +875,7 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -895,7 +895,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -935,7 +935,7 @@ Find all rule group IDs matching the query with filter
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -955,7 +955,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -995,7 +995,7 @@ Find all rule IDs matching the query with filter
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.firewall_management import FirewallManagement
 
 falcon = FirewallManagement(client_id="API_CLIENT_ID_HERE",
@@ -1015,7 +1015,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

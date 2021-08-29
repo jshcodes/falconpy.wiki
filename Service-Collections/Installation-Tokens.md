@@ -33,7 +33,7 @@ Gets the details of one or more audit events by id.
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -49,7 +49,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -75,7 +75,7 @@ No parameters
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -89,7 +89,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -116,7 +116,7 @@ Gets the details of one or more tokens by id.
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -132,7 +132,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -161,7 +161,7 @@ Creates a token.
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -179,7 +179,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -209,7 +209,7 @@ Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/e
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -225,7 +225,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -255,7 +255,7 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -275,7 +275,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -311,7 +311,7 @@ Search for audit events by providing an FQL filter and paging details.
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -329,7 +329,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -366,7 +366,7 @@ Search for tokens by providing an FQL filter and paging details.
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
-```python3
+```python
 from falconpy.installation_tokens import InstallationTokens
 
 falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
@@ -384,7 +384,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

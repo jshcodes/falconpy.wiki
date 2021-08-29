@@ -44,7 +44,7 @@ Get notification aggregates as specified via JSON in request body.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -62,7 +62,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -80,7 +80,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -111,7 +111,7 @@ Preview rules notification count and distribution. This will return aggregations
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -133,7 +133,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -155,7 +155,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -189,7 +189,7 @@ Get actions based on their IDs. IDs can be retrieved using the GET /queries/acti
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -205,7 +205,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -221,7 +221,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -250,7 +250,7 @@ Create actions for a monitoring rule. Accepts a list of actions that will be att
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -268,7 +268,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -286,7 +286,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -316,7 +316,7 @@ Delete an action from a monitoring rule based on the action ID.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -330,7 +330,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -344,7 +344,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -375,7 +375,7 @@ Update an action for a monitoring rule.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -393,7 +393,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -411,7 +411,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -441,7 +441,7 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -457,7 +457,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -473,7 +473,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -501,7 +501,7 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -517,7 +517,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -533,7 +533,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -561,7 +561,7 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -577,7 +577,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -593,7 +593,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -621,7 +621,7 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -637,7 +637,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -653,7 +653,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -681,7 +681,7 @@ Delete notifications based on IDs. Notifications cannot be recovered after they 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -697,7 +697,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -713,7 +713,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -742,7 +742,7 @@ Update notification status or assignee. Accepts bulk requests
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -760,7 +760,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -778,7 +778,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -809,7 +809,7 @@ Get monitoring rules rules by provided IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -829,7 +829,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -849,7 +849,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -882,7 +882,7 @@ Create monitoring rules.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -904,7 +904,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -926,7 +926,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -961,7 +961,7 @@ Delete monitoring rules.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -981,7 +981,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1001,7 +1001,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1034,7 +1034,7 @@ Update monitoring rules.
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1056,7 +1056,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1078,7 +1078,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1116,7 +1116,7 @@ Query actions based on provided criteria. Use the IDs from this response to get 
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1135,7 +1135,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1154,7 +1154,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1192,7 +1192,7 @@ Query notifications based on provided criteria. Use the IDs from this response t
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1211,7 +1211,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1230,7 +1230,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1269,7 +1269,7 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 
 ##### Service class example (PEP8 syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1292,7 +1292,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python3
+```python
 from falconpy.recon import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
@@ -1315,7 +1315,7 @@ print(response)
 
 ##### Uber class example
 
-```python3
+```python
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
