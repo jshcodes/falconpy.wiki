@@ -5,22 +5,24 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [query_aws_accounts](#queryawsaccounts) | [QueryAWSAccounts](#queryawsaccounts) | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
-| [get_aws_settings](#getawssettings) | [GetAWSSettings](#getawssettings) | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
-| [get_aws_accounts](#getawsaccounts) | [GetAWSAccounts](#getawsaccounts) | Retrieve a set of AWS Accounts by specifying their IDs |
-| [provision_aws_accounts](#provisionawsaccounts) | [ProvisionAWSAccounts](#provisionawsaccounts) | Provision AWS Accounts by specifying details about the accounts to provision |
-| [delete_aws_accounts](#deleteawsaccounts) | [DeleteAWSAccounts](#deleteawsaccounts) | Delete a set of AWS Accounts by specifying their IDs |
-| [update_aws_accounts](#updateawsaccounts) | [UpdateAWSAccounts](#updateawsaccounts) | Update AWS Accounts by specifying the ID of the account and details to update |
-| [create_or_update_aws_settings](#createorupdateawssettings) | [CreateOrUpdateAWSSettings](#createorupdateawssettings) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
-| [verify_aws_account_access](#verifyawsaccountaccess) | [VerifyAWSAccountAccess](#verifyawsaccountaccess) | Performs an Access Verification check on the specified AWS Account IDs |
-| [query_aws_accounts_for_ids](#queryawsaccountsforids) | [QueryAWSAccountsForIDs](#queryawsaccountsforids) | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[QueryAWSAccounts](#queryawsaccounts)__</td></tr><tr><td>PEP8</td><td>[query_aws_accounts](#queryawsaccounts)</td></tr></table> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| <table><tr><td colspan='2'>__[GetAWSSettings](#getawssettings)__</td></tr><tr><td>PEP8</td><td>[get_aws_settings](#getawssettings)</td></tr></table> | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
+| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Retrieve a set of AWS Accounts by specifying their IDs |
+| <table><tr><td colspan='2'>__[ProvisionAWSAccounts](#provisionawsaccounts)__</td></tr><tr><td>PEP8</td><td>[provision_aws_accounts](#provisionawsaccounts)</td></tr></table> | Provision AWS Accounts by specifying details about the accounts to provision |
+| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> | Delete a set of AWS Accounts by specifying their IDs |
+| <table><tr><td colspan='2'>__[UpdateAWSAccounts](#updateawsaccounts)__</td></tr><tr><td>PEP8</td><td>[update_aws_accounts](#updateawsaccounts)</td></tr></table> | Update AWS Accounts by specifying the ID of the account and details to update |
+| <table><tr><td colspan='2'>__[CreateOrUpdateAWSSettings](#createorupdateawssettings)__</td></tr><tr><td>PEP8</td><td>[create_or_update_aws_settings](#createorupdateawssettings)</td></tr></table> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
+| <table><tr><td colspan='2'>__[VerifyAWSAccountAccess](#verifyawsaccountaccess)__</td></tr><tr><td>PEP8</td><td>[verify_aws_account_access](#verifyawsaccountaccess)</td></tr></table> | Performs an Access Verification check on the specified AWS Account IDs |
+| <table><tr><td colspan='2'>__[QueryAWSAccountsForIDs](#queryawsaccountsforids)__</td></tr><tr><td>PEP8</td><td>[query_aws_accounts_for_ids](#queryawsaccountsforids)</td></tr></table> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 
 
 ### QueryAWSAccounts
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 
+#### PEP8 method name
+*query_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -94,6 +96,8 @@ print(response)
 ### GetAWSSettings
 Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts
 
+#### PEP8 method name
+*get_aws_settings*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -146,6 +150,8 @@ print(response)
 ### GetAWSAccounts
 Retrieve a set of AWS Accounts by specifying their IDs
 
+#### PEP8 method name
+*get_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -207,6 +213,8 @@ print(response)
 ### ProvisionAWSAccounts
 Provision AWS Accounts by specifying details about the accounts to provision
 
+#### PEP8 method name
+*provision_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -279,6 +287,8 @@ print(response)
 ### DeleteAWSAccounts
 Delete a set of AWS Accounts by specifying their IDs
 
+#### PEP8 method name
+*delete_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -340,6 +350,8 @@ print(response)
 ### UpdateAWSAccounts
 Update AWS Accounts by specifying the ID of the account and details to update
 
+#### PEP8 method name
+*update_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -407,6 +419,8 @@ print(response)
 ### CreateOrUpdateAWSSettings
 Create or update Global Settings which are applicable to all provisioned AWS accounts
 
+#### PEP8 method name
+*create_or_update_aws_settings*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -474,6 +488,8 @@ print(response)
 ### VerifyAWSAccountAccess
 Performs an Access Verification check on the specified AWS Account IDs
 
+#### PEP8 method name
+*verify_aws_account_access*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -535,6 +551,8 @@ print(response)
 ### QueryAWSAccountsForIDs
 Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
 
+#### PEP8 method name
+*query_aws_accounts_for_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

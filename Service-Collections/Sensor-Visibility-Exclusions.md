@@ -5,18 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_exclusions](#getsensorvisibilityexclusionsv1) | [getSensorVisibilityExclusionsV1](#getsensorvisibilityexclusionsv1) | Get a set of Sensor Visibility Exclusions by specifying their IDs |
-| [create_exclusions](#createsvexclusionsv1) | [createSVExclusionsV1](#createsvexclusionsv1) | Create the sensor visibility exclusions |
-| [delete_exclusions](#deletesensorvisibilityexclusionsv1) | [deleteSensorVisibilityExclusionsV1](#deletesensorvisibilityexclusionsv1) | Delete the sensor visibility exclusions by id |
-| [update_exclusions](#updatesensorvisibilityexclusionsv1) | [updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1) | Update the sensor visibility exclusions |
-| [query_exclusions](#querysensorvisibilityexclusionsv1) | [querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1) | Search for sensor visibility exclusions. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getSensorVisibilityExclusionsV1](#getsensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getsensorvisibilityexclusionsv1)</td></tr></table> | Get a set of Sensor Visibility Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createSVExclusionsV1](#createsvexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createsvexclusionsv1)</td></tr></table> | Create the sensor visibility exclusions |
+| <table><tr><td colspan='2'>__[deleteSensorVisibilityExclusionsV1](#deletesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deletesensorvisibilityexclusionsv1)</td></tr></table> | Delete the sensor visibility exclusions by id |
+| <table><tr><td colspan='2'>__[updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updatesensorvisibilityexclusionsv1)</td></tr></table> | Update the sensor visibility exclusions |
+| <table><tr><td colspan='2'>__[querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#querysensorvisibilityexclusionsv1)</td></tr></table> | Search for sensor visibility exclusions. |
 
 
 ### getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
 
+#### PEP8 method name
+*get_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -77,6 +79,8 @@ print(response)
 ### createSVExclusionsV1
 Create the sensor visibility exclusions
 
+#### PEP8 method name
+*create_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -143,6 +147,8 @@ print(response)
 ### deleteSensorVisibilityExclusionsV1
 Delete the sensor visibility exclusions by id
 
+#### PEP8 method name
+*delete_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -208,6 +214,8 @@ print(response)
 ### updateSensorVisibilityExclusionsV1
 Update the sensor visibility exclusions
 
+#### PEP8 method name
+*update_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -274,6 +282,8 @@ print(response)
 ### querySensorVisibilityExclusionsV1
 Search for sensor visibility exclusions.
 
+#### PEP8 method name
+*query_exclusions*
 #### Content-Type
 - Produces: _application/json_
 

@@ -5,27 +5,29 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [aggregate_allow_list](#aggregateallowlist) | [AggregateAllowList](#aggregateallowlist) | Retrieve aggregate allowlist ticket values based on the matched filter |
-| [aggregate_block_list](#aggregateblocklist) | [AggregateBlockList](#aggregateblocklist) | Retrieve aggregate blocklist ticket values based on the matched filter |
-| [aggregate_detections](#aggregatedetections) | [AggregateDetections](#aggregatedetections) | Retrieve aggregate detection values based on the matched filter |
-| [aggregate_device_count_collection](#aggregatedevicecountcollection) | [AggregateDeviceCountCollection](#aggregatedevicecountcollection) | Retrieve aggregate host/devices count based on the matched filter |
-| [aggregate_escalations](#aggregateescalations) | [AggregateEscalations](#aggregateescalations) | Retrieve aggregate escalation ticket values based on the matched filter |
-| [aggregate_fc_incidents](#aggregatefcincidents) | [AggregateFCIncidents](#aggregatefcincidents) | Retrieve aggregate incident values based on the matched filter |
-| [aggregate_remediations](#aggregateremediations) | [AggregateRemediations](#aggregateremediations) | Retrieve aggregate remediation ticket values based on the matched filter |
-| [query_allow_list_filter](#queryallowlistfilter) | [QueryAllowListFilter](#queryallowlistfilter) | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
-| [query_block_list_filter](#queryblocklistfilter) | [QueryBlockListFilter](#queryblocklistfilter) | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
-| [query_detection_ids_by_filter](#querydetectionidsbyfilter) | [QueryDetectionIdsByFilter](#querydetectionidsbyfilter) | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
-| [get_device_count_collection_queries_by_filter](#getdevicecountcollectionqueriesbyfilter) | [GetDeviceCountCollectionQueriesByFilter](#getdevicecountcollectionqueriesbyfilter) | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
-| [query_escalations_filter](#queryescalationsfilter) | [QueryEscalationsFilter](#queryescalationsfilter) | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
-| [query_incident_ids_by_filter](#queryincidentidsbyfilter) | [QueryIncidentIdsByFilter](#queryincidentidsbyfilter) | Retrieve incidents that match the provided filter criteria with scrolling enabled |
-| [query_remediations_filter](#queryremediationsfilter) | [QueryRemediationsFilter](#queryremediationsfilter) | Retrieve remediation tickets that match the provided filter criteria with scrolling enabled |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[AggregateAllowList](#aggregateallowlist)__</td></tr><tr><td>PEP8</td><td>[aggregate_allow_list](#aggregateallowlist)</td></tr></table> | Retrieve aggregate allowlist ticket values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateBlockList](#aggregateblocklist)__</td></tr><tr><td>PEP8</td><td>[aggregate_block_list](#aggregateblocklist)</td></tr></table> | Retrieve aggregate blocklist ticket values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateDetections](#aggregatedetections)__</td></tr><tr><td>PEP8</td><td>[aggregate_detections](#aggregatedetections)</td></tr></table> | Retrieve aggregate detection values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateDeviceCountCollection](#aggregatedevicecountcollection)__</td></tr><tr><td>PEP8</td><td>[aggregate_device_count_collection](#aggregatedevicecountcollection)</td></tr></table> | Retrieve aggregate host/devices count based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateEscalations](#aggregateescalations)__</td></tr><tr><td>PEP8</td><td>[aggregate_escalations](#aggregateescalations)</td></tr></table> | Retrieve aggregate escalation ticket values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateFCIncidents](#aggregatefcincidents)__</td></tr><tr><td>PEP8</td><td>[aggregate_fc_incidents](#aggregatefcincidents)</td></tr></table> | Retrieve aggregate incident values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregateRemediations](#aggregateremediations)__</td></tr><tr><td>PEP8</td><td>[aggregate_remediations](#aggregateremediations)</td></tr></table> | Retrieve aggregate remediation ticket values based on the matched filter |
+| <table><tr><td colspan='2'>__[QueryAllowListFilter](#queryallowlistfilter)__</td></tr><tr><td>PEP8</td><td>[query_allow_list_filter](#queryallowlistfilter)</td></tr></table> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryBlockListFilter](#queryblocklistfilter)__</td></tr><tr><td>PEP8</td><td>[query_block_list_filter](#queryblocklistfilter)</td></tr></table> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryDetectionIdsByFilter](#querydetectionidsbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_detection_ids_by_filter](#querydetectionidsbyfilter)</td></tr></table> | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[GetDeviceCountCollectionQueriesByFilter](#getdevicecountcollectionqueriesbyfilter)__</td></tr><tr><td>PEP8</td><td>[get_device_count_collection_queries_by_filter](#getdevicecountcollectionqueriesbyfilter)</td></tr></table> | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryEscalationsFilter](#queryescalationsfilter)__</td></tr><tr><td>PEP8</td><td>[query_escalations_filter](#queryescalationsfilter)</td></tr></table> | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryIncidentIdsByFilter](#queryincidentidsbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_incident_ids_by_filter](#queryincidentidsbyfilter)</td></tr></table> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryRemediationsFilter](#queryremediationsfilter)__</td></tr><tr><td>PEP8</td><td>[query_remediations_filter](#queryremediationsfilter)</td></tr></table> | Retrieve remediation tickets that match the provided filter criteria with scrolling enabled |
 
 
 ### AggregateAllowList
 Retrieve aggregate allowlist ticket values based on the matched filter
 
+#### PEP8 method name
+*aggregate_allow_list*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -93,6 +95,8 @@ print(response)
 ### AggregateBlockList
 Retrieve aggregate blocklist ticket values based on the matched filter
 
+#### PEP8 method name
+*aggregate_block_list*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -160,6 +164,8 @@ print(response)
 ### AggregateDetections
 Retrieve aggregate detection values based on the matched filter
 
+#### PEP8 method name
+*aggregate_detections*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -227,6 +233,8 @@ print(response)
 ### AggregateDeviceCountCollection
 Retrieve aggregate host/devices count based on the matched filter
 
+#### PEP8 method name
+*aggregate_device_count_collection*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -294,6 +302,8 @@ print(response)
 ### AggregateEscalations
 Retrieve aggregate escalation ticket values based on the matched filter
 
+#### PEP8 method name
+*aggregate_escalations*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -361,6 +371,8 @@ print(response)
 ### AggregateFCIncidents
 Retrieve aggregate incident values based on the matched filter
 
+#### PEP8 method name
+*aggregate_fc_incidents*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -428,6 +440,8 @@ print(response)
 ### AggregateRemediations
 Retrieve aggregate remediation ticket values based on the matched filter
 
+#### PEP8 method name
+*aggregate_remediations*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -495,6 +509,8 @@ print(response)
 ### QueryAllowListFilter
 Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled
 
+#### PEP8 method name
+*query_allow_list_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -568,6 +584,8 @@ print(response)
 ### QueryBlockListFilter
 Retrieve block listtickets that match the provided filter criteria with scrolling enabled
 
+#### PEP8 method name
+*query_block_list_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -641,6 +659,8 @@ print(response)
 ### QueryDetectionIdsByFilter
 Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled
 
+#### PEP8 method name
+*query_detection_ids_by_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -714,6 +734,8 @@ print(response)
 ### GetDeviceCountCollectionQueriesByFilter
 Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled
 
+#### PEP8 method name
+*get_device_count_collection_queries_by_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -787,6 +809,8 @@ print(response)
 ### QueryEscalationsFilter
 Retrieve escalation tickets that match the provided filter criteria with scrolling enabled
 
+#### PEP8 method name
+*query_escalations_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -860,6 +884,8 @@ print(response)
 ### QueryIncidentIdsByFilter
 Retrieve incidents that match the provided filter criteria with scrolling enabled
 
+#### PEP8 method name
+*query_incident_ids_by_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -933,6 +959,8 @@ print(response)
 ### QueryRemediationsFilter
 Retrieve remediation tickets that match the provided filter criteria with scrolling enabled
 
+#### PEP8 method name
+*query_remediations_filter*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

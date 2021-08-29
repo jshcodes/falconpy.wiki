@@ -5,18 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_exclusions](#getmlexclusionsv1) | [getMLExclusionsV1](#getmlexclusionsv1) | Get a set of ML Exclusions by specifying their IDs |
-| [create_exclusions](#createmlexclusionsv1) | [createMLExclusionsV1](#createmlexclusionsv1) | Create the ML exclusions |
-| [delete_exclusions](#deletemlexclusionsv1) | [deleteMLExclusionsV1](#deletemlexclusionsv1) | Delete the ML exclusions by id |
-| [update_exclusions](#updatemlexclusionsv1) | [updateMLExclusionsV1](#updatemlexclusionsv1) | Update the ML exclusions |
-| [query_exclusions](#querymlexclusionsv1) | [queryMLExclusionsV1](#querymlexclusionsv1) | Search for ML exclusions. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getMLExclusionsV1](#getmlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getmlexclusionsv1)</td></tr></table> | Get a set of ML Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createMLExclusionsV1](#createmlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createmlexclusionsv1)</td></tr></table> | Create the ML exclusions |
+| <table><tr><td colspan='2'>__[deleteMLExclusionsV1](#deletemlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deletemlexclusionsv1)</td></tr></table> | Delete the ML exclusions by id |
+| <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions |
+| <table><tr><td colspan='2'>__[queryMLExclusionsV1](#querymlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#querymlexclusionsv1)</td></tr></table> | Search for ML exclusions. |
 
 
 ### getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
 
+#### PEP8 method name
+*get_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -77,6 +79,8 @@ print(response)
 ### createMLExclusionsV1
 Create the ML exclusions
 
+#### PEP8 method name
+*create_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -143,6 +147,8 @@ print(response)
 ### deleteMLExclusionsV1
 Delete the ML exclusions by id
 
+#### PEP8 method name
+*delete_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -208,6 +214,8 @@ print(response)
 ### updateMLExclusionsV1
 Update the ML exclusions
 
+#### PEP8 method name
+*update_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -274,6 +282,8 @@ print(response)
 ### queryMLExclusionsV1
 Search for ML exclusions.
 
+#### PEP8 method name
+*query_exclusions*
 #### Content-Type
 - Produces: _application/json_
 

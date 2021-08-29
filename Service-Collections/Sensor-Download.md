@@ -5,18 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_combined_sensor_installers_by_query](#getcombinedsensorinstallersbyquery) | [GetCombinedSensorInstallersByQuery](#getcombinedsensorinstallersbyquery) | Get sensor installer details by provided query |
-| [download_sensor_installer](#downloadsensorinstallerbyid) | [DownloadSensorInstallerById](#downloadsensorinstallerbyid) | Download sensor installer by SHA256 ID |
-| [get_sensor_installer_entities](#getsensorinstallersentities) | [GetSensorInstallersEntities](#getsensorinstallersentities) | Get sensor installer details by provided SHA256 IDs |
-| [get_sensor_installer_ccid](#getsensorinstallersccidbyquery) | [GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery) | Get CCID to use with sensor installers |
-| [get_sensor_installers_by_query](#getsensorinstallersbyquery) | [GetSensorInstallersByQuery](#getsensorinstallersbyquery) | Get sensor installer IDs by provided query |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetCombinedSensorInstallersByQuery](#getcombinedsensorinstallersbyquery)__</td></tr><tr><td>PEP8</td><td>[get_combined_sensor_installers_by_query](#getcombinedsensorinstallersbyquery)</td></tr></table> | Get sensor installer details by provided query |
+| <table><tr><td colspan='2'>__[DownloadSensorInstallerById](#downloadsensorinstallerbyid)__</td></tr><tr><td>PEP8</td><td>[download_sensor_installer](#downloadsensorinstallerbyid)</td></tr></table> | Download sensor installer by SHA256 ID |
+| <table><tr><td colspan='2'>__[GetSensorInstallersEntities](#getsensorinstallersentities)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installer_entities](#getsensorinstallersentities)</td></tr></table> | Get sensor installer details by provided SHA256 IDs |
+| <table><tr><td colspan='2'>__[GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installer_ccid](#getsensorinstallersccidbyquery)</td></tr></table> | Get CCID to use with sensor installers |
+| <table><tr><td colspan='2'>__[GetSensorInstallersByQuery](#getsensorinstallersbyquery)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installers_by_query](#getsensorinstallersbyquery)</td></tr></table> | Get sensor installer IDs by provided query |
 
 
 ### GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
 
+#### PEP8 method name
+*get_combined_sensor_installers_by_query*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -90,6 +92,8 @@ print(response)
 ### DownloadSensorInstallerById
 Download sensor installer by SHA256 ID
 
+#### PEP8 method name
+*download_sensor_installer*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -149,6 +153,8 @@ print(response)
 ### GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
+#### PEP8 method name
+*get_sensor_installer_entities*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -210,6 +216,8 @@ print(response)
 ### GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
+#### PEP8 method name
+*get_sensor_installer_ccid*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -262,6 +270,8 @@ print(response)
 ### GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
 
+#### PEP8 method name
+*get_sensor_installers_by_query*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

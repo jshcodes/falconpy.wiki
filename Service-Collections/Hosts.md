@@ -5,21 +5,23 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [query_device_login_history](#querydeviceloginhistory) | [QueryDeviceLoginHistory](#querydeviceloginhistory) | Retrieve details about recent login sessions for a set of devices. |
-| [query_network_address_history](#querygetnetworkaddresshistoryv1) | [QueryGetNetworkAddressHistoryV1](#querygetnetworkaddresshistoryv1) | Retrieve history of IP and MAC addresses of devices. |
-| [perform_action](#performactionv2) | [PerformActionV2](#performactionv2) | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
-| [update_device_tags](#updatedevicetags) | [UpdateDeviceTags](#updatedevicetags) | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
-| [get_device_details](#getdevicedetails) | [GetDeviceDetails](#getdevicedetails) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
-| [query_hidden_devices](#queryhiddendevices) | [QueryHiddenDevices](#queryhiddendevices) | Retrieve hidden hosts that match the provided filter criteria. |
-| [query_devices_by_filter_scroll](#querydevicesbyfilterscroll) | [QueryDevicesByFilterScroll](#querydevicesbyfilterscroll) | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
-| [query_devices_by_filter](#querydevicesbyfilter) | [QueryDevicesByFilter](#querydevicesbyfilter) | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[QueryDeviceLoginHistory](#querydeviceloginhistory)__</td></tr><tr><td>PEP8</td><td>[query_device_login_history](#querydeviceloginhistory)</td></tr></table> | Retrieve details about recent login sessions for a set of devices. |
+| <table><tr><td colspan='2'>__[QueryGetNetworkAddressHistoryV1](#querygetnetworkaddresshistoryv1)__</td></tr><tr><td>PEP8</td><td>[query_network_address_history](#querygetnetworkaddresshistoryv1)</td></tr></table> | Retrieve history of IP and MAC addresses of devices. |
+| <table><tr><td colspan='2'>__[PerformActionV2](#performactionv2)__</td></tr><tr><td>PEP8</td><td>[perform_action](#performactionv2)</td></tr></table> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
+| <table><tr><td colspan='2'>__[UpdateDeviceTags](#updatedevicetags)__</td></tr><tr><td>PEP8</td><td>[update_device_tags](#updatedevicetags)</td></tr></table> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
+| <table><tr><td colspan='2'>__[GetDeviceDetails](#getdevicedetails)__</td></tr><tr><td>PEP8</td><td>[get_device_details](#getdevicedetails)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
+| <table><tr><td colspan='2'>__[QueryHiddenDevices](#queryhiddendevices)__</td></tr><tr><td>PEP8</td><td>[query_hidden_devices](#queryhiddendevices)</td></tr></table> | Retrieve hidden hosts that match the provided filter criteria. |
+| <table><tr><td colspan='2'>__[QueryDevicesByFilterScroll](#querydevicesbyfilterscroll)__</td></tr><tr><td>PEP8</td><td>[query_devices_by_filter_scroll](#querydevicesbyfilterscroll)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
+| <table><tr><td colspan='2'>__[QueryDevicesByFilter](#querydevicesbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_devices_by_filter](#querydevicesbyfilter)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
 
 
 ### QueryDeviceLoginHistory
 Retrieve details about recent login sessions for a set of devices.
 
+#### PEP8 method name
+*query_device_login_history*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -87,6 +89,8 @@ print(response)
 ### QueryGetNetworkAddressHistoryV1
 Retrieve history of IP and MAC addresses of devices.
 
+#### PEP8 method name
+*query_network_address_history*
 #### Content-Type
 - Produces: _application/json_
 
@@ -153,6 +157,8 @@ print(response)
 ### PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
 
+#### PEP8 method name
+*perform_action*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -225,6 +231,8 @@ print(response)
 ### UpdateDeviceTags
 Append or remove one or more Falcon Grouping Tags on one or more hosts.
 
+#### PEP8 method name
+*update_device_tags*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -292,6 +300,8 @@ print(response)
 ### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API
 
+#### PEP8 method name
+*get_device_details*
 #### Content-Type
 - Produces: _application/json_
 
@@ -352,6 +362,8 @@ print(response)
 ### QueryHiddenDevices
 Retrieve hidden hosts that match the provided filter criteria.
 
+#### PEP8 method name
+*query_hidden_devices*
 #### Content-Type
 - Produces: _application/json_
 
@@ -424,6 +436,8 @@ print(response)
 ### QueryDevicesByFilterScroll
 Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit)
 
+#### PEP8 method name
+*query_devices_by_filter_scroll*
 #### Content-Type
 - Produces: _application/json_
 
@@ -496,6 +510,8 @@ print(response)
 ### QueryDevicesByFilter
 Search for hosts in your environment by platform, hostname, IP, and other criteria.
 
+#### PEP8 method name
+*query_devices_by_filter*
 #### Content-Type
 - Produces: _application/json_
 

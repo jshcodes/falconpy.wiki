@@ -5,32 +5,34 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_patterns](#get_patterns) | [get_patterns](#get_patterns) | Get pattern severities by ID. |
-| [get_platforms](#get_platformsmixin0) | [get_platformsMixin0](#get_platformsmixin0) | Get platforms by ID. |
-| [get_rule_groups](#get_rule_groupsmixin0) | [get_rule_groupsMixin0](#get_rule_groupsmixin0) | Get rule groups by ID. |
-| [create_rule_group](#create_rule_groupmixin0) | [create_rule_groupMixin0](#create_rule_groupmixin0) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
-| [delete_rule_groups](#delete_rule_groupsmixin0) | [delete_rule_groupsMixin0](#delete_rule_groupsmixin0) | Delete rule groups by ID. |
-| [update_rule_group](#update_rule_groupmixin0) | [update_rule_groupMixin0](#update_rule_groupmixin0) | Update a rule group. The following properties can be modified: name, description, enabled. |
-| [get_rule_types](#get_rule_types) | [get_rule_types](#get_rule_types) | Get rule types by ID. |
-| [get_rules_get](#get_rules_get) | [get_rules_get](#get_rules_get) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
-| [get_rules](#get_rulesmixin0) | [get_rulesMixin0](#get_rulesmixin0) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
-| [create_rule](#create_rule) | [create_rule](#create_rule) | Create a rule within a rule group. Returns the rule. |
-| [delete_rules](#delete_rules) | [delete_rules](#delete_rules) | Delete rules from a rule group by ID. |
-| [update_rules](#update_rules) | [update_rules](#update_rules) | Update rules within a rule group. Return the updated rules. |
-| [validate](#validate) | [validate](#validate) | Validates field values and checks for matches if a test string is provided. |
-| [query_patterns](#query_patterns) | [query_patterns](#query_patterns) | Get all pattern severity IDs. |
-| [query_platforms](#query_platformsmixin0) | [query_platformsMixin0](#query_platformsmixin0) | Get all platform IDs. |
-| [query_rule_groups_full](#query_rule_groups_full) | [query_rule_groups_full](#query_rule_groups_full) | Find all rule groups matching the query with optional filter. |
-| [query_rule_groups](#query_rule_groupsmixin0) | [query_rule_groupsMixin0](#query_rule_groupsmixin0) | Finds all rule group IDs matching the query with optional filter. |
-| [query_rule_types](#query_rule_types) | [query_rule_types](#query_rule_types) | Get all rule type IDs. |
-| [query_rules](#query_rulesmixin0) | [query_rulesMixin0](#query_rulesmixin0) | Finds all rule IDs matching the query with optional filter. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[get_patterns](#get_patterns)__</td></tr><tr><td>PEP8</td><td>[get_patterns](#get_patterns)</td></tr></table> | Get pattern severities by ID. |
+| <table><tr><td colspan='2'>__[get_platformsMixin0](#get_platformsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_platforms](#get_platformsmixin0)</td></tr></table> | Get platforms by ID. |
+| <table><tr><td colspan='2'>__[get_rule_groupsMixin0](#get_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#get_rule_groupsmixin0)</td></tr></table> | Get rule groups by ID. |
+| <table><tr><td colspan='2'>__[create_rule_groupMixin0](#create_rule_groupmixin0)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#create_rule_groupmixin0)</td></tr></table> | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
+| <table><tr><td colspan='2'>__[delete_rule_groupsMixin0](#delete_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#delete_rule_groupsmixin0)</td></tr></table> | Delete rule groups by ID. |
+| <table><tr><td colspan='2'>__[update_rule_groupMixin0](#update_rule_groupmixin0)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#update_rule_groupmixin0)</td></tr></table> | Update a rule group. The following properties can be modified: name, description, enabled. |
+| <table><tr><td colspan='2'>__[get_rule_types](#get_rule_types)__</td></tr><tr><td>PEP8</td><td>[get_rule_types](#get_rule_types)</td></tr></table> | Get rule types by ID. |
+| <table><tr><td colspan='2'>__[get_rules_get](#get_rules_get)__</td></tr><tr><td>PEP8</td><td>[get_rules_get](#get_rules_get)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. |
+| <table><tr><td colspan='2'>__[get_rulesMixin0](#get_rulesmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rules](#get_rulesmixin0)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
+| <table><tr><td colspan='2'>__[create_rule](#create_rule)__</td></tr><tr><td>PEP8</td><td>[create_rule](#create_rule)</td></tr></table> | Create a rule within a rule group. Returns the rule. |
+| <table><tr><td colspan='2'>__[delete_rules](#delete_rules)__</td></tr><tr><td>PEP8</td><td>[delete_rules](#delete_rules)</td></tr></table> | Delete rules from a rule group by ID. |
+| <table><tr><td colspan='2'>__[update_rules](#update_rules)__</td></tr><tr><td>PEP8</td><td>[update_rules](#update_rules)</td></tr></table> | Update rules within a rule group. Return the updated rules. |
+| <table><tr><td colspan='2'>__[validate](#validate)__</td></tr><tr><td>PEP8</td><td>[validate](#validate)</td></tr></table> | Validates field values and checks for matches if a test string is provided. |
+| <table><tr><td colspan='2'>__[query_patterns](#query_patterns)__</td></tr><tr><td>PEP8</td><td>[query_patterns](#query_patterns)</td></tr></table> | Get all pattern severity IDs. |
+| <table><tr><td colspan='2'>__[query_platformsMixin0](#query_platformsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_platforms](#query_platformsmixin0)</td></tr></table> | Get all platform IDs. |
+| <table><tr><td colspan='2'>__[query_rule_groups_full](#query_rule_groups_full)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups_full](#query_rule_groups_full)</td></tr></table> | Find all rule groups matching the query with optional filter. |
+| <table><tr><td colspan='2'>__[query_rule_groupsMixin0](#query_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#query_rule_groupsmixin0)</td></tr></table> | Finds all rule group IDs matching the query with optional filter. |
+| <table><tr><td colspan='2'>__[query_rule_types](#query_rule_types)__</td></tr><tr><td>PEP8</td><td>[query_rule_types](#query_rule_types)</td></tr></table> | Get all rule type IDs. |
+| <table><tr><td colspan='2'>__[query_rulesMixin0](#query_rulesmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rules](#query_rulesmixin0)</td></tr></table> | Finds all rule IDs matching the query with optional filter. |
 
 
 ### get_patterns
 Get pattern severities by ID.
 
+#### PEP8 method name
+*get_patterns*
 #### Content-Type
 - Produces: _application/json_
 
@@ -91,6 +93,8 @@ print(response)
 ### get_platformsMixin0
 Get platforms by ID.
 
+#### PEP8 method name
+*get_platforms*
 #### Content-Type
 - Produces: _application/json_
 
@@ -151,6 +155,8 @@ print(response)
 ### get_rule_groupsMixin0
 Get rule groups by ID.
 
+#### PEP8 method name
+*get_rule_groups*
 #### Content-Type
 - Produces: _application/json_
 
@@ -211,6 +217,8 @@ print(response)
 ### create_rule_groupMixin0
 Create a rule group for a platform with a name and an optional description. Returns the rule group.
 
+#### PEP8 method name
+*create_rule_group*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -278,6 +286,8 @@ print(response)
 ### delete_rule_groupsMixin0
 Delete rule groups by ID.
 
+#### PEP8 method name
+*delete_rule_groups*
 #### Content-Type
 - Produces: _application/json_
 
@@ -343,6 +353,8 @@ print(response)
 ### update_rule_groupMixin0
 Update a rule group. The following properties can be modified: name, description, enabled.
 
+#### PEP8 method name
+*update_rule_group*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -410,6 +422,8 @@ print(response)
 ### get_rule_types
 Get rule types by ID.
 
+#### PEP8 method name
+*get_rule_types*
 #### Content-Type
 - Produces: _application/json_
 
@@ -470,6 +484,8 @@ print(response)
 ### get_rules_get
 Get rules by ID and optionally version in the following format: `ID[:version]`.
 
+#### PEP8 method name
+*get_rules_get*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -537,6 +553,8 @@ print(response)
 ### get_rulesMixin0
 Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size.
 
+#### PEP8 method name
+*get_rules*
 #### Content-Type
 - Produces: _application/json_
 
@@ -597,6 +615,8 @@ print(response)
 ### create_rule
 Create a rule within a rule group. Returns the rule.
 
+#### PEP8 method name
+*create_rule*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -664,6 +684,8 @@ print(response)
 ### delete_rules
 Delete rules from a rule group by ID.
 
+#### PEP8 method name
+*delete_rules*
 #### Content-Type
 - Produces: _application/json_
 
@@ -731,6 +753,8 @@ print(response)
 ### update_rules
 Update rules within a rule group. Return the updated rules.
 
+#### PEP8 method name
+*update_rules*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -798,6 +822,8 @@ print(response)
 ### validate
 Validates field values and checks for matches if a test string is provided.
 
+#### PEP8 method name
+*validate*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -865,6 +891,8 @@ print(response)
 ### query_patterns
 Get all pattern severity IDs.
 
+#### PEP8 method name
+*query_patterns*
 #### Content-Type
 - Produces: _application/json_
 
@@ -925,6 +953,8 @@ print(response)
 ### query_platformsMixin0
 Get all platform IDs.
 
+#### PEP8 method name
+*query_platforms*
 #### Content-Type
 - Produces: _application/json_
 
@@ -985,6 +1015,8 @@ print(response)
 ### query_rule_groups_full
 Find all rule groups matching the query with optional filter.
 
+#### PEP8 method name
+*query_rule_groups_full*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1061,6 +1093,8 @@ print(response)
 ### query_rule_groupsMixin0
 Finds all rule group IDs matching the query with optional filter.
 
+#### PEP8 method name
+*query_rule_groups*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1137,6 +1171,8 @@ print(response)
 ### query_rule_types
 Get all rule type IDs.
 
+#### PEP8 method name
+*query_rule_types*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1197,6 +1233,8 @@ print(response)
 ### query_rulesMixin0
 Finds all rule IDs matching the query with optional filter.
 
+#### PEP8 method name
+*query_rules*
 #### Content-Type
 - Produces: _application/json_
 

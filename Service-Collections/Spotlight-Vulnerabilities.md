@@ -5,16 +5,18 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_remediations_v2](#getremediationsv2) | [getRemediationsV2](#getremediationsv2) | Get details on remediation by providing one or more IDs |
-| [get_vulnerabilities](#getvulnerabilities) | [getVulnerabilities](#getvulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
-| [query_vulnerabilities](#queryvulnerabilities) | [queryVulnerabilities](#queryvulnerabilities) | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getRemediationsV2](#getremediationsv2)__</td></tr><tr><td>PEP8</td><td>[get_remediations_v2](#getremediationsv2)</td></tr></table> | Get details on remediation by providing one or more IDs |
+| <table><tr><td colspan='2'>__[getVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get details on vulnerabilities by providing one or more IDs |
+| <table><tr><td colspan='2'>__[queryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
 
 
 ### getRemediationsV2
 Get details on remediation by providing one or more IDs
 
+#### PEP8 method name
+*get_remediations_v2*
 #### Content-Type
 - Produces: _application/json_
 
@@ -75,6 +77,8 @@ print(response)
 ### getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 
+#### PEP8 method name
+*get_vulnerabilities*
 #### Content-Type
 - Produces: _application/json_
 
@@ -135,6 +139,8 @@ print(response)
 ### queryVulnerabilities
 Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria
 
+#### PEP8 method name
+*query_vulnerabilities*
 #### Content-Type
 - Produces: _application/json_
 

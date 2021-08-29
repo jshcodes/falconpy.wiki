@@ -5,18 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_exclusions](#getioaexclusionsv1) | [getIOAExclusionsV1](#getioaexclusionsv1) | Get a set of IOA Exclusions by specifying their IDs |
-| [create_exclusions](#createioaexclusionsv1) | [createIOAExclusionsV1](#createioaexclusionsv1) | Create the IOA exclusions |
-| [delete_exclusions](#deleteioaexclusionsv1) | [deleteIOAExclusionsV1](#deleteioaexclusionsv1) | Delete the IOA exclusions by id |
-| [update_exclusions](#updateioaexclusionsv1) | [updateIOAExclusionsV1](#updateioaexclusionsv1) | Update the IOA exclusions |
-| [query_exclusions](#queryioaexclusionsv1) | [queryIOAExclusionsV1](#queryioaexclusionsv1) | Search for IOA exclusions. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getIOAExclusionsV1](#getioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getioaexclusionsv1)</td></tr></table> | Get a set of IOA Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createIOAExclusionsV1](#createioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createioaexclusionsv1)</td></tr></table> | Create the IOA exclusions |
+| <table><tr><td colspan='2'>__[deleteIOAExclusionsV1](#deleteioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deleteioaexclusionsv1)</td></tr></table> | Delete the IOA exclusions by id |
+| <table><tr><td colspan='2'>__[updateIOAExclusionsV1](#updateioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updateioaexclusionsv1)</td></tr></table> | Update the IOA exclusions |
+| <table><tr><td colspan='2'>__[queryIOAExclusionsV1](#queryioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#queryioaexclusionsv1)</td></tr></table> | Search for IOA exclusions. |
 
 
 ### getIOAExclusionsV1
 Get a set of IOA Exclusions by specifying their IDs
 
+#### PEP8 method name
+*get_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -77,6 +79,8 @@ print(response)
 ### createIOAExclusionsV1
 Create the IOA exclusions
 
+#### PEP8 method name
+*create_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -143,6 +147,8 @@ print(response)
 ### deleteIOAExclusionsV1
 Delete the IOA exclusions by id
 
+#### PEP8 method name
+*delete_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -208,6 +214,8 @@ print(response)
 ### updateIOAExclusionsV1
 Update the IOA exclusions
 
+#### PEP8 method name
+*update_exclusions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -274,6 +282,8 @@ print(response)
 ### queryIOAExclusionsV1
 Search for IOA exclusions.
 
+#### PEP8 method name
+*query_exclusions*
 #### Content-Type
 - Produces: _application/json_
 

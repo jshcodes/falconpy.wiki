@@ -5,15 +5,17 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [revoke](#oauth2revoketoken) | [oauth2RevokeToken](#oauth2revoketoken) | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
-| [token](#oauth2accesstoken) | [oauth2AccessToken](#oauth2accesstoken) | Generate an OAuth2 access token |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[oauth2RevokeToken](#oauth2revoketoken)__</td></tr><tr><td>PEP8</td><td>[revoke](#oauth2revoketoken)</td></tr></table> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
+| <table><tr><td colspan='2'>__[oauth2AccessToken](#oauth2accesstoken)__</td></tr><tr><td>PEP8</td><td>[token](#oauth2accesstoken)</td></tr></table> | Generate an OAuth2 access token |
 
 
 ### oauth2RevokeToken
 Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan.
 
+#### PEP8 method name
+*revoke*
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_
@@ -81,6 +83,8 @@ print(response)
 ### oauth2AccessToken
 Generate an OAuth2 access token
 
+#### PEP8 method name
+*token*
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_

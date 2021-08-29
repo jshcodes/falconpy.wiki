@@ -5,22 +5,24 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_aws_accounts](#getawsaccountsmixin0) | [GetAWSAccountsMixin0](#getawsaccountsmixin0) | Provides a list of AWS accounts. |
-| [create_aws_account](#createawsaccount) | [CreateAWSAccount](#createawsaccount) | Creates a new AWS account in our system for a customer and generates the installation script |
-| [delete_aws_accounts](#deleteawsaccountsmixin0) | [DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0) | Delete AWS accounts. |
-| [update_aws_account](#updateawsaccount) | [UpdateAWSAccount](#updateawsaccount) | Updates the AWS account per the query parameters provided |
-| [get_locations](#getlocations) | [GetLocations](#getlocations) | Provides the cloud locations acknowledged by the Kubernetes Protection service |
-| [get_helm_values_yaml](#gethelmvaluesyaml) | [GetHelmValuesYaml](#gethelmvaluesyaml) | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart |
-| [regenerate](#regenerateapikey) | [RegenerateAPIKey](#regenerateapikey) | Regenerate API key for docker registry integrations |
-| [get_clusters](#getclusters) | [GetClusters](#getclusters) | Provides the clusters acknowledged by the Kubernetes Protection service |
-| [trigger_scan](#triggerscan) | [TriggerScan](#triggerscan) | Triggers a dry run or a full scan of a customer's kubernetes footprint |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
+| <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script |
+| <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
+| <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided |
+| <table><tr><td colspan='2'>__[GetLocations](#getlocations)__</td></tr><tr><td>PEP8</td><td>[get_locations](#getlocations)</td></tr></table> | Provides the cloud locations acknowledged by the Kubernetes Protection service |
+| <table><tr><td colspan='2'>__[GetHelmValuesYaml](#gethelmvaluesyaml)__</td></tr><tr><td>PEP8</td><td>[get_helm_values_yaml](#gethelmvaluesyaml)</td></tr></table> | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart |
+| <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations |
+| <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service |
+| <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
 
 
 ### GetAWSAccountsMixin0
 Provides a list of AWS accounts.
 
+#### PEP8 method name
+*get_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -99,6 +101,8 @@ print(response)
 ### CreateAWSAccount
 Creates a new AWS account in our system for a customer and generates the installation script
 
+#### PEP8 method name
+*create_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -166,6 +170,8 @@ print(response)
 ### DeleteAWSAccountsMixin0
 Delete AWS accounts.
 
+#### PEP8 method name
+*delete_aws_accounts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -227,6 +233,8 @@ print(response)
 ### UpdateAWSAccount
 Updates the AWS account per the query parameters provided
 
+#### PEP8 method name
+*update_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -293,6 +301,8 @@ print(response)
 ### GetLocations
 Provides the cloud locations acknowledged by the Kubernetes Protection service
 
+#### PEP8 method name
+*get_locations*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -355,6 +365,8 @@ print(response)
 ### GetHelmValuesYaml
 Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart
 
+#### PEP8 method name
+*get_helm_values_yaml*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/yaml_
@@ -414,6 +426,8 @@ print(response)
 ### RegenerateAPIKey
 Regenerate API key for docker registry integrations
 
+#### PEP8 method name
+*regenerate*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -466,6 +480,8 @@ print(response)
 ### GetClusters
 Provides the clusters acknowledged by the Kubernetes Protection service
 
+#### PEP8 method name
+*get_clusters*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -556,6 +572,8 @@ print(response)
 ### TriggerScan
 Triggers a dry run or a full scan of a customer's kubernetes footprint
 
+#### PEP8 method name
+*trigger_scan*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

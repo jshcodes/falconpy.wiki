@@ -5,15 +5,17 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [refresh_active_stream](#refreshactivestreamsession) | [refreshActiveStreamSession](#refreshactivestreamsession) | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
-| [list_available_streams](#listavailablestreamsoauth2) | [listAvailableStreamsOAuth2](#listavailablestreamsoauth2) | Discover all event streams in your environment |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[refreshActiveStreamSession](#refreshactivestreamsession)__</td></tr><tr><td>PEP8</td><td>[refresh_active_stream](#refreshactivestreamsession)</td></tr></table> | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
+| <table><tr><td colspan='2'>__[listAvailableStreamsOAuth2](#listavailablestreamsoauth2)__</td></tr><tr><td>PEP8</td><td>[list_available_streams](#listavailablestreamsoauth2)</td></tr></table> | Discover all event streams in your environment |
 
 
 ### refreshActiveStreamSession
 Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response.
 
+#### PEP8 method name
+*refresh_active_stream*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -82,6 +84,8 @@ print(response)
 ### listAvailableStreamsOAuth2
 Discover all event streams in your environment
 
+#### PEP8 method name
+*list_available_streams*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

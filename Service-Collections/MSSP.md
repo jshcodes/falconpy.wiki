@@ -5,37 +5,39 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_children](#getchildren) | [getChildren](#getchildren) | Get link to child customer by child CID(s) |
-| [get_cid_group_members_by](#getcidgroupmembersby) | [getCIDGroupMembersBy](#getcidgroupmembersby) | Get CID Group members by CID Group IDs. |
-| [add_cid_group_members](#addcidgroupmembers) | [addCIDGroupMembers](#addcidgroupmembers) | Add new CID Group member. |
-| [delete_cid_group_members](#deletecidgroupmembers) | [deleteCIDGroupMembers](#deletecidgroupmembers) | Delete CID Group members entry. |
-| [get_cid_group_by_id](#getcidgroupbyid) | [getCIDGroupById](#getcidgroupbyid) | Get CID Group(s) by ID(s). |
-| [create_cid_groups](#createcidgroups) | [createCIDGroups](#createcidgroups) | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
-| [delete_cid_groups](#deletecidgroups) | [deleteCIDGroups](#deletecidgroups) | Delete CID Group(s) by ID(s). |
-| [update_cid_groups](#updatecidgroups) | [updateCIDGroups](#updatecidgroups) | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
-| [get_roles_by_id](#getrolesbyid) | [getRolesByID](#getrolesbyid) | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
-| [add_role](#addrole) | [addRole](#addrole) | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
-| [delete_roles](#deletedroles) | [deletedRoles](#deletedroles) | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
-| [get_user_group_members_by_id](#getusergroupmembersbyid) | [getUserGroupMembersByID](#getusergroupmembersbyid) | Get User Group members by User Group ID(s). |
-| [add_user_group_members](#addusergroupmembers) | [addUserGroupMembers](#addusergroupmembers) | Add new User Group member. Maximum 500 members allowed per User Group. |
-| [delete_user_group_members](#deleteusergroupmembers) | [deleteUserGroupMembers](#deleteusergroupmembers) | Delete User Group members entry. |
-| [get_user_groups_by_id](#getusergroupsbyid) | [getUserGroupsByID](#getusergroupsbyid) | Get User Group by ID(s). |
-| [create_user_groups](#createusergroups) | [createUserGroups](#createusergroups) | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
-| [delete_user_groups](#deleteusergroups) | [deleteUserGroups](#deleteusergroups) | Delete User Group(s) by ID(s). |
-| [update_user_groups](#updateusergroups) | [updateUserGroups](#updateusergroups) | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
-| [query_children](#querychildren) | [queryChildren](#querychildren) | Query for customers linked as children |
-| [query_cid_group_members](#querycidgroupmembers) | [queryCIDGroupMembers](#querycidgroupmembers) | Query a CID Groups members by associated CID. |
-| [query_cid_groups](#querycidgroups) | [queryCIDGroups](#querycidgroups) | Query CID Groups. |
-| [query_roles](#queryroles) | [queryRoles](#queryroles) | Query MSSP Role assignment. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional. |
-| [query_user_group_members](#queryusergroupmembers) | [queryUserGroupMembers](#queryusergroupmembers) | Query User Group member by User UUID. |
-| [query_user_groups](#queryusergroups) | [queryUserGroups](#queryusergroups) | Query User Groups. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getChildren](#getchildren)__</td></tr><tr><td>PEP8</td><td>[get_children](#getchildren)</td></tr></table> | Get link to child customer by child CID(s) |
+| <table><tr><td colspan='2'>__[getCIDGroupMembersBy](#getcidgroupmembersby)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_members_by](#getcidgroupmembersby)</td></tr></table> | Get CID Group members by CID Group IDs. |
+| <table><tr><td colspan='2'>__[addCIDGroupMembers](#addcidgroupmembers)__</td></tr><tr><td>PEP8</td><td>[add_cid_group_members](#addcidgroupmembers)</td></tr></table> | Add new CID Group member. |
+| <table><tr><td colspan='2'>__[deleteCIDGroupMembers](#deletecidgroupmembers)__</td></tr><tr><td>PEP8</td><td>[delete_cid_group_members](#deletecidgroupmembers)</td></tr></table> | Delete CID Group members entry. |
+| <table><tr><td colspan='2'>__[getCIDGroupById](#getcidgroupbyid)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_by_id](#getcidgroupbyid)</td></tr></table> | Get CID Group(s) by ID(s). |
+| <table><tr><td colspan='2'>__[createCIDGroups](#createcidgroups)__</td></tr><tr><td>PEP8</td><td>[create_cid_groups](#createcidgroups)</td></tr></table> | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
+| <table><tr><td colspan='2'>__[deleteCIDGroups](#deletecidgroups)__</td></tr><tr><td>PEP8</td><td>[delete_cid_groups](#deletecidgroups)</td></tr></table> | Delete CID Group(s) by ID(s). |
+| <table><tr><td colspan='2'>__[updateCIDGroups](#updatecidgroups)__</td></tr><tr><td>PEP8</td><td>[update_cid_groups](#updatecidgroups)</td></tr></table> | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
+| <table><tr><td colspan='2'>__[getRolesByID](#getrolesbyid)__</td></tr><tr><td>PEP8</td><td>[get_roles_by_id](#getrolesbyid)</td></tr></table> | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
+| <table><tr><td colspan='2'>__[addRole](#addrole)__</td></tr><tr><td>PEP8</td><td>[add_role](#addrole)</td></tr></table> | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
+| <table><tr><td colspan='2'>__[deletedRoles](#deletedroles)__</td></tr><tr><td>PEP8</td><td>[delete_roles](#deletedroles)</td></tr></table> | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
+| <table><tr><td colspan='2'>__[getUserGroupMembersByID](#getusergroupmembersbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_group_members_by_id](#getusergroupmembersbyid)</td></tr></table> | Get User Group members by User Group ID(s). |
+| <table><tr><td colspan='2'>__[addUserGroupMembers](#addusergroupmembers)__</td></tr><tr><td>PEP8</td><td>[add_user_group_members](#addusergroupmembers)</td></tr></table> | Add new User Group member. Maximum 500 members allowed per User Group. |
+| <table><tr><td colspan='2'>__[deleteUserGroupMembers](#deleteusergroupmembers)__</td></tr><tr><td>PEP8</td><td>[delete_user_group_members](#deleteusergroupmembers)</td></tr></table> | Delete User Group members entry. |
+| <table><tr><td colspan='2'>__[getUserGroupsByID](#getusergroupsbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id](#getusergroupsbyid)</td></tr></table> | Get User Group by ID(s). |
+| <table><tr><td colspan='2'>__[createUserGroups](#createusergroups)__</td></tr><tr><td>PEP8</td><td>[create_user_groups](#createusergroups)</td></tr></table> | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
+| <table><tr><td colspan='2'>__[deleteUserGroups](#deleteusergroups)__</td></tr><tr><td>PEP8</td><td>[delete_user_groups](#deleteusergroups)</td></tr></table> | Delete User Group(s) by ID(s). |
+| <table><tr><td colspan='2'>__[updateUserGroups](#updateusergroups)__</td></tr><tr><td>PEP8</td><td>[update_user_groups](#updateusergroups)</td></tr></table> | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
+| <table><tr><td colspan='2'>__[queryChildren](#querychildren)__</td></tr><tr><td>PEP8</td><td>[query_children](#querychildren)</td></tr></table> | Query for customers linked as children |
+| <table><tr><td colspan='2'>__[queryCIDGroupMembers](#querycidgroupmembers)__</td></tr><tr><td>PEP8</td><td>[query_cid_group_members](#querycidgroupmembers)</td></tr></table> | Query a CID Groups members by associated CID. |
+| <table><tr><td colspan='2'>__[queryCIDGroups](#querycidgroups)__</td></tr><tr><td>PEP8</td><td>[query_cid_groups](#querycidgroups)</td></tr></table> | Query CID Groups. |
+| <table><tr><td colspan='2'>__[queryRoles](#queryroles)__</td></tr><tr><td>PEP8</td><td>[query_roles](#queryroles)</td></tr></table> | Query MSSP Role assignment. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional. |
+| <table><tr><td colspan='2'>__[queryUserGroupMembers](#queryusergroupmembers)__</td></tr><tr><td>PEP8</td><td>[query_user_group_members](#queryusergroupmembers)</td></tr></table> | Query User Group member by User UUID. |
+| <table><tr><td colspan='2'>__[queryUserGroups](#queryusergroups)__</td></tr><tr><td>PEP8</td><td>[query_user_groups](#queryusergroups)</td></tr></table> | Query User Groups. |
 
 
 ### getChildren
 Get link to child customer by child CID(s)
 
+#### PEP8 method name
+*get_children*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -97,6 +99,8 @@ print(response)
 ### getCIDGroupMembersBy
 Get CID Group members by CID Group IDs.
 
+#### PEP8 method name
+*get_cid_group_members_by*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -159,6 +163,8 @@ print(response)
 ### addCIDGroupMembers
 Add new CID Group member.
 
+#### PEP8 method name
+*add_cid_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -226,6 +232,8 @@ print(response)
 ### deleteCIDGroupMembers
 Delete CID Group members entry.
 
+#### PEP8 method name
+*delete_cid_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -293,6 +301,8 @@ print(response)
 ### getCIDGroupById
 Get CID Group(s) by ID(s).
 
+#### PEP8 method name
+*get_cid_group_by_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -355,6 +365,8 @@ print(response)
 ### createCIDGroups
 Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 
+#### PEP8 method name
+*create_cid_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -422,6 +434,8 @@ print(response)
 ### deleteCIDGroups
 Delete CID Group(s) by ID(s).
 
+#### PEP8 method name
+*delete_cid_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -484,6 +498,8 @@ print(response)
 ### updateCIDGroups
 Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected.
 
+#### PEP8 method name
+*update_cid_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -551,6 +567,8 @@ print(response)
 ### getRolesByID
 Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
 
+#### PEP8 method name
+*get_roles_by_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -612,6 +630,8 @@ print(response)
 ### addRole
 Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. 
 
+#### PEP8 method name
+*add_role*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -679,6 +699,8 @@ print(response)
 ### deletedRoles
 Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified).
 
+#### PEP8 method name
+*delete_roles*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -746,6 +768,8 @@ print(response)
 ### getUserGroupMembersByID
 Get User Group members by User Group ID(s).
 
+#### PEP8 method name
+*get_user_group_members_by_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -805,6 +829,8 @@ print(response)
 ### addUserGroupMembers
 Add new User Group member. Maximum 500 members allowed per User Group.
 
+#### PEP8 method name
+*add_user_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -872,6 +898,8 @@ print(response)
 ### deleteUserGroupMembers
 Delete User Group members entry.
 
+#### PEP8 method name
+*delete_user_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -939,6 +967,8 @@ print(response)
 ### getUserGroupsByID
 Get User Group by ID(s).
 
+#### PEP8 method name
+*get_user_groups_by_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1001,6 +1031,8 @@ print(response)
 ### createUserGroups
 Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 
+#### PEP8 method name
+*create_user_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1068,6 +1100,8 @@ print(response)
 ### deleteUserGroups
 Delete User Group(s) by ID(s).
 
+#### PEP8 method name
+*delete_user_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1130,6 +1164,8 @@ print(response)
 ### updateUserGroups
 Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected.
 
+#### PEP8 method name
+*update_user_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1197,6 +1233,8 @@ print(response)
 ### queryChildren
 Query for customers linked as children
 
+#### PEP8 method name
+*query_children*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1266,6 +1304,8 @@ print(response)
 ### queryCIDGroupMembers
 Query a CID Groups members by associated CID.
 
+#### PEP8 method name
+*query_cid_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1339,6 +1379,8 @@ print(response)
 ### queryCIDGroups
 Query CID Groups.
 
+#### PEP8 method name
+*query_cid_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1412,6 +1454,8 @@ print(response)
 ### queryRoles
 Query MSSP Role assignment. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional.
 
+#### PEP8 method name
+*query_roles*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1493,6 +1537,8 @@ print(response)
 ### queryUserGroupMembers
 Query User Group member by User UUID.
 
+#### PEP8 method name
+*query_user_group_members*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1566,6 +1612,8 @@ print(response)
 ### queryUserGroups
 Query User Groups.
 
+#### PEP8 method name
+*query_user_groups*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

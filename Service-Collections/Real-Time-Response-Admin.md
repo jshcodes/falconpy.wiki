@@ -5,25 +5,27 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [batch_admin_command](#batchadmincmd) | [BatchAdminCmd](#batchadmincmd) | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
-| [check_admin_command_status](#rtr_checkadmincommandstatus) | [RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus) | Get status of an executed RTR administrator command on a single host. |
-| [execute_admin_command](#rtr_executeadmincommand) | [RTR_ExecuteAdminCommand](#rtr_executeadmincommand) | Execute a RTR administrator command on a single host. |
-| [get_put_files](#rtr_getput_files) | [RTR_GetPut_Files](#rtr_getput_files) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
-| [create_put_files](#rtr_createput_files) | [RTR_CreatePut_Files](#rtr_createput_files) | Upload a new put-file to use for the RTR `put` command. |
-| [delete_put_files](#rtr_deleteput_files) | [RTR_DeletePut_Files](#rtr_deleteput_files) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
-| [get_scripts](#rtr_getscripts) | [RTR_GetScripts](#rtr_getscripts) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| [create_scripts](#rtr_createscripts) | [RTR_CreateScripts](#rtr_createscripts) | Upload a new custom-script to use for the RTR `runscript` command. |
-| [delete_scripts](#rtr_deletescripts) | [RTR_DeleteScripts](#rtr_deletescripts) | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
-| [update_scripts](#rtr_updatescripts) | [RTR_UpdateScripts](#rtr_updatescripts) | Upload a new scripts to replace an existing one. |
-| [list_put_files](#rtr_listput_files) | [RTR_ListPut_Files](#rtr_listput_files) | Get a list of put-file ID's that are available to the user for the `put` command. |
-| [list_scripts](#rtr_listscripts) | [RTR_ListScripts](#rtr_listscripts) | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[BatchAdminCmd](#batchadmincmd)__</td></tr><tr><td>PEP8</td><td>[batch_admin_command](#batchadmincmd)</td></tr></table> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
+| <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_admin_command_status](#rtr_checkadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtr_executeadmincommand)__</td></tr><tr><td>PEP8</td><td>[execute_admin_command](#rtr_executeadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtr_getput_files)__</td></tr><tr><td>PEP8</td><td>[get_put_files](#rtr_getput_files)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtr_createput_files)__</td></tr><tr><td>PEP8</td><td>[create_put_files](#rtr_createput_files)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtr_updatescripts)__</td></tr><tr><td>PEP8</td><td>[update_scripts](#rtr_updatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
+| <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtr_listput_files)__</td></tr><tr><td>PEP8</td><td>[list_put_files](#rtr_listput_files)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
+| <table><tr><td colspan='2'>__[RTR_ListScripts](#rtr_listscripts)__</td></tr><tr><td>PEP8</td><td>[list_scripts](#rtr_listscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 
 
 ### BatchAdminCmd
 Batch executes a RTR administrator command across the hosts mapped to the given batch ID.
 
+#### PEP8 method name
+*batch_admin_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -97,6 +99,8 @@ print(response)
 ### RTR_CheckAdminCommandStatus
 Get status of an executed RTR administrator command on a single host.
 
+#### PEP8 method name
+*check_admin_command_status*
 #### Content-Type
 - Produces: _application/json_
 
@@ -157,6 +161,8 @@ print(response)
 ### RTR_ExecuteAdminCommand
 Execute a RTR administrator command on a single host.
 
+#### PEP8 method name
+*execute_admin_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -223,6 +229,8 @@ print(response)
 ### RTR_GetPut_Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
+#### PEP8 method name
+*get_put_files*
 #### Content-Type
 - Produces: _application/json_
 
@@ -283,6 +291,8 @@ print(response)
 ### RTR_CreatePut_Files
 Upload a new put-file to use for the RTR `put` command.
 
+#### PEP8 method name
+*create_put_files*
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -359,6 +369,8 @@ print(response)
 ### RTR_DeletePut_Files
 Delete a put-file based on the ID given.  Can only delete one file at a time.
 
+#### PEP8 method name
+*delete_put_files*
 #### Content-Type
 - Produces: _application/json_
 
@@ -419,6 +431,8 @@ print(response)
 ### RTR_GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
+#### PEP8 method name
+*get_scripts*
 #### Content-Type
 - Produces: _application/json_
 
@@ -479,6 +493,8 @@ print(response)
 ### RTR_CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
+#### PEP8 method name
+*create_scripts*
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -576,6 +592,8 @@ print(response)
 ### RTR_DeleteScripts
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
 
+#### PEP8 method name
+*delete_scripts*
 #### Content-Type
 - Produces: _application/json_
 
@@ -636,6 +654,8 @@ print(response)
 ### RTR_UpdateScripts
 Upload a new scripts to replace an existing one.
 
+#### PEP8 method name
+*update_scripts*
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -737,6 +757,8 @@ print(response)
 ### RTR_ListPut_Files
 Get a list of put-file ID's that are available to the user for the `put` command.
 
+#### PEP8 method name
+*list_put_files*
 #### Content-Type
 - Produces: _application/json_
 
@@ -809,6 +831,8 @@ print(response)
 ### RTR_ListScripts
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
 
+#### PEP8 method name
+*list_scripts*
 #### Content-Type
 - Produces: _application/json_
 

@@ -5,15 +5,17 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_reports](#scheduled_reports_get) | [scheduled_reports_get](#scheduled_reports_get) | Retrieve scheduled reports for the provided report IDs. |
-| [query_reports](#scheduled_reports_query) | [scheduled_reports_query](#scheduled_reports_query) | Find all report IDs matching the query with filter |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduled_reports_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#scheduled_reports_get)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
+| <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduled_reports_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#scheduled_reports_query)</td></tr></table> | Find all report IDs matching the query with filter |
 
 
 ### scheduled_reports_get
 Retrieve scheduled reports for the provided report IDs.
 
+#### PEP8 method name
+*get_reports*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -75,6 +77,8 @@ print(response)
 ### scheduled_reports_query
 Find all report IDs matching the query with filter
 
+#### PEP8 method name
+*query_reports*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

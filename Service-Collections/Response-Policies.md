@@ -5,23 +5,25 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [query_combined_policy_members](#querycombinedrtresponsepolicymembers) | [queryCombinedRTResponsePolicyMembers](#querycombinedrtresponsepolicymembers) | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| [query_combined_policies](#querycombinedrtresponsepolicies) | [queryCombinedRTResponsePolicies](#querycombinedrtresponsepolicies) | Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
-| [perform_policies_action](#performrtresponsepoliciesaction) | [performRTResponsePoliciesAction](#performrtresponsepoliciesaction) | Perform the specified action on the Response Policies specified in the request |
-| [set_policies_precedence](#setrtresponsepoliciesprecedence) | [setRTResponsePoliciesPrecedence](#setrtresponsepoliciesprecedence) | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| [get_policies](#getrtresponsepolicies) | [getRTResponsePolicies](#getrtresponsepolicies) | Retrieve a set of Response Policies by specifying their IDs |
-| [create_policies](#creatertresponsepolicies) | [createRTResponsePolicies](#creatertresponsepolicies) | Create Response Policies by specifying details about the policy to create |
-| [delete_policies](#deletertresponsepolicies) | [deleteRTResponsePolicies](#deletertresponsepolicies) | Delete a set of Response Policies by specifying their IDs |
-| [update_policies](#updatertresponsepolicies) | [updateRTResponsePolicies](#updatertresponsepolicies) | Update Response Policies by specifying the ID of the policy and details to update |
-| [query_policy_members](#queryrtresponsepolicymembers) | [queryRTResponsePolicyMembers](#queryrtresponsepolicymembers) | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| [query_policies](#queryrtresponsepolicies) | [queryRTResponsePolicies](#queryrtresponsepolicies) | Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicyMembers](#querycombinedrtresponsepolicymembers)__</td></tr><tr><td>PEP8</td><td>[query_combined_policy_members](#querycombinedrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicies](#querycombinedrtresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[query_combined_policies](#querycombinedrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[performRTResponsePoliciesAction](#performrtresponsepoliciesaction)__</td></tr><tr><td>PEP8</td><td>[perform_policies_action](#performrtresponsepoliciesaction)</td></tr></table> | Perform the specified action on the Response Policies specified in the request |
+| <table><tr><td colspan='2'>__[setRTResponsePoliciesPrecedence](#setrtresponsepoliciesprecedence)__</td></tr><tr><td>PEP8</td><td>[set_policies_precedence](#setrtresponsepoliciesprecedence)</td></tr></table> | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| <table><tr><td colspan='2'>__[getRTResponsePolicies](#getrtresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[get_policies](#getrtresponsepolicies)</td></tr></table> | Retrieve a set of Response Policies by specifying their IDs |
+| <table><tr><td colspan='2'>__[createRTResponsePolicies](#creatertresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[create_policies](#creatertresponsepolicies)</td></tr></table> | Create Response Policies by specifying details about the policy to create |
+| <table><tr><td colspan='2'>__[deleteRTResponsePolicies](#deletertresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[delete_policies](#deletertresponsepolicies)</td></tr></table> | Delete a set of Response Policies by specifying their IDs |
+| <table><tr><td colspan='2'>__[updateRTResponsePolicies](#updatertresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policies](#updatertresponsepolicies)</td></tr></table> | Update Response Policies by specifying the ID of the policy and details to update |
+| <table><tr><td colspan='2'>__[queryRTResponsePolicyMembers](#queryrtresponsepolicymembers)__</td></tr><tr><td>PEP8</td><td>[query_policy_members](#queryrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryRTResponsePolicies](#queryrtresponsepolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#queryrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 
 
 ### queryCombinedRTResponsePolicyMembers
 Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
 
+#### PEP8 method name
+*query_combined_policy_members*
 #### Content-Type
 - Produces: _application/json_
 
@@ -98,6 +100,8 @@ print(response)
 ### queryCombinedRTResponsePolicies
 Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria
 
+#### PEP8 method name
+*query_combined_policies*
 #### Content-Type
 - Produces: _application/json_
 
@@ -170,6 +174,8 @@ print(response)
 ### performRTResponsePoliciesAction
 Perform the specified action on the Response Policies specified in the request
 
+#### PEP8 method name
+*perform_policies_action*
 #### Content-Type
 - Produces: _application/json_
 
@@ -241,6 +247,8 @@ print(response)
 ### setRTResponsePoliciesPrecedence
 Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
+#### PEP8 method name
+*set_policies_precedence*
 #### Content-Type
 - Produces: _application/json_
 
@@ -307,6 +315,8 @@ print(response)
 ### getRTResponsePolicies
 Retrieve a set of Response Policies by specifying their IDs
 
+#### PEP8 method name
+*get_policies*
 #### Content-Type
 - Produces: _application/json_
 
@@ -367,6 +377,8 @@ print(response)
 ### createRTResponsePolicies
 Create Response Policies by specifying details about the policy to create
 
+#### PEP8 method name
+*create_policies*
 #### Content-Type
 - Produces: _application/json_
 
@@ -433,6 +445,8 @@ print(response)
 ### deleteRTResponsePolicies
 Delete a set of Response Policies by specifying their IDs
 
+#### PEP8 method name
+*delete_policies*
 #### Content-Type
 - Produces: _application/json_
 
@@ -493,6 +507,8 @@ print(response)
 ### updateRTResponsePolicies
 Update Response Policies by specifying the ID of the policy and details to update
 
+#### PEP8 method name
+*update_policies*
 #### Content-Type
 - Produces: _application/json_
 
@@ -559,6 +575,8 @@ print(response)
 ### queryRTResponsePolicyMembers
 Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
+#### PEP8 method name
+*query_policy_members*
 #### Content-Type
 - Produces: _application/json_
 
@@ -635,6 +653,8 @@ print(response)
 ### queryRTResponsePolicies
 Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria.
 
+#### PEP8 method name
+*query_policies*
 #### Content-Type
 - Produces: _application/json_
 

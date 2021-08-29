@@ -5,25 +5,27 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_artifacts](#getartifacts) | [GetArtifacts](#getartifacts) | Download IOC packs, PCAP files, and other analysis artifacts. |
-| [get_summary_reports](#getsummaryreports) | [GetSummaryReports](#getsummaryreports) | Get a short summary version of a sandbox report. |
-| [get_reports](#getreports) | [GetReports](#getreports) | Get a full sandbox report. |
-| [delete_report](#deletereport) | [DeleteReport](#deletereport) | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
-| [get_submissions](#getsubmissions) | [GetSubmissions](#getsubmissions) | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
-| [submit](#submit) | [Submit](#submit) | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
-| [query_reports](#queryreports) | [QueryReports](#queryreports) | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
-| [query_submissions](#querysubmissions) | [QuerySubmissions](#querysubmissions) | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
-| [get_sample](#getsamplev2) | [GetSampleV2](#getsamplev2) | Retrieves the file associated with the given ID (SHA256) |
-| [upload_sample](#uploadsamplev2) | [UploadSampleV2](#uploadsamplev2) | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
-| [delete_sample](#deletesamplev2) | [DeleteSampleV2](#deletesamplev2) | Removes a sample, including file, meta and submissions from the collection |
-| [query_sample](#querysamplev1) | [QuerySampleV1](#querysamplev1) | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetArtifacts](#getartifacts)__</td></tr><tr><td>PEP8</td><td>[get_artifacts](#getartifacts)</td></tr></table> | Download IOC packs, PCAP files, and other analysis artifacts. |
+| <table><tr><td colspan='2'>__[GetSummaryReports](#getsummaryreports)__</td></tr><tr><td>PEP8</td><td>[get_summary_reports](#getsummaryreports)</td></tr></table> | Get a short summary version of a sandbox report. |
+| <table><tr><td colspan='2'>__[GetReports](#getreports)__</td></tr><tr><td>PEP8</td><td>[get_reports](#getreports)</td></tr></table> | Get a full sandbox report. |
+| <table><tr><td colspan='2'>__[DeleteReport](#deletereport)__</td></tr><tr><td>PEP8</td><td>[delete_report](#deletereport)</td></tr></table> | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
+| <table><tr><td colspan='2'>__[GetSubmissions](#getsubmissions)__</td></tr><tr><td>PEP8</td><td>[get_submissions](#getsubmissions)</td></tr></table> | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
+| <table><tr><td colspan='2'>__[Submit](#submit)__</td></tr><tr><td>PEP8</td><td>[submit](#submit)</td></tr></table> | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
+| <table><tr><td colspan='2'>__[QueryReports](#queryreports)__</td></tr><tr><td>PEP8</td><td>[query_reports](#queryreports)</td></tr></table> | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
+| <table><tr><td colspan='2'>__[QuerySubmissions](#querysubmissions)__</td></tr><tr><td>PEP8</td><td>[query_submissions](#querysubmissions)</td></tr></table> | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
+| <table><tr><td colspan='2'>__[GetSampleV2](#getsamplev2)__</td></tr><tr><td>PEP8</td><td>[get_sample](#getsamplev2)</td></tr></table> | Retrieves the file associated with the given ID (SHA256) |
+| <table><tr><td colspan='2'>__[UploadSampleV2](#uploadsamplev2)__</td></tr><tr><td>PEP8</td><td>[upload_sample](#uploadsamplev2)</td></tr></table> | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
+| <table><tr><td colspan='2'>__[DeleteSampleV2](#deletesamplev2)__</td></tr><tr><td>PEP8</td><td>[delete_sample](#deletesamplev2)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection |
+| <table><tr><td colspan='2'>__[QuerySampleV1](#querysamplev1)__</td></tr><tr><td>PEP8</td><td>[query_sample](#querysamplev1)</td></tr></table> | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
 
 
 ### GetArtifacts
 Download IOC packs, PCAP files, and other analysis artifacts.
 
+#### PEP8 method name
+*get_artifacts*
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -94,6 +96,8 @@ print(response)
 ### GetSummaryReports
 Get a short summary version of a sandbox report.
 
+#### PEP8 method name
+*get_summary_reports*
 #### Content-Type
 - Produces: _application/json_
 
@@ -154,6 +158,8 @@ print(response)
 ### GetReports
 Get a full sandbox report.
 
+#### PEP8 method name
+*get_reports*
 #### Content-Type
 - Produces: _application/json_
 
@@ -214,6 +220,8 @@ print(response)
 ### DeleteReport
 Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint.
 
+#### PEP8 method name
+*delete_report*
 #### Content-Type
 - Produces: _application/json_
 
@@ -274,6 +282,8 @@ print(response)
 ### GetSubmissions
 Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
+#### PEP8 method name
+*get_submissions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -334,6 +344,8 @@ print(response)
 ### Submit
 Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
+#### PEP8 method name
+*submit*
 #### Content-Type
 - Produces: _application/json_
 
@@ -400,6 +412,8 @@ print(response)
 ### QueryReports
 Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria.
 
+#### PEP8 method name
+*query_reports*
 #### Content-Type
 - Produces: _application/json_
 
@@ -472,6 +486,8 @@ print(response)
 ### QuerySubmissions
 Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria.
 
+#### PEP8 method name
+*query_submissions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -544,6 +560,8 @@ print(response)
 ### GetSampleV2
 Retrieves the file associated with the given ID (SHA256)
 
+#### PEP8 method name
+*get_sample*
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -609,6 +627,8 @@ print(response)
 ### UploadSampleV2
 Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file.
 
+#### PEP8 method name
+*upload_sample*
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -685,6 +705,8 @@ print(response)
 ### DeleteSampleV2
 Removes a sample, including file, meta and submissions from the collection
 
+#### PEP8 method name
+*delete_sample*
 #### Content-Type
 - Produces: _application/json_
 
@@ -745,6 +767,8 @@ print(response)
 ### QuerySampleV1
 Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200
 
+#### PEP8 method name
+*query_sample*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

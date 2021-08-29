@@ -5,17 +5,19 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_aggregate_detects](#getaggregatedetects) | [GetAggregateDetects](#getaggregatedetects) | Get detect aggregates as specified via json in request body. |
-| [update_detects_by_ids](#updatedetectsbyidsv2) | [UpdateDetectsByIdsV2](#updatedetectsbyidsv2) | Modify the state, assignee, and visibility of detections |
-| [get_detect_summaries](#getdetectsummaries) | [GetDetectSummaries](#getdetectsummaries) | View information about detections |
-| [query_detects](#querydetects) | [QueryDetects](#querydetects) | Search for detection IDs that match a given query |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetAggregateDetects](#getaggregatedetects)__</td></tr><tr><td>PEP8</td><td>[get_aggregate_detects](#getaggregatedetects)</td></tr></table> | Get detect aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[UpdateDetectsByIdsV2](#updatedetectsbyidsv2)__</td></tr><tr><td>PEP8</td><td>[update_detects_by_ids](#updatedetectsbyidsv2)</td></tr></table> | Modify the state, assignee, and visibility of detections |
+| <table><tr><td colspan='2'>__[GetDetectSummaries](#getdetectsummaries)__</td></tr><tr><td>PEP8</td><td>[get_detect_summaries](#getdetectsummaries)</td></tr></table> | View information about detections |
+| <table><tr><td colspan='2'>__[QueryDetects](#querydetects)__</td></tr><tr><td>PEP8</td><td>[query_detects](#querydetects)</td></tr></table> | Search for detection IDs that match a given query |
 
 
 ### GetAggregateDetects
 Get detect aggregates as specified via json in request body.
 
+#### PEP8 method name
+*get_aggregate_detects*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -83,6 +85,8 @@ print(response)
 ### UpdateDetectsByIdsV2
 Modify the state, assignee, and visibility of detections
 
+#### PEP8 method name
+*update_detects_by_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -150,6 +154,8 @@ print(response)
 ### GetDetectSummaries
 View information about detections
 
+#### PEP8 method name
+*get_detect_summaries*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -217,6 +223,8 @@ print(response)
 ### QueryDetects
 Search for detection IDs that match a given query
 
+#### PEP8 method name
+*query_detects*
 #### Content-Type
 - Produces: _application/json_
 

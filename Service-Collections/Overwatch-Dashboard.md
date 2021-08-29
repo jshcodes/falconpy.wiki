@@ -5,18 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [aggregates_detections_global_counts](#aggregatesdetectionsglobalcounts) | [AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts) | Get the total number of detections pushed across all customers |
-| [aggregates_events_collections](#aggregateseventscollections) | [AggregatesEventsCollections](#aggregateseventscollections) | Get OverWatch detection event collection info by providing an aggregate query |
-| [aggregates_events](#aggregatesevents) | [AggregatesEvents](#aggregatesevents) | Get aggregate OverWatch detection event info by providing an aggregate query |
-| [aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts) | [AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts) | Get the total number of incidents pushed across all customers |
-| [aggregates_events_global_counts](#aggregatesoweventsglobalcounts) | [AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts) | Get the total number of OverWatch events across all customers |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_detections_global_counts](#aggregatesdetectionsglobalcounts)</td></tr></table> | Get the total number of detections pushed across all customers |
+| <table><tr><td colspan='2'>__[AggregatesEventsCollections](#aggregateseventscollections)__</td></tr><tr><td>PEP8</td><td>[aggregates_events_collections](#aggregateseventscollections)</td></tr></table> | Get OverWatch detection event collection info by providing an aggregate query |
+| <table><tr><td colspan='2'>__[AggregatesEvents](#aggregatesevents)__</td></tr><tr><td>PEP8</td><td>[aggregates_events](#aggregatesevents)</td></tr></table> | Get aggregate OverWatch detection event info by providing an aggregate query |
+| <table><tr><td colspan='2'>__[AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts)</td></tr></table> | Get the total number of incidents pushed across all customers |
+| <table><tr><td colspan='2'>__[AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_events_global_counts](#aggregatesoweventsglobalcounts)</td></tr></table> | Get the total number of OverWatch events across all customers |
 
 
 ### AggregatesDetectionsGlobalCounts
 Get the total number of detections pushed across all customers
 
+#### PEP8 method name
+*aggregates_detections_global_counts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -76,6 +78,8 @@ print(response)
 ### AggregatesEventsCollections
 Get OverWatch detection event collection info by providing an aggregate query
 
+#### PEP8 method name
+*aggregates_events_collections*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -143,6 +147,8 @@ print(response)
 ### AggregatesEvents
 Get aggregate OverWatch detection event info by providing an aggregate query
 
+#### PEP8 method name
+*aggregates_events*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -210,6 +216,8 @@ print(response)
 ### AggregatesIncidentsGlobalCounts
 Get the total number of incidents pushed across all customers
 
+#### PEP8 method name
+*aggregates_incidents_global_counts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -269,6 +277,8 @@ print(response)
 ### AggregatesOWEventsGlobalCounts
 Get the total number of OverWatch events across all customers
 
+#### PEP8 method name
+*aggregates_events_global_counts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

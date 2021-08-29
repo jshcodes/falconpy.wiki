@@ -5,19 +5,21 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [crowdscore](#crowdscore) | [CrowdScore](#crowdscore) | Query environment wide CrowdScore and return the entity data |
-| [get_behaviors](#getbehaviors) | [GetBehaviors](#getbehaviors) | Get details on behaviors by providing behavior IDs |
-| [perform_incident_action](#performincidentaction) | [PerformIncidentAction](#performincidentaction) | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description |
-| [get_incidents](#getincidents) | [GetIncidents](#getincidents) | Get details on incidents by providing incident IDs |
-| [query_behaviors](#querybehaviors) | [QueryBehaviors](#querybehaviors) | Search for behaviors by providing an FQL filter, sorting, and paging details |
-| [query_incidents](#queryincidents) | [QueryIncidents](#queryincidents) | Search for incidents by providing an FQL filter, sorting, and paging details |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[CrowdScore](#crowdscore)__</td></tr><tr><td>PEP8</td><td>[crowdscore](#crowdscore)</td></tr></table> | Query environment wide CrowdScore and return the entity data |
+| <table><tr><td colspan='2'>__[GetBehaviors](#getbehaviors)__</td></tr><tr><td>PEP8</td><td>[get_behaviors](#getbehaviors)</td></tr></table> | Get details on behaviors by providing behavior IDs |
+| <table><tr><td colspan='2'>__[PerformIncidentAction](#performincidentaction)__</td></tr><tr><td>PEP8</td><td>[perform_incident_action](#performincidentaction)</td></tr></table> | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description |
+| <table><tr><td colspan='2'>__[GetIncidents](#getincidents)__</td></tr><tr><td>PEP8</td><td>[get_incidents](#getincidents)</td></tr></table> | Get details on incidents by providing incident IDs |
+| <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing an FQL filter, sorting, and paging details |
+| <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing an FQL filter, sorting, and paging details |
 
 
 ### CrowdScore
 Query environment wide CrowdScore and return the entity data
 
+#### PEP8 method name
+*crowdscore*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -91,6 +93,8 @@ print(response)
 ### GetBehaviors
 Get details on behaviors by providing behavior IDs
 
+#### PEP8 method name
+*get_behaviors*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -158,6 +162,8 @@ print(response)
 ### PerformIncidentAction
 Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description
 
+#### PEP8 method name
+*perform_incident_action*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -225,6 +231,8 @@ print(response)
 ### GetIncidents
 Get details on incidents by providing incident IDs
 
+#### PEP8 method name
+*get_incidents*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -292,6 +300,8 @@ print(response)
 ### QueryBehaviors
 Search for behaviors by providing an FQL filter, sorting, and paging details
 
+#### PEP8 method name
+*query_behaviors*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -365,6 +375,8 @@ print(response)
 ### QueryIncidents
 Search for incidents by providing an FQL filter, sorting, and paging details
 
+#### PEP8 method name
+*query_incidents*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

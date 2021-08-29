@@ -5,16 +5,18 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_download](#report_executions_download_get) | [report_executions_download_get](#report_executions_download_get) | Get report entity download |
-| [get_reports](#report_executions_get) | [report_executions_get](#report_executions_get) | Retrieve report details for the provided report IDs. |
-| [query_reports](#report_executions_query) | [report_executions_query](#report_executions_query) | Find all report execution IDs matching the query with filter |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[report_executions_download_get](#report_executions_download_get)__</td></tr><tr><td>PEP8</td><td>[get_download](#report_executions_download_get)</td></tr></table> | Get report entity download |
+| <table><tr><td colspan='2'>__[report_executions_get](#report_executions_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#report_executions_get)</td></tr></table> | Retrieve report details for the provided report IDs. |
+| <table><tr><td colspan='2'>__[report_executions_query](#report_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#report_executions_query)</td></tr></table> | Find all report execution IDs matching the query with filter |
 
 
 ### report_executions_download_get
 Get report entity download
 
+#### PEP8 method name
+*get_download*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/octet-stream_
@@ -76,6 +78,8 @@ print(response)
 ### report_executions_get
 Retrieve report details for the provided report IDs.
 
+#### PEP8 method name
+*get_reports*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -137,6 +141,8 @@ print(response)
 ### report_executions_query
 Find all report execution IDs matching the query with filter
 
+#### PEP8 method name
+*query_reports*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

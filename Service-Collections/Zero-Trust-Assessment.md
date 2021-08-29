@@ -5,15 +5,17 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_assessment](#getassessmentv1) | [getAssessmentV1](#getassessmentv1) | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
-| [get_compliance](#getcompliancev1) | [getComplianceV1](#getcompliancev1) | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[getAssessmentV1](#getassessmentv1)__</td></tr><tr><td>PEP8</td><td>[get_assessment](#getassessmentv1)</td></tr></table> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
+| <table><tr><td colspan='2'>__[getComplianceV1](#getcompliancev1)__</td></tr><tr><td>PEP8</td><td>[get_compliance](#getcompliancev1)</td></tr></table> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
 
 
 ### getAssessmentV1
 Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID).
 
+#### PEP8 method name
+*get_assessment*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -75,6 +77,8 @@ print(response)
 ### getComplianceV1
 Get the Zero Trust Assessment compliance report for one customer ID (CID).
 
+#### PEP8 method name
+*get_compliance*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

@@ -5,34 +5,36 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [aggregate_sessions](#rtr_aggregatesessions) | [RTR_AggregateSessions](#rtr_aggregatesessions) | Get aggregates on session data. |
-| [batch_active_responder_command](#batchactiverespondercmd) | [BatchActiveResponderCmd](#batchactiverespondercmd) | Batch executes a RTR active-responder command across the hosts mapped to the given batch ID. |
-| [batch_command](#batchcmd) | [BatchCmd](#batchcmd) | Batch executes a RTR read-only command across the hosts mapped to the given batch ID. |
-| [batch_get_command_status](#batchgetcmdstatus) | [BatchGetCmdStatus](#batchgetcmdstatus) | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
-| [batch_get_command](#batchgetcmd) | [BatchGetCmd](#batchgetcmd) | Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results. |
-| [batch_init_sessions](#batchinitsessions) | [BatchInitSessions](#batchinitsessions) | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
-| [batch_refresh_sessions](#batchrefreshsessions) | [BatchRefreshSessions](#batchrefreshsessions) | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
-| [check_active_responder_command_status](#rtr_checkactiverespondercommandstatus) | [RTR_CheckActiveResponderCommandStatus](#rtr_checkactiverespondercommandstatus) | Get status of an executed active-responder command on a single host. |
-| [execute_active_responder_command](#rtr_executeactiverespondercommand) | [RTR_ExecuteActiveResponderCommand](#rtr_executeactiverespondercommand) | Execute an active responder command on a single host. |
-| [check_command_status](#rtr_checkcommandstatus) | [RTR_CheckCommandStatus](#rtr_checkcommandstatus) | Get status of an executed command on a single host. |
-| [execute_command](#rtr_executecommand) | [RTR_ExecuteCommand](#rtr_executecommand) | Execute a command on a single host. |
-| [get_extracted_file_contents](#rtr_getextractedfilecontents) | [RTR_GetExtractedFileContents](#rtr_getextractedfilecontents) | Get RTR extracted file contents for specified session and sha256. |
-| [list_files](#rtr_listfiles) | [RTR_ListFiles](#rtr_listfiles) | Get a list of files for the specified RTR session. |
-| [delete_file](#rtr_deletefile) | [RTR_DeleteFile](#rtr_deletefile) | Delete a RTR session file. |
-| [list_queued_sessions](#rtr_listqueuedsessions) | [RTR_ListQueuedSessions](#rtr_listqueuedsessions) | Get queued session metadata by session ID. |
-| [delete_queued_session](#rtr_deletequeuedsession) | [RTR_DeleteQueuedSession](#rtr_deletequeuedsession) | Delete a queued session command |
-| [pulse_session](#rtr_pulsesession) | [RTR_PulseSession](#rtr_pulsesession) | Refresh a session timeout on a single host. |
-| [list_sessions](#rtr_listsessions) | [RTR_ListSessions](#rtr_listsessions) | Get session metadata by session id. |
-| [init_session](#rtr_initsession) | [RTR_InitSession](#rtr_initsession) | Initialize a new session with the RTR cloud. |
-| [delete_session](#rtr_deletesession) | [RTR_DeleteSession](#rtr_deletesession) | Delete a session. |
-| [list_all_sessions](#rtr_listallsessions) | [RTR_ListAllSessions](#rtr_listallsessions) | Get a list of session_ids. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[RTR_AggregateSessions](#rtr_aggregatesessions)__</td></tr><tr><td>PEP8</td><td>[aggregate_sessions](#rtr_aggregatesessions)</td></tr></table> | Get aggregates on session data. |
+| <table><tr><td colspan='2'>__[BatchActiveResponderCmd](#batchactiverespondercmd)__</td></tr><tr><td>PEP8</td><td>[batch_active_responder_command](#batchactiverespondercmd)</td></tr></table> | Batch executes a RTR active-responder command across the hosts mapped to the given batch ID. |
+| <table><tr><td colspan='2'>__[BatchCmd](#batchcmd)__</td></tr><tr><td>PEP8</td><td>[batch_command](#batchcmd)</td></tr></table> | Batch executes a RTR read-only command across the hosts mapped to the given batch ID. |
+| <table><tr><td colspan='2'>__[BatchGetCmdStatus](#batchgetcmdstatus)__</td></tr><tr><td>PEP8</td><td>[batch_get_command_status](#batchgetcmdstatus)</td></tr></table> | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
+| <table><tr><td colspan='2'>__[BatchGetCmd](#batchgetcmd)__</td></tr><tr><td>PEP8</td><td>[batch_get_command](#batchgetcmd)</td></tr></table> | Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results. |
+| <table><tr><td colspan='2'>__[BatchInitSessions](#batchinitsessions)__</td></tr><tr><td>PEP8</td><td>[batch_init_sessions](#batchinitsessions)</td></tr></table> | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
+| <table><tr><td colspan='2'>__[BatchRefreshSessions](#batchrefreshsessions)__</td></tr><tr><td>PEP8</td><td>[batch_refresh_sessions](#batchrefreshsessions)</td></tr></table> | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
+| <table><tr><td colspan='2'>__[RTR_CheckActiveResponderCommandStatus](#rtr_checkactiverespondercommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_active_responder_command_status](#rtr_checkactiverespondercommandstatus)</td></tr></table> | Get status of an executed active-responder command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ExecuteActiveResponderCommand](#rtr_executeactiverespondercommand)__</td></tr><tr><td>PEP8</td><td>[execute_active_responder_command](#rtr_executeactiverespondercommand)</td></tr></table> | Execute an active responder command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_CheckCommandStatus](#rtr_checkcommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_command_status](#rtr_checkcommandstatus)</td></tr></table> | Get status of an executed command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ExecuteCommand](#rtr_executecommand)__</td></tr><tr><td>PEP8</td><td>[execute_command](#rtr_executecommand)</td></tr></table> | Execute a command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_GetExtractedFileContents](#rtr_getextractedfilecontents)__</td></tr><tr><td>PEP8</td><td>[get_extracted_file_contents](#rtr_getextractedfilecontents)</td></tr></table> | Get RTR extracted file contents for specified session and sha256. |
+| <table><tr><td colspan='2'>__[RTR_ListFiles](#rtr_listfiles)__</td></tr><tr><td>PEP8</td><td>[list_files](#rtr_listfiles)</td></tr></table> | Get a list of files for the specified RTR session. |
+| <table><tr><td colspan='2'>__[RTR_DeleteFile](#rtr_deletefile)__</td></tr><tr><td>PEP8</td><td>[delete_file](#rtr_deletefile)</td></tr></table> | Delete a RTR session file. |
+| <table><tr><td colspan='2'>__[RTR_ListQueuedSessions](#rtr_listqueuedsessions)__</td></tr><tr><td>PEP8</td><td>[list_queued_sessions](#rtr_listqueuedsessions)</td></tr></table> | Get queued session metadata by session ID. |
+| <table><tr><td colspan='2'>__[RTR_DeleteQueuedSession](#rtr_deletequeuedsession)__</td></tr><tr><td>PEP8</td><td>[delete_queued_session](#rtr_deletequeuedsession)</td></tr></table> | Delete a queued session command |
+| <table><tr><td colspan='2'>__[RTR_PulseSession](#rtr_pulsesession)__</td></tr><tr><td>PEP8</td><td>[pulse_session](#rtr_pulsesession)</td></tr></table> | Refresh a session timeout on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ListSessions](#rtr_listsessions)__</td></tr><tr><td>PEP8</td><td>[list_sessions](#rtr_listsessions)</td></tr></table> | Get session metadata by session id. |
+| <table><tr><td colspan='2'>__[RTR_InitSession](#rtr_initsession)__</td></tr><tr><td>PEP8</td><td>[init_session](#rtr_initsession)</td></tr></table> | Initialize a new session with the RTR cloud. |
+| <table><tr><td colspan='2'>__[RTR_DeleteSession](#rtr_deletesession)__</td></tr><tr><td>PEP8</td><td>[delete_session](#rtr_deletesession)</td></tr></table> | Delete a session. |
+| <table><tr><td colspan='2'>__[RTR_ListAllSessions](#rtr_listallsessions)__</td></tr><tr><td>PEP8</td><td>[list_all_sessions](#rtr_listallsessions)</td></tr></table> | Get a list of session_ids. |
 
 
 ### RTR_AggregateSessions
 Get aggregates on session data.
 
+#### PEP8 method name
+*aggregate_sessions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -99,6 +101,8 @@ print(response)
 ### BatchActiveResponderCmd
 Batch executes a RTR active-responder command across the hosts mapped to the given batch ID.
 
+#### PEP8 method name
+*batch_active_responder_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -172,6 +176,8 @@ print(response)
 ### BatchCmd
 Batch executes a RTR read-only command across the hosts mapped to the given batch ID.
 
+#### PEP8 method name
+*batch_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -245,6 +251,8 @@ print(response)
 ### BatchGetCmdStatus
 Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing.
 
+#### PEP8 method name
+*batch_get_command_status*
 #### Content-Type
 - Produces: _application/json_
 
@@ -313,6 +321,8 @@ print(response)
 ### BatchGetCmd
 Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results.
 
+#### PEP8 method name
+*batch_get_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -386,6 +396,8 @@ print(response)
 ### BatchInitSessions
 Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host.
 
+#### PEP8 method name
+*batch_init_sessions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -459,6 +471,8 @@ print(response)
 ### BatchRefreshSessions
 Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed.
 
+#### PEP8 method name
+*batch_refresh_sessions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -532,6 +546,8 @@ print(response)
 ### RTR_CheckActiveResponderCommandStatus
 Get status of an executed active-responder command on a single host.
 
+#### PEP8 method name
+*check_active_responder_command_status*
 #### Content-Type
 - Produces: _application/json_
 
@@ -592,6 +608,8 @@ print(response)
 ### RTR_ExecuteActiveResponderCommand
 Execute an active responder command on a single host.
 
+#### PEP8 method name
+*execute_active_responder_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -658,6 +676,8 @@ print(response)
 ### RTR_CheckCommandStatus
 Get status of an executed command on a single host.
 
+#### PEP8 method name
+*check_command_status*
 #### Content-Type
 - Produces: _application/json_
 
@@ -718,6 +738,8 @@ print(response)
 ### RTR_ExecuteCommand
 Execute a command on a single host.
 
+#### PEP8 method name
+*execute_command*
 #### Content-Type
 - Produces: _application/json_
 
@@ -784,6 +806,8 @@ print(response)
 ### RTR_GetExtractedFileContents
 Get RTR extracted file contents for specified session and sha256.
 
+#### PEP8 method name
+*get_extracted_file_contents*
 #### Content-Type
 - Produces: _application/x-7z-compressed_
 
@@ -852,6 +876,8 @@ print(response)
 ### RTR_ListFiles
 Get a list of files for the specified RTR session.
 
+#### PEP8 method name
+*list_files*
 #### Content-Type
 - Produces: _application/json_
 
@@ -910,6 +936,8 @@ print(response)
 ### RTR_DeleteFile
 Delete a RTR session file.
 
+#### PEP8 method name
+*delete_file*
 #### Content-Type
 - Produces: _application/json_
 
@@ -975,6 +1003,8 @@ print(response)
 ### RTR_ListQueuedSessions
 Get queued session metadata by session ID.
 
+#### PEP8 method name
+*list_queued_sessions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1041,6 +1071,8 @@ print(response)
 ### RTR_DeleteQueuedSession
 Delete a queued session command
 
+#### PEP8 method name
+*delete_queued_session*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1101,6 +1133,8 @@ print(response)
 ### RTR_PulseSession
 Refresh a session timeout on a single host.
 
+#### PEP8 method name
+*pulse_session*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1167,6 +1201,8 @@ print(response)
 ### RTR_ListSessions
 Get session metadata by session id.
 
+#### PEP8 method name
+*list_sessions*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1233,6 +1269,8 @@ print(response)
 ### RTR_InitSession
 Initialize a new session with the RTR cloud.
 
+#### PEP8 method name
+*init_session*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1299,6 +1337,8 @@ print(response)
 ### RTR_DeleteSession
 Delete a session.
 
+#### PEP8 method name
+*delete_session*
 #### Content-Type
 - Produces: _application/json_
 
@@ -1357,6 +1397,8 @@ print(response)
 ### RTR_ListAllSessions
 Get a list of session_ids.
 
+#### PEP8 method name
+*list_all_sessions*
 #### Content-Type
 - Produces: _application/json_
 

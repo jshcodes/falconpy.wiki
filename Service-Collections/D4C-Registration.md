@@ -5,22 +5,24 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_azure_account](#getcspmazureaccount) | [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
-| [create_azure_account](#createcspmazureaccount) | [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
-| [update_azure_account_client_id](#updatecspmazureaccountclientid) | [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| [get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment) | [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
-| [get_azure_user_scripts](#getcspmazureuserscripts) | [GetCSPMAzureUserScripts](#getcspmazureuserscripts) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
-| [get_gcp_account](#getcspmcgpaccount) | [GetCSPMCGPAccount](#getcspmcgpaccount) | Returns information about the current status of an GCP account. |
-| [create_gcp_account](#createcspmgcpaccount) | [CreateCSPMGCPAccount](#createcspmgcpaccount) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
-| [get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment) | [GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| [get_gcp_user_scripts](#getcspmgcpuserscripts) | [GetCSPMGCPUserScripts](#getcspmgcpuserscripts) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetCSPMAzureAccount](#getcspmazureaccount)__</td></tr><tr><td>PEP8</td><td>[get_azure_account](#getcspmazureaccount)</td></tr></table> | Return information about Azure account registration |
+| <table><tr><td colspan='2'>__[CreateCSPMAzureAccount](#createcspmazureaccount)__</td></tr><tr><td>PEP8</td><td>[create_azure_account](#createcspmazureaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid)__</td></tr><tr><td>PEP8</td><td>[update_azure_account_client_id](#updatecspmazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| <table><tr><td colspan='2'>__[GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetCSPMAzureUserScripts](#getcspmazureuserscripts)__</td></tr><tr><td>PEP8</td><td>[get_azure_user_scripts](#getcspmazureuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
+| <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
+| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetCSPMGCPUserScripts](#getcspmgcpuserscripts)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts](#getcspmgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 
 
 ### GetCSPMAzureAccount
 Return information about Azure account registration
 
+#### PEP8 method name
+*get_azure_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -87,6 +89,8 @@ print(response)
 ### CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
+#### PEP8 method name
+*create_azure_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -154,6 +158,8 @@ print(response)
 ### UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
+#### PEP8 method name
+*update_azure_account_client_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -213,6 +219,8 @@ print(response)
 ### GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
+#### PEP8 method name
+*get_azure_user_scripts_attachment*
 #### Content-Type
 - Produces: _application/json_
 
@@ -264,6 +272,8 @@ print(response)
 ### GetCSPMAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
 
+#### PEP8 method name
+*get_azure_user_scripts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -316,6 +326,8 @@ print(response)
 ### GetCSPMCGPAccount
 Returns information about the current status of an GCP account.
 
+#### PEP8 method name
+*get_gcp_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -382,6 +394,8 @@ print(response)
 ### CreateCSPMGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
 
+#### PEP8 method name
+*create_gcp_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -449,6 +463,8 @@ print(response)
 ### GetCSPMGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
+#### PEP8 method name
+*get_gcp_user_scripts_attachment*
 #### Content-Type
 - Produces: _application/json_
 
@@ -500,6 +516,8 @@ print(response)
 ### GetCSPMGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment
 
+#### PEP8 method name
+*get_gcp_user_scripts*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

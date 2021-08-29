@@ -5,19 +5,21 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [indicator_combined](#indicator_combined_v1) | [indicator_combined_v1](#indicator_combined_v1) | Get Combined for Indicators. |
-| [indicator_get](#indicator_get_v1) | [indicator_get_v1](#indicator_get_v1) | Get Indicators by ids. |
-| [indicator_create](#indicator_create_v1) | [indicator_create_v1](#indicator_create_v1) | Create Indicators. |
-| [indicator_delete](#indicator_delete_v1) | [indicator_delete_v1](#indicator_delete_v1) | Delete Indicators by ids. |
-| [indicator_update](#indicator_update_v1) | [indicator_update_v1](#indicator_update_v1) | Update Indicators. |
-| [indicator_search](#indicator_search_v1) | [indicator_search_v1](#indicator_search_v1) | Search for Indicators. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
+| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
+| <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
 
 
 ### indicator_combined_v1
 Get Combined for Indicators.
 
+#### PEP8 method name
+*indicator_combined*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -99,6 +101,8 @@ print(response)
 ### indicator_get_v1
 Get Indicators by ids.
 
+#### PEP8 method name
+*indicator_get*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -160,6 +164,8 @@ print(response)
 ### indicator_create_v1
 Create Indicators.
 
+#### PEP8 method name
+*indicator_create*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -234,6 +240,8 @@ print(response)
 ### indicator_delete_v1
 Delete Indicators by ids.
 
+#### PEP8 method name
+*indicator_delete*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -302,6 +310,8 @@ print(response)
 ### indicator_update_v1
 Update Indicators.
 
+#### PEP8 method name
+*indicator_update*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -376,6 +386,8 @@ print(response)
 ### indicator_search_v1
 Search for Indicators.
 
+#### PEP8 method name
+*indicator_search*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

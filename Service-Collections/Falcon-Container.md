@@ -5,14 +5,16 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_credentials](#getcredentials) | [GetCredentials](#getcredentials) | Gets the registry credentials |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials |
 
 
 ### GetCredentials
 Gets the registry credentials
 
+#### PEP8 method name
+*get_credentials*
 #### Content-Type
 - Produces: _application/json_
 

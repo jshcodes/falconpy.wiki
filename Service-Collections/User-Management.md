@@ -5,25 +5,27 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_roles](#getroles) | [GetRoles](#getroles) | Get info about a role |
-| [grant_user_role_ids](#grantuserroleids) | [GrantUserRoleIds](#grantuserroleids) | Assign one or more roles to a user |
-| [revoke_user_role_ids](#revokeuserroleids) | [RevokeUserRoleIds](#revokeuserroleids) | Revoke one or more roles from a user |
-| [get_available_role_ids](#getavailableroleids) | [GetAvailableRoleIds](#getavailableroleids) | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| [get_user_role_ids](#getuserroleids) | [GetUserRoleIds](#getuserroleids) | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| [retrieve_user](#retrieveuser) | [RetrieveUser](#retrieveuser) | Get info about a user |
-| [create_user](#createuser) | [CreateUser](#createuser) | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
-| [delete_user](#deleteuser) | [DeleteUser](#deleteuser) | Delete a user permanently |
-| [update_user](#updateuser) | [UpdateUser](#updateuser) | Modify an existing user's first or last name |
-| [retrieve_emails_by_cid](#retrieveemailsbycid) | [RetrieveEmailsByCID](#retrieveemailsbycid) | List the usernames (usually an email address) for all users in your customer account |
-| [retrieve_user_uuids_by_cid](#retrieveuseruuidsbycid) | [RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid) | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
-| [retrieve_user_uuid](#retrieveuseruuid) | [RetrieveUserUUID](#retrieveuseruuid) | Get a user's ID by providing a username (usually an email address) |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetRoles](#getroles)__</td></tr><tr><td>PEP8</td><td>[get_roles](#getroles)</td></tr></table> | Get info about a role |
+| <table><tr><td colspan='2'>__[GrantUserRoleIds](#grantuserroleids)__</td></tr><tr><td>PEP8</td><td>[grant_user_role_ids](#grantuserroleids)</td></tr></table> | Assign one or more roles to a user |
+| <table><tr><td colspan='2'>__[RevokeUserRoleIds](#revokeuserroleids)__</td></tr><tr><td>PEP8</td><td>[revoke_user_role_ids](#revokeuserroleids)</td></tr></table> | Revoke one or more roles from a user |
+| <table><tr><td colspan='2'>__[GetAvailableRoleIds](#getavailableroleids)__</td></tr><tr><td>PEP8</td><td>[get_available_role_ids](#getavailableroleids)</td></tr></table> | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| <table><tr><td colspan='2'>__[GetUserRoleIds](#getuserroleids)__</td></tr><tr><td>PEP8</td><td>[get_user_role_ids](#getuserroleids)</td></tr></table> | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| <table><tr><td colspan='2'>__[RetrieveUser](#retrieveuser)__</td></tr><tr><td>PEP8</td><td>[retrieve_user](#retrieveuser)</td></tr></table> | Get info about a user |
+| <table><tr><td colspan='2'>__[CreateUser](#createuser)__</td></tr><tr><td>PEP8</td><td>[create_user](#createuser)</td></tr></table> | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
+| <table><tr><td colspan='2'>__[DeleteUser](#deleteuser)__</td></tr><tr><td>PEP8</td><td>[delete_user](#deleteuser)</td></tr></table> | Delete a user permanently |
+| <table><tr><td colspan='2'>__[UpdateUser](#updateuser)__</td></tr><tr><td>PEP8</td><td>[update_user](#updateuser)</td></tr></table> | Modify an existing user's first or last name |
+| <table><tr><td colspan='2'>__[RetrieveEmailsByCID](#retrieveemailsbycid)__</td></tr><tr><td>PEP8</td><td>[retrieve_emails_by_cid](#retrieveemailsbycid)</td></tr></table> | List the usernames (usually an email address) for all users in your customer account |
+| <table><tr><td colspan='2'>__[RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid)__</td></tr><tr><td>PEP8</td><td>[retrieve_user_uuids_by_cid](#retrieveuseruuidsbycid)</td></tr></table> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
+| <table><tr><td colspan='2'>__[RetrieveUserUUID](#retrieveuseruuid)__</td></tr><tr><td>PEP8</td><td>[retrieve_user_uuid](#retrieveuseruuid)</td></tr></table> | Get a user's ID by providing a username (usually an email address) |
 
 
 ### GetRoles
 Get info about a role
 
+#### PEP8 method name
+*get_roles*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -85,6 +87,8 @@ print(response)
 ### GrantUserRoleIds
 Assign one or more roles to a user
 
+#### PEP8 method name
+*grant_user_role_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -157,6 +161,8 @@ print(response)
 ### RevokeUserRoleIds
 Revoke one or more roles from a user
 
+#### PEP8 method name
+*revoke_user_role_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -223,6 +229,8 @@ print(response)
 ### GetAvailableRoleIds
 Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
+#### PEP8 method name
+*get_available_role_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -275,6 +283,8 @@ print(response)
 ### GetUserRoleIds
 Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`.
 
+#### PEP8 method name
+*get_user_role_ids*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -334,6 +344,8 @@ print(response)
 ### RetrieveUser
 Get info about a user
 
+#### PEP8 method name
+*retrieve_user*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -395,6 +407,8 @@ print(response)
 ### CreateUser
 Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1
 
+#### PEP8 method name
+*create_user*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -462,6 +476,8 @@ print(response)
 ### DeleteUser
 Delete a user permanently
 
+#### PEP8 method name
+*delete_user*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -521,6 +537,8 @@ print(response)
 ### UpdateUser
 Modify an existing user's first or last name
 
+#### PEP8 method name
+*update_user*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -593,6 +611,8 @@ print(response)
 ### RetrieveEmailsByCID
 List the usernames (usually an email address) for all users in your customer account
 
+#### PEP8 method name
+*retrieve_emails_by_cid*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -645,6 +665,8 @@ print(response)
 ### RetrieveUserUUIDsByCID
 List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`.
 
+#### PEP8 method name
+*retrieve_user_uuids_by_cid*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -697,6 +719,8 @@ print(response)
 ### RetrieveUserUUID
 Get a user's ID by providing a username (usually an email address)
 
+#### PEP8 method name
+*retrieve_user_uuid*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

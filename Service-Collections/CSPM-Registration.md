@@ -5,32 +5,34 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 
 ## Table of Contents
-| Method | Operation ID | Description |
-| :--- | :--- | :--- |
-| [get_aws_account](#getcspmawsaccount) | [GetCSPMAwsAccount](#getcspmawsaccount) | Returns information about the current status of an AWS account. |
-| [create_aws_account](#createcspmawsaccount) | [CreateCSPMAwsAccount](#createcspmawsaccount) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
-| [delete_aws_account](#deletecspmawsaccount) | [DeleteCSPMAwsAccount](#deletecspmawsaccount) | Deletes an existing AWS account or organization in our system. |
-| [update_aws_account](#patchcspmawsaccount) | [PatchCSPMAwsAccount](#patchcspmawsaccount) | Patches a existing account in our system for a customer. |
-| [get_aws_console_setup_urls](#getcspmawsconsolesetupurls) | [GetCSPMAwsConsoleSetupURLs](#getcspmawsconsolesetupurls) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
-| [get_aws_account_scripts_attachment](#getcspmawsaccountscriptsattachment) | [GetCSPMAwsAccountScriptsAttachment](#getcspmawsaccountscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
-| [get_azure_account](#getcspmazureaccount) | [GetCSPMAzureAccount](#getcspmazureaccount) | Return information about Azure account registration |
-| [create_azure_account](#createcspmazureaccount) | [CreateCSPMAzureAccount](#createcspmazureaccount) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
-| [delete_azure_account](#deletecspmazureaccount) | [DeleteCSPMAzureAccount](#deletecspmazureaccount) | Deletes an Azure subscription from the system. |
-| [update_azure_account_client_id](#updatecspmazureaccountclientid) | [UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| [update_azure_tenant_default_subscription_id](#updatecspmazuretenantdefaultsubscriptionid) | [UpdateCSPMAzureTenantDefaultSubscriptionID](#updatecspmazuretenantdefaultsubscriptionid) | Update an Azure default subscription_id in our system for given tenant_id |
-| [get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment) | [GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
-| [get_ioa_events](#getioaevents) | [GetIOAEvents](#getioaevents) | For CSPM IOA events, gets list of IOA events. |
-| [get_ioa_users](#getioausers) | [GetIOAUsers](#getioausers) | For CSPM IOA users, gets list of IOA users. |
-| [get_policy](#getcspmpolicy) | [GetCSPMPolicy](#getcspmpolicy) | Given a policy ID, returns detailed policy information. |
-| [get_policy_settings](#getcspmpolicysettings) | [GetCSPMPolicySettings](#getcspmpolicysettings) | Returns information about current policy settings. |
-| [update_policy_settings](#updatecspmpolicysettings) | [UpdateCSPMPolicySettings](#updatecspmpolicysettings) | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
-| [get_scan_schedule](#getcspmscanschedule) | [GetCSPMScanSchedule](#getcspmscanschedule) | Returns scan schedule configuration for one or more cloud platforms. |
-| [update_scan_schedule](#updatecspmscanschedule) | [UpdateCSPMScanSchedule](#updatecspmscanschedule) | Updates scan schedule configuration for one or more cloud platforms. |
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetCSPMAwsAccount](#getcspmawsaccount)__</td></tr><tr><td>PEP8</td><td>[get_aws_account](#getcspmawsaccount)</td></tr></table> | Returns information about the current status of an AWS account. |
+| <table><tr><td colspan='2'>__[CreateCSPMAwsAccount](#createcspmawsaccount)__</td></tr><tr><td>PEP8</td><td>[create_aws_account](#createcspmawsaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteCSPMAwsAccount](#deletecspmawsaccount)__</td></tr><tr><td>PEP8</td><td>[delete_aws_account](#deletecspmawsaccount)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
+| <table><tr><td colspan='2'>__[PatchCSPMAwsAccount](#patchcspmawsaccount)__</td></tr><tr><td>PEP8</td><td>[update_aws_account](#patchcspmawsaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
+| <table><tr><td colspan='2'>__[GetCSPMAwsConsoleSetupURLs](#getcspmawsconsolesetupurls)__</td></tr><tr><td>PEP8</td><td>[get_aws_console_setup_urls](#getcspmawsconsolesetupurls)</td></tr></table> | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| <table><tr><td colspan='2'>__[GetCSPMAwsAccountScriptsAttachment](#getcspmawsaccountscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_aws_account_scripts_attachment](#getcspmawsaccountscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
+| <table><tr><td colspan='2'>__[GetCSPMAzureAccount](#getcspmazureaccount)__</td></tr><tr><td>PEP8</td><td>[get_azure_account](#getcspmazureaccount)</td></tr></table> | Return information about Azure account registration |
+| <table><tr><td colspan='2'>__[CreateCSPMAzureAccount](#createcspmazureaccount)__</td></tr><tr><td>PEP8</td><td>[create_azure_account](#createcspmazureaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteCSPMAzureAccount](#deletecspmazureaccount)__</td></tr><tr><td>PEP8</td><td>[delete_azure_account](#deletecspmazureaccount)</td></tr></table> | Deletes an Azure subscription from the system. |
+| <table><tr><td colspan='2'>__[UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid)__</td></tr><tr><td>PEP8</td><td>[update_azure_account_client_id](#updatecspmazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| <table><tr><td colspan='2'>__[UpdateCSPMAzureTenantDefaultSubscriptionID](#updatecspmazuretenantdefaultsubscriptionid)__</td></tr><tr><td>PEP8</td><td>[update_azure_tenant_default_subscription_id](#updatecspmazuretenantdefaultsubscriptionid)</td></tr></table> | Update an Azure default subscription_id in our system for given tenant_id |
+| <table><tr><td colspan='2'>__[GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetIOAEvents](#getioaevents)__</td></tr><tr><td>PEP8</td><td>[get_ioa_events](#getioaevents)</td></tr></table> | For CSPM IOA events, gets list of IOA events. |
+| <table><tr><td colspan='2'>__[GetIOAUsers](#getioausers)__</td></tr><tr><td>PEP8</td><td>[get_ioa_users](#getioausers)</td></tr></table> | For CSPM IOA users, gets list of IOA users. |
+| <table><tr><td colspan='2'>__[GetCSPMPolicy](#getcspmpolicy)__</td></tr><tr><td>PEP8</td><td>[get_policy](#getcspmpolicy)</td></tr></table> | Given a policy ID, returns detailed policy information. |
+| <table><tr><td colspan='2'>__[GetCSPMPolicySettings](#getcspmpolicysettings)__</td></tr><tr><td>PEP8</td><td>[get_policy_settings](#getcspmpolicysettings)</td></tr></table> | Returns information about current policy settings. |
+| <table><tr><td colspan='2'>__[UpdateCSPMPolicySettings](#updatecspmpolicysettings)__</td></tr><tr><td>PEP8</td><td>[update_policy_settings](#updatecspmpolicysettings)</td></tr></table> | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
+| <table><tr><td colspan='2'>__[GetCSPMScanSchedule](#getcspmscanschedule)__</td></tr><tr><td>PEP8</td><td>[get_scan_schedule](#getcspmscanschedule)</td></tr></table> | Returns scan schedule configuration for one or more cloud platforms. |
+| <table><tr><td colspan='2'>__[UpdateCSPMScanSchedule](#updatecspmscanschedule)__</td></tr><tr><td>PEP8</td><td>[update_scan_schedule](#updatecspmscanschedule)</td></tr></table> | Updates scan schedule configuration for one or more cloud platforms. |
 
 
 ### GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
 
+#### PEP8 method name
+*get_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -124,6 +126,8 @@ print(response)
 ### CreateCSPMAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
+#### PEP8 method name
+*create_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -191,6 +195,8 @@ print(response)
 ### DeleteCSPMAwsAccount
 Deletes an existing AWS account or organization in our system.
 
+#### PEP8 method name
+*delete_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -260,6 +266,8 @@ print(response)
 ### PatchCSPMAwsAccount
 Patches a existing account in our system for a customer.
 
+#### PEP8 method name
+*update_aws_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -327,6 +335,8 @@ print(response)
 ### GetCSPMAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
+#### PEP8 method name
+*get_aws_console_setup_urls*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -379,6 +389,8 @@ print(response)
 ### GetCSPMAwsAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
 
+#### PEP8 method name
+*get_aws_account_scripts_attachment*
 #### Content-Type
 - Produces: _application/json_
 
@@ -430,6 +442,8 @@ print(response)
 ### GetCSPMAzureAccount
 Return information about Azure account registration
 
+#### PEP8 method name
+*get_azure_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -512,6 +526,8 @@ print(response)
 ### CreateCSPMAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
+#### PEP8 method name
+*create_azure_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -579,6 +595,8 @@ print(response)
 ### DeleteCSPMAzureAccount
 Deletes an Azure subscription from the system.
 
+#### PEP8 method name
+*delete_azure_account*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -640,6 +658,8 @@ print(response)
 ### UpdateCSPMAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
+#### PEP8 method name
+*update_azure_account_client_id*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -714,6 +734,8 @@ print(response)
 ### UpdateCSPMAzureTenantDefaultSubscriptionID
 Update an Azure default subscription_id in our system for given tenant_id
 
+#### PEP8 method name
+*update_azure_tenant_default_subscription_id*
 #### Content-Type
 - Produces: _application/json_
 
@@ -774,6 +796,8 @@ print(response)
 ### GetCSPMAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
+#### PEP8 method name
+*get_azure_user_scripts_attachment*
 #### Content-Type
 - Produces: _application/json_
 
@@ -832,6 +856,8 @@ print(response)
 ### GetIOAEvents
 For CSPM IOA events, gets list of IOA events.
 
+#### PEP8 method name
+*get_ioa_events*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -932,6 +958,8 @@ print(response)
 ### GetIOAUsers
 For CSPM IOA users, gets list of IOA users.
 
+#### PEP8 method name
+*get_ioa_users*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1017,6 +1045,8 @@ print(response)
 ### GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
 
+#### PEP8 method name
+*get_policy*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1078,6 +1108,8 @@ print(response)
 ### GetCSPMPolicySettings
 Returns information about current policy settings.
 
+#### PEP8 method name
+*get_policy_settings*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1147,6 +1179,8 @@ print(response)
 ### UpdateCSPMPolicySettings
 Updates a policy setting - can be used to override policy severity or to disable a policy entirely.
 
+#### PEP8 method name
+*update_policy_settings*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1214,6 +1248,8 @@ print(response)
 ### GetCSPMScanSchedule
 Returns scan schedule configuration for one or more cloud platforms.
 
+#### PEP8 method name
+*get_scan_schedule*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1276,6 +1312,8 @@ print(response)
 ### UpdateCSPMScanSchedule
 Updates scan schedule configuration for one or more cloud platforms.
 
+#### PEP8 method name
+*update_scan_schedule*
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
