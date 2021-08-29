@@ -154,7 +154,7 @@ PARAMS = {
     "sequence_id": integer
 }
 
-response = falcon.command("RTR-CheckAdminCommandStatus", parameters=PARAMS)
+response = falcon.command("RTR_CheckAdminCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -222,7 +222,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-ExecuteAdminCommand", body=BODY)
+response = falcon.command("RTR_ExecuteAdminCommand", body=BODY)
 print(response)
 ```
 
@@ -284,7 +284,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("RTR-GetPut-Files", ids=id_list)
+response = falcon.command("RTR_GetPut_Files", ids=id_list)
 print(response)
 ```
 
@@ -362,7 +362,7 @@ PAYLOAD = {
     "comments_for_audit_log": "string"
 }
 
-response = falcon.command("RTR-CreatePut-Files", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR_CreatePut_Files", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -424,7 +424,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("RTR-DeletePut-Files", ids=id_list)
+response = falcon.command("RTR_DeletePut_Files", ids=id_list)
 print(response)
 ```
 
@@ -486,7 +486,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("RTR-GetScripts", ids=id_list)
+response = falcon.command("RTR_GetScripts", ids=id_list)
 print(response)
 ```
 
@@ -585,7 +585,7 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command("RTR-CreateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR_CreateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -647,7 +647,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("RTR-DeleteScripts", ids=id_list)
+response = falcon.command("RTR_DeleteScripts", ids=id_list)
 print(response)
 ```
 
@@ -750,7 +750,7 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command("RTR-UpdateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR_UpdateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -824,7 +824,7 @@ PARAMS = {
     "sort": "string"
 }
 
-response = falcon.command("RTR-ListPut-Files", parameters=PARAMS)
+response = falcon.command("RTR_ListPut_Files", parameters=PARAMS)
 print(response)
 ```
 
@@ -898,7 +898,7 @@ PARAMS = {
     "sort": "string"
 }
 
-response = falcon.command("RTR-ListScripts", parameters=PARAMS)
+response = falcon.command("RTR_ListScripts", parameters=PARAMS)
 print(response)
 ```
 

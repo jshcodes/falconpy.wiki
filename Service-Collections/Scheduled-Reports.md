@@ -70,7 +70,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("scheduled-reports_get", ids=id_list)
+response = falcon.command("scheduled_reports_get", ids=id_list)
 print(response)
 ```
 
@@ -149,7 +149,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("scheduled-reports_query", parameters=PARAMS)
+response = falcon.command("scheduled_reports_query", parameters=PARAMS)
 print(response)
 ```
 

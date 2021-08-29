@@ -60,7 +60,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("audit-events-read", ids=id_list)
+response = falcon.command("audit_events_read", ids=id_list)
 print(response)
 ```
 
@@ -100,7 +100,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command("customer-settings-read")
+response = falcon.command("customer_settings_read")
 print(response)
 ```
 
@@ -147,7 +147,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("tokens-read", ids=id_list)
+response = falcon.command("tokens_read", ids=id_list)
 print(response)
 ```
 
@@ -198,7 +198,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("tokens-create", body=BODY)
+response = falcon.command("tokens_create", body=BODY)
 print(response)
 ```
 
@@ -244,7 +244,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("tokens-delete", ids=id_list)
+response = falcon.command("tokens_delete", ids=id_list)
 print(response)
 ```
 
@@ -300,7 +300,7 @@ BODY = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("tokens-update", body=BODY, ids=id_list)
+response = falcon.command("tokens_update", body=BODY, ids=id_list)
 print(response)
 ```
 
@@ -357,7 +357,7 @@ PARAMS = {
     "filter": "string"
 }
 
-response = falcon.command("audit-events-query", parameters=PARAMS)
+response = falcon.command("audit_events_query", parameters=PARAMS)
 print(response)
 ```
 
@@ -414,7 +414,7 @@ PARAMS = {
     "filter": "string"
 }
 
-response = falcon.command("tokens-query", parameters=PARAMS)
+response = falcon.command("tokens_query", parameters=PARAMS)
 print(response)
 ```
 

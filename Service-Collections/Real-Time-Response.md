@@ -94,7 +94,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-AggregateSessions", body=BODY)
+response = falcon.command("RTR_AggregateSessions", body=BODY)
 print(response)
 ```
 
@@ -601,7 +601,7 @@ PARAMS = {
     "sequence_id": integer
 }
 
-response = falcon.command("RTR-CheckActiveResponderCommandStatus", parameters=PARAMS)
+response = falcon.command("RTR_CheckActiveResponderCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -669,7 +669,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-ExecuteActiveResponderCommand", body=BODY)
+response = falcon.command("RTR_ExecuteActiveResponderCommand", body=BODY)
 print(response)
 ```
 
@@ -731,7 +731,7 @@ PARAMS = {
     "sequence_id": integer
 }
 
-response = falcon.command("RTR-CheckCommandStatus", parameters=PARAMS)
+response = falcon.command("RTR_CheckCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -799,7 +799,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-ExecuteCommand", body=BODY)
+response = falcon.command("RTR_ExecuteCommand", body=BODY)
 print(response)
 ```
 
@@ -869,7 +869,7 @@ PARAMS = {
     "filename": "string"
 }
 
-response = falcon.command("RTR-GetExtractedFileContents", parameters=PARAMS)
+response = falcon.command("RTR_GetExtractedFileContents", parameters=PARAMS)
 print(response)
 ```
 
@@ -929,7 +929,7 @@ PARAMS = {
     "session_id": "string"
 }
 
-response = falcon.command("RTR-ListFiles", parameters=PARAMS)
+response = falcon.command("RTR_ListFiles", parameters=PARAMS)
 print(response)
 ```
 
@@ -996,7 +996,7 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("RTR-DeleteFile", parameters=PARAMS, ids=id_list)
+response = falcon.command("RTR_DeleteFile", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -1064,7 +1064,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-ListQueuedSessions", body=BODY)
+response = falcon.command("RTR_ListQueuedSessions", body=BODY)
 print(response)
 ```
 
@@ -1126,7 +1126,7 @@ PARAMS = {
     "cloud_request_id": "string"
 }
 
-response = falcon.command("RTR-DeleteQueuedSession", parameters=PARAMS)
+response = falcon.command("RTR_DeleteQueuedSession", parameters=PARAMS)
 print(response)
 ```
 
@@ -1194,7 +1194,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-PulseSession", body=BODY)
+response = falcon.command("RTR_PulseSession", body=BODY)
 print(response)
 ```
 
@@ -1262,7 +1262,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-ListSessions", body=BODY)
+response = falcon.command("RTR_ListSessions", body=BODY)
 print(response)
 ```
 
@@ -1330,7 +1330,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("RTR-InitSession", body=BODY)
+response = falcon.command("RTR_InitSession", body=BODY)
 print(response)
 ```
 
@@ -1390,7 +1390,7 @@ PARAMS = {
     "session_id": "string"
 }
 
-response = falcon.command("RTR-DeleteSession", parameters=PARAMS)
+response = falcon.command("RTR_DeleteSession", parameters=PARAMS)
 print(response)
 ```
 
@@ -1464,7 +1464,7 @@ PARAMS = {
     "filter": "string"
 }
 
-response = falcon.command("RTR-ListAllSessions", parameters=PARAMS)
+response = falcon.command("RTR_ListAllSessions", parameters=PARAMS)
 print(response)
 ```
 

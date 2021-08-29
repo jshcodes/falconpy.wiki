@@ -71,7 +71,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("report-executions-download_get", ids=id_list)
+response = falcon.command("report_executions_download_get", ids=id_list)
 print(response)
 ```
 
@@ -134,7 +134,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("report-executions_get", ids=id_list)
+response = falcon.command("report_executions_get", ids=id_list)
 print(response)
 ```
 
@@ -213,7 +213,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("report-executions_query", parameters=PARAMS)
+response = falcon.command("report_executions_query", parameters=PARAMS)
 print(response)
 ```
 

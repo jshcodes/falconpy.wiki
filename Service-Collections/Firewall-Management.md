@@ -75,7 +75,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("aggregate-events", body=BODY)
+response = falcon.command("aggregate_events", body=BODY)
 print(response)
 ```
 
@@ -125,7 +125,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("aggregate-policy-rules", body=BODY)
+response = falcon.command("aggregate_policy_rules", body=BODY)
 print(response)
 ```
 
@@ -175,7 +175,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("aggregate-rule-groups", body=BODY)
+response = falcon.command("aggregate_rule_groups", body=BODY)
 print(response)
 ```
 
@@ -225,7 +225,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("aggregate-rules", body=BODY)
+response = falcon.command("aggregate_rules", body=BODY)
 print(response)
 ```
 
@@ -271,7 +271,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-events", ids=id_list)
+response = falcon.command("get_events", ids=id_list)
 print(response)
 ```
 
@@ -317,7 +317,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-firewall-fields", ids=id_list)
+response = falcon.command("get_firewall_fields", ids=id_list)
 print(response)
 ```
 
@@ -363,7 +363,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-platforms", ids=id_list)
+response = falcon.command("get_platforms", ids=id_list)
 print(response)
 ```
 
@@ -409,7 +409,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-policy-containers", ids=id_list)
+response = falcon.command("get_policy_containers", ids=id_list)
 print(response)
 ```
 
@@ -460,7 +460,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("update-policy-container", body=BODY)
+response = falcon.command("update_policy_container", body=BODY)
 print(response)
 ```
 
@@ -506,7 +506,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-rule-groups", ids=id_list)
+response = falcon.command("get_rule_groups", ids=id_list)
 print(response)
 ```
 
@@ -569,7 +569,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("create-rule-group", parameters=PARAMS, body=BODY)
+response = falcon.command("create_rule_group", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -620,7 +620,7 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("delete-rule-groups", parameters=PARAMS, ids=id_list)
+response = falcon.command("delete_rule_groups", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -676,7 +676,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("update-rule-group", parameters=PARAMS, body=BODY)
+response = falcon.command("update_rule_group", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -722,7 +722,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-rules", ids=id_list)
+response = falcon.command("get_rules", ids=id_list)
 print(response)
 ```
 
@@ -784,7 +784,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-events", parameters=PARAMS)
+response = falcon.command("query_events", parameters=PARAMS)
 print(response)
 ```
 
@@ -837,7 +837,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-firewall-fields", parameters=PARAMS)
+response = falcon.command("query_firewall_fields", parameters=PARAMS)
 print(response)
 ```
 
@@ -885,7 +885,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-platforms", parameters=PARAMS)
+response = falcon.command("query_platforms", parameters=PARAMS)
 print(response)
 ```
 
@@ -947,7 +947,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-policy-rules", parameters=PARAMS)
+response = falcon.command("query_policy_rules", parameters=PARAMS)
 print(response)
 ```
 
@@ -1009,7 +1009,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rule-groups", parameters=PARAMS)
+response = falcon.command("query_rule_groups", parameters=PARAMS)
 print(response)
 ```
 
@@ -1071,7 +1071,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rules", parameters=PARAMS)
+response = falcon.command("query_rules", parameters=PARAMS)
 print(response)
 ```
 

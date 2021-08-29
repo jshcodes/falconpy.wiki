@@ -86,7 +86,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-patterns", ids=id_list)
+response = falcon.command("get_patterns", ids=id_list)
 print(response)
 ```
 
@@ -148,7 +148,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-platformsMixin0", ids=id_list)
+response = falcon.command("get_platformsMixin0", ids=id_list)
 print(response)
 ```
 
@@ -210,7 +210,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-rule-groupsMixin0", ids=id_list)
+response = falcon.command("get_rule_groupsMixin0", ids=id_list)
 print(response)
 ```
 
@@ -279,7 +279,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("create-rule-groupMixin0", body=BODY)
+response = falcon.command("create_rule_groupMixin0", body=BODY)
 print(response)
 ```
 
@@ -346,7 +346,7 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("delete-rule-groupsMixin0", parameters=PARAMS, ids=id_list)
+response = falcon.command("delete_rule_groupsMixin0", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -415,7 +415,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("update-rule-groupMixin0", body=BODY)
+response = falcon.command("update_rule_groupMixin0", body=BODY)
 print(response)
 ```
 
@@ -477,7 +477,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-rule-types", ids=id_list)
+response = falcon.command("get_rule_types", ids=id_list)
 print(response)
 ```
 
@@ -546,7 +546,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("get-rules-get", body=BODY)
+response = falcon.command("get_rules_get", body=BODY)
 print(response)
 ```
 
@@ -608,7 +608,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get-rulesMixin0", ids=id_list)
+response = falcon.command("get_rulesMixin0", ids=id_list)
 print(response)
 ```
 
@@ -677,7 +677,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("create-rule", body=BODY)
+response = falcon.command("create_rule", body=BODY)
 print(response)
 ```
 
@@ -746,7 +746,7 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("delete-rules", parameters=PARAMS, ids=id_list)
+response = falcon.command("delete_rules", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -815,7 +815,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.command("update-rules", body=BODY)
+response = falcon.command("update_rules", body=BODY)
 print(response)
 ```
 
@@ -946,7 +946,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-patterns", parameters=PARAMS)
+response = falcon.command("query_patterns", parameters=PARAMS)
 print(response)
 ```
 
@@ -1008,7 +1008,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-platformsMixin0", parameters=PARAMS)
+response = falcon.command("query_platformsMixin0", parameters=PARAMS)
 print(response)
 ```
 
@@ -1086,7 +1086,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rule-groups-full", parameters=PARAMS)
+response = falcon.command("query_rule_groups_full", parameters=PARAMS)
 print(response)
 ```
 
@@ -1164,7 +1164,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rule-groupsMixin0", parameters=PARAMS)
+response = falcon.command("query_rule_groupsMixin0", parameters=PARAMS)
 print(response)
 ```
 
@@ -1226,7 +1226,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rule-types", parameters=PARAMS)
+response = falcon.command("query_rule_types", parameters=PARAMS)
 print(response)
 ```
 
@@ -1304,7 +1304,7 @@ PARAMS = {
     "limit": integer
 }
 
-response = falcon.command("query-rulesMixin0", parameters=PARAMS)
+response = falcon.command("query_rulesMixin0", parameters=PARAMS)
 print(response)
 ```
 
