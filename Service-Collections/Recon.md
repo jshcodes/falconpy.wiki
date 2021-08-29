@@ -108,7 +108,6 @@ Preview rules notification count and distribution. This will return aggregations
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __body__ | body | _string_ 
 
 #### Usage
@@ -126,11 +125,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.preview_rule(body=BODY, headers=HEADERS)
+response = falcon.preview_rule(body=BODY)
 print(response)
 
 ```
@@ -148,11 +143,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.PreviewRuleV1(body=BODY, headers=HEADERS)
+response = falcon.PreviewRuleV1(body=BODY)
 print(response)
 
 ```
@@ -170,11 +161,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.command("PreviewRuleV1", body=BODY, headers=HEADERS)
+response = falcon.command("PreviewRuleV1", body=BODY)
 print(response)
 ```
 
@@ -828,7 +815,6 @@ Get monitoring rules rules by provided IDs.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | array (_string_) | IDs of rules. |
 
 #### Usage
@@ -842,13 +828,9 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_rules(headers=HEADERS, ids=id_list)
+response = falcon.get_rules(ids=id_list)
 print(response)
 
 ```
@@ -862,13 +844,9 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetRulesV1(headers=HEADERS, ids=id_list)
+response = falcon.GetRulesV1(ids=id_list)
 print(response)
 
 ```
@@ -882,13 +860,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetRulesV1", headers=HEADERS, ids=id_list)
+response = falcon.command("GetRulesV1", ids=id_list)
 print(response)
 ```
 
@@ -903,7 +877,6 @@ Create monitoring rules.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __body__ | body | _string_ 
 
 #### Usage
@@ -921,11 +894,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.create_rules(body=BODY, headers=HEADERS)
+response = falcon.create_rules(body=BODY)
 print(response)
 
 ```
@@ -943,11 +912,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.CreateRulesV1(body=BODY, headers=HEADERS)
+response = falcon.CreateRulesV1(body=BODY)
 print(response)
 
 ```
@@ -965,11 +930,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.command("CreateRulesV1", body=BODY, headers=HEADERS)
+response = falcon.command("CreateRulesV1", body=BODY)
 print(response)
 ```
 
@@ -984,7 +945,6 @@ Delete monitoring rules.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __ids__ | query | array (_string_) | IDs of rules. |
 
 #### Usage
@@ -998,13 +958,9 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_rules(headers=HEADERS, ids=id_list)
+response = falcon.delete_rules(ids=id_list)
 print(response)
 
 ```
@@ -1018,13 +974,9 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.DeleteRulesV1(headers=HEADERS, ids=id_list)
+response = falcon.DeleteRulesV1(ids=id_list)
 print(response)
 
 ```
@@ -1038,13 +990,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("DeleteRulesV1", headers=HEADERS, ids=id_list)
+response = falcon.command("DeleteRulesV1", ids=id_list)
 print(response)
 ```
 
@@ -1059,7 +1007,6 @@ Update monitoring rules.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | :white_check_mark: | __body__ | body | _string_ 
 
 #### Usage
@@ -1077,11 +1024,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.update_rules(body=BODY, headers=HEADERS)
+response = falcon.update_rules(body=BODY)
 print(response)
 
 ```
@@ -1099,11 +1042,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.UpdateRulesV1(body=BODY, headers=HEADERS)
+response = falcon.UpdateRulesV1(body=BODY)
 print(response)
 
 ```
@@ -1121,11 +1060,7 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.command("UpdateRulesV1", body=BODY, headers=HEADERS)
+response = falcon.command("UpdateRulesV1", body=BODY)
 print(response)
 ```
 
@@ -1296,7 +1231,6 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __X_CS_USERUUID__ | header | _string_ | User UUID |
 | | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
 | | __limit__ | query | _integer_ | Number of ids to return. |
 | | __sort__ | query | _string_ | Possible order by fields: created_timestamp, last_updated_timestamp. Ex: 'last_updated_timestamp|desc'. |
@@ -1314,16 +1248,12 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 response = falcon.query_rules(offset="string",
                               limit=integer,
                               sort="string",
                               filter="string",
                               q="string"
-                              , headers=HEADERS)
+                              )
 print(response)
 
 ```
@@ -1337,16 +1267,12 @@ falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
 response = falcon.QueryRulesV1(offset="string",
                                limit=integer,
                                sort="string",
                                filter="string",
                                q="string"
-                               , headers=HEADERS)
+                               )
 print(response)
 
 ```
@@ -1368,11 +1294,7 @@ PARAMS = {
     "q": "string"
 }
 
-HEADERS = {
-    "X-CS-USERUUID": "string"
-}
-
-response = falcon.command("QueryRulesV1", parameters=PARAMS, headers=HEADERS)
+response = falcon.command("QueryRulesV1", parameters=PARAMS)
 print(response)
 ```
 
