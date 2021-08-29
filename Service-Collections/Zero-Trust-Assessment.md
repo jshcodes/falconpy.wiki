@@ -16,6 +16,7 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 
 #### PEP8 method name
 *get_assessment*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -79,6 +80,7 @@ Get the Zero Trust Assessment compliance report for one customer ID (CID).
 
 #### PEP8 method name
 *get_compliance*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

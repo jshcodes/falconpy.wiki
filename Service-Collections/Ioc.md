@@ -20,6 +20,7 @@ Get Combined for Indicators.
 
 #### PEP8 method name
 *indicator_combined*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -103,6 +104,7 @@ Get Indicators by ids.
 
 #### PEP8 method name
 *indicator_get*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -166,6 +168,7 @@ Create Indicators.
 
 #### PEP8 method name
 *indicator_create*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -242,6 +245,7 @@ Delete Indicators by ids.
 
 #### PEP8 method name
 *indicator_delete*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -312,6 +316,7 @@ Update Indicators.
 
 #### PEP8 method name
 *indicator_update*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -388,6 +393,7 @@ Search for Indicators.
 
 #### PEP8 method name
 *indicator_search*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

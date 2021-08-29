@@ -35,6 +35,7 @@ Get aggregates on session data.
 
 #### PEP8 method name
 *aggregate_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -103,6 +104,7 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 
 #### PEP8 method name
 *batch_active_responder_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -178,6 +180,7 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 
 #### PEP8 method name
 *batch_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -253,6 +256,7 @@ Retrieves the status of the specified batch get command.  Will return successful
 
 #### PEP8 method name
 *batch_get_command_status*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -323,6 +327,7 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 
 #### PEP8 method name
 *batch_get_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -398,6 +403,7 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 
 #### PEP8 method name
 *batch_init_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -473,6 +479,7 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 
 #### PEP8 method name
 *batch_refresh_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -548,6 +555,7 @@ Get status of an executed active-responder command on a single host.
 
 #### PEP8 method name
 *check_active_responder_command_status*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -610,6 +618,7 @@ Execute an active responder command on a single host.
 
 #### PEP8 method name
 *execute_active_responder_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -678,6 +687,7 @@ Get status of an executed command on a single host.
 
 #### PEP8 method name
 *check_command_status*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -740,6 +750,7 @@ Execute a command on a single host.
 
 #### PEP8 method name
 *execute_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -808,6 +819,7 @@ Get RTR extracted file contents for specified session and sha256.
 
 #### PEP8 method name
 *get_extracted_file_contents*
+
 #### Content-Type
 - Produces: _application/x-7z-compressed_
 
@@ -878,6 +890,7 @@ Get a list of files for the specified RTR session.
 
 #### PEP8 method name
 *list_files*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -938,6 +951,7 @@ Delete a RTR session file.
 
 #### PEP8 method name
 *delete_file*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1005,6 +1019,7 @@ Get queued session metadata by session ID.
 
 #### PEP8 method name
 *list_queued_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1073,6 +1088,7 @@ Delete a queued session command
 
 #### PEP8 method name
 *delete_queued_session*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1135,6 +1151,7 @@ Refresh a session timeout on a single host.
 
 #### PEP8 method name
 *pulse_session*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1203,6 +1220,7 @@ Get session metadata by session id.
 
 #### PEP8 method name
 *list_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1271,6 +1289,7 @@ Initialize a new session with the RTR cloud.
 
 #### PEP8 method name
 *init_session*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1339,6 +1358,7 @@ Delete a session.
 
 #### PEP8 method name
 *delete_session*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1399,6 +1419,7 @@ Get a list of session_ids.
 
 #### PEP8 method name
 *list_all_sessions*
+
 #### Content-Type
 - Produces: _application/json_
 

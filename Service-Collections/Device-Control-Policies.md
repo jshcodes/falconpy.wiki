@@ -24,6 +24,7 @@ Search for members of a Device Control Policy in your environment by providing a
 
 #### PEP8 method name
 *query_combined_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -102,6 +103,7 @@ Search for Device Control Policies in your environment by providing an FQL filte
 
 #### PEP8 method name
 *query_combined_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -176,6 +178,7 @@ Perform the specified action on the Device Control Policies specified in the req
 
 #### PEP8 method name
 *perform_action*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -249,6 +252,7 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 
 #### PEP8 method name
 *set_precedence*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -317,6 +321,7 @@ Retrieve a set of Device Control Policies by specifying their IDs
 
 #### PEP8 method name
 *get_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -379,6 +384,7 @@ Create Device Control Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -447,6 +453,7 @@ Delete a set of Device Control Policies by specifying their IDs
 
 #### PEP8 method name
 *delete_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -509,6 +516,7 @@ Update Device Control Policies by specifying the ID of the policy and details to
 
 #### PEP8 method name
 *update_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -577,6 +585,7 @@ Search for members of a Device Control Policy in your environment by providing a
 
 #### PEP8 method name
 *query_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -655,6 +664,7 @@ Search for Device Control Policies in your environment by providing an FQL filte
 
 #### PEP8 method name
 *query_policies*
+
 #### Content-Type
 - Produces: _application/json_
 

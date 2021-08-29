@@ -23,6 +23,7 @@ Get information about search and download quotas in your environment
 
 #### PEP8 method name
 *get_quotas*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -76,6 +77,7 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 
 #### PEP8 method name
 *fuzzy_search*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -145,6 +147,7 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 
 #### PEP8 method name
 *get_download*
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -207,6 +210,7 @@ Retrieve indexed files metadata by their hash
 
 #### PEP8 method name
 *get_metadata*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -269,6 +273,7 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 
 #### PEP8 method name
 *get_request*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -331,6 +336,7 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 
 #### PEP8 method name
 *get_samples*
+
 #### Content-Type
 - Produces: _application/zip_
 
@@ -393,6 +399,7 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 
 #### PEP8 method name
 *samples_multidownload*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -462,6 +469,7 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 
 #### PEP8 method name
 *exact_search*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -531,6 +539,7 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 
 #### PEP8 method name
 *hunt*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

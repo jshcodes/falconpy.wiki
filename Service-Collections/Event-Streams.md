@@ -16,6 +16,7 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 
 #### PEP8 method name
 *refresh_active_stream*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -86,6 +87,7 @@ Discover all event streams in your environment
 
 #### PEP8 method name
 *list_available_streams*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

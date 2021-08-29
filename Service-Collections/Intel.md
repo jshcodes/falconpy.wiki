@@ -28,6 +28,7 @@ Get info about actors that match provided FQL filters.
 
 #### PEP8 method name
 *query_actor_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -113,6 +114,7 @@ Get info about indicators that match provided FQL filters.
 
 #### PEP8 method name
 *query_indicator_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -195,6 +197,7 @@ Get info about reports that match provided FQL filters.
 
 #### PEP8 method name
 *query_report_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -280,6 +283,7 @@ Retrieve specific actors using their actor IDs.
 
 #### PEP8 method name
 *get_actor_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -350,6 +354,7 @@ Retrieve specific indicators using their indicator IDs.
 
 #### PEP8 method name
 *get_indicator_entities*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -419,6 +424,7 @@ Return a Report PDF attachment
 
 #### PEP8 method name
 *get_report_pdf*
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -479,6 +485,7 @@ Retrieve specific reports using their report IDs.
 
 #### PEP8 method name
 *get_report_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -549,6 +556,7 @@ Download earlier rule sets.
 
 #### PEP8 method name
 *get_rule_file*
+
 #### Content-Type
 - Produces: _application/zip_
 
@@ -624,6 +632,7 @@ Download the latest rule set.
 
 #### PEP8 method name
 *get_latest_rule_file*
+
 #### Content-Type
 - Produces: _application/zip_
 
@@ -699,6 +708,7 @@ Retrieve details for rule sets for the specified ids.
 
 #### PEP8 method name
 *get_rule_entities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -761,6 +771,7 @@ Get actor IDs that match provided FQL filters.
 
 #### PEP8 method name
 *query_actor_ids*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -839,6 +850,7 @@ Get indicators IDs that match provided FQL filters.
 
 #### PEP8 method name
 *query_indicator_ids*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -921,6 +933,7 @@ Get report IDs that match provided FQL filters.
 
 #### PEP8 method name
 *query_report_ids*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -999,6 +1012,7 @@ Search for rule IDs that match provided filter criteria.
 
 #### PEP8 method name
 *query_rule_ids*
+
 #### Content-Type
 - Produces: _application/json_
 

@@ -26,6 +26,7 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 
 #### PEP8 method name
 *get_artifacts*
+
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
@@ -98,6 +99,7 @@ Get a short summary version of a sandbox report.
 
 #### PEP8 method name
 *get_summary_reports*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -160,6 +162,7 @@ Get a full sandbox report.
 
 #### PEP8 method name
 *get_reports*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -222,6 +225,7 @@ Delete report based on the report ID. Operation can be checked for success by po
 
 #### PEP8 method name
 *delete_report*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -284,6 +288,7 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 
 #### PEP8 method name
 *get_submissions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -346,6 +351,7 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 
 #### PEP8 method name
 *submit*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -414,6 +420,7 @@ Find sandbox reports by providing an FQL filter and paging details. Returns a se
 
 #### PEP8 method name
 *query_reports*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -488,6 +495,7 @@ Find submission IDs for uploaded files by providing an FQL filter and paging det
 
 #### PEP8 method name
 *query_submissions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -562,6 +570,7 @@ Retrieves the file associated with the given ID (SHA256)
 
 #### PEP8 method name
 *get_sample*
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -629,6 +638,7 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 
 #### PEP8 method name
 *upload_sample*
+
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -707,6 +717,7 @@ Removes a sample, including file, meta and submissions from the collection
 
 #### PEP8 method name
 *delete_sample*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -769,6 +780,7 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 
 #### PEP8 method name
 *query_sample*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

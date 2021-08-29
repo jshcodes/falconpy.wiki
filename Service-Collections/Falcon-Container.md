@@ -15,6 +15,7 @@ Gets the registry credentials
 
 #### PEP8 method name
 *get_credentials*
+
 #### Content-Type
 - Produces: _application/json_
 

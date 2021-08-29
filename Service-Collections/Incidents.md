@@ -20,6 +20,7 @@ Query environment wide CrowdScore and return the entity data
 
 #### PEP8 method name
 *crowdscore*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -95,6 +96,7 @@ Get details on behaviors by providing behavior IDs
 
 #### PEP8 method name
 *get_behaviors*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -164,6 +166,7 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 
 #### PEP8 method name
 *perform_incident_action*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -233,6 +236,7 @@ Get details on incidents by providing incident IDs
 
 #### PEP8 method name
 *get_incidents*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -302,6 +306,7 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_behaviors*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -377,6 +382,7 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_incidents*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

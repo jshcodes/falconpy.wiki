@@ -23,6 +23,7 @@ Return information about Azure account registration
 
 #### PEP8 method name
 *get_azure_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -91,6 +92,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 #### PEP8 method name
 *create_azure_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -160,6 +162,7 @@ Update an Azure service account in our system by with the user-created client_id
 
 #### PEP8 method name
 *update_azure_account_client_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -221,6 +224,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -274,6 +278,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_azure_user_scripts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -328,6 +333,7 @@ Returns information about the current status of an GCP account.
 
 #### PEP8 method name
 *get_gcp_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -396,6 +402,7 @@ Creates a new account in our system for a customer and generates a new service a
 
 #### PEP8 method name
 *create_gcp_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -465,6 +472,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_gcp_user_scripts_attachment*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -518,6 +526,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_gcp_user_scripts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

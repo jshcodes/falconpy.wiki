@@ -19,6 +19,7 @@ Get a set of IOA Exclusions by specifying their IDs
 
 #### PEP8 method name
 *get_exclusions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -81,6 +82,7 @@ Create the IOA exclusions
 
 #### PEP8 method name
 *create_exclusions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -149,6 +151,7 @@ Delete the IOA exclusions by id
 
 #### PEP8 method name
 *delete_exclusions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -216,6 +219,7 @@ Update the IOA exclusions
 
 #### PEP8 method name
 *update_exclusions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -284,6 +288,7 @@ Search for IOA exclusions.
 
 #### PEP8 method name
 *query_exclusions*
+
 #### Content-Type
 - Produces: _application/json_
 

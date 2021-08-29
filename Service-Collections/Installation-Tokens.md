@@ -22,6 +22,7 @@ Gets the details of one or more audit events by id.
 
 #### PEP8 method name
 *audit_events_read*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -69,6 +70,7 @@ Check current installation token settings.
 
 #### PEP8 method name
 *customer_settings_read*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -109,6 +111,7 @@ Gets the details of one or more tokens by id.
 
 #### PEP8 method name
 *tokens_read*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -156,6 +159,7 @@ Creates a token.
 
 #### PEP8 method name
 *tokens_create*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -207,6 +211,7 @@ Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/e
 
 #### PEP8 method name
 *tokens_delete*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -253,6 +258,7 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 
 #### PEP8 method name
 *tokens_update*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -309,6 +315,7 @@ Search for audit events by providing an FQL filter and paging details.
 
 #### PEP8 method name
 *audit_events_query*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -366,6 +373,7 @@ Search for tokens by providing an FQL filter and paging details.
 
 #### PEP8 method name
 *tokens_query*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

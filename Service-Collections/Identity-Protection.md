@@ -15,6 +15,7 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 
 #### PEP8 method name
 *graphql*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

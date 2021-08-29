@@ -22,6 +22,7 @@ Retrieve details about recent login sessions for a set of devices.
 
 #### PEP8 method name
 *query_device_login_history*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -91,6 +92,7 @@ Retrieve history of IP and MAC addresses of devices.
 
 #### PEP8 method name
 *query_network_address_history*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -159,6 +161,7 @@ Take various actions on the hosts in your environment. Contain or lift containme
 
 #### PEP8 method name
 *perform_action*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -233,6 +236,7 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 
 #### PEP8 method name
 *update_device_tags*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -302,6 +306,7 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 
 #### PEP8 method name
 *get_device_details*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -364,6 +369,7 @@ Retrieve hidden hosts that match the provided filter criteria.
 
 #### PEP8 method name
 *query_hidden_devices*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -438,6 +444,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 
 #### PEP8 method name
 *query_devices_by_filter_scroll*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -512,6 +519,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 
 #### PEP8 method name
 *query_devices_by_filter*
+
 #### Content-Type
 - Produces: _application/json_
 

@@ -16,6 +16,7 @@ Retrieve scheduled reports for the provided report IDs.
 
 #### PEP8 method name
 *get_reports*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -79,6 +80,7 @@ Find all report IDs matching the query with filter
 
 #### PEP8 method name
 *query_reports*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

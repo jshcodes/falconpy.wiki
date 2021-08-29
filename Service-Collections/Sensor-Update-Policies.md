@@ -30,6 +30,7 @@ Reveals an uninstall token for a specific device. To retrieve the bulk maintenan
 
 #### PEP8 method name
 *reveal_uninstall_token*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -98,6 +99,7 @@ Retrieve available builds for use with Sensor Update Policies
 
 #### PEP8 method name
 *query_combined_builds*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -158,6 +160,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 
 #### PEP8 method name
 *query_combined_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -236,6 +239,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 
 #### PEP8 method name
 *query_combined_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -310,6 +314,7 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 
 #### PEP8 method name
 *query_combined_policies_v2*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -384,6 +389,7 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 
 #### PEP8 method name
 *perform_policies_action*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -457,6 +463,7 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 
 #### PEP8 method name
 *set_policies_precedence*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -525,6 +532,7 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 
 #### PEP8 method name
 *get_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -587,6 +595,7 @@ Create Sensor Update Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -655,6 +664,7 @@ Delete a set of Sensor Update Policies by specifying their IDs
 
 #### PEP8 method name
 *delete_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -717,6 +727,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 #### PEP8 method name
 *update_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -785,6 +796,7 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 
 #### PEP8 method name
 *get_policies_v2*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -847,6 +859,7 @@ Create Sensor Update Policies by specifying details about the policy to create w
 
 #### PEP8 method name
 *create_policies_v2*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -915,6 +928,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 #### PEP8 method name
 *update_policies_v2*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -983,6 +997,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 
 #### PEP8 method name
 *query_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1061,6 +1076,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 
 #### PEP8 method name
 *query_policies*
+
 #### Content-Type
 - Produces: _application/json_
 

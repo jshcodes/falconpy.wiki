@@ -26,6 +26,7 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 
 #### PEP8 method name
 *batch_admin_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -101,6 +102,7 @@ Get status of an executed RTR administrator command on a single host.
 
 #### PEP8 method name
 *check_admin_command_status*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -163,6 +165,7 @@ Execute a RTR administrator command on a single host.
 
 #### PEP8 method name
 *execute_admin_command*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -231,6 +234,7 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 #### PEP8 method name
 *get_put_files*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -293,6 +297,7 @@ Upload a new put-file to use for the RTR `put` command.
 
 #### PEP8 method name
 *create_put_files*
+
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -371,6 +376,7 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 
 #### PEP8 method name
 *delete_put_files*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -433,6 +439,7 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 
 #### PEP8 method name
 *get_scripts*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -495,6 +502,7 @@ Upload a new custom-script to use for the RTR `runscript` command.
 
 #### PEP8 method name
 *create_scripts*
+
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -594,6 +602,7 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 
 #### PEP8 method name
 *delete_scripts*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -656,6 +665,7 @@ Upload a new scripts to replace an existing one.
 
 #### PEP8 method name
 *update_scripts*
+
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -759,6 +769,7 @@ Get a list of put-file ID's that are available to the user for the `put` command
 
 #### PEP8 method name
 *list_put_files*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -833,6 +844,7 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 
 #### PEP8 method name
 *list_scripts*
+
 #### Content-Type
 - Produces: _application/json_
 

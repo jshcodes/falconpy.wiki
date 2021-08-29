@@ -17,6 +17,7 @@ Retrieves the file associated with the given ID (SHA256)
 
 #### PEP8 method name
 *get_sample*
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -84,6 +85,7 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 
 #### PEP8 method name
 *upload_sample*
+
 #### Content-Type
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
@@ -162,6 +164,7 @@ Removes a sample, including file, meta and submissions from the collection
 
 #### PEP8 method name
 *delete_sample*
+
 #### Content-Type
 - Produces: _application/json_
 

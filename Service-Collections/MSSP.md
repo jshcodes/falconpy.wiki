@@ -38,6 +38,7 @@ Get link to child customer by child CID(s)
 
 #### PEP8 method name
 *get_children*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -101,6 +102,7 @@ Get CID Group members by CID Group IDs.
 
 #### PEP8 method name
 *get_cid_group_members_by*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -165,6 +167,7 @@ Add new CID Group member.
 
 #### PEP8 method name
 *add_cid_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -234,6 +237,7 @@ Delete CID Group members entry.
 
 #### PEP8 method name
 *delete_cid_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -303,6 +307,7 @@ Get CID Group(s) by ID(s).
 
 #### PEP8 method name
 *get_cid_group_by_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -367,6 +372,7 @@ Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 
 #### PEP8 method name
 *create_cid_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -436,6 +442,7 @@ Delete CID Group(s) by ID(s).
 
 #### PEP8 method name
 *delete_cid_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -500,6 +507,7 @@ Update existing CID Group(s). CID Group ID is expected for each CID Group defini
 
 #### PEP8 method name
 *update_cid_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -569,6 +577,7 @@ Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
 
 #### PEP8 method name
 *get_roles_by_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -632,6 +641,7 @@ Assign new MSSP Role(s) between User Group and CID Group. It does not revoke exi
 
 #### PEP8 method name
 *add_role*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -701,6 +711,7 @@ Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID a
 
 #### PEP8 method name
 *delete_roles*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -770,6 +781,7 @@ Get User Group members by User Group ID(s).
 
 #### PEP8 method name
 *get_user_group_members_by_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -831,6 +843,7 @@ Add new User Group member. Maximum 500 members allowed per User Group.
 
 #### PEP8 method name
 *add_user_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -900,6 +913,7 @@ Delete User Group members entry.
 
 #### PEP8 method name
 *delete_user_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -969,6 +983,7 @@ Get User Group by ID(s).
 
 #### PEP8 method name
 *get_user_groups_by_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1033,6 +1048,7 @@ Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 
 #### PEP8 method name
 *create_user_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1102,6 +1118,7 @@ Delete User Group(s) by ID(s).
 
 #### PEP8 method name
 *delete_user_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1166,6 +1183,7 @@ Update existing User Group(s). User Group ID is expected for each User Group def
 
 #### PEP8 method name
 *update_user_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1235,6 +1253,7 @@ Query for customers linked as children
 
 #### PEP8 method name
 *query_children*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1306,6 +1325,7 @@ Query a CID Groups members by associated CID.
 
 #### PEP8 method name
 *query_cid_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1381,6 +1401,7 @@ Query CID Groups.
 
 #### PEP8 method name
 *query_cid_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1456,6 +1477,7 @@ Query MSSP Role assignment. At least one of CID Group ID or User Group ID should
 
 #### PEP8 method name
 *query_roles*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1539,6 +1561,7 @@ Query User Group member by User UUID.
 
 #### PEP8 method name
 *query_user_group_members*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1614,6 +1637,7 @@ Query User Groups.
 
 #### PEP8 method name
 *query_user_groups*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

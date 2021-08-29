@@ -23,6 +23,7 @@ Provides a list of AWS accounts.
 
 #### PEP8 method name
 *get_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -103,6 +104,7 @@ Creates a new AWS account in our system for a customer and generates the install
 
 #### PEP8 method name
 *create_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -172,6 +174,7 @@ Delete AWS accounts.
 
 #### PEP8 method name
 *delete_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -235,6 +238,7 @@ Updates the AWS account per the query parameters provided
 
 #### PEP8 method name
 *update_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -303,6 +307,7 @@ Provides the cloud locations acknowledged by the Kubernetes Protection service
 
 #### PEP8 method name
 *get_locations*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -367,6 +372,7 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 
 #### PEP8 method name
 *get_helm_values_yaml*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/yaml_
@@ -428,6 +434,7 @@ Regenerate API key for docker registry integrations
 
 #### PEP8 method name
 *regenerate*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -482,6 +489,7 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 
 #### PEP8 method name
 *get_clusters*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -574,6 +582,7 @@ Triggers a dry run or a full scan of a customer's kubernetes footprint
 
 #### PEP8 method name
 *trigger_scan*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

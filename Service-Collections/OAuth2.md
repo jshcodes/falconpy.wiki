@@ -16,6 +16,7 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 
 #### PEP8 method name
 *revoke*
+
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_
@@ -85,6 +86,7 @@ Generate an OAuth2 access token
 
 #### PEP8 method name
 *token*
+
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_

@@ -17,6 +17,7 @@ Get details on remediation by providing one or more IDs
 
 #### PEP8 method name
 *get_remediations_v2*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -79,6 +80,7 @@ Get details on vulnerabilities by providing one or more IDs
 
 #### PEP8 method name
 *get_vulnerabilities*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -141,6 +143,7 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 
 #### PEP8 method name
 *query_vulnerabilities*
+
 #### Content-Type
 - Produces: _application/json_
 

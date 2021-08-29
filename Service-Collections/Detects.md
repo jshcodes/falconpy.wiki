@@ -18,6 +18,7 @@ Get detect aggregates as specified via json in request body.
 
 #### PEP8 method name
 *get_aggregate_detects*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -87,6 +88,7 @@ Modify the state, assignee, and visibility of detections
 
 #### PEP8 method name
 *update_detects_by_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -156,6 +158,7 @@ View information about detections
 
 #### PEP8 method name
 *get_detect_summaries*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -225,6 +228,7 @@ Search for detection IDs that match a given query
 
 #### PEP8 method name
 *query_detects*
+
 #### Content-Type
 - Produces: _application/json_
 

@@ -33,6 +33,7 @@ Returns information about the current status of an AWS account.
 
 #### PEP8 method name
 *get_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -128,6 +129,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 #### PEP8 method name
 *create_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -197,6 +199,7 @@ Deletes an existing AWS account or organization in our system.
 
 #### PEP8 method name
 *delete_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -268,6 +271,7 @@ Patches a existing account in our system for a customer.
 
 #### PEP8 method name
 *update_aws_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -337,6 +341,7 @@ Return a URL for customer to visit in their cloud environment to grant us access
 
 #### PEP8 method name
 *get_aws_console_setup_urls*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -391,6 +396,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_aws_account_scripts_attachment*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -444,6 +450,7 @@ Return information about Azure account registration
 
 #### PEP8 method name
 *get_azure_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -528,6 +535,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 #### PEP8 method name
 *create_azure_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -597,6 +605,7 @@ Deletes an Azure subscription from the system.
 
 #### PEP8 method name
 *delete_azure_account*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -660,6 +669,7 @@ Update an Azure service account in our system by with the user-created client_id
 
 #### PEP8 method name
 *update_azure_account_client_id*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -736,6 +746,7 @@ Update an Azure default subscription_id in our system for given tenant_id
 
 #### PEP8 method name
 *update_azure_tenant_default_subscription_id*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -798,6 +809,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -858,6 +870,7 @@ For CSPM IOA events, gets list of IOA events.
 
 #### PEP8 method name
 *get_ioa_events*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -960,6 +973,7 @@ For CSPM IOA users, gets list of IOA users.
 
 #### PEP8 method name
 *get_ioa_users*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1047,6 +1061,7 @@ Given a policy ID, returns detailed policy information.
 
 #### PEP8 method name
 *get_policy*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1110,6 +1125,7 @@ Returns information about current policy settings.
 
 #### PEP8 method name
 *get_policy_settings*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1181,6 +1197,7 @@ Updates a policy setting - can be used to override policy severity or to disable
 
 #### PEP8 method name
 *update_policy_settings*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1250,6 +1267,7 @@ Returns scan schedule configuration for one or more cloud platforms.
 
 #### PEP8 method name
 *get_scan_schedule*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1314,6 +1332,7 @@ Updates scan schedule configuration for one or more cloud platforms.
 
 #### PEP8 method name
 *update_scan_schedule*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

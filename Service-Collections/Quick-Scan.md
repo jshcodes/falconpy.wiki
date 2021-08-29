@@ -18,6 +18,7 @@ Get scans aggregations as specified via json in request body.
 
 #### PEP8 method name
 *get_scans_aggregates*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -87,6 +88,7 @@ Check the status of a volume scan. Time required for analysis increases with the
 
 #### PEP8 method name
 *get_scans*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -149,6 +151,7 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 
 #### PEP8 method name
 *scan_samples*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -217,6 +220,7 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 
 #### PEP8 method name
 *query_submissions*
+
 #### Content-Type
 - Produces: _application/json_
 

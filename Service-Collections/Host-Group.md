@@ -23,6 +23,7 @@ Search for members of a Host Group in your environment by providing an FQL filte
 
 #### PEP8 method name
 *query_combined_group_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -101,6 +102,7 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 
 #### PEP8 method name
 *query_combined_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -175,6 +177,7 @@ Perform the specified action on the Host Groups specified in the request
 
 #### PEP8 method name
 *perform_group_action*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -248,6 +251,7 @@ Retrieve a set of Host Groups by specifying their IDs
 
 #### PEP8 method name
 *get_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -310,6 +314,7 @@ Create Host Groups by specifying details about the group to create
 
 #### PEP8 method name
 *create_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -378,6 +383,7 @@ Delete a set of Host Groups by specifying their IDs
 
 #### PEP8 method name
 *delete_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -440,6 +446,7 @@ Update Host Groups by specifying the ID of the group and details to update
 
 #### PEP8 method name
 *update_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -508,6 +515,7 @@ Search for members of a Host Group in your environment by providing an FQL filte
 
 #### PEP8 method name
 *query_group_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -586,6 +594,7 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 
 #### PEP8 method name
 *query_host_groups*
+
 #### Content-Type
 - Produces: _application/json_
 

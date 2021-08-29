@@ -24,6 +24,7 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 
 #### PEP8 method name
 *query_combined_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -102,6 +103,7 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 
 #### PEP8 method name
 *query_combined_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -176,6 +178,7 @@ Perform the specified action on the Firewall Policies specified in the request
 
 #### PEP8 method name
 *perform_policies_action*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -249,6 +252,7 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 
 #### PEP8 method name
 *set_policies_precedence*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -317,6 +321,7 @@ Retrieve a set of Firewall Policies by specifying their IDs
 
 #### PEP8 method name
 *get_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -379,6 +384,7 @@ Create Firewall Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -452,6 +458,7 @@ Delete a set of Firewall Policies by specifying their IDs
 
 #### PEP8 method name
 *delete_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -514,6 +521,7 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 
 #### PEP8 method name
 *update_policies*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -582,6 +590,7 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 
 #### PEP8 method name
 *query_policy_members*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -660,6 +669,7 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 
 #### PEP8 method name
 *query_policies*
+
 #### Content-Type
 - Produces: _application/json_
 

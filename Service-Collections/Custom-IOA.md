@@ -33,6 +33,7 @@ Get pattern severities by ID.
 
 #### PEP8 method name
 *get_patterns*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -95,6 +96,7 @@ Get platforms by ID.
 
 #### PEP8 method name
 *get_platforms*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -157,6 +159,7 @@ Get rule groups by ID.
 
 #### PEP8 method name
 *get_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -219,6 +222,7 @@ Create a rule group for a platform with a name and an optional description. Retu
 
 #### PEP8 method name
 *create_rule_group*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -288,6 +292,7 @@ Delete rule groups by ID.
 
 #### PEP8 method name
 *delete_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -355,6 +360,7 @@ Update a rule group. The following properties can be modified: name, description
 
 #### PEP8 method name
 *update_rule_group*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -424,6 +430,7 @@ Get rule types by ID.
 
 #### PEP8 method name
 *get_rule_types*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -486,6 +493,7 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 
 #### PEP8 method name
 *get_rules_get*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -555,6 +563,7 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 
 #### PEP8 method name
 *get_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -617,6 +626,7 @@ Create a rule within a rule group. Returns the rule.
 
 #### PEP8 method name
 *create_rule*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -686,6 +696,7 @@ Delete rules from a rule group by ID.
 
 #### PEP8 method name
 *delete_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -755,6 +766,7 @@ Update rules within a rule group. Return the updated rules.
 
 #### PEP8 method name
 *update_rules*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -824,6 +836,7 @@ Validates field values and checks for matches if a test string is provided.
 
 #### PEP8 method name
 *validate*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -893,6 +906,7 @@ Get all pattern severity IDs.
 
 #### PEP8 method name
 *query_patterns*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -955,6 +969,7 @@ Get all platform IDs.
 
 #### PEP8 method name
 *query_platforms*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1017,6 +1032,7 @@ Find all rule groups matching the query with optional filter.
 
 #### PEP8 method name
 *query_rule_groups_full*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1095,6 +1111,7 @@ Finds all rule group IDs matching the query with optional filter.
 
 #### PEP8 method name
 *query_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1173,6 +1190,7 @@ Get all rule type IDs.
 
 #### PEP8 method name
 *query_rule_types*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1235,6 +1253,7 @@ Finds all rule IDs matching the query with optional filter.
 
 #### PEP8 method name
 *query_rules*
+
 #### Content-Type
 - Produces: _application/json_
 

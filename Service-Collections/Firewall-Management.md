@@ -34,6 +34,7 @@ Aggregate events for customer
 
 #### PEP8 method name
 *aggregate_events*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -84,6 +85,7 @@ Aggregate rules within a policy for customer
 
 #### PEP8 method name
 *aggregate_policy_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -134,6 +136,7 @@ Aggregate rule groups for customer
 
 #### PEP8 method name
 *aggregate_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -184,6 +187,7 @@ Aggregate rules for customer
 
 #### PEP8 method name
 *aggregate_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -234,6 +238,7 @@ Get events entities by ID and optionally version
 
 #### PEP8 method name
 *get_events*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -280,6 +285,7 @@ Get the firewall field specifications by ID
 
 #### PEP8 method name
 *get_firewall_fields*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -326,6 +332,7 @@ Get platforms by ID, e.g., windows or mac or droid
 
 #### PEP8 method name
 *get_platforms*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -372,6 +379,7 @@ Get policy container entities by policy ID
 
 #### PEP8 method name
 *get_policy_containers*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -418,6 +426,7 @@ Update an identified policy container
 
 #### PEP8 method name
 *update_policy_container*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -469,6 +478,7 @@ Get rule group entities by ID. These groups do not contain their rule entites, j
 
 #### PEP8 method name
 *get_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -515,6 +525,7 @@ Create new rule group on a platform for a customer with a name and description, 
 
 #### PEP8 method name
 *create_rule_group*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -578,6 +589,7 @@ Delete rule group entities by ID
 
 #### PEP8 method name
 *delete_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -629,6 +641,7 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 
 #### PEP8 method name
 *update_rule_group*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -685,6 +698,7 @@ Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32
 
 #### PEP8 method name
 *get_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -731,6 +745,7 @@ Find all event IDs matching the query with filter
 
 #### PEP8 method name
 *query_events*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -793,6 +808,7 @@ Get the firewall field specification IDs for the provided platform
 
 #### PEP8 method name
 *query_firewall_fields*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -846,6 +862,7 @@ Get the list of platform names
 
 #### PEP8 method name
 *query_platforms*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -894,6 +911,7 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 
 #### PEP8 method name
 *query_policy_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -956,6 +974,7 @@ Find all rule group IDs matching the query with filter
 
 #### PEP8 method name
 *query_rule_groups*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1018,6 +1037,7 @@ Find all rule IDs matching the query with filter
 
 #### PEP8 method name
 *query_rules*
+
 #### Content-Type
 - Produces: _application/json_
 

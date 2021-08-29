@@ -23,6 +23,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 
 #### PEP8 method name
 *query_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -98,6 +99,7 @@ Retrieve a set of Global Settings which are applicable to all provisioned AWS ac
 
 #### PEP8 method name
 *get_aws_settings*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -152,6 +154,7 @@ Retrieve a set of AWS Accounts by specifying their IDs
 
 #### PEP8 method name
 *get_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -215,6 +218,7 @@ Provision AWS Accounts by specifying details about the accounts to provision
 
 #### PEP8 method name
 *provision_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -289,6 +293,7 @@ Delete a set of AWS Accounts by specifying their IDs
 
 #### PEP8 method name
 *delete_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -352,6 +357,7 @@ Update AWS Accounts by specifying the ID of the account and details to update
 
 #### PEP8 method name
 *update_aws_accounts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -421,6 +427,7 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 
 #### PEP8 method name
 *create_or_update_aws_settings*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -490,6 +497,7 @@ Performs an Access Verification check on the specified AWS Account IDs
 
 #### PEP8 method name
 *verify_aws_account_access*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -553,6 +561,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 
 #### PEP8 method name
 *query_aws_accounts_for_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

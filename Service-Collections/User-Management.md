@@ -26,6 +26,7 @@ Get info about a role
 
 #### PEP8 method name
 *get_roles*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -89,6 +90,7 @@ Assign one or more roles to a user
 
 #### PEP8 method name
 *grant_user_role_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -163,6 +165,7 @@ Revoke one or more roles from a user
 
 #### PEP8 method name
 *revoke_user_role_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -231,6 +234,7 @@ Show role IDs for all roles available in your customer account. For more informa
 
 #### PEP8 method name
 *get_available_role_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -285,6 +289,7 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 
 #### PEP8 method name
 *get_user_role_ids*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -346,6 +351,7 @@ Get info about a user
 
 #### PEP8 method name
 *retrieve_user*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -409,6 +415,7 @@ Create a new user. After creating a user, assign one or more roles with POST /us
 
 #### PEP8 method name
 *create_user*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -478,6 +485,7 @@ Delete a user permanently
 
 #### PEP8 method name
 *delete_user*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -539,6 +547,7 @@ Modify an existing user's first or last name
 
 #### PEP8 method name
 *update_user*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -613,6 +622,7 @@ List the usernames (usually an email address) for all users in your customer acc
 
 #### PEP8 method name
 *retrieve_emails_by_cid*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -667,6 +677,7 @@ List user IDs for all users in your customer account. For more information on ea
 
 #### PEP8 method name
 *retrieve_user_uuids_by_cid*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -721,6 +732,7 @@ Get a user's ID by providing a username (usually an email address)
 
 #### PEP8 method name
 *retrieve_user_uuid*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

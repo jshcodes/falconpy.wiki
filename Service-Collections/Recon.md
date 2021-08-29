@@ -33,6 +33,7 @@ Get notification aggregates as specified via JSON in request body.
 
 #### PEP8 method name
 *aggregate_notifications*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -102,6 +103,7 @@ Preview rules notification count and distribution. This will return aggregations
 
 #### PEP8 method name
 *preview_rule*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -170,6 +172,7 @@ Get actions based on their IDs. IDs can be retrieved using the GET /queries/acti
 
 #### PEP8 method name
 *get_actions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -232,6 +235,7 @@ Create actions for a monitoring rule. Accepts a list of actions that will be att
 
 #### PEP8 method name
 *create_actions*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -301,6 +305,7 @@ Delete an action from a monitoring rule based on the action ID.
 
 #### PEP8 method name
 *delete_action*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -361,6 +366,7 @@ Update an action for a monitoring rule.
 
 #### PEP8 method name
 *update_action*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -430,6 +436,7 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 
 #### PEP8 method name
 *get_notifications_detailed_translated*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -492,6 +499,7 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 
 #### PEP8 method name
 *get_notifications_detailed*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -554,6 +562,7 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 
 #### PEP8 method name
 *get_notifications_translated*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -616,6 +625,7 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 
 #### PEP8 method name
 *get_notifications*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -678,6 +688,7 @@ Delete notifications based on IDs. Notifications cannot be recovered after they 
 
 #### PEP8 method name
 *delete_notifications*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -740,6 +751,7 @@ Update notification status or assignee. Accepts bulk requests
 
 #### PEP8 method name
 *update_notifications*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -809,6 +821,7 @@ Get monitoring rules rules by provided IDs.
 
 #### PEP8 method name
 *get_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -871,6 +884,7 @@ Create monitoring rules.
 
 #### PEP8 method name
 *create_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -939,6 +953,7 @@ Delete monitoring rules.
 
 #### PEP8 method name
 *delete_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1001,6 +1016,7 @@ Update monitoring rules.
 
 #### PEP8 method name
 *update_rules*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1069,6 +1085,7 @@ Query actions based on provided criteria. Use the IDs from this response to get 
 
 #### PEP8 method name
 *query_actions*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1147,6 +1164,7 @@ Query notifications based on provided criteria. Use the IDs from this response t
 
 #### PEP8 method name
 *query_notifications*
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1225,6 +1243,7 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 
 #### PEP8 method name
 *query_rules*
+
 #### Content-Type
 - Produces: _application/json_
 

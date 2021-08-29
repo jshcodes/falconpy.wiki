@@ -23,6 +23,7 @@ Number of hosts in your customer account that have observed a given custom IOC
 
 #### PEP8 method name
 *devices_count*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -86,6 +87,7 @@ print(response)
 
 #### PEP8 method name
 *get_ioc*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -149,6 +151,7 @@ print(response)
 
 #### PEP8 method name
 *create_ioc*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -218,6 +221,7 @@ print(response)
 
 #### PEP8 method name
 *delete_ioc*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -281,6 +285,7 @@ print(response)
 
 #### PEP8 method name
 *update_ioc*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -357,6 +362,7 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 
 #### PEP8 method name
 *devices_ran_on*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -432,6 +438,7 @@ print(response)
 
 #### PEP8 method name
 *query_iocs*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -531,6 +538,7 @@ Search for processes associated with a custom IOC
 
 #### PEP8 method name
 *processes_ran_on*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -610,6 +618,7 @@ For the provided ProcessID retrieve the process details
 
 #### PEP8 method name
 *entities_processes*
+
 #### Content-Type
 - Produces: _application/json_
 

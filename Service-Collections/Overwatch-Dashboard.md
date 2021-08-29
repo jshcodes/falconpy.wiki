@@ -19,6 +19,7 @@ Get the total number of detections pushed across all customers
 
 #### PEP8 method name
 *aggregates_detections_global_counts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -80,6 +81,7 @@ Get OverWatch detection event collection info by providing an aggregate query
 
 #### PEP8 method name
 *aggregates_events_collections*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -149,6 +151,7 @@ Get aggregate OverWatch detection event info by providing an aggregate query
 
 #### PEP8 method name
 *aggregates_events*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -218,6 +221,7 @@ Get the total number of incidents pushed across all customers
 
 #### PEP8 method name
 *aggregates_incidents_global_counts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -279,6 +283,7 @@ Get the total number of OverWatch events across all customers
 
 #### PEP8 method name
 *aggregates_events_global_counts*
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
