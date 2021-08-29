@@ -18,51 +18,51 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 > Examples for interacting with service classes are shown when available. Uber class examples are shown for all operations.
 
 ### Service collections with available service classes
-There are currently 24 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
-
-> There are 10 additional service classes planned that will cover remaining available service collections. 
-> Customers needing to access service collections that are not covered by one of the existing service classes 
-> may make use of the Uber class in order to access these service collections.
+There are currently 43 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
 | Service Collection | Purpose |
 | :--- | :--- |
 | [cloud_connect_aws](cloud-connect-aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
 | [cspm_registration](cspm-registration) | CrowdStrike Falcon Horizon API |
 | [custom_ioa](custom-ioa) | CrowdStrike Custom Indicators of Attack API |
+| [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
 | [detects](detects) | CrowdStrike Detections API |
 | [device_control_policies](device-control-policies) | CrowdStrike Device Control API |
 | [event_streams](event-streams) | CrowdStrike Event Streams API |
+| [falcon_complete_dashboard](falcon-complete-dashboard) | CrowdStrike Falcon Complete Dashboard API |
+| [falcon_container](falcon-container) | CrowdStrike Falcon Container API |
 | [falconx_sandbox](falconx-sandbox) | CrowdStrike Falcon Sandbox API |
 | [firewall_management](firewall-management) | CrowdStrike Firewall Management API |
 | [firewall_policies](firewall-policies) | CrowdStrike Firewall Policy Management API |
 | [host_group](host-group) | CrowdStrike Host Groups API |
 | [hosts](hosts) | CrowdStrike Hosts API |
+| [identity_protection](identity-protection) | CrowdStrike Identity Protection API |
 | [incidents](incidents) | CrowdStrike Incidents and Detection Monitoring API |
+| [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
 | [intel](intel) | CrowdStrike Threat Intel API |
+| [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
+| [ioc](ioc) | CrowdStrike Custom Indicators of Compromise API |
 | [iocs](iocs) | CrowdStrike Custom Indicators of Compromise API |
+| [kubernetes_protection](kubernetes-protection) | CrowdStrike Kubernetes Protection API |
+| [malquery](malquery) | CrowdStrike Malquery API |
+| [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
+| [MSSP](mssp) | CrowdStrike Falcon Flight Control API |
 | [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
+| [overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
 | [prevention_policy](prevention-policies) | CrowdStrike Prevention Policy API |
 | [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
 | [real_time_response_admin](real-time-response-admin) | CrowdStrike Real Time Response (RTR) Administration API |
 | [real_time_response](real-time-response) | CrowdStrike Real Time Response (RTR) API |
+| [recon](recon) | CrowdStrike Recon API |
+| [report_executions](report-executions) | CrowdStrike Report Executions API |
+| [response_policies](response-policies) | CrowdStrike Real Time Response Policies API |
 | [sample_uploads](sample-uploads) | CrowdStrike Sample Uploads API |
+| [scheduled_reports](scheduled-reports) | CrowdStrike Scheduled Reports API |
 | [sensor_download](sensor-download) | CrowdStrike Sensor Download API |
 | [sensor_update_policy](sensor-update-policy) | CrowdStrike Sensor Policy Management API |
+| [sensor_visibility_exclusions](sensor-visibility-exclusions) | CrowdStrike Sensor Visibility Exclusions API |
 | [spotlight_vulnerabilities](spotlight-vulnerabilities) | CrowdStrike Spotlight API |
 | [user_management](user-management) | CrowdStrike User and Roles API |
-
-### Service collections only available via the Uber class
-| Service Collection | Purpose |
-| :--- | :--- |
-| [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
-| [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
-| [falcon_complete_dashboard](falcon-complete-dashboard) | CrowdStrike Falcon Complete Dashboard API |
-| [MSSP](mssp) | CrowdStrike Falcon Flight Control API |
-| [falcon_overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
-| [malquery](malquery) | CrowdStrike Malquery API |
-| [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
-| [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
-| [sensor_visibility_exclusions](sensor-visibility-exclusions) | CrowdStrike Sensor Visibility Exclusions API |
 | [zero_trust_assessment](zero-trust-assessment) | CrowdStrike Zero Trust Assessment API |
 
 ## Installation
