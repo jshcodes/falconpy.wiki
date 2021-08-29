@@ -48,12 +48,12 @@ Get aggregates on session data.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.aggregate_sessions(body=BODY)
@@ -66,12 +66,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_AggregateSessions(body=BODY)
@@ -84,15 +84,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-AggregateSessions', body=BODY)
+response = falcon.command("RTR-AggregateSessions", body=BODY)
 print(response)
 ```
 
@@ -116,15 +116,15 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_active_responder_command(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_active_responder_command(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -134,15 +134,15 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchActiveResponderCmd(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchActiveResponderCmd(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -152,20 +152,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchActiveResponderCmd', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchActiveResponderCmd", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -189,15 +189,15 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_command(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_command(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -207,15 +207,15 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchCmd(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchCmd(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -225,20 +225,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchCmd', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchCmd", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -262,13 +262,13 @@ Retrieves the status of the specified batch get command.  Will return successful
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.batch_get_command_status(timeout=integer,
-                                           timeout_duration='string',
-                                           batch_get_cmd_req_id='string'
+                                           timeout_duration="string",
+                                           batch_get_cmd_req_id="string"
                                            )
 print(response)
 
@@ -279,13 +279,13 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.BatchGetCmdStatus(timeout=integer,
-                                    timeout_duration='string',
-                                    batch_get_cmd_req_id='string'
+                                    timeout_duration="string",
+                                    batch_get_cmd_req_id="string"
                                     )
 print(response)
 
@@ -296,17 +296,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string',
-    'batch_get_cmd_req_id': 'string'
+    "timeout": integer,
+    "timeout_duration": "string",
+    "batch_get_cmd_req_id": "string"
 }
 
-response = falcon.command('BatchGetCmdStatus', parameters=PARAMS)
+response = falcon.command("BatchGetCmdStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -330,15 +330,15 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_get_command(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_get_command(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -348,15 +348,15 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchGetCmd(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchGetCmd(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -366,20 +366,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchGetCmd', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchGetCmd", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -403,15 +403,15 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_init_sessions(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_init_sessions(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -421,15 +421,15 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchInitSessions(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchInitSessions(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -439,20 +439,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchInitSessions', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchInitSessions", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -476,15 +476,15 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_refresh_sessions(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_refresh_sessions(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -494,15 +494,15 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchRefreshSessions(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchRefreshSessions(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -512,20 +512,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchRefreshSessions', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchRefreshSessions", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -548,11 +548,11 @@ Get status of an executed active-responder command on a single host.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.check_active_responder_command_status(cloud_request_id='string', sequence_id=integer)
+response = falcon.check_active_responder_command_status(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -562,11 +562,11 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_CheckActiveResponderCommandStatus(cloud_request_id='string', sequence_id=integer)
+response = falcon.RTR_CheckActiveResponderCommandStatus(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -576,16 +576,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'cloud_request_id': 'string',
-    'sequence_id': integer
+    "cloud_request_id": "string",
+    "sequence_id": integer
 }
 
-response = falcon.command('RTR-CheckActiveResponderCommandStatus', parameters=PARAMS)
+response = falcon.command("RTR-CheckActiveResponderCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -607,12 +607,12 @@ Execute an active responder command on a single host.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.execute_active_responder_command(body=BODY)
@@ -625,12 +625,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_ExecuteActiveResponderCommand(body=BODY)
@@ -643,15 +643,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-ExecuteActiveResponderCommand', body=BODY)
+response = falcon.command("RTR-ExecuteActiveResponderCommand", body=BODY)
 print(response)
 ```
 
@@ -674,11 +674,11 @@ Get status of an executed command on a single host.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.check_command_status(cloud_request_id='string', sequence_id=integer)
+response = falcon.check_command_status(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -688,11 +688,11 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_CheckCommandStatus(cloud_request_id='string', sequence_id=integer)
+response = falcon.RTR_CheckCommandStatus(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -702,16 +702,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'cloud_request_id': 'string',
-    'sequence_id': integer
+    "cloud_request_id": "string",
+    "sequence_id": integer
 }
 
-response = falcon.command('RTR-CheckCommandStatus', parameters=PARAMS)
+response = falcon.command("RTR-CheckCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -733,12 +733,12 @@ Execute a command on a single host.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.execute_command(body=BODY)
@@ -751,12 +751,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_ExecuteCommand(body=BODY)
@@ -769,15 +769,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-ExecuteCommand', body=BODY)
+response = falcon.command("RTR-ExecuteCommand", body=BODY)
 print(response)
 ```
 
@@ -801,13 +801,13 @@ Get RTR extracted file contents for specified session and sha256.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_extracted_file_contents(session_id='string',
-                                              sha256='string',
-                                              filename='string'
+response = falcon.get_extracted_file_contents(session_id="string",
+                                              sha256="string",
+                                              filename="string"
                                               )
 print(response)
 
@@ -818,13 +818,13 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_GetExtractedFileContents(session_id='string',
-                                               sha256='string',
-                                               filename='string'
+response = falcon.RTR_GetExtractedFileContents(session_id="string",
+                                               sha256="string",
+                                               filename="string"
                                                )
 print(response)
 
@@ -835,17 +835,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'session_id': 'string',
-    'sha256': 'string',
-    'filename': 'string'
+    "session_id": "string",
+    "sha256": "string",
+    "filename": "string"
 }
 
-response = falcon.command('RTR-GetExtractedFileContents', parameters=PARAMS)
+response = falcon.command("RTR-GetExtractedFileContents", parameters=PARAMS)
 print(response)
 ```
 
@@ -867,11 +867,11 @@ Get a list of files for the specified RTR session.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.list_files(session_id='string')
+response = falcon.list_files(session_id="string")
 print(response)
 
 ```
@@ -881,11 +881,11 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_ListFiles(session_id='string')
+response = falcon.RTR_ListFiles(session_id="string")
 print(response)
 
 ```
@@ -895,15 +895,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'session_id': 'string'
+    "session_id": "string"
 }
 
-response = falcon.command('RTR-ListFiles', parameters=PARAMS)
+response = falcon.command("RTR-ListFiles", parameters=PARAMS)
 print(response)
 ```
 
@@ -926,13 +926,13 @@ Delete a RTR session file.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_file(session_id='string', ids=id_list)
+response = falcon.delete_file(session_id="string", ids=id_list)
 print(response)
 
 ```
@@ -942,13 +942,13 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.RTR_DeleteFile(session_id='string', ids=id_list)
+response = falcon.RTR_DeleteFile(session_id="string", ids=id_list)
 print(response)
 
 ```
@@ -958,17 +958,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'session_id': 'string'
+    "session_id": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RTR-DeleteFile', parameters=PARAMS, ids=id_list)
+response = falcon.command("RTR-DeleteFile", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -990,12 +990,12 @@ Get queued session metadata by session ID.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.list_queued_sessions(body=BODY)
@@ -1008,12 +1008,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_ListQueuedSessions(body=BODY)
@@ -1026,15 +1026,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-ListQueuedSessions', body=BODY)
+response = falcon.command("RTR-ListQueuedSessions", body=BODY)
 print(response)
 ```
 
@@ -1057,11 +1057,11 @@ Delete a queued session command
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.delete_queued_session(session_id='string', cloud_request_id='string')
+response = falcon.delete_queued_session(session_id="string", cloud_request_id="string")
 print(response)
 
 ```
@@ -1071,11 +1071,11 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_DeleteQueuedSession(session_id='string', cloud_request_id='string')
+response = falcon.RTR_DeleteQueuedSession(session_id="string", cloud_request_id="string")
 print(response)
 
 ```
@@ -1085,16 +1085,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'session_id': 'string',
-    'cloud_request_id': 'string'
+    "session_id": "string",
+    "cloud_request_id": "string"
 }
 
-response = falcon.command('RTR-DeleteQueuedSession', parameters=PARAMS)
+response = falcon.command("RTR-DeleteQueuedSession", parameters=PARAMS)
 print(response)
 ```
 
@@ -1116,12 +1116,12 @@ Refresh a session timeout on a single host.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.pulse_session(body=BODY)
@@ -1134,12 +1134,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_PulseSession(body=BODY)
@@ -1152,15 +1152,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-PulseSession', body=BODY)
+response = falcon.command("RTR-PulseSession", body=BODY)
 print(response)
 ```
 
@@ -1182,12 +1182,12 @@ Get session metadata by session id.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.list_sessions(body=BODY)
@@ -1200,12 +1200,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_ListSessions(body=BODY)
@@ -1218,15 +1218,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-ListSessions', body=BODY)
+response = falcon.command("RTR-ListSessions", body=BODY)
 print(response)
 ```
 
@@ -1248,12 +1248,12 @@ Initialize a new session with the RTR cloud.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.init_session(body=BODY)
@@ -1266,12 +1266,12 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_InitSession(body=BODY)
@@ -1284,15 +1284,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-InitSession', body=BODY)
+response = falcon.command("RTR-InitSession", body=BODY)
 print(response)
 ```
 
@@ -1314,11 +1314,11 @@ Delete a session.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.delete_session(session_id='string')
+response = falcon.delete_session(session_id="string")
 print(response)
 
 ```
@@ -1328,11 +1328,11 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_DeleteSession(session_id='string')
+response = falcon.RTR_DeleteSession(session_id="string")
 print(response)
 
 ```
@@ -1342,15 +1342,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'session_id': 'string'
+    "session_id": "string"
 }
 
-response = falcon.command('RTR-DeleteSession', parameters=PARAMS)
+response = falcon.command("RTR-DeleteSession", parameters=PARAMS)
 print(response)
 ```
 
@@ -1375,14 +1375,14 @@ Get a list of session_ids.
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.list_all_sessions(offset='string',
+response = falcon.list_all_sessions(offset="string",
                                     limit=integer,
-                                    sort='string',
-                                    filter='string'
+                                    sort="string",
+                                    filter="string"
                                     )
 print(response)
 
@@ -1393,14 +1393,14 @@ print(response)
 ```python
 from falconpy.real_time_response import RealTimeResponse
 
-falcon = RealTimeResponse(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_ListAllSessions(offset='string',
+response = falcon.RTR_ListAllSessions(offset="string",
                                       limit=integer,
-                                      sort='string',
-                                      filter='string'
+                                      sort="string",
+                                      filter="string"
                                       )
 print(response)
 
@@ -1411,18 +1411,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": "string",
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('RTR-ListAllSessions', parameters=PARAMS)
+response = falcon.command("RTR-ListAllSessions", parameters=PARAMS)
 print(response)
 ```
 

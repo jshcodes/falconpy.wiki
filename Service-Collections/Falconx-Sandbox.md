@@ -38,15 +38,15 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 HEADERS = {
-    'Accept-Encoding': 'string'
+    "Accept-Encoding": "string"
 }
 
-response = falcon.get_artifacts(id='string', name='string', headers=HEADERS)
+response = falcon.get_artifacts(id="string", name="string", headers=HEADERS)
 print(response)
 
 ```
@@ -56,15 +56,15 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 HEADERS = {
-    'Accept-Encoding': 'string'
+    "Accept-Encoding": "string"
 }
 
-response = falcon.GetArtifacts(id='string', name='string', headers=HEADERS)
+response = falcon.GetArtifacts(id="string", name="string", headers=HEADERS)
 print(response)
 
 ```
@@ -74,20 +74,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'name': 'string'
+    "id": "string",
+    "name": "string"
 }
 
 HEADERS = {
-    'Accept-Encoding': 'string'
+    "Accept-Encoding": "string"
 }
 
-response = falcon.command('GetArtifacts', parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetArtifacts", parameters=PARAMS, headers=HEADERS)
 print(response)
 ```
 
@@ -109,8 +109,8 @@ Get a short summary version of a sandbox report.
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -125,8 +125,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -141,13 +141,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetSummaryReports', ids=id_list)
+response = falcon.command("GetSummaryReports", ids=id_list)
 print(response)
 ```
 
@@ -169,8 +169,8 @@ Get a full sandbox report.
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -185,8 +185,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -201,13 +201,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetReports', ids=id_list)
+response = falcon.command("GetReports", ids=id_list)
 print(response)
 ```
 
@@ -229,8 +229,8 @@ Delete report based on the report ID. Operation can be checked for success by po
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -245,8 +245,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -261,13 +261,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteReport', ids=id_list)
+response = falcon.command("DeleteReport", ids=id_list)
 print(response)
 ```
 
@@ -289,8 +289,8 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -305,8 +305,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -321,13 +321,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetSubmissions', ids=id_list)
+response = falcon.command("GetSubmissions", ids=id_list)
 print(response)
 ```
 
@@ -349,12 +349,12 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.submit(body=BODY)
@@ -367,12 +367,12 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.Submit(body=BODY)
@@ -385,15 +385,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('Submit', body=BODY)
+response = falcon.command("Submit", body=BODY)
 print(response)
 ```
 
@@ -418,14 +418,14 @@ Find sandbox reports by providing an FQL filter and paging details. Returns a se
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.query_reports(filter='string',
-                                offset='string',
+response = falcon.query_reports(filter="string",
+                                offset="string",
                                 limit=integer,
-                                sort='string'
+                                sort="string"
                                 )
 print(response)
 
@@ -436,14 +436,14 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.QueryReports(filter='string',
-                               offset='string',
+response = falcon.QueryReports(filter="string",
+                               offset="string",
                                limit=integer,
-                               sort='string'
+                               sort="string"
                                )
 print(response)
 
@@ -454,18 +454,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": "string",
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('QueryReports', parameters=PARAMS)
+response = falcon.command("QueryReports", parameters=PARAMS)
 print(response)
 ```
 
@@ -490,14 +490,14 @@ Find submission IDs for uploaded files by providing an FQL filter and paging det
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.query_submissions(filter='string',
-                                    offset='string',
+response = falcon.query_submissions(filter="string",
+                                    offset="string",
                                     limit=integer,
-                                    sort='string'
+                                    sort="string"
                                     )
 print(response)
 
@@ -508,14 +508,14 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.QuerySubmissions(filter='string',
-                                   offset='string',
+response = falcon.QuerySubmissions(filter="string",
+                                   offset="string",
                                    limit=integer,
-                                   sort='string'
+                                   sort="string"
                                    )
 print(response)
 
@@ -526,18 +526,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": "string",
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('QuerySubmissions', parameters=PARAMS)
+response = falcon.command("QuerySubmissions", parameters=PARAMS)
 print(response)
 ```
 
@@ -560,8 +560,8 @@ Retrieves the file associated with the given ID (SHA256)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -576,8 +576,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -592,17 +592,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'password_protected': boolean
+    "password_protected": boolean
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetSampleV2', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetSampleV2", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -628,14 +628,14 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
 response = falcon.upload_sample(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -648,14 +648,14 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
 response = falcon.UploadSampleV2(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -668,17 +668,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
-response = falcon.command('UploadSampleV2', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("UploadSampleV2", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -700,8 +700,8 @@ Removes a sample, including file, meta and submissions from the collection
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -716,8 +716,8 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -732,13 +732,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteSampleV2', ids=id_list)
+response = falcon.command("DeleteSampleV2", ids=id_list)
 print(response)
 ```
 
@@ -761,12 +761,12 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.query_sample(body=BODY)
@@ -779,12 +779,12 @@ print(response)
 ```python
 from falconpy.falconx_sandbox import FalconXSandbox
 
-falcon = FalconXSandbox(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.QuerySampleV1(body=BODY)
@@ -797,15 +797,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('QuerySampleV1', body=BODY)
+response = falcon.command("QuerySampleV1", body=BODY)
 print(response)
 ```
 

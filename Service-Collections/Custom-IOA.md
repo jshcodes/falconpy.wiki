@@ -46,8 +46,8 @@ Get pattern severities by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,8 +62,8 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -78,13 +78,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('get-patterns', ids=id_list)
+response = falcon.command("get-patterns", ids=id_list)
 print(response)
 ```
 
@@ -106,8 +106,8 @@ Get platforms by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -122,8 +122,8 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -138,13 +138,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('get-platformsMixin0', ids=id_list)
+response = falcon.command("get-platformsMixin0", ids=id_list)
 print(response)
 ```
 
@@ -166,8 +166,8 @@ Get rule groups by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -182,8 +182,8 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -198,13 +198,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('get-rule-groupsMixin0', ids=id_list)
+response = falcon.command("get-rule-groupsMixin0", ids=id_list)
 print(response)
 ```
 
@@ -227,12 +227,12 @@ Create a rule group for a platform with a name and an optional description. Retu
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_rule_group(body=BODY)
@@ -245,12 +245,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_rule_groupMixin0(body=BODY)
@@ -263,15 +263,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('create-rule-groupMixin0', body=BODY)
+response = falcon.command("create-rule-groupMixin0", body=BODY)
 print(response)
 ```
 
@@ -294,13 +294,13 @@ Delete rule groups by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_rule_groups(comment='string', ids=id_list)
+response = falcon.delete_rule_groups(comment="string", ids=id_list)
 print(response)
 
 ```
@@ -310,13 +310,13 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_rule_groupsMixin0(comment='string', ids=id_list)
+response = falcon.delete_rule_groupsMixin0(comment="string", ids=id_list)
 print(response)
 
 ```
@@ -326,17 +326,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'comment': 'string'
+    "comment": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('delete-rule-groupsMixin0', parameters=PARAMS, ids=id_list)
+response = falcon.command("delete-rule-groupsMixin0", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -359,12 +359,12 @@ Update a rule group. The following properties can be modified: name, description
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_rule_group(body=BODY)
@@ -377,12 +377,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_rule_groupMixin0(body=BODY)
@@ -395,15 +395,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('update-rule-groupMixin0', body=BODY)
+response = falcon.command("update-rule-groupMixin0", body=BODY)
 print(response)
 ```
 
@@ -425,8 +425,8 @@ Get rule types by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -441,8 +441,8 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -457,13 +457,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('get-rule-types', ids=id_list)
+response = falcon.command("get-rule-types", ids=id_list)
 print(response)
 ```
 
@@ -486,12 +486,12 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.get_rules_get(body=BODY)
@@ -504,12 +504,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.get_rules_get(body=BODY)
@@ -522,15 +522,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('get-rules-get', body=BODY)
+response = falcon.command("get-rules-get", body=BODY)
 print(response)
 ```
 
@@ -552,8 +552,8 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -568,8 +568,8 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -584,13 +584,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('get-rulesMixin0', ids=id_list)
+response = falcon.command("get-rulesMixin0", ids=id_list)
 print(response)
 ```
 
@@ -613,12 +613,12 @@ Create a rule within a rule group. Returns the rule.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_rule(body=BODY)
@@ -631,12 +631,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_rule(body=BODY)
@@ -649,15 +649,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('create-rule', body=BODY)
+response = falcon.command("create-rule", body=BODY)
 print(response)
 ```
 
@@ -681,13 +681,13 @@ Delete rules from a rule group by ID.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_rules(rule_group_id='string', comment='string', ids=id_list)
+response = falcon.delete_rules(rule_group_id="string", comment="string", ids=id_list)
 print(response)
 
 ```
@@ -697,13 +697,13 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_rules(rule_group_id='string', comment='string', ids=id_list)
+response = falcon.delete_rules(rule_group_id="string", comment="string", ids=id_list)
 print(response)
 
 ```
@@ -713,18 +713,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'rule_group_id': 'string',
-    'comment': 'string'
+    "rule_group_id": "string",
+    "comment": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('delete-rules', parameters=PARAMS, ids=id_list)
+response = falcon.command("delete-rules", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -747,12 +747,12 @@ Update rules within a rule group. Return the updated rules.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_rules(body=BODY)
@@ -765,12 +765,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_rules(body=BODY)
@@ -783,15 +783,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('update-rules', body=BODY)
+response = falcon.command("update-rules", body=BODY)
 print(response)
 ```
 
@@ -814,12 +814,12 @@ Validates field values and checks for matches if a test string is provided.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.validate(body=BODY)
@@ -832,12 +832,12 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.validate(body=BODY)
@@ -850,15 +850,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('validate', body=BODY)
+response = falcon.command("validate", body=BODY)
 print(response)
 ```
 
@@ -881,11 +881,11 @@ Get all pattern severity IDs.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_patterns(offset='string', limit=integer)
+response = falcon.query_patterns(offset="string", limit=integer)
 print(response)
 
 ```
@@ -895,11 +895,11 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_patterns(offset='string', limit=integer)
+response = falcon.query_patterns(offset="string", limit=integer)
 print(response)
 
 ```
@@ -909,16 +909,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-patterns', parameters=PARAMS)
+response = falcon.command("query-patterns", parameters=PARAMS)
 print(response)
 ```
 
@@ -941,11 +941,11 @@ Get all platform IDs.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_platforms(offset='string', limit=integer)
+response = falcon.query_platforms(offset="string", limit=integer)
 print(response)
 
 ```
@@ -955,11 +955,11 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_platformsMixin0(offset='string', limit=integer)
+response = falcon.query_platformsMixin0(offset="string", limit=integer)
 print(response)
 
 ```
@@ -969,16 +969,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-platformsMixin0', parameters=PARAMS)
+response = falcon.command("query-platformsMixin0", parameters=PARAMS)
 print(response)
 ```
 
@@ -1004,14 +1004,14 @@ Find all rule groups matching the query with optional filter.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_groups_full(sort='string',
-                                         filter='string',
-                                         q='string',
-                                         offset='string',
+response = falcon.query_rule_groups_full(sort="string",
+                                         filter="string",
+                                         q="string",
+                                         offset="string",
                                          limit=integer
                                          )
 print(response)
@@ -1023,14 +1023,14 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_groups_full(sort='string',
-                                         filter='string',
-                                         q='string',
-                                         offset='string',
+response = falcon.query_rule_groups_full(sort="string",
+                                         filter="string",
+                                         q="string",
+                                         offset="string",
                                          limit=integer
                                          )
 print(response)
@@ -1042,19 +1042,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'offset': 'string',
-    'limit': integer
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-rule-groups-full', parameters=PARAMS)
+response = falcon.command("query-rule-groups-full", parameters=PARAMS)
 print(response)
 ```
 
@@ -1080,14 +1080,14 @@ Finds all rule group IDs matching the query with optional filter.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_groups(sort='string',
-                                    filter='string',
-                                    q='string',
-                                    offset='string',
+response = falcon.query_rule_groups(sort="string",
+                                    filter="string",
+                                    q="string",
+                                    offset="string",
                                     limit=integer
                                     )
 print(response)
@@ -1099,14 +1099,14 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_groupsMixin0(sort='string',
-                                          filter='string',
-                                          q='string',
-                                          offset='string',
+response = falcon.query_rule_groupsMixin0(sort="string",
+                                          filter="string",
+                                          q="string",
+                                          offset="string",
                                           limit=integer
                                           )
 print(response)
@@ -1118,19 +1118,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'offset': 'string',
-    'limit': integer
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-rule-groupsMixin0', parameters=PARAMS)
+response = falcon.command("query-rule-groupsMixin0", parameters=PARAMS)
 print(response)
 ```
 
@@ -1153,11 +1153,11 @@ Get all rule type IDs.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_types(offset='string', limit=integer)
+response = falcon.query_rule_types(offset="string", limit=integer)
 print(response)
 
 ```
@@ -1167,11 +1167,11 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_types(offset='string', limit=integer)
+response = falcon.query_rule_types(offset="string", limit=integer)
 print(response)
 
 ```
@@ -1181,16 +1181,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-rule-types', parameters=PARAMS)
+response = falcon.command("query-rule-types", parameters=PARAMS)
 print(response)
 ```
 
@@ -1216,14 +1216,14 @@ Finds all rule IDs matching the query with optional filter.
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rules(sort='string',
-                              filter='string',
-                              q='string',
-                              offset='string',
+response = falcon.query_rules(sort="string",
+                              filter="string",
+                              q="string",
+                              offset="string",
                               limit=integer
                               )
 print(response)
@@ -1235,14 +1235,14 @@ print(response)
 ```python
 from falconpy.custom_ioa import CustomIOA
 
-falcon = CustomIOA(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rulesMixin0(sort='string',
-                                    filter='string',
-                                    q='string',
-                                    offset='string',
+response = falcon.query_rulesMixin0(sort="string",
+                                    filter="string",
+                                    q="string",
+                                    offset="string",
                                     limit=integer
                                     )
 print(response)
@@ -1254,19 +1254,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'offset': 'string',
-    'limit': integer
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('query-rulesMixin0', parameters=PARAMS)
+response = falcon.command("query-rulesMixin0", parameters=PARAMS)
 print(response)
 ```
 

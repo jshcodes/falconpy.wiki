@@ -36,14 +36,14 @@ Get sensor installer details by provided query
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.get_combined_sensor_installers_by_query(offset=integer,
                                                           limit=integer,
-                                                          sort='string',
-                                                          filter='string'
+                                                          sort="string",
+                                                          filter="string"
                                                           )
 print(response)
 
@@ -54,14 +54,14 @@ print(response)
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.GetCombinedSensorInstallersByQuery(offset=integer,
                                                      limit=integer,
-                                                     sort='string',
-                                                     filter='string'
+                                                     sort="string",
+                                                     filter="string"
                                                      )
 print(response)
 
@@ -72,18 +72,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('GetCombinedSensorInstallersByQuery', parameters=PARAMS)
+response = falcon.command("GetCombinedSensorInstallersByQuery", parameters=PARAMS)
 print(response)
 ```
 
@@ -106,11 +106,11 @@ Download sensor installer by SHA256 ID
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.download_sensor_installer(id='string')
+response = falcon.download_sensor_installer(id="string")
 print(response)
 
 ```
@@ -120,11 +120,11 @@ print(response)
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.DownloadSensorInstallerById(id='string')
+response = falcon.DownloadSensorInstallerById(id="string")
 print(response)
 
 ```
@@ -134,15 +134,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string'
+    "id": "string"
 }
 
-response = falcon.command('DownloadSensorInstallerById', parameters=PARAMS)
+response = falcon.command("DownloadSensorInstallerById", parameters=PARAMS)
 print(response)
 ```
 
@@ -165,8 +165,8 @@ Get sensor installer details by provided SHA256 IDs
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -181,8 +181,8 @@ print(response)
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -197,13 +197,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetSensorInstallersEntities', ids=id_list)
+response = falcon.command("GetSensorInstallersEntities", ids=id_list)
 print(response)
 ```
 
@@ -223,8 +223,8 @@ No parameters
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.get_sensor_installer_ccid()
@@ -237,8 +237,8 @@ print(response)
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.GetSensorInstallersCCIDByQuery()
@@ -251,11 +251,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetSensorInstallersCCIDByQuery')
+response = falcon.command("GetSensorInstallersCCIDByQuery")
 print(response)
 ```
 
@@ -281,14 +281,14 @@ Get sensor installer IDs by provided query
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.get_sensor_installers_by_query(offset=integer,
                                                  limit=integer,
-                                                 sort='string',
-                                                 filter='string'
+                                                 sort="string",
+                                                 filter="string"
                                                  )
 print(response)
 
@@ -299,14 +299,14 @@ print(response)
 ```python
 from falconpy.sensor_download import SensorDownload
 
-falcon = SensorDownload(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.GetSensorInstallersByQuery(offset=integer,
                                              limit=integer,
-                                             sort='string',
-                                             filter='string'
+                                             sort="string",
+                                             filter="string"
                                              )
 print(response)
 
@@ -317,18 +317,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('GetSensorInstallersByQuery', parameters=PARAMS)
+response = falcon.command("GetSensorInstallersByQuery", parameters=PARAMS)
 print(response)
 ```
 

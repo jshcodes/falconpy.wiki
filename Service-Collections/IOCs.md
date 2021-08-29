@@ -38,11 +38,11 @@ Number of hosts in your customer account that have observed a given custom IOC
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.devices_count(type='string', value='string')
+response = falcon.devices_count(type="string", value="string")
 print(response)
 
 ```
@@ -52,11 +52,11 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.DevicesCount(type='string', value='string')
+response = falcon.DevicesCount(type="string", value="string")
 print(response)
 
 ```
@@ -66,16 +66,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string'
+    "type": "string",
+    "value": "string"
 }
 
-response = falcon.command('DevicesCount', parameters=PARAMS)
+response = falcon.command("DevicesCount", parameters=PARAMS)
 print(response)
 ```
 
@@ -99,11 +99,11 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.get_ioc(type='string', value='string')
+response = falcon.get_ioc(type="string", value="string")
 print(response)
 
 ```
@@ -113,11 +113,11 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.GetIOC(type='string', value='string')
+response = falcon.GetIOC(type="string", value="string")
 print(response)
 
 ```
@@ -127,16 +127,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string'
+    "type": "string",
+    "value": "string"
 }
 
-response = falcon.command('GetIOC', parameters=PARAMS)
+response = falcon.command("GetIOC", parameters=PARAMS)
 print(response)
 ```
 
@@ -159,12 +159,12 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_ioc(body=BODY)
@@ -177,12 +177,12 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateIOC(body=BODY)
@@ -195,15 +195,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateIOC', body=BODY)
+response = falcon.command("CreateIOC", body=BODY)
 print(response)
 ```
 
@@ -227,11 +227,11 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.delete_ioc(type='string', value='string')
+response = falcon.delete_ioc(type="string", value="string")
 print(response)
 
 ```
@@ -241,11 +241,11 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.DeleteIOC(type='string', value='string')
+response = falcon.DeleteIOC(type="string", value="string")
 print(response)
 
 ```
@@ -255,16 +255,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string'
+    "type": "string",
+    "value": "string"
 }
 
-response = falcon.command('DeleteIOC', parameters=PARAMS)
+response = falcon.command("DeleteIOC", parameters=PARAMS)
 print(response)
 ```
 
@@ -289,15 +289,15 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.update_ioc(type='string', value='string', body=BODY)
+response = falcon.update_ioc(type="string", value="string", body=BODY)
 print(response)
 
 ```
@@ -307,15 +307,15 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.UpdateIOC(type='string', value='string', body=BODY)
+response = falcon.UpdateIOC(type="string", value="string", body=BODY)
 print(response)
 
 ```
@@ -325,20 +325,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string'
+    "type": "string",
+    "value": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateIOC', parameters=PARAMS, body=BODY)
+response = falcon.command("UpdateIOC", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -364,14 +364,14 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.devices_ran_on(type='string',
-                                 value='string',
-                                 limit='string',
-                                 offset='string'
+response = falcon.devices_ran_on(type="string",
+                                 value="string",
+                                 limit="string",
+                                 offset="string"
                                  )
 print(response)
 
@@ -382,14 +382,14 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.DevicesRanOn(type='string',
-                               value='string',
-                               limit='string',
-                               offset='string'
+response = falcon.DevicesRanOn(type="string",
+                               value="string",
+                               limit="string",
+                               offset="string"
                                )
 print(response)
 
@@ -400,18 +400,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string',
-    'limit': 'string',
-    'offset': 'string'
+    "type": "string",
+    "value": "string",
+    "limit": "string",
+    "offset": "string"
 }
 
-response = falcon.command('DevicesRanOn', parameters=PARAMS)
+response = falcon.command("DevicesRanOn", parameters=PARAMS)
 print(response)
 ```
 
@@ -443,20 +443,20 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.query_iocs(types='string',
-                             values='string',
-                             from_expiration_timestamp='string',
-                             to_expiration_timestamp='string',
-                             policies='string',
-                             sources='string',
-                             share_levels='string',
-                             created_by='string',
-                             deleted_by='string',
-                             include_deleted='string'
+response = falcon.query_iocs(types="string",
+                             values="string",
+                             from_expiration_timestamp="string",
+                             to_expiration_timestamp="string",
+                             policies="string",
+                             sources="string",
+                             share_levels="string",
+                             created_by="string",
+                             deleted_by="string",
+                             include_deleted="string"
                              )
 print(response)
 
@@ -467,20 +467,20 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.QueryIOCs(types='string',
-                            values='string',
-                            from_expiration_timestamp='string',
-                            to_expiration_timestamp='string',
-                            policies='string',
-                            sources='string',
-                            share_levels='string',
-                            created_by='string',
-                            deleted_by='string',
-                            include_deleted='string'
+response = falcon.QueryIOCs(types="string",
+                            values="string",
+                            from_expiration_timestamp="string",
+                            to_expiration_timestamp="string",
+                            policies="string",
+                            sources="string",
+                            share_levels="string",
+                            created_by="string",
+                            deleted_by="string",
+                            include_deleted="string"
                             )
 print(response)
 
@@ -491,24 +491,24 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'types': 'string',
-    'values': 'string',
-    'from.expiration_timestamp': 'string',
-    'to.expiration_timestamp': 'string',
-    'policies': 'string',
-    'sources': 'string',
-    'share_levels': 'string',
-    'created_by': 'string',
-    'deleted_by': 'string',
-    'include_deleted': 'string'
+    "types": "string",
+    "values": "string",
+    "from.expiration_timestamp": "string",
+    "to.expiration_timestamp": "string",
+    "policies": "string",
+    "sources": "string",
+    "share_levels": "string",
+    "created_by": "string",
+    "deleted_by": "string",
+    "include_deleted": "string"
 }
 
-response = falcon.command('QueryIOCs', parameters=PARAMS)
+response = falcon.command("QueryIOCs", parameters=PARAMS)
 print(response)
 ```
 
@@ -535,15 +535,15 @@ Search for processes associated with a custom IOC
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.processes_ran_on(type='string',
-                                   value='string',
-                                   device_id='string',
-                                   limit='string',
-                                   offset='string'
+response = falcon.processes_ran_on(type="string",
+                                   value="string",
+                                   device_id="string",
+                                   limit="string",
+                                   offset="string"
                                    )
 print(response)
 
@@ -554,15 +554,15 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
-response = falcon.ProcessesRanOn(type='string',
-                                 value='string',
-                                 device_id='string',
-                                 limit='string',
-                                 offset='string'
+response = falcon.ProcessesRanOn(type="string",
+                                 value="string",
+                                 device_id="string",
+                                 limit="string",
+                                 offset="string"
                                  )
 print(response)
 
@@ -573,19 +573,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'value': 'string',
-    'device_id': 'string',
-    'limit': 'string',
-    'offset': 'string'
+    "type": "string",
+    "value": "string",
+    "device_id": "string",
+    "limit": "string",
+    "offset": "string"
 }
 
-response = falcon.command('ProcessesRanOn', parameters=PARAMS)
+response = falcon.command("ProcessesRanOn", parameters=PARAMS)
 print(response)
 ```
 
@@ -607,8 +607,8 @@ For the provided ProcessID retrieve the process details
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -623,8 +623,8 @@ print(response)
 ```python
 from falconpy.iocs import Iocs
 
-falcon = Iocs(client_id='API_CLIENT_ID_HERE',
-              client_secret='API_CLIENT_SECRET_HERE'
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -639,13 +639,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('entities_processes', ids=id_list)
+response = falcon.command("entities_processes", ids=id_list)
 print(response)
 ```
 

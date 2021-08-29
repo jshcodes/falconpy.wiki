@@ -41,15 +41,15 @@ Search for members of a Device Control Policy in your environment by providing a
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.query_combined_policy_members(id='string',
-                                                filter='string',
+response = falcon.query_combined_policy_members(id="string",
+                                                filter="string",
                                                 offset=integer,
                                                 limit=integer,
-                                                sort='string'
+                                                sort="string"
                                                 )
 print(response)
 
@@ -60,15 +60,15 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.queryCombinedDeviceControlPolicyMembers(id='string',
-                                                          filter='string',
+response = falcon.queryCombinedDeviceControlPolicyMembers(id="string",
+                                                          filter="string",
                                                           offset=integer,
                                                           limit=integer,
-                                                          sort='string'
+                                                          sort="string"
                                                           )
 print(response)
 
@@ -79,19 +79,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedDeviceControlPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryCombinedDeviceControlPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -116,14 +116,14 @@ Search for Device Control Policies in your environment by providing an FQL filte
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.query_combined_policies(filter='string',
+response = falcon.query_combined_policies(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -134,14 +134,14 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.queryCombinedDeviceControlPolicies(filter='string',
+response = falcon.queryCombinedDeviceControlPolicies(filter="string",
                                                      offset=integer,
                                                      limit=integer,
-                                                     sort='string'
+                                                     sort="string"
                                                      )
 print(response)
 
@@ -152,18 +152,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedDeviceControlPolicies', parameters=PARAMS)
+response = falcon.command("queryCombinedDeviceControlPolicies", parameters=PARAMS)
 print(response)
 ```
 
@@ -186,15 +186,15 @@ Perform the specified action on the Device Control Policies specified in the req
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_action(action_name='string', body=BODY)
+response = falcon.perform_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -204,15 +204,15 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.performDeviceControlPoliciesAction(action_name='string', body=BODY)
+response = falcon.performDeviceControlPoliciesAction(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -222,19 +222,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('performDeviceControlPoliciesAction', parameters=PARAMS, body=BODY)
+response = falcon.command("performDeviceControlPoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -256,12 +256,12 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.set_precedence(body=BODY)
@@ -274,12 +274,12 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.setDeviceControlPoliciesPrecedence(body=BODY)
@@ -292,15 +292,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('setDeviceControlPoliciesPrecedence', body=BODY)
+response = falcon.command("setDeviceControlPoliciesPrecedence", body=BODY)
 print(response)
 ```
 
@@ -322,8 +322,8 @@ Retrieve a set of Device Control Policies by specifying their IDs
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -338,8 +338,8 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -354,13 +354,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getDeviceControlPolicies', ids=id_list)
+response = falcon.command("getDeviceControlPolicies", ids=id_list)
 print(response)
 ```
 
@@ -382,12 +382,12 @@ Create Device Control Policies by specifying details about the policy to create
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_policies(body=BODY)
@@ -400,12 +400,12 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.createDeviceControlPolicies(body=BODY)
@@ -418,15 +418,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createDeviceControlPolicies', body=BODY)
+response = falcon.command("createDeviceControlPolicies", body=BODY)
 print(response)
 ```
 
@@ -448,8 +448,8 @@ Delete a set of Device Control Policies by specifying their IDs
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -464,8 +464,8 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -480,13 +480,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deleteDeviceControlPolicies', ids=id_list)
+response = falcon.command("deleteDeviceControlPolicies", ids=id_list)
 print(response)
 ```
 
@@ -508,12 +508,12 @@ Update Device Control Policies by specifying the ID of the policy and details to
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policies(body=BODY)
@@ -526,12 +526,12 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updateDeviceControlPolicies(body=BODY)
@@ -544,15 +544,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updateDeviceControlPolicies', body=BODY)
+response = falcon.command("updateDeviceControlPolicies", body=BODY)
 print(response)
 ```
 
@@ -578,15 +578,15 @@ Search for members of a Device Control Policy in your environment by providing a
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.query_policy_members(id='string',
-                                       filter='string',
+response = falcon.query_policy_members(id="string",
+                                       filter="string",
                                        offset=integer,
                                        limit=integer,
-                                       sort='string'
+                                       sort="string"
                                        )
 print(response)
 
@@ -597,15 +597,15 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.queryDeviceControlPolicyMembers(id='string',
-                                                  filter='string',
+response = falcon.queryDeviceControlPolicyMembers(id="string",
+                                                  filter="string",
                                                   offset=integer,
                                                   limit=integer,
-                                                  sort='string'
+                                                  sort="string"
                                                   )
 print(response)
 
@@ -616,19 +616,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryDeviceControlPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryDeviceControlPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -653,14 +653,14 @@ Search for Device Control Policies in your environment by providing an FQL filte
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.query_policies(filter='string',
+response = falcon.query_policies(filter="string",
                                  offset=integer,
                                  limit=integer,
-                                 sort='string'
+                                 sort="string"
                                  )
 print(response)
 
@@ -671,14 +671,14 @@ print(response)
 ```python
 from falconpy.device_control_policies import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.queryDeviceControlPolicies(filter='string',
+response = falcon.queryDeviceControlPolicies(filter="string",
                                              offset=integer,
                                              limit=integer,
-                                             sort='string'
+                                             sort="string"
                                              )
 print(response)
 
@@ -689,18 +689,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryDeviceControlPolicies', parameters=PARAMS)
+response = falcon.command("queryDeviceControlPolicies", parameters=PARAMS)
 print(response)
 ```
 

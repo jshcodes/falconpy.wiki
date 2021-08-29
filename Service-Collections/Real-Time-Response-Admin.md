@@ -41,15 +41,15 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.batch_admin_command(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.batch_admin_command(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -59,15 +59,15 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.BatchAdminCmd(timeout=integer, timeout_duration='string', body=BODY)
+response = falcon.BatchAdminCmd(timeout=integer, timeout_duration="string", body=BODY)
 print(response)
 
 ```
@@ -77,20 +77,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'timeout': integer,
-    'timeout_duration': 'string'
+    "timeout": integer,
+    "timeout_duration": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('BatchAdminCmd', parameters=PARAMS, body=BODY)
+response = falcon.command("BatchAdminCmd", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -113,11 +113,11 @@ Get status of an executed RTR administrator command on a single host.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.check_admin_command_status(cloud_request_id='string', sequence_id=integer)
+response = falcon.check_admin_command_status(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -127,11 +127,11 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.RTR_CheckAdminCommandStatus(cloud_request_id='string', sequence_id=integer)
+response = falcon.RTR_CheckAdminCommandStatus(cloud_request_id="string", sequence_id=integer)
 print(response)
 
 ```
@@ -141,16 +141,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'cloud_request_id': 'string',
-    'sequence_id': integer
+    "cloud_request_id": "string",
+    "sequence_id": integer
 }
 
-response = falcon.command('RTR-CheckAdminCommandStatus', parameters=PARAMS)
+response = falcon.command("RTR-CheckAdminCommandStatus", parameters=PARAMS)
 print(response)
 ```
 
@@ -172,12 +172,12 @@ Execute a RTR administrator command on a single host.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.execute_admin_command(body=BODY)
@@ -190,12 +190,12 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.RTR_ExecuteAdminCommand(body=BODY)
@@ -208,15 +208,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('RTR-ExecuteAdminCommand', body=BODY)
+response = falcon.command("RTR-ExecuteAdminCommand", body=BODY)
 print(response)
 ```
 
@@ -238,8 +238,8 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -254,8 +254,8 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -270,13 +270,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RTR-GetPut-Files', ids=id_list)
+response = falcon.command("RTR-GetPut-Files", ids=id_list)
 print(response)
 ```
 
@@ -302,14 +302,14 @@ Upload a new put-file to use for the RTR `put` command.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string"
 }
 
 response = falcon.create_put_files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -322,14 +322,14 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string"
 }
 
 response = falcon.RTR_CreatePut_Files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -342,17 +342,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string"
 }
 
-response = falcon.command('RTR-CreatePut-Files', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR-CreatePut-Files", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -374,8 +374,8 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -390,8 +390,8 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -406,13 +406,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RTR-DeletePut-Files', ids=id_list)
+response = falcon.command("RTR-DeletePut-Files", ids=id_list)
 print(response)
 ```
 
@@ -434,8 +434,8 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -450,8 +450,8 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -466,13 +466,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RTR-GetScripts', ids=id_list)
+response = falcon.command("RTR-GetScripts", ids=id_list)
 print(response)
 ```
 
@@ -501,19 +501,19 @@ Upload a new custom-script to use for the RTR `runscript` command.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
@@ -527,19 +527,19 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
@@ -553,23 +553,23 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('RTR-CreateScripts', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR-CreateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -591,8 +591,8 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -607,8 +607,8 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -623,13 +623,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RTR-DeleteScripts', ids=id_list)
+response = falcon.command("RTR-DeleteScripts", ids=id_list)
 print(response)
 ```
 
@@ -659,20 +659,20 @@ Upload a new scripts to replace an existing one.
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'id': 'string',
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "id": "string",
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
@@ -686,20 +686,20 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 PAYLOAD = {
-    'id': 'string',
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "id": "string",
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
@@ -713,24 +713,24 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'id': 'string',
-    'description': 'string',
-    'name': 'string',
-    'comments_for_audit_log': 'string',
-    'permission_type': 'string',
-    'content': 'string',
-    'platform': [
-       'string',
-       'string'
+    "id": "string",
+    "description": "string",
+    "name": "string",
+    "comments_for_audit_log": "string",
+    "permission_type": "string",
+    "content": "string",
+    "platform": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('RTR-UpdateScripts', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("RTR-UpdateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -755,14 +755,14 @@ Get a list of put-file ID's that are available to the user for the `put` command
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.list_put_files(filter='string',
-                                 offset='string',
+response = falcon.list_put_files(filter="string",
+                                 offset="string",
                                  limit=integer,
-                                 sort='string'
+                                 sort="string"
                                  )
 print(response)
 
@@ -773,14 +773,14 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.RTR_ListPut_Files(filter='string',
-                                    offset='string',
+response = falcon.RTR_ListPut_Files(filter="string",
+                                    offset="string",
                                     limit=integer,
-                                    sort='string'
+                                    sort="string"
                                     )
 print(response)
 
@@ -791,18 +791,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": "string",
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('RTR-ListPut-Files', parameters=PARAMS)
+response = falcon.command("RTR-ListPut-Files", parameters=PARAMS)
 print(response)
 ```
 
@@ -827,14 +827,14 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.list_scripts(filter='string',
-                               offset='string',
+response = falcon.list_scripts(filter="string",
+                               offset="string",
                                limit=integer,
-                               sort='string'
+                               sort="string"
                                )
 print(response)
 
@@ -845,14 +845,14 @@ print(response)
 ```python
 from falconpy.real_time_response_admin import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.RTR_ListScripts(filter='string',
-                                  offset='string',
+response = falcon.RTR_ListScripts(filter="string",
+                                  offset="string",
                                   limit=integer,
-                                  sort='string'
+                                  sort="string"
                                   )
 print(response)
 
@@ -863,18 +863,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": "string",
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('RTR-ListScripts', parameters=PARAMS)
+response = falcon.command("RTR-ListScripts", parameters=PARAMS)
 print(response)
 ```
 

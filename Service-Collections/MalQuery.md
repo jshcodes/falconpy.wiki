@@ -33,8 +33,8 @@ No parameters
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 response = falcon.get_quotas()
@@ -47,8 +47,8 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 response = falcon.GetMalQueryQuotasV1()
@@ -61,11 +61,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetMalQueryQuotasV1')
+response = falcon.command("GetMalQueryQuotasV1")
 print(response)
 ```
 
@@ -88,12 +88,12 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.fuzzy_search(body=BODY)
@@ -106,12 +106,12 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.PostMalQueryFuzzySearchV1(body=BODY)
@@ -124,15 +124,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PostMalQueryFuzzySearchV1', body=BODY)
+response = falcon.command("PostMalQueryFuzzySearchV1", body=BODY)
 print(response)
 ```
 
@@ -154,8 +154,8 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -170,8 +170,8 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -186,13 +186,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetMalQueryDownloadV1', ids=id_list)
+response = falcon.command("GetMalQueryDownloadV1", ids=id_list)
 print(response)
 ```
 
@@ -214,8 +214,8 @@ Retrieve indexed files metadata by their hash
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -230,8 +230,8 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -246,13 +246,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetMalQueryMetadataV1', ids=id_list)
+response = falcon.command("GetMalQueryMetadataV1", ids=id_list)
 print(response)
 ```
 
@@ -274,8 +274,8 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -290,8 +290,8 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -306,13 +306,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetMalQueryRequestV1', ids=id_list)
+response = falcon.command("GetMalQueryRequestV1", ids=id_list)
 print(response)
 ```
 
@@ -334,8 +334,8 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -350,8 +350,8 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -366,13 +366,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetMalQueryEntitiesSamplesFetchV1', ids=id_list)
+response = falcon.command("GetMalQueryEntitiesSamplesFetchV1", ids=id_list)
 print(response)
 ```
 
@@ -395,12 +395,12 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.samples_multidownload(body=BODY)
@@ -413,12 +413,12 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.PostMalQueryEntitiesSamplesMultidownloadV1(body=BODY)
@@ -431,15 +431,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PostMalQueryEntitiesSamplesMultidownloadV1', body=BODY)
+response = falcon.command("PostMalQueryEntitiesSamplesMultidownloadV1", body=BODY)
 print(response)
 ```
 
@@ -462,12 +462,12 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.exact_search(body=BODY)
@@ -480,12 +480,12 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.PostMalQueryExactSearchV1(body=BODY)
@@ -498,15 +498,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PostMalQueryExactSearchV1', body=BODY)
+response = falcon.command("PostMalQueryExactSearchV1", body=BODY)
 print(response)
 ```
 
@@ -529,12 +529,12 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.hunt(body=BODY)
@@ -547,12 +547,12 @@ print(response)
 ```python
 from falconpy.malquery import MalQuery
 
-falcon = MalQuery(client_id='API_CLIENT_ID_HERE',
-                  client_secret='API_CLIENT_SECRET_HERE'
+falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
+                  client_secret="API_CLIENT_SECRET_HERE"
                   )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.PostMalQueryHuntV1(body=BODY)
@@ -565,15 +565,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PostMalQueryHuntV1', body=BODY)
+response = falcon.command("PostMalQueryHuntV1", body=BODY)
 print(response)
 ```
 

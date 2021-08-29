@@ -40,8 +40,8 @@ Get info about a role
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -56,8 +56,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -72,13 +72,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetRoles', ids=id_list)
+response = falcon.command("GetRoles", ids=id_list)
 print(response)
 ```
 
@@ -102,15 +102,15 @@ Assign one or more roles to a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.grant_user_role_ids(user_uuid='string', body=BODY)
+response = falcon.grant_user_role_ids(user_uuid="string", body=BODY)
 print(response)
 
 ```
@@ -120,15 +120,15 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.GrantUserRoleIds(user_uuid='string', body=BODY)
+response = falcon.GrantUserRoleIds(user_uuid="string", body=BODY)
 print(response)
 
 ```
@@ -138,19 +138,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'user_uuid': 'string'
+    "user_uuid": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('GrantUserRoleIds', parameters=PARAMS, body=BODY)
+response = falcon.command("GrantUserRoleIds", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -174,13 +174,13 @@ Revoke one or more roles from a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.revoke_user_role_ids(user_uuid='string', ids=id_list)
+response = falcon.revoke_user_role_ids(user_uuid="string", ids=id_list)
 print(response)
 
 ```
@@ -190,13 +190,13 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.RevokeUserRoleIds(user_uuid='string', ids=id_list)
+response = falcon.RevokeUserRoleIds(user_uuid="string", ids=id_list)
 print(response)
 
 ```
@@ -206,17 +206,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'user_uuid': 'string'
+    "user_uuid": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RevokeUserRoleIds', parameters=PARAMS, ids=id_list)
+response = falcon.command("RevokeUserRoleIds", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -236,8 +236,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.get_available_role_ids()
@@ -250,8 +250,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.GetAvailableRoleIds()
@@ -264,11 +264,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetAvailableRoleIds')
+response = falcon.command("GetAvailableRoleIds")
 print(response)
 ```
 
@@ -291,11 +291,11 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.get_user_role_ids(user_uuid='string')
+response = falcon.get_user_role_ids(user_uuid="string")
 print(response)
 
 ```
@@ -305,11 +305,11 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.GetUserRoleIds(user_uuid='string')
+response = falcon.GetUserRoleIds(user_uuid="string")
 print(response)
 
 ```
@@ -319,15 +319,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'user_uuid': 'string'
+    "user_uuid": "string"
 }
 
-response = falcon.command('GetUserRoleIds', parameters=PARAMS)
+response = falcon.command("GetUserRoleIds", parameters=PARAMS)
 print(response)
 ```
 
@@ -350,8 +350,8 @@ Get info about a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -366,8 +366,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -382,13 +382,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('RetrieveUser', ids=id_list)
+response = falcon.command("RetrieveUser", ids=id_list)
 print(response)
 ```
 
@@ -411,12 +411,12 @@ Create a new user. After creating a user, assign one or more roles with POST /us
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_user(body=BODY)
@@ -429,12 +429,12 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateUser(body=BODY)
@@ -447,15 +447,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateUser', body=BODY)
+response = falcon.command("CreateUser", body=BODY)
 print(response)
 ```
 
@@ -478,11 +478,11 @@ Delete a user permanently
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.delete_user(user_uuid='string')
+response = falcon.delete_user(user_uuid="string")
 print(response)
 
 ```
@@ -492,11 +492,11 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.DeleteUser(user_uuid='string')
+response = falcon.DeleteUser(user_uuid="string")
 print(response)
 
 ```
@@ -506,15 +506,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'user_uuid': 'string'
+    "user_uuid": "string"
 }
 
-response = falcon.command('DeleteUser', parameters=PARAMS)
+response = falcon.command("DeleteUser", parameters=PARAMS)
 print(response)
 ```
 
@@ -538,15 +538,15 @@ Modify an existing user's first or last name
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.update_user(user_uuid='string', body=BODY)
+response = falcon.update_user(user_uuid="string", body=BODY)
 print(response)
 
 ```
@@ -556,15 +556,15 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.UpdateUser(user_uuid='string', body=BODY)
+response = falcon.UpdateUser(user_uuid="string", body=BODY)
 print(response)
 
 ```
@@ -574,19 +574,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'user_uuid': 'string'
+    "user_uuid": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateUser', parameters=PARAMS, body=BODY)
+response = falcon.command("UpdateUser", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -606,8 +606,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.retrieve_emails_by_cid()
@@ -620,8 +620,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.RetrieveEmailsByCID()
@@ -634,11 +634,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('RetrieveEmailsByCID')
+response = falcon.command("RetrieveEmailsByCID")
 print(response)
 ```
 
@@ -658,8 +658,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.retrieve_user_uuids_by_cid()
@@ -672,8 +672,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
 response = falcon.RetrieveUserUUIDsByCID()
@@ -686,11 +686,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('RetrieveUserUUIDsByCID')
+response = falcon.command("RetrieveUserUUIDsByCID")
 print(response)
 ```
 
@@ -713,11 +713,11 @@ Get a user's ID by providing a username (usually an email address)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.retrieve_user_uuid(uid=['string', 'string'])
+response = falcon.retrieve_user_uuid(uid=["string", "string"])
 print(response)
 
 ```
@@ -727,11 +727,11 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
-                        client_secret='API_CLIENT_SECRET_HERE'
+falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.RetrieveUserUUID(uid=['string', 'string'])
+response = falcon.RetrieveUserUUID(uid=["string", "string"])
 print(response)
 
 ```
@@ -741,18 +741,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'uid': [
-       'string',
-       'string'
+    "uid": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('RetrieveUserUUID', parameters=PARAMS)
+response = falcon.command("RetrieveUserUUID", parameters=PARAMS)
 print(response)
 ```
 

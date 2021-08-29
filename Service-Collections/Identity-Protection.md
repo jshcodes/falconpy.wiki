@@ -29,12 +29,12 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 ```python
 from falconpy.identity_protection import IdentityProtection
 
-falcon = IdentityProtection(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 HEADERS = {
-    'Authorization': 'string'
+    "Authorization": "string"
 }
 
 response = falcon.graphql(headers=HEADERS)
@@ -47,12 +47,12 @@ print(response)
 ```python
 from falconpy.identity_protection import IdentityProtection
 
-falcon = IdentityProtection(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 HEADERS = {
-    'Authorization': 'string'
+    "Authorization": "string"
 }
 
 response = falcon.api_preempt_proxy_post_graphql(headers=HEADERS)
@@ -65,15 +65,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 HEADERS = {
-    'Authorization': 'string'
+    "Authorization": "string"
 }
 
-response = falcon.command('api_preempt_proxy_post_graphql', headers=HEADERS)
+response = falcon.command("api_preempt_proxy_post_graphql", headers=HEADERS)
 print(response)
 ```
 

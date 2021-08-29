@@ -47,12 +47,12 @@ Get notification aggregates as specified via JSON in request body.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.aggregate_notifications(body=BODY)
@@ -65,12 +65,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.AggregateNotificationsV1(body=BODY)
@@ -83,15 +83,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('AggregateNotificationsV1', body=BODY)
+response = falcon.command("AggregateNotificationsV1", body=BODY)
 print(response)
 ```
 
@@ -114,16 +114,16 @@ Preview rules notification count and distribution. This will return aggregations
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.preview_rule(body=BODY, headers=HEADERS)
@@ -136,16 +136,16 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.PreviewRuleV1(body=BODY, headers=HEADERS)
@@ -158,19 +158,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.command('PreviewRuleV1', body=BODY, headers=HEADERS)
+response = falcon.command("PreviewRuleV1", body=BODY, headers=HEADERS)
 print(response)
 ```
 
@@ -192,8 +192,8 @@ Get actions based on their IDs. IDs can be retrieved using the GET /queries/acti
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -208,8 +208,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -224,13 +224,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetActionsV1', ids=id_list)
+response = falcon.command("GetActionsV1", ids=id_list)
 print(response)
 ```
 
@@ -253,12 +253,12 @@ Create actions for a monitoring rule. Accepts a list of actions that will be att
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_actions(body=BODY)
@@ -271,12 +271,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateActionsV1(body=BODY)
@@ -289,15 +289,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateActionsV1', body=BODY)
+response = falcon.command("CreateActionsV1", body=BODY)
 print(response)
 ```
 
@@ -319,11 +319,11 @@ Delete an action from a monitoring rule based on the action ID.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.delete_action(id='string')
+response = falcon.delete_action(id="string")
 print(response)
 
 ```
@@ -333,11 +333,11 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.DeleteActionV1(id='string')
+response = falcon.DeleteActionV1(id="string")
 print(response)
 
 ```
@@ -347,15 +347,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string'
+    "id": "string"
 }
 
-response = falcon.command('DeleteActionV1', parameters=PARAMS)
+response = falcon.command("DeleteActionV1", parameters=PARAMS)
 print(response)
 ```
 
@@ -378,12 +378,12 @@ Update an action for a monitoring rule.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_action(body=BODY)
@@ -396,12 +396,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateActionV1(body=BODY)
@@ -414,15 +414,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateActionV1', body=BODY)
+response = falcon.command("UpdateActionV1", body=BODY)
 print(response)
 ```
 
@@ -444,8 +444,8 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -460,8 +460,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -476,13 +476,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetNotificationsDetailedTranslatedV1', ids=id_list)
+response = falcon.command("GetNotificationsDetailedTranslatedV1", ids=id_list)
 print(response)
 ```
 
@@ -504,8 +504,8 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -520,8 +520,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -536,13 +536,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetNotificationsDetailedV1', ids=id_list)
+response = falcon.command("GetNotificationsDetailedV1", ids=id_list)
 print(response)
 ```
 
@@ -564,8 +564,8 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -580,8 +580,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -596,13 +596,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetNotificationsTranslatedV1', ids=id_list)
+response = falcon.command("GetNotificationsTranslatedV1", ids=id_list)
 print(response)
 ```
 
@@ -624,8 +624,8 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -640,8 +640,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -656,13 +656,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetNotificationsV1', ids=id_list)
+response = falcon.command("GetNotificationsV1", ids=id_list)
 print(response)
 ```
 
@@ -684,8 +684,8 @@ Delete notifications based on IDs. Notifications cannot be recovered after they 
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -700,8 +700,8 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -716,13 +716,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteNotificationsV1', ids=id_list)
+response = falcon.command("DeleteNotificationsV1", ids=id_list)
 print(response)
 ```
 
@@ -745,12 +745,12 @@ Update notification status or assignee. Accepts bulk requests
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_notifications(body=BODY)
@@ -763,12 +763,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateNotificationsV1(body=BODY)
@@ -781,15 +781,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateNotificationsV1', body=BODY)
+response = falcon.command("UpdateNotificationsV1", body=BODY)
 print(response)
 ```
 
@@ -812,12 +812,12 @@ Get monitoring rules rules by provided IDs.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -832,12 +832,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -852,17 +852,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetRulesV1', headers=HEADERS, ids=id_list)
+response = falcon.command("GetRulesV1", headers=HEADERS, ids=id_list)
 print(response)
 ```
 
@@ -885,16 +885,16 @@ Create monitoring rules.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.create_rules(body=BODY, headers=HEADERS)
@@ -907,16 +907,16 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.CreateRulesV1(body=BODY, headers=HEADERS)
@@ -929,19 +929,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.command('CreateRulesV1', body=BODY, headers=HEADERS)
+response = falcon.command("CreateRulesV1", body=BODY, headers=HEADERS)
 print(response)
 ```
 
@@ -964,12 +964,12 @@ Delete monitoring rules.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -984,12 +984,12 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1004,17 +1004,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteRulesV1', headers=HEADERS, ids=id_list)
+response = falcon.command("DeleteRulesV1", headers=HEADERS, ids=id_list)
 print(response)
 ```
 
@@ -1037,16 +1037,16 @@ Update monitoring rules.
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.update_rules(body=BODY, headers=HEADERS)
@@ -1059,16 +1059,16 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
 response = falcon.UpdateRulesV1(body=BODY, headers=HEADERS)
@@ -1081,19 +1081,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.command('UpdateRulesV1', body=BODY, headers=HEADERS)
+response = falcon.command("UpdateRulesV1", body=BODY, headers=HEADERS)
 print(response)
 ```
 
@@ -1119,15 +1119,15 @@ Query actions based on provided criteria. Use the IDs from this response to get 
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_actions(offset='string',
+response = falcon.query_actions(offset="string",
                                 limit=integer,
-                                sort='string',
-                                filter='string',
-                                q='string'
+                                sort="string",
+                                filter="string",
+                                q="string"
                                 )
 print(response)
 
@@ -1138,15 +1138,15 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryActionsV1(offset='string',
+response = falcon.QueryActionsV1(offset="string",
                                  limit=integer,
-                                 sort='string',
-                                 filter='string',
-                                 q='string'
+                                 sort="string",
+                                 filter="string",
+                                 q="string"
                                  )
 print(response)
 
@@ -1157,19 +1157,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": "string",
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryActionsV1', parameters=PARAMS)
+response = falcon.command("QueryActionsV1", parameters=PARAMS)
 print(response)
 ```
 
@@ -1195,15 +1195,15 @@ Query notifications based on provided criteria. Use the IDs from this response t
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_notifications(offset=integer,
                                       limit=integer,
-                                      sort='string',
-                                      filter='string',
-                                      q='string'
+                                      sort="string",
+                                      filter="string",
+                                      q="string"
                                       )
 print(response)
 
@@ -1214,15 +1214,15 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryNotificationsV1(offset=integer,
                                        limit=integer,
-                                       sort='string',
-                                       filter='string',
-                                       q='string'
+                                       sort="string",
+                                       filter="string",
+                                       q="string"
                                        )
 print(response)
 
@@ -1233,19 +1233,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryNotificationsV1', parameters=PARAMS)
+response = falcon.command("QueryNotificationsV1", parameters=PARAMS)
 print(response)
 ```
 
@@ -1272,19 +1272,19 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.query_rules(offset='string',
+response = falcon.query_rules(offset="string",
                               limit=integer,
-                              sort='string',
-                              filter='string',
-                              q='string'
+                              sort="string",
+                              filter="string",
+                              q="string"
                               , headers=HEADERS)
 print(response)
 
@@ -1295,19 +1295,19 @@ print(response)
 ```python
 from falconpy.recon import Recon
 
-falcon = Recon(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.QueryRulesV1(offset='string',
+response = falcon.QueryRulesV1(offset="string",
                                limit=integer,
-                               sort='string',
-                               filter='string',
-                               q='string'
+                               sort="string",
+                               filter="string",
+                               q="string"
                                , headers=HEADERS)
 print(response)
 
@@ -1318,23 +1318,23 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": "string",
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
 HEADERS = {
-    'X-CS-USERUUID': 'string'
+    "X-CS-USERUUID": "string"
 }
 
-response = falcon.command('QueryRulesV1', parameters=PARAMS, headers=HEADERS)
+response = falcon.command("QueryRulesV1", parameters=PARAMS, headers=HEADERS)
 print(response)
 ```
 

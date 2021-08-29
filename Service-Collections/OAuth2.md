@@ -30,12 +30,12 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 ```python
 from falconpy.oauth2 import OAuth2
 
-falcon = OAuth2(client_id='API_CLIENT_ID_HERE',
-                client_secret='API_CLIENT_SECRET_HERE'
+falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
+                client_secret="API_CLIENT_SECRET_HERE"
                 )
 
 PAYLOAD = {
-    'token': 'string'
+    "token": "string"
 }
 
 response = falcon.revoke(data=PAYLOAD)
@@ -48,12 +48,12 @@ print(response)
 ```python
 from falconpy.oauth2 import OAuth2
 
-falcon = OAuth2(client_id='API_CLIENT_ID_HERE',
-                client_secret='API_CLIENT_SECRET_HERE'
+falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
+                client_secret="API_CLIENT_SECRET_HERE"
                 )
 
 PAYLOAD = {
-    'token': 'string'
+    "token": "string"
 }
 
 response = falcon.oauth2RevokeToken(data=PAYLOAD)
@@ -66,15 +66,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'token': 'string'
+    "token": "string"
 }
 
-response = falcon.command('oauth2RevokeToken', data=PAYLOAD)
+response = falcon.command("oauth2RevokeToken", data=PAYLOAD)
 print(response)
 ```
 
@@ -99,14 +99,14 @@ Generate an OAuth2 access token
 ```python
 from falconpy.oauth2 import OAuth2
 
-falcon = OAuth2(client_id='API_CLIENT_ID_HERE',
-                client_secret='API_CLIENT_SECRET_HERE'
+falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
+                client_secret="API_CLIENT_SECRET_HERE"
                 )
 
 PAYLOAD = {
-    'client_id': 'string',
-    'client_secret': 'string',
-    'member_cid': 'string'
+    "client_id": "string",
+    "client_secret": "string",
+    "member_cid": "string"
 }
 
 response = falcon.token(data=PAYLOAD)
@@ -119,14 +119,14 @@ print(response)
 ```python
 from falconpy.oauth2 import OAuth2
 
-falcon = OAuth2(client_id='API_CLIENT_ID_HERE',
-                client_secret='API_CLIENT_SECRET_HERE'
+falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
+                client_secret="API_CLIENT_SECRET_HERE"
                 )
 
 PAYLOAD = {
-    'client_id': 'string',
-    'client_secret': 'string',
-    'member_cid': 'string'
+    "client_id": "string",
+    "client_secret": "string",
+    "member_cid": "string"
 }
 
 response = falcon.oauth2AccessToken(data=PAYLOAD)
@@ -139,17 +139,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'client_id': 'string',
-    'client_secret': 'string',
-    'member_cid': 'string'
+    "client_id": "string",
+    "client_secret": "string",
+    "member_cid": "string"
 }
 
-response = falcon.command('oauth2AccessToken', data=PAYLOAD)
+response = falcon.command("oauth2AccessToken", data=PAYLOAD)
 print(response)
 ```
 

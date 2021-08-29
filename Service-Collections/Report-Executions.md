@@ -31,8 +31,8 @@ Get report entity download
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -47,8 +47,8 @@ print(response)
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -63,13 +63,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('report-executions-download_get', ids=id_list)
+response = falcon.command("report-executions-download_get", ids=id_list)
 print(response)
 ```
 
@@ -92,8 +92,8 @@ Retrieve report details for the provided report IDs.
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -108,8 +108,8 @@ print(response)
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -124,13 +124,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('report-executions_get', ids=id_list)
+response = falcon.command("report-executions_get", ids=id_list)
 print(response)
 ```
 
@@ -157,14 +157,14 @@ Find all report execution IDs matching the query with filter
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_reports(sort='string',
-                                filter='string',
-                                q='string',
-                                offset='string',
+response = falcon.query_reports(sort="string",
+                                filter="string",
+                                q="string",
+                                offset="string",
                                 limit=integer
                                 )
 print(response)
@@ -176,14 +176,14 @@ print(response)
 ```python
 from falconpy.report_executions import ReportExecutions
 
-falcon = ReportExecutions(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.report_executions_query(sort='string',
-                                          filter='string',
-                                          q='string',
-                                          offset='string',
+response = falcon.report_executions_query(sort="string",
+                                          filter="string",
+                                          q="string",
+                                          offset="string",
                                           limit=integer
                                           )
 print(response)
@@ -195,19 +195,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'offset': 'string',
-    'limit': integer
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('report-executions_query', parameters=PARAMS)
+response = falcon.command("report-executions_query", parameters=PARAMS)
 print(response)
 ```
 

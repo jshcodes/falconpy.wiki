@@ -36,8 +36,8 @@ Gets the details of one or more audit events by id.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -52,13 +52,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('audit-events-read', ids=id_list)
+response = falcon.command("audit-events-read", ids=id_list)
 print(response)
 ```
 
@@ -78,8 +78,8 @@ No parameters
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 response = falcon.customer_settings_read()
@@ -92,11 +92,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('customer-settings-read')
+response = falcon.command("customer-settings-read")
 print(response)
 ```
 
@@ -119,8 +119,8 @@ Gets the details of one or more tokens by id.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -135,13 +135,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('tokens-read', ids=id_list)
+response = falcon.command("tokens-read", ids=id_list)
 print(response)
 ```
 
@@ -164,12 +164,12 @@ Creates a token.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.tokens_create(body=BODY)
@@ -182,15 +182,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('tokens-create', body=BODY)
+response = falcon.command("tokens-create", body=BODY)
 print(response)
 ```
 
@@ -212,8 +212,8 @@ Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/e
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -228,13 +228,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('tokens-delete', ids=id_list)
+response = falcon.command("tokens-delete", ids=id_list)
 print(response)
 ```
 
@@ -258,12 +258,12 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -278,17 +278,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('tokens-update', body=BODY, ids=id_list)
+response = falcon.command("tokens-update", body=BODY, ids=id_list)
 print(response)
 ```
 
@@ -314,14 +314,14 @@ Search for audit events by providing an FQL filter and paging details.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 response = falcon.audit_events_query(offset=integer,
                                      limit=integer,
-                                     sort='string',
-                                     filter='string'
+                                     sort="string",
+                                     filter="string"
                                      )
 print(response)
 
@@ -332,18 +332,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('audit-events-query', parameters=PARAMS)
+response = falcon.command("audit-events-query", parameters=PARAMS)
 print(response)
 ```
 
@@ -369,14 +369,14 @@ Search for tokens by providing an FQL filter and paging details.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 response = falcon.tokens_query(offset=integer,
                                limit=integer,
-                               sort='string',
-                               filter='string'
+                               sort="string",
+                               filter="string"
                                )
 print(response)
 
@@ -387,18 +387,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('tokens-query', parameters=PARAMS)
+response = falcon.command("tokens-query", parameters=PARAMS)
 print(response)
 ```
 

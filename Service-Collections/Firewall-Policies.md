@@ -41,15 +41,15 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_combined_policy_members(id='string',
-                                                filter='string',
+response = falcon.query_combined_policy_members(id="string",
+                                                filter="string",
                                                 offset=integer,
                                                 limit=integer,
-                                                sort='string'
+                                                sort="string"
                                                 )
 print(response)
 
@@ -60,15 +60,15 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryCombinedFirewallPolicyMembers(id='string',
-                                                     filter='string',
+response = falcon.queryCombinedFirewallPolicyMembers(id="string",
+                                                     filter="string",
                                                      offset=integer,
                                                      limit=integer,
-                                                     sort='string'
+                                                     sort="string"
                                                      )
 print(response)
 
@@ -79,19 +79,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedFirewallPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryCombinedFirewallPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -116,14 +116,14 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_combined_policies(filter='string',
+response = falcon.query_combined_policies(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -134,14 +134,14 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryCombinedFirewallPolicies(filter='string',
+response = falcon.queryCombinedFirewallPolicies(filter="string",
                                                 offset=integer,
                                                 limit=integer,
-                                                sort='string'
+                                                sort="string"
                                                 )
 print(response)
 
@@ -152,18 +152,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedFirewallPolicies', parameters=PARAMS)
+response = falcon.command("queryCombinedFirewallPolicies", parameters=PARAMS)
 print(response)
 ```
 
@@ -186,15 +186,15 @@ Perform the specified action on the Firewall Policies specified in the request
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_policies_action(action_name='string', body=BODY)
+response = falcon.perform_policies_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -204,15 +204,15 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.performFirewallPoliciesAction(action_name='string', body=BODY)
+response = falcon.performFirewallPoliciesAction(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -222,19 +222,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('performFirewallPoliciesAction', parameters=PARAMS, body=BODY)
+response = falcon.command("performFirewallPoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -256,12 +256,12 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.set_policies_precedence(body=BODY)
@@ -274,12 +274,12 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.setFirewallPoliciesPrecedence(body=BODY)
@@ -292,15 +292,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('setFirewallPoliciesPrecedence', body=BODY)
+response = falcon.command("setFirewallPoliciesPrecedence", body=BODY)
 print(response)
 ```
 
@@ -322,8 +322,8 @@ Retrieve a set of Firewall Policies by specifying their IDs
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -338,8 +338,8 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -354,13 +354,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getFirewallPolicies', ids=id_list)
+response = falcon.command("getFirewallPolicies", ids=id_list)
 print(response)
 ```
 
@@ -383,15 +383,15 @@ Create Firewall Policies by specifying details about the policy to create
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.create_policies(clone_id='string', body=BODY)
+response = falcon.create_policies(clone_id="string", body=BODY)
 print(response)
 
 ```
@@ -401,15 +401,15 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.createFirewallPolicies(clone_id='string', body=BODY)
+response = falcon.createFirewallPolicies(clone_id="string", body=BODY)
 print(response)
 
 ```
@@ -419,19 +419,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'clone_id': 'string'
+    "clone_id": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createFirewallPolicies', parameters=PARAMS, body=BODY)
+response = falcon.command("createFirewallPolicies", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -453,8 +453,8 @@ Delete a set of Firewall Policies by specifying their IDs
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -469,8 +469,8 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -485,13 +485,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deleteFirewallPolicies', ids=id_list)
+response = falcon.command("deleteFirewallPolicies", ids=id_list)
 print(response)
 ```
 
@@ -513,12 +513,12 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policies(body=BODY)
@@ -531,12 +531,12 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updateFirewallPolicies(body=BODY)
@@ -549,15 +549,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updateFirewallPolicies', body=BODY)
+response = falcon.command("updateFirewallPolicies", body=BODY)
 print(response)
 ```
 
@@ -583,15 +583,15 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_policy_members(id='string',
-                                       filter='string',
+response = falcon.query_policy_members(id="string",
+                                       filter="string",
                                        offset=integer,
                                        limit=integer,
-                                       sort='string'
+                                       sort="string"
                                        )
 print(response)
 
@@ -602,15 +602,15 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryFirewallPolicyMembers(id='string',
-                                             filter='string',
+response = falcon.queryFirewallPolicyMembers(id="string",
+                                             filter="string",
                                              offset=integer,
                                              limit=integer,
-                                             sort='string'
+                                             sort="string"
                                              )
 print(response)
 
@@ -621,19 +621,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryFirewallPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryFirewallPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -658,14 +658,14 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_policies(filter='string',
+response = falcon.query_policies(filter="string",
                                  offset=integer,
                                  limit=integer,
-                                 sort='string'
+                                 sort="string"
                                  )
 print(response)
 
@@ -676,14 +676,14 @@ print(response)
 ```python
 from falconpy.firewall_policies import FirewallPolicies
 
-falcon = FirewallPolicies(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryFirewallPolicies(filter='string',
+response = falcon.queryFirewallPolicies(filter="string",
                                         offset=integer,
                                         limit=integer,
-                                        sort='string'
+                                        sort="string"
                                         )
 print(response)
 
@@ -694,18 +694,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryFirewallPolicies', parameters=PARAMS)
+response = falcon.command("queryFirewallPolicies", parameters=PARAMS)
 print(response)
 ```
 

@@ -30,8 +30,8 @@ Get details on remediation by providing one or more IDs
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -46,8 +46,8 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,13 +62,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getRemediationsV2', ids=id_list)
+response = falcon.command("getRemediationsV2", ids=id_list)
 print(response)
 ```
 
@@ -90,8 +90,8 @@ Get details on vulnerabilities by providing one or more IDs
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -106,8 +106,8 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -122,13 +122,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getVulnerabilities', ids=id_list)
+response = falcon.command("getVulnerabilities", ids=id_list)
 print(response)
 ```
 
@@ -153,14 +153,14 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.query_vulnerabilities(after='string',
+response = falcon.query_vulnerabilities(after="string",
                                         limit=integer,
-                                        sort='string',
-                                        filter='string'
+                                        sort="string",
+                                        filter="string"
                                         )
 print(response)
 
@@ -171,14 +171,14 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
-                               client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                               client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-response = falcon.queryVulnerabilities(after='string',
+response = falcon.queryVulnerabilities(after="string",
                                        limit=integer,
-                                       sort='string',
-                                       filter='string'
+                                       sort="string",
+                                       filter="string"
                                        )
 print(response)
 
@@ -189,18 +189,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'after': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "after": "string",
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('queryVulnerabilities', parameters=PARAMS)
+response = falcon.command("queryVulnerabilities", parameters=PARAMS)
 print(response)
 ```
 

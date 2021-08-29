@@ -53,18 +53,18 @@ Returns information about the current status of an AWS account.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_aws_account(scan_type='string',
-                                  organization_ids=['string', 'string'],
-                                  status='string',
+response = falcon.get_aws_account(scan_type="string",
+                                  organization_ids=["string", "string"],
+                                  status="string",
                                   limit=integer,
                                   offset=integer,
-                                  group_by='string',
+                                  group_by="string",
                                   ids=id_list
                                   )
 print(response)
@@ -76,18 +76,18 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMAwsAccount(scan_type='string',
-                                    organization_ids=['string', 'string'],
-                                    status='string',
+response = falcon.GetCSPMAwsAccount(scan_type="string",
+                                    organization_ids=["string", "string"],
+                                    status="string",
                                     limit=integer,
                                     offset=integer,
-                                    group_by='string',
+                                    group_by="string",
                                     ids=id_list
                                     )
 print(response)
@@ -99,25 +99,25 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'scan-type': 'string',
-    'organization-ids': [
-       'string',
-       'string'
+    "scan-type": "string",
+    "organization-ids": [
+       "string",
+       "string"
     ],
-    'status': 'string',
-    'limit': integer,
-    'offset': integer,
-    'group_by': 'string'
+    "status": "string",
+    "limit": integer,
+    "offset": integer,
+    "group_by": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMAwsAccount', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMAwsAccount", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -140,12 +140,12 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_aws_account(body=BODY)
@@ -158,12 +158,12 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateCSPMAwsAccount(body=BODY)
@@ -176,15 +176,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateCSPMAwsAccount', body=BODY)
+response = falcon.command("CreateCSPMAwsAccount", body=BODY)
 print(response)
 ```
 
@@ -208,13 +208,13 @@ Deletes an existing AWS account or organization in our system.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_aws_account(organization_ids=['string', 'string'], ids=id_list)
+response = falcon.delete_aws_account(organization_ids=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -224,13 +224,13 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.DeleteCSPMAwsAccount(organization_ids=['string', 'string'], ids=id_list)
+response = falcon.DeleteCSPMAwsAccount(organization_ids=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -240,20 +240,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'organization-ids': [
-       'string',
-       'string'
+    "organization-ids": [
+       "string",
+       "string"
     ]
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteCSPMAwsAccount', parameters=PARAMS, ids=id_list)
+response = falcon.command("DeleteCSPMAwsAccount", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -276,12 +276,12 @@ Patches a existing account in our system for a customer.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_aws_account(body=BODY)
@@ -294,12 +294,12 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.PatchCSPMAwsAccount(body=BODY)
@@ -312,15 +312,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PatchCSPMAwsAccount', body=BODY)
+response = falcon.command("PatchCSPMAwsAccount", body=BODY)
 print(response)
 ```
 
@@ -340,8 +340,8 @@ No parameters
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.get_aws_console_setup_urls()
@@ -354,8 +354,8 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.GetCSPMAwsConsoleSetupURLs()
@@ -368,11 +368,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMAwsConsoleSetupURLs')
+response = falcon.command("GetCSPMAwsConsoleSetupURLs")
 print(response)
 ```
 
@@ -391,8 +391,8 @@ No parameters
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.get_aws_account_scripts_attachment()
@@ -405,8 +405,8 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 response = falcon.GetCSPMAwsAccountScriptsAttachment()
@@ -419,11 +419,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMAwsAccountScriptsAttachment')
+response = falcon.command("GetCSPMAwsAccountScriptsAttachment")
 print(response)
 ```
 
@@ -450,14 +450,14 @@ Return information about Azure account registration
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_azure_account(scan_type='string',
-                                    status='string',
+response = falcon.get_azure_account(scan_type="string",
+                                    status="string",
                                     limit=integer,
                                     offset=integer,
                                     ids=id_list
@@ -471,14 +471,14 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMAzureAccount(scan_type='string',
-                                      status='string',
+response = falcon.GetCSPMAzureAccount(scan_type="string",
+                                      status="string",
                                       limit=integer,
                                       offset=integer,
                                       ids=id_list
@@ -492,20 +492,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'scan-type': 'string',
-    'status': 'string',
-    'limit': integer,
-    'offset': integer
+    "scan-type": "string",
+    "status": "string",
+    "limit": integer,
+    "offset": integer
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -528,12 +528,12 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_azure_account(body=BODY)
@@ -546,12 +546,12 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateCSPMAzureAccount(body=BODY)
@@ -564,15 +564,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateCSPMAzureAccount', body=BODY)
+response = falcon.command("CreateCSPMAzureAccount", body=BODY)
 print(response)
 ```
 
@@ -595,8 +595,8 @@ Deletes an Azure subscription from the system.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -611,8 +611,8 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -627,13 +627,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteCSPMAzureAccount', ids=id_list)
+response = falcon.command("DeleteCSPMAzureAccount", ids=id_list)
 print(response)
 ```
 
@@ -658,15 +658,15 @@ Update an Azure service account in our system by with the user-created client_id
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.update_azure_account_client_id(id='string', tenant_id='string', body=BODY)
+response = falcon.update_azure_account_client_id(id="string", tenant_id="string", body=BODY)
 print(response)
 
 ```
@@ -676,15 +676,15 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.UpdateCSPMAzureAccountClientID(id='string', tenant_id='string', body=BODY)
+response = falcon.UpdateCSPMAzureAccountClientID(id="string", tenant_id="string", body=BODY)
 print(response)
 
 ```
@@ -694,20 +694,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'tenant-id': 'string'
+    "id": "string",
+    "tenant-id": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS, body=BODY)
+response = falcon.command("UpdateCSPMAzureAccountClientID", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -730,11 +730,11 @@ Update an Azure default subscription_id in our system for given tenant_id
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.update_azure_tenant_default_subscription_id(tenant_id='string', subscription_id='string')
+response = falcon.update_azure_tenant_default_subscription_id(tenant_id="string", subscription_id="string")
 print(response)
 
 ```
@@ -744,11 +744,11 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant_id='string', subscription_id='string')
+response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant_id="string", subscription_id="string")
 print(response)
 
 ```
@@ -758,16 +758,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'tenant-id': 'string',
-    'subscription_id': 'string'
+    "tenant-id": "string",
+    "subscription_id": "string"
 }
 
-response = falcon.command('UpdateCSPMAzureTenantDefaultSubscriptionID', parameters=PARAMS)
+response = falcon.command("UpdateCSPMAzureTenantDefaultSubscriptionID", parameters=PARAMS)
 print(response)
 ```
 
@@ -789,11 +789,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_azure_user_scripts_attachment(tenant_id='string')
+response = falcon.get_azure_user_scripts_attachment(tenant_id="string")
 print(response)
 
 ```
@@ -803,11 +803,11 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetCSPMAzureUserScriptsAttachment(tenant_id='string')
+response = falcon.GetCSPMAzureUserScriptsAttachment(tenant_id="string")
 print(response)
 
 ```
@@ -817,15 +817,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'tenant-id': 'string'
+    "tenant-id": "string"
 }
 
-response = falcon.command('GetCSPMAzureUserScriptsAttachment', parameters=PARAMS)
+response = falcon.command("GetCSPMAzureUserScriptsAttachment", parameters=PARAMS)
 print(response)
 ```
 
@@ -857,18 +857,18 @@ For CSPM IOA events, gets list of IOA events.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_ioa_events(policy_id='string',
-                                 cloud_provider='string',
-                                 account_id='string',
-                                 aws_account_id='string',
-                                 azure_subscription_id='string',
-                                 azure_tenant_id='string',
-                                 user_ids=['string', 'string'],
-                                 state='string',
+response = falcon.get_ioa_events(policy_id="string",
+                                 cloud_provider="string",
+                                 account_id="string",
+                                 aws_account_id="string",
+                                 azure_subscription_id="string",
+                                 azure_tenant_id="string",
+                                 user_ids=["string", "string"],
+                                 state="string",
                                  offset=integer,
                                  limit=integer
                                  )
@@ -881,18 +881,18 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetIOAEvents(policy_id='string',
-                               cloud_provider='string',
-                               account_id='string',
-                               aws_account_id='string',
-                               azure_subscription_id='string',
-                               azure_tenant_id='string',
-                               user_ids=['string', 'string'],
-                               state='string',
+response = falcon.GetIOAEvents(policy_id="string",
+                               cloud_provider="string",
+                               account_id="string",
+                               aws_account_id="string",
+                               azure_subscription_id="string",
+                               azure_tenant_id="string",
+                               user_ids=["string", "string"],
+                               state="string",
                                offset=integer,
                                limit=integer
                                )
@@ -905,27 +905,27 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'policy_id': 'string',
-    'cloud_provider': 'string',
-    'account_id': 'string',
-    'aws_account_id': 'string',
-    'azure_subscription_id': 'string',
-    'azure_tenant_id': 'string',
-    'user_ids': [
-       'string',
-       'string'
+    "policy_id": "string",
+    "cloud_provider": "string",
+    "account_id": "string",
+    "aws_account_id": "string",
+    "azure_subscription_id": "string",
+    "azure_tenant_id": "string",
+    "user_ids": [
+       "string",
+       "string"
     ],
-    'state': 'string',
-    'offset': integer,
-    'limit': integer
+    "state": "string",
+    "offset": integer,
+    "limit": integer
 }
 
-response = falcon.command('GetIOAEvents', parameters=PARAMS)
+response = falcon.command("GetIOAEvents", parameters=PARAMS)
 print(response)
 ```
 
@@ -954,17 +954,17 @@ For CSPM IOA users, gets list of IOA users.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_ioa_users(policy_id='string',
-                                state='string',
-                                cloud_provider='string',
-                                account_id='string',
-                                aws_account_id='string',
-                                azure_subscription_id='string',
-                                azure_tenant_id='string'
+response = falcon.get_ioa_users(policy_id="string",
+                                state="string",
+                                cloud_provider="string",
+                                account_id="string",
+                                aws_account_id="string",
+                                azure_subscription_id="string",
+                                azure_tenant_id="string"
                                 )
 print(response)
 
@@ -975,17 +975,17 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetIOAUsers(policy_id='string',
-                              state='string',
-                              cloud_provider='string',
-                              account_id='string',
-                              aws_account_id='string',
-                              azure_subscription_id='string',
-                              azure_tenant_id='string'
+response = falcon.GetIOAUsers(policy_id="string",
+                              state="string",
+                              cloud_provider="string",
+                              account_id="string",
+                              aws_account_id="string",
+                              azure_subscription_id="string",
+                              azure_tenant_id="string"
                               )
 print(response)
 
@@ -996,21 +996,21 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'policy_id': 'string',
-    'state': 'string',
-    'cloud_provider': 'string',
-    'account_id': 'string',
-    'aws_account_id': 'string',
-    'azure_subscription_id': 'string',
-    'azure_tenant_id': 'string'
+    "policy_id": "string",
+    "state": "string",
+    "cloud_provider": "string",
+    "account_id": "string",
+    "aws_account_id": "string",
+    "azure_subscription_id": "string",
+    "azure_tenant_id": "string"
 }
 
-response = falcon.command('GetIOAUsers', parameters=PARAMS)
+response = falcon.command("GetIOAUsers", parameters=PARAMS)
 print(response)
 ```
 
@@ -1033,8 +1033,8 @@ Given a policy ID, returns detailed policy information.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1049,8 +1049,8 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1065,13 +1065,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMPolicy', ids=id_list)
+response = falcon.command("GetCSPMPolicy", ids=id_list)
 print(response)
 ```
 
@@ -1096,13 +1096,13 @@ Returns information about current policy settings.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_policy_settings(service='string',
-                                      policy_id='string',
-                                      cloud_platform='string'
+response = falcon.get_policy_settings(service="string",
+                                      policy_id="string",
+                                      cloud_platform="string"
                                       )
 print(response)
 
@@ -1113,13 +1113,13 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetCSPMPolicySettings(service='string',
-                                        policy_id='string',
-                                        cloud_platform='string'
+response = falcon.GetCSPMPolicySettings(service="string",
+                                        policy_id="string",
+                                        cloud_platform="string"
                                         )
 print(response)
 
@@ -1130,17 +1130,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'service': 'string',
-    'policy-id': 'string',
-    'cloud-platform': 'string'
+    "service": "string",
+    "policy-id": "string",
+    "cloud-platform": "string"
 }
 
-response = falcon.command('GetCSPMPolicySettings', parameters=PARAMS)
+response = falcon.command("GetCSPMPolicySettings", parameters=PARAMS)
 print(response)
 ```
 
@@ -1163,12 +1163,12 @@ Updates a policy setting - can be used to override policy severity or to disable
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policy_settings(body=BODY)
@@ -1181,12 +1181,12 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateCSPMPolicySettings(body=BODY)
@@ -1199,15 +1199,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateCSPMPolicySettings', body=BODY)
+response = falcon.command("UpdateCSPMPolicySettings", body=BODY)
 print(response)
 ```
 
@@ -1230,11 +1230,11 @@ Returns scan schedule configuration for one or more cloud platforms.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_scan_schedule(cloud_platform=['string', 'string'])
+response = falcon.get_scan_schedule(cloud_platform=["string", "string"])
 print(response)
 
 ```
@@ -1244,11 +1244,11 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetCSPMScanSchedule(cloud_platform=['string', 'string'])
+response = falcon.GetCSPMScanSchedule(cloud_platform=["string", "string"])
 print(response)
 
 ```
@@ -1258,18 +1258,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'cloud-platform': [
-       'string',
-       'string'
+    "cloud-platform": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('GetCSPMScanSchedule', parameters=PARAMS)
+response = falcon.command("GetCSPMScanSchedule", parameters=PARAMS)
 print(response)
 ```
 
@@ -1292,12 +1292,12 @@ Updates scan schedule configuration for one or more cloud platforms.
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_scan_schedule(body=BODY)
@@ -1310,12 +1310,12 @@ print(response)
 ```python
 from falconpy.cspm_registration import CSPMRegistration
 
-falcon = CSPMRegistration(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateCSPMScanSchedule(body=BODY)
@@ -1328,15 +1328,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateCSPMScanSchedule', body=BODY)
+response = falcon.command("UpdateCSPMScanSchedule", body=BODY)
 print(response)
 ```
 

@@ -41,15 +41,15 @@ Search for members of a Prevention Policy in your environment by providing an FQ
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_combined_policy_members(id='string',
-                                                filter='string',
+response = falcon.query_combined_policy_members(id="string",
+                                                filter="string",
                                                 offset=integer,
                                                 limit=integer,
-                                                sort='string'
+                                                sort="string"
                                                 )
 print(response)
 
@@ -60,15 +60,15 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryCombinedPreventionPolicyMembers(id='string',
-                                                       filter='string',
+response = falcon.queryCombinedPreventionPolicyMembers(id="string",
+                                                       filter="string",
                                                        offset=integer,
                                                        limit=integer,
-                                                       sort='string'
+                                                       sort="string"
                                                        )
 print(response)
 
@@ -79,19 +79,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedPreventionPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryCombinedPreventionPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -116,14 +116,14 @@ Search for Prevention Policies in your environment by providing an FQL filter an
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_combined_policies(filter='string',
+response = falcon.query_combined_policies(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -134,14 +134,14 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryCombinedPreventionPolicies(filter='string',
+response = falcon.queryCombinedPreventionPolicies(filter="string",
                                                   offset=integer,
                                                   limit=integer,
-                                                  sort='string'
+                                                  sort="string"
                                                   )
 print(response)
 
@@ -152,18 +152,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedPreventionPolicies', parameters=PARAMS)
+response = falcon.command("queryCombinedPreventionPolicies", parameters=PARAMS)
 print(response)
 ```
 
@@ -186,15 +186,15 @@ Perform the specified action on the Prevention Policies specified in the request
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_policies_action(action_name='string', body=BODY)
+response = falcon.perform_policies_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -204,15 +204,15 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.performPreventionPoliciesAction(action_name='string', body=BODY)
+response = falcon.performPreventionPoliciesAction(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -222,19 +222,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('performPreventionPoliciesAction', parameters=PARAMS, body=BODY)
+response = falcon.command("performPreventionPoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -256,12 +256,12 @@ Sets the precedence of Prevention Policies based on the order of IDs specified i
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.set_policies_precedence(body=BODY)
@@ -274,12 +274,12 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.setPreventionPoliciesPrecedence(body=BODY)
@@ -292,15 +292,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('setPreventionPoliciesPrecedence', body=BODY)
+response = falcon.command("setPreventionPoliciesPrecedence", body=BODY)
 print(response)
 ```
 
@@ -322,8 +322,8 @@ Retrieve a set of Prevention Policies by specifying their IDs
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -338,8 +338,8 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -354,13 +354,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getPreventionPolicies', ids=id_list)
+response = falcon.command("getPreventionPolicies", ids=id_list)
 print(response)
 ```
 
@@ -382,12 +382,12 @@ Create Prevention Policies by specifying details about the policy to create
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_policies(body=BODY)
@@ -400,12 +400,12 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.createPreventionPolicies(body=BODY)
@@ -418,15 +418,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createPreventionPolicies', body=BODY)
+response = falcon.command("createPreventionPolicies", body=BODY)
 print(response)
 ```
 
@@ -448,8 +448,8 @@ Delete a set of Prevention Policies by specifying their IDs
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -464,8 +464,8 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -480,13 +480,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deletePreventionPolicies', ids=id_list)
+response = falcon.command("deletePreventionPolicies", ids=id_list)
 print(response)
 ```
 
@@ -508,12 +508,12 @@ Update Prevention Policies by specifying the ID of the policy and details to upd
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policies(body=BODY)
@@ -526,12 +526,12 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updatePreventionPolicies(body=BODY)
@@ -544,15 +544,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updatePreventionPolicies', body=BODY)
+response = falcon.command("updatePreventionPolicies", body=BODY)
 print(response)
 ```
 
@@ -578,15 +578,15 @@ Search for members of a Prevention Policy in your environment by providing an FQ
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_policy_members(id='string',
-                                       filter='string',
+response = falcon.query_policy_members(id="string",
+                                       filter="string",
                                        offset=integer,
                                        limit=integer,
-                                       sort='string'
+                                       sort="string"
                                        )
 print(response)
 
@@ -597,15 +597,15 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryPreventionPolicyMembers(id='string',
-                                               filter='string',
+response = falcon.queryPreventionPolicyMembers(id="string",
+                                               filter="string",
                                                offset=integer,
                                                limit=integer,
-                                               sort='string'
+                                               sort="string"
                                                )
 print(response)
 
@@ -616,19 +616,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryPreventionPolicyMembers', parameters=PARAMS)
+response = falcon.command("queryPreventionPolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -653,14 +653,14 @@ Search for Prevention Policies in your environment by providing an FQL filter an
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_policies(filter='string',
+response = falcon.query_policies(filter="string",
                                  offset=integer,
                                  limit=integer,
-                                 sort='string'
+                                 sort="string"
                                  )
 print(response)
 
@@ -671,14 +671,14 @@ print(response)
 ```python
 from falconpy.prevention_policy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.queryPreventionPolicies(filter='string',
+response = falcon.queryPreventionPolicies(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -689,18 +689,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryPreventionPolicies', parameters=PARAMS)
+response = falcon.command("queryPreventionPolicies", parameters=PARAMS)
 print(response)
 ```
 

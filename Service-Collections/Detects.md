@@ -32,12 +32,12 @@ Get detect aggregates as specified via json in request body.
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.get_aggregate_detects(body=BODY)
@@ -50,12 +50,12 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.GetAggregateDetects(body=BODY)
@@ -68,15 +68,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('GetAggregateDetects', body=BODY)
+response = falcon.command("GetAggregateDetects", body=BODY)
 print(response)
 ```
 
@@ -99,12 +99,12 @@ Modify the state, assignee, and visibility of detections
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_detects_by_ids(body=BODY)
@@ -117,12 +117,12 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateDetectsByIdsV2(body=BODY)
@@ -135,15 +135,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateDetectsByIdsV2', body=BODY)
+response = falcon.command("UpdateDetectsByIdsV2", body=BODY)
 print(response)
 ```
 
@@ -166,12 +166,12 @@ View information about detections
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.get_detect_summaries(body=BODY)
@@ -184,12 +184,12 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.GetDetectSummaries(body=BODY)
@@ -202,15 +202,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('GetDetectSummaries', body=BODY)
+response = falcon.command("GetDetectSummaries", body=BODY)
 print(response)
 ```
 
@@ -236,15 +236,15 @@ Search for detection IDs that match a given query
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 response = falcon.query_detects(offset=integer,
                                 limit=integer,
-                                sort='string',
-                                filter='string',
-                                q='string'
+                                sort="string",
+                                filter="string",
+                                q="string"
                                 )
 print(response)
 
@@ -255,15 +255,15 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id='API_CLIENT_ID_HERE',
-                 client_secret='API_CLIENT_SECRET_HERE'
+falcon = Detects(client_id="API_CLIENT_ID_HERE",
+                 client_secret="API_CLIENT_SECRET_HERE"
                  )
 
 response = falcon.QueryDetects(offset=integer,
                                limit=integer,
-                               sort='string',
-                               filter='string',
-                               q='string'
+                               sort="string",
+                               filter="string",
+                               q="string"
                                )
 print(response)
 
@@ -274,19 +274,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryDetects', parameters=PARAMS)
+response = falcon.command("QueryDetects", parameters=PARAMS)
 print(response)
 ```
 

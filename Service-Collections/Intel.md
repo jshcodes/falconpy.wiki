@@ -46,16 +46,16 @@ Get info about actors that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_actor_entities(offset=integer,
                                        limit=integer,
-                                       sort='string',
-                                       filter='string',
-                                       q='string',
-                                       fields=['string', 'string']
+                                       sort="string",
+                                       filter="string",
+                                       q="string",
+                                       fields=["string", "string"]
                                        )
 print(response)
 
@@ -66,16 +66,16 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelActorEntities(offset=integer,
                                           limit=integer,
-                                          sort='string',
-                                          filter='string',
-                                          q='string',
-                                          fields=['string', 'string']
+                                          sort="string",
+                                          filter="string",
+                                          q="string",
+                                          fields=["string", "string"]
                                           )
 print(response)
 
@@ -86,23 +86,23 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'fields': [
-       'string',
-       'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "fields": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('QueryIntelActorEntities', parameters=PARAMS)
+response = falcon.command("QueryIntelActorEntities", parameters=PARAMS)
 print(response)
 ```
 
@@ -129,15 +129,15 @@ Get info about indicators that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_indicator_entities(offset=integer,
                                            limit=integer,
-                                           sort='string',
-                                           filter='string',
-                                           q='string',
+                                           sort="string",
+                                           filter="string",
+                                           q="string",
                                            include_deleted=boolean
                                            )
 print(response)
@@ -149,15 +149,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelIndicatorEntities(offset=integer,
                                               limit=integer,
-                                              sort='string',
-                                              filter='string',
-                                              q='string',
+                                              sort="string",
+                                              filter="string",
+                                              q="string",
                                               include_deleted=boolean
                                               )
 print(response)
@@ -169,20 +169,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'include_deleted': boolean
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "include_deleted": boolean
 }
 
-response = falcon.command('QueryIntelIndicatorEntities', parameters=PARAMS)
+response = falcon.command("QueryIntelIndicatorEntities", parameters=PARAMS)
 print(response)
 ```
 
@@ -209,16 +209,16 @@ Get info about reports that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_report_entities(offset=integer,
                                         limit=integer,
-                                        sort='string',
-                                        filter='string',
-                                        q='string',
-                                        fields=['string', 'string']
+                                        sort="string",
+                                        filter="string",
+                                        q="string",
+                                        fields=["string", "string"]
                                         )
 print(response)
 
@@ -229,16 +229,16 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelReportEntities(offset=integer,
                                            limit=integer,
-                                           sort='string',
-                                           filter='string',
-                                           q='string',
-                                           fields=['string', 'string']
+                                           sort="string",
+                                           filter="string",
+                                           q="string",
+                                           fields=["string", "string"]
                                            )
 print(response)
 
@@ -249,23 +249,23 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'fields': [
-       'string',
-       'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "fields": [
+       "string",
+       "string"
     ]
 }
 
-response = falcon.command('QueryIntelReportEntities', parameters=PARAMS)
+response = falcon.command("QueryIntelReportEntities", parameters=PARAMS)
 print(response)
 ```
 
@@ -288,13 +288,13 @@ Retrieve specific actors using their actor IDs.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_actor_entities(fields=['string', 'string'], ids=id_list)
+response = falcon.get_actor_entities(fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -304,13 +304,13 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetIntelActorEntities(fields=['string', 'string'], ids=id_list)
+response = falcon.GetIntelActorEntities(fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -320,20 +320,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'fields': [
-       'string',
-       'string'
+    "fields": [
+       "string",
+       "string"
     ]
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetIntelActorEntities', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetIntelActorEntities", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -356,12 +356,12 @@ Retrieve specific indicators using their indicator IDs.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.get_indicator_entities(body=BODY)
@@ -374,12 +374,12 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.GetIntelIndicatorEntities(body=BODY)
@@ -392,15 +392,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('GetIntelIndicatorEntities', body=BODY)
+response = falcon.command("GetIntelIndicatorEntities", body=BODY)
 print(response)
 ```
 
@@ -422,11 +422,11 @@ Return a Report PDF attachment
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.get_report_pdf(id='string')
+response = falcon.get_report_pdf(id="string")
 print(response)
 
 ```
@@ -436,11 +436,11 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.GetIntelReportPDF(id='string')
+response = falcon.GetIntelReportPDF(id="string")
 print(response)
 
 ```
@@ -450,15 +450,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string'
+    "id": "string"
 }
 
-response = falcon.command('GetIntelReportPDF', parameters=PARAMS)
+response = falcon.command("GetIntelReportPDF", parameters=PARAMS)
 print(response)
 ```
 
@@ -481,13 +481,13 @@ Retrieve specific reports using their report IDs.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_report_entities(fields=['string', 'string'], ids=id_list)
+response = falcon.get_report_entities(fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -497,13 +497,13 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetIntelReportEntities(fields=['string', 'string'], ids=id_list)
+response = falcon.GetIntelReportEntities(fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -513,20 +513,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'fields': [
-       'string',
-       'string'
+    "fields": [
+       "string",
+       "string"
     ]
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetIntelReportEntities', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetIntelReportEntities", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -550,15 +550,15 @@ Download earlier rule sets.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.get_rule_file(id=integer, format='string', headers=HEADERS)
+response = falcon.get_rule_file(id=integer, format="string", headers=HEADERS)
 print(response)
 
 ```
@@ -568,15 +568,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.GetIntelRuleFile(id=integer, format='string', headers=HEADERS)
+response = falcon.GetIntelRuleFile(id=integer, format="string", headers=HEADERS)
 print(response)
 
 ```
@@ -586,20 +586,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': integer,
-    'format': 'string'
+    "id": integer,
+    "format": "string"
 }
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.command('GetIntelRuleFile', parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetIntelRuleFile", parameters=PARAMS, headers=HEADERS)
 print(response)
 ```
 
@@ -623,15 +623,15 @@ Download the latest rule set.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.get_latest_rule_file(type='string', format='string', headers=HEADERS)
+response = falcon.get_latest_rule_file(type="string", format="string", headers=HEADERS)
 print(response)
 
 ```
@@ -641,15 +641,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.GetLatestIntelRuleFile(type='string', format='string', headers=HEADERS)
+response = falcon.GetLatestIntelRuleFile(type="string", format="string", headers=HEADERS)
 print(response)
 
 ```
@@ -659,20 +659,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'type': 'string',
-    'format': 'string'
+    "type": "string",
+    "format": "string"
 }
 
 HEADERS = {
-    'Accept': 'string'
+    "Accept": "string"
 }
 
-response = falcon.command('GetLatestIntelRuleFile', parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS, headers=HEADERS)
 print(response)
 ```
 
@@ -694,8 +694,8 @@ Retrieve details for rule sets for the specified ids.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -710,8 +710,8 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -726,13 +726,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetIntelRuleEntities', ids=id_list)
+response = falcon.command("GetIntelRuleEntities", ids=id_list)
 print(response)
 ```
 
@@ -758,15 +758,15 @@ Get actor IDs that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_actor_ids(offset=integer,
                                   limit=integer,
-                                  sort='string',
-                                  filter='string',
-                                  q='string'
+                                  sort="string",
+                                  filter="string",
+                                  q="string"
                                   )
 print(response)
 
@@ -777,15 +777,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelActorIds(offset=integer,
                                      limit=integer,
-                                     sort='string',
-                                     filter='string',
-                                     q='string'
+                                     sort="string",
+                                     filter="string",
+                                     q="string"
                                      )
 print(response)
 
@@ -796,19 +796,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryIntelActorIds', parameters=PARAMS)
+response = falcon.command("QueryIntelActorIds", parameters=PARAMS)
 print(response)
 ```
 
@@ -835,15 +835,15 @@ Get indicators IDs that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_indicator_ids(offset=integer,
                                       limit=integer,
-                                      sort='string',
-                                      filter='string',
-                                      q='string',
+                                      sort="string",
+                                      filter="string",
+                                      q="string",
                                       include_deleted=boolean
                                       )
 print(response)
@@ -855,15 +855,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelIndicatorIds(offset=integer,
                                          limit=integer,
-                                         sort='string',
-                                         filter='string',
-                                         q='string',
+                                         sort="string",
+                                         filter="string",
+                                         q="string",
                                          include_deleted=boolean
                                          )
 print(response)
@@ -875,20 +875,20 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'include_deleted': boolean
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "include_deleted": boolean
 }
 
-response = falcon.command('QueryIntelIndicatorIds', parameters=PARAMS)
+response = falcon.command("QueryIntelIndicatorIds", parameters=PARAMS)
 print(response)
 ```
 
@@ -914,15 +914,15 @@ Get report IDs that match provided FQL filters.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_report_ids(offset=integer,
                                    limit=integer,
-                                   sort='string',
-                                   filter='string',
-                                   q='string'
+                                   sort="string",
+                                   filter="string",
+                                   q="string"
                                    )
 print(response)
 
@@ -933,15 +933,15 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelReportIds(offset=integer,
                                       limit=integer,
-                                      sort='string',
-                                      filter='string',
-                                      q='string'
+                                      sort="string",
+                                      filter="string",
+                                      q="string"
                                       )
 print(response)
 
@@ -952,19 +952,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryIntelReportIds', parameters=PARAMS)
+response = falcon.command("QueryIntelReportIds", parameters=PARAMS)
 print(response)
 ```
 
@@ -995,20 +995,20 @@ Search for rule IDs that match provided filter criteria.
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_rule_ids(offset=integer,
                                  limit=integer,
-                                 sort='string',
-                                 name=['string', 'string'],
-                                 type='string',
-                                 description=['string', 'string'],
-                                 tags=['string', 'string'],
+                                 sort="string",
+                                 name=["string", "string"],
+                                 type="string",
+                                 description=["string", "string"],
+                                 tags=["string", "string"],
                                  min_created_date=integer,
-                                 max_created_date='string',
-                                 q='string'
+                                 max_created_date="string",
+                                 q="string"
                                  )
 print(response)
 
@@ -1019,20 +1019,20 @@ print(response)
 ```python
 from falconpy.intel import Intel
 
-falcon = Intel(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Intel(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryIntelRuleIds(offset=integer,
                                     limit=integer,
-                                    sort='string',
-                                    name=['string', 'string'],
-                                    type='string',
-                                    description=['string', 'string'],
-                                    tags=['string', 'string'],
+                                    sort="string",
+                                    name=["string", "string"],
+                                    type="string",
+                                    description=["string", "string"],
+                                    tags=["string", "string"],
                                     min_created_date=integer,
-                                    max_created_date='string',
-                                    q='string'
+                                    max_created_date="string",
+                                    q="string"
                                     )
 print(response)
 
@@ -1043,33 +1043,33 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'name': [
-       'string',
-       'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "name": [
+       "string",
+       "string"
     ],
-    'type': 'string',
-    'description': [
-       'string',
-       'string'
+    "type": "string",
+    "description": [
+       "string",
+       "string"
     ],
-    'tags': [
-       'string',
-       'string'
+    "tags": [
+       "string",
+       "string"
     ],
-    'min_created_date': integer,
-    'max_created_date': 'string',
-    'q': 'string'
+    "min_created_date": integer,
+    "max_created_date": "string",
+    "q": "string"
 }
 
-response = falcon.command('QueryIntelRuleIds', parameters=PARAMS)
+response = falcon.command("QueryIntelRuleIds", parameters=PARAMS)
 print(response)
 ```
 

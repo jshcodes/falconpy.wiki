@@ -32,13 +32,13 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
-                      client_secret='API_CLIENT_SECRET_HERE'
+falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
+                      client_secret="API_CLIENT_SECRET_HERE"
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.refresh_active_stream(action_name='string', appId='string', partition=PARTITION)
+response = falcon.refresh_active_stream(action_name="string", appId="string", partition=PARTITION)
 print(response)
 
 ```
@@ -48,13 +48,13 @@ print(response)
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
-                      client_secret='API_CLIENT_SECRET_HERE'
+falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
+                      client_secret="API_CLIENT_SECRET_HERE"
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.refreshActiveStreamSession(action_name='string', appId='string', partition=PARTITION)
+response = falcon.refreshActiveStreamSession(action_name="string", appId="string", partition=PARTITION)
 print(response)
 
 ```
@@ -64,18 +64,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string',
-    'appId': 'string'
+    "action_name": "string",
+    "appId": "string"
 }
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.command('refreshActiveStreamSession', parameters=PARAMS, partition=PARTITION)
+response = falcon.command("refreshActiveStreamSession", parameters=PARAMS, partition=PARTITION)
 print(response)
 ```
 
@@ -99,11 +99,11 @@ Discover all event streams in your environment
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
-                      client_secret='API_CLIENT_SECRET_HERE'
+falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
+                      client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-response = falcon.list_available_streams(appId='string', format='string')
+response = falcon.list_available_streams(appId="string", format="string")
 print(response)
 
 ```
@@ -113,11 +113,11 @@ print(response)
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
-                      client_secret='API_CLIENT_SECRET_HERE'
+falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
+                      client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-response = falcon.listAvailableStreamsOAuth2(appId='string', format='string')
+response = falcon.listAvailableStreamsOAuth2(appId="string", format="string")
 print(response)
 
 ```
@@ -127,16 +127,16 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'appId': 'string',
-    'format': 'string'
+    "appId": "string",
+    "format": "string"
 }
 
-response = falcon.command('listAvailableStreamsOAuth2', parameters=PARAMS)
+response = falcon.command("listAvailableStreamsOAuth2", parameters=PARAMS)
 print(response)
 ```
 

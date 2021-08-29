@@ -40,15 +40,15 @@ Search for members of a Host Group in your environment by providing an FQL filte
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_combined_group_members(id='string',
-                                               filter='string',
+response = falcon.query_combined_group_members(id="string",
+                                               filter="string",
                                                offset=integer,
                                                limit=integer,
-                                               sort='string'
+                                               sort="string"
                                                )
 print(response)
 
@@ -59,15 +59,15 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.queryCombinedGroupMembers(id='string',
-                                            filter='string',
+response = falcon.queryCombinedGroupMembers(id="string",
+                                            filter="string",
                                             offset=integer,
                                             limit=integer,
-                                            sort='string'
+                                            sort="string"
                                             )
 print(response)
 
@@ -78,19 +78,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedGroupMembers', parameters=PARAMS)
+response = falcon.command("queryCombinedGroupMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -115,14 +115,14 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_combined_host_groups(filter='string',
+response = falcon.query_combined_host_groups(filter="string",
                                              offset=integer,
                                              limit=integer,
-                                             sort='string'
+                                             sort="string"
                                              )
 print(response)
 
@@ -133,14 +133,14 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.queryCombinedHostGroups(filter='string',
+response = falcon.queryCombinedHostGroups(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -151,18 +151,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedHostGroups', parameters=PARAMS)
+response = falcon.command("queryCombinedHostGroups", parameters=PARAMS)
 print(response)
 ```
 
@@ -185,15 +185,15 @@ Perform the specified action on the Host Groups specified in the request
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_group_action(action_name='string', body=BODY)
+response = falcon.perform_group_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -203,15 +203,15 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.performGroupAction(action_name='string', body=BODY)
+response = falcon.performGroupAction(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -221,19 +221,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('performGroupAction', parameters=PARAMS, body=BODY)
+response = falcon.command("performGroupAction", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -255,8 +255,8 @@ Retrieve a set of Host Groups by specifying their IDs
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -271,8 +271,8 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -287,13 +287,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getHostGroups', ids=id_list)
+response = falcon.command("getHostGroups", ids=id_list)
 print(response)
 ```
 
@@ -315,12 +315,12 @@ Create Host Groups by specifying details about the group to create
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_host_groups(body=BODY)
@@ -333,12 +333,12 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.createHostGroups(body=BODY)
@@ -351,15 +351,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createHostGroups', body=BODY)
+response = falcon.command("createHostGroups", body=BODY)
 print(response)
 ```
 
@@ -381,8 +381,8 @@ Delete a set of Host Groups by specifying their IDs
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -397,8 +397,8 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -413,13 +413,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deleteHostGroups', ids=id_list)
+response = falcon.command("deleteHostGroups", ids=id_list)
 print(response)
 ```
 
@@ -441,12 +441,12 @@ Update Host Groups by specifying the ID of the group and details to update
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_host_groups(body=BODY)
@@ -459,12 +459,12 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updateHostGroups(body=BODY)
@@ -477,15 +477,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updateHostGroups', body=BODY)
+response = falcon.command("updateHostGroups", body=BODY)
 print(response)
 ```
 
@@ -511,15 +511,15 @@ Search for members of a Host Group in your environment by providing an FQL filte
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_group_members(id='string',
-                                      filter='string',
+response = falcon.query_group_members(id="string",
+                                      filter="string",
                                       offset=integer,
                                       limit=integer,
-                                      sort='string'
+                                      sort="string"
                                       )
 print(response)
 
@@ -530,15 +530,15 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.queryGroupMembers(id='string',
-                                    filter='string',
+response = falcon.queryGroupMembers(id="string",
+                                    filter="string",
                                     offset=integer,
                                     limit=integer,
-                                    sort='string'
+                                    sort="string"
                                     )
 print(response)
 
@@ -549,19 +549,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryGroupMembers', parameters=PARAMS)
+response = falcon.command("queryGroupMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -586,14 +586,14 @@ Search for Host Groups in your environment by providing an FQL filter and paging
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_host_groups(filter='string',
+response = falcon.query_host_groups(filter="string",
                                     offset=integer,
                                     limit=integer,
-                                    sort='string'
+                                    sort="string"
                                     )
 print(response)
 
@@ -604,14 +604,14 @@ print(response)
 ```python
 from falconpy.host_group import HostGroup
 
-falcon = HostGroup(client_id='API_CLIENT_ID_HERE',
-                   client_secret='API_CLIENT_SECRET_HERE'
+falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
+                   client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.queryHostGroups(filter='string',
+response = falcon.queryHostGroups(filter="string",
                                   offset=integer,
                                   limit=integer,
-                                  sort='string'
+                                  sort="string"
                                   )
 print(response)
 
@@ -622,18 +622,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryHostGroups', parameters=PARAMS)
+response = falcon.command("queryHostGroups", parameters=PARAMS)
 print(response)
 ```
 

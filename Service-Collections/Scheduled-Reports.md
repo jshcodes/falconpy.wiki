@@ -30,8 +30,8 @@ Retrieve scheduled reports for the provided report IDs.
 ```python
 from falconpy.scheduled_reports import ScheduledReports
 
-falcon = ScheduledReports(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -46,8 +46,8 @@ print(response)
 ```python
 from falconpy.scheduled_reports import ScheduledReports
 
-falcon = ScheduledReports(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,13 +62,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('scheduled-reports_get', ids=id_list)
+response = falcon.command("scheduled-reports_get", ids=id_list)
 print(response)
 ```
 
@@ -95,14 +95,14 @@ Find all report IDs matching the query with filter
 ```python
 from falconpy.scheduled_reports import ScheduledReports
 
-falcon = ScheduledReports(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.query_reports(sort='string',
-                                filter='string',
-                                q='string',
-                                offset='string',
+response = falcon.query_reports(sort="string",
+                                filter="string",
+                                q="string",
+                                offset="string",
                                 limit=integer
                                 )
 print(response)
@@ -114,14 +114,14 @@ print(response)
 ```python
 from falconpy.scheduled_reports import ScheduledReports
 
-falcon = ScheduledReports(client_id='API_CLIENT_ID_HERE',
-                          client_secret='API_CLIENT_SECRET_HERE'
+falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.scheduled_reports_query(sort='string',
-                                          filter='string',
-                                          q='string',
-                                          offset='string',
+response = falcon.scheduled_reports_query(sort="string",
+                                          filter="string",
+                                          q="string",
+                                          offset="string",
                                           limit=integer
                                           )
 print(response)
@@ -133,19 +133,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'sort': 'string',
-    'filter': 'string',
-    'q': 'string',
-    'offset': 'string',
-    'limit': integer
+    "sort": "string",
+    "filter": "string",
+    "q": "string",
+    "offset": "string",
+    "limit": integer
 }
 
-response = falcon.command('scheduled-reports_query', parameters=PARAMS)
+response = falcon.command("scheduled-reports_query", parameters=PARAMS)
 print(response)
 ```
 

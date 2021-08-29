@@ -43,12 +43,12 @@ Reveals an uninstall token for a specific device. To retrieve the bulk maintenan
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.reveal_uninstall_token(body=BODY)
@@ -61,12 +61,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.revealUninstallToken(body=BODY)
@@ -79,15 +79,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('revealUninstallToken', body=BODY)
+response = falcon.command("revealUninstallToken", body=BODY)
 print(response)
 ```
 
@@ -109,11 +109,11 @@ Retrieve available builds for use with Sensor Update Policies
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_combined_builds(platform='string')
+response = falcon.query_combined_builds(platform="string")
 print(response)
 
 ```
@@ -123,11 +123,11 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.queryCombinedSensorUpdateBuilds(platform='string')
+response = falcon.queryCombinedSensorUpdateBuilds(platform="string")
 print(response)
 
 ```
@@ -137,15 +137,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'platform': 'string'
+    "platform": "string"
 }
 
-response = falcon.command('queryCombinedSensorUpdateBuilds', parameters=PARAMS)
+response = falcon.command("queryCombinedSensorUpdateBuilds", parameters=PARAMS)
 print(response)
 ```
 
@@ -171,15 +171,15 @@ Search for members of a Sensor Update Policy in your environment by providing an
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_combined_policy_members(id='string',
-                                                filter='string',
+response = falcon.query_combined_policy_members(id="string",
+                                                filter="string",
                                                 offset=integer,
                                                 limit=integer,
-                                                sort='string'
+                                                sort="string"
                                                 )
 print(response)
 
@@ -190,15 +190,15 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.queryCombinedSensorUpdatePolicyMembers(id='string',
-                                                         filter='string',
+response = falcon.queryCombinedSensorUpdatePolicyMembers(id="string",
+                                                         filter="string",
                                                          offset=integer,
                                                          limit=integer,
-                                                         sort='string'
+                                                         sort="string"
                                                          )
 print(response)
 
@@ -209,19 +209,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedSensorUpdatePolicyMembers', parameters=PARAMS)
+response = falcon.command("queryCombinedSensorUpdatePolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -246,14 +246,14 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_combined_policies(filter='string',
+response = falcon.query_combined_policies(filter="string",
                                           offset=integer,
                                           limit=integer,
-                                          sort='string'
+                                          sort="string"
                                           )
 print(response)
 
@@ -264,14 +264,14 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.queryCombinedSensorUpdatePolicies(filter='string',
+response = falcon.queryCombinedSensorUpdatePolicies(filter="string",
                                                     offset=integer,
                                                     limit=integer,
-                                                    sort='string'
+                                                    sort="string"
                                                     )
 print(response)
 
@@ -282,18 +282,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedSensorUpdatePolicies', parameters=PARAMS)
+response = falcon.command("queryCombinedSensorUpdatePolicies", parameters=PARAMS)
 print(response)
 ```
 
@@ -318,14 +318,14 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_combined_policies_v2(filter='string',
+response = falcon.query_combined_policies_v2(filter="string",
                                              offset=integer,
                                              limit=integer,
-                                             sort='string'
+                                             sort="string"
                                              )
 print(response)
 
@@ -336,14 +336,14 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.queryCombinedSensorUpdatePoliciesV2(filter='string',
+response = falcon.queryCombinedSensorUpdatePoliciesV2(filter="string",
                                                       offset=integer,
                                                       limit=integer,
-                                                      sort='string'
+                                                      sort="string"
                                                       )
 print(response)
 
@@ -354,18 +354,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('queryCombinedSensorUpdatePoliciesV2', parameters=PARAMS)
+response = falcon.command("queryCombinedSensorUpdatePoliciesV2", parameters=PARAMS)
 print(response)
 ```
 
@@ -388,15 +388,15 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_policies_action(action_name='string', body=BODY)
+response = falcon.perform_policies_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -406,15 +406,15 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.performSensorUpdatePoliciesAction(action_name='string', body=BODY)
+response = falcon.performSensorUpdatePoliciesAction(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -424,19 +424,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('performSensorUpdatePoliciesAction', parameters=PARAMS, body=BODY)
+response = falcon.command("performSensorUpdatePoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -458,12 +458,12 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.set_policies_precedence(body=BODY)
@@ -476,12 +476,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.setSensorUpdatePoliciesPrecedence(body=BODY)
@@ -494,15 +494,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('setSensorUpdatePoliciesPrecedence', body=BODY)
+response = falcon.command("setSensorUpdatePoliciesPrecedence", body=BODY)
 print(response)
 ```
 
@@ -524,8 +524,8 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -540,8 +540,8 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -556,13 +556,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getSensorUpdatePolicies', ids=id_list)
+response = falcon.command("getSensorUpdatePolicies", ids=id_list)
 print(response)
 ```
 
@@ -584,12 +584,12 @@ Create Sensor Update Policies by specifying details about the policy to create
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_policies(body=BODY)
@@ -602,12 +602,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.createSensorUpdatePolicies(body=BODY)
@@ -620,15 +620,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createSensorUpdatePolicies', body=BODY)
+response = falcon.command("createSensorUpdatePolicies", body=BODY)
 print(response)
 ```
 
@@ -650,8 +650,8 @@ Delete a set of Sensor Update Policies by specifying their IDs
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -666,8 +666,8 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -682,13 +682,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('deleteSensorUpdatePolicies', ids=id_list)
+response = falcon.command("deleteSensorUpdatePolicies", ids=id_list)
 print(response)
 ```
 
@@ -710,12 +710,12 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policies(body=BODY)
@@ -728,12 +728,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updateSensorUpdatePolicies(body=BODY)
@@ -746,15 +746,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updateSensorUpdatePolicies', body=BODY)
+response = falcon.command("updateSensorUpdatePolicies", body=BODY)
 print(response)
 ```
 
@@ -776,8 +776,8 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -792,8 +792,8 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -808,13 +808,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('getSensorUpdatePoliciesV2', ids=id_list)
+response = falcon.command("getSensorUpdatePoliciesV2", ids=id_list)
 print(response)
 ```
 
@@ -836,12 +836,12 @@ Create Sensor Update Policies by specifying details about the policy to create w
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_policies_v2(body=BODY)
@@ -854,12 +854,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.createSensorUpdatePoliciesV2(body=BODY)
@@ -872,15 +872,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('createSensorUpdatePoliciesV2', body=BODY)
+response = falcon.command("createSensorUpdatePoliciesV2", body=BODY)
 print(response)
 ```
 
@@ -902,12 +902,12 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_policies_v2(body=BODY)
@@ -920,12 +920,12 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.updateSensorUpdatePoliciesV2(body=BODY)
@@ -938,15 +938,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('updateSensorUpdatePoliciesV2', body=BODY)
+response = falcon.command("updateSensorUpdatePoliciesV2", body=BODY)
 print(response)
 ```
 
@@ -972,15 +972,15 @@ Search for members of a Sensor Update Policy in your environment by providing an
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_policy_members(id='string',
-                                       filter='string',
+response = falcon.query_policy_members(id="string",
+                                       filter="string",
                                        offset=integer,
                                        limit=integer,
-                                       sort='string'
+                                       sort="string"
                                        )
 print(response)
 
@@ -991,15 +991,15 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.querySensorUpdatePolicyMembers(id='string',
-                                                 filter='string',
+response = falcon.querySensorUpdatePolicyMembers(id="string",
+                                                 filter="string",
                                                  offset=integer,
                                                  limit=integer,
-                                                 sort='string'
+                                                 sort="string"
                                                  )
 print(response)
 
@@ -1010,19 +1010,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string',
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "id": "string",
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('querySensorUpdatePolicyMembers', parameters=PARAMS)
+response = falcon.command("querySensorUpdatePolicyMembers", parameters=PARAMS)
 print(response)
 ```
 
@@ -1047,14 +1047,14 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.query_policies(filter='string',
+response = falcon.query_policies(filter="string",
                                  offset=integer,
                                  limit=integer,
-                                 sort='string'
+                                 sort="string"
                                  )
 print(response)
 
@@ -1065,14 +1065,14 @@ print(response)
 ```python
 from falconpy.sensor_update_policies import SensorUpdatePolicy
 
-falcon = SensorUpdatePolicy(client_id='API_CLIENT_ID_HERE',
-                            client_secret='API_CLIENT_SECRET_HERE'
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-response = falcon.querySensorUpdatePolicies(filter='string',
+response = falcon.querySensorUpdatePolicies(filter="string",
                                             offset=integer,
                                             limit=integer,
-                                            sort='string'
+                                            sort="string"
                                             )
 print(response)
 
@@ -1083,18 +1083,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'filter': 'string',
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string'
+    "filter": "string",
+    "offset": integer,
+    "limit": integer,
+    "sort": "string"
 }
 
-response = falcon.command('querySensorUpdatePolicies', parameters=PARAMS)
+response = falcon.command("querySensorUpdatePolicies", parameters=PARAMS)
 print(response)
 ```
 

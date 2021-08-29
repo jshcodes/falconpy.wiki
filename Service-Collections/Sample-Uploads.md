@@ -31,8 +31,8 @@ Retrieves the file associated with the given ID (SHA256)
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -47,8 +47,8 @@ print(response)
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -63,17 +63,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'password_protected': boolean
+    "password_protected": boolean
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetSampleV3', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetSampleV3", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -99,14 +99,14 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
 response = falcon.upload_sample(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -119,14 +119,14 @@ print(response)
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
 response = falcon.UploadSampleV3(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
@@ -139,17 +139,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PAYLOAD = {
-    'file_name': 'string',
-    'comment': 'string',
-    'is_confidential': boolean
+    "file_name": "string",
+    "comment": "string",
+    "is_confidential": boolean
 }
 
-response = falcon.command('UploadSampleV3', data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+response = falcon.command("UploadSampleV3", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
 print(response)
 ```
 
@@ -171,8 +171,8 @@ Removes a sample, including file, meta and submissions from the collection
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -187,8 +187,8 @@ print(response)
 ```python
 from falconpy.sample_uploads import SampleUploads
 
-falcon = SampleUploads(client_id='API_CLIENT_ID_HERE',
-                       client_secret='API_CLIENT_SECRET_HERE'
+falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
+                       client_secret="API_CLIENT_SECRET_HERE"
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -203,13 +203,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('DeleteSampleV3', ids=id_list)
+response = falcon.command("DeleteSampleV3", ids=id_list)
 print(response)
 ```
 

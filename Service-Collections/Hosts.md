@@ -36,12 +36,12 @@ Retrieve details about recent login sessions for a set of devices.
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.query_device_login_history(body=BODY)
@@ -54,12 +54,12 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.QueryDeviceLoginHistory(body=BODY)
@@ -72,15 +72,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('QueryDeviceLoginHistory', body=BODY)
+response = falcon.command("QueryDeviceLoginHistory", body=BODY)
 print(response)
 ```
 
@@ -102,12 +102,12 @@ Retrieve history of IP and MAC addresses of devices.
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.query_network_address_history(body=BODY)
@@ -120,12 +120,12 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.QueryGetNetworkAddressHistoryV1(body=BODY)
@@ -138,15 +138,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('QueryGetNetworkAddressHistoryV1', body=BODY)
+response = falcon.command("QueryGetNetworkAddressHistoryV1", body=BODY)
 print(response)
 ```
 
@@ -170,15 +170,15 @@ Take various actions on the hosts in your environment. Contain or lift containme
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.perform_action(action_name='string', body=BODY)
+response = falcon.perform_action(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -188,15 +188,15 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.PerformActionV2(action_name='string', body=BODY)
+response = falcon.PerformActionV2(action_name="string", body=BODY)
 print(response)
 
 ```
@@ -206,19 +206,19 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'action_name': 'string'
+    "action_name": "string"
 }
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('PerformActionV2', parameters=PARAMS, body=BODY)
+response = falcon.command("PerformActionV2", parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -241,12 +241,12 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.update_device_tags(body=BODY)
@@ -259,12 +259,12 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.UpdateDeviceTags(body=BODY)
@@ -277,15 +277,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('UpdateDeviceTags', body=BODY)
+response = falcon.command("UpdateDeviceTags", body=BODY)
 print(response)
 ```
 
@@ -307,8 +307,8 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -323,8 +323,8 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -339,13 +339,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetDeviceDetails', ids=id_list)
+response = falcon.command("GetDeviceDetails", ids=id_list)
 print(response)
 ```
 
@@ -370,14 +370,14 @@ Retrieve hidden hosts that match the provided filter criteria.
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_hidden_devices(offset=integer,
                                        limit=integer,
-                                       sort='string',
-                                       filter='string'
+                                       sort="string",
+                                       filter="string"
                                        )
 print(response)
 
@@ -388,14 +388,14 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryHiddenDevices(offset=integer,
                                      limit=integer,
-                                     sort='string',
-                                     filter='string'
+                                     sort="string",
+                                     filter="string"
                                      )
 print(response)
 
@@ -406,18 +406,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('QueryHiddenDevices', parameters=PARAMS)
+response = falcon.command("QueryHiddenDevices", parameters=PARAMS)
 print(response)
 ```
 
@@ -442,14 +442,14 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_devices_by_filter_scroll(offset='string',
+response = falcon.query_devices_by_filter_scroll(offset="string",
                                                  limit=integer,
-                                                 sort='string',
-                                                 filter='string'
+                                                 sort="string",
+                                                 filter="string"
                                                  )
 print(response)
 
@@ -460,14 +460,14 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryDevicesByFilterScroll(offset='string',
+response = falcon.QueryDevicesByFilterScroll(offset="string",
                                              limit=integer,
-                                             sort='string',
-                                             filter='string'
+                                             sort="string",
+                                             filter="string"
                                              )
 print(response)
 
@@ -478,18 +478,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': 'string',
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": "string",
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('QueryDevicesByFilterScroll', parameters=PARAMS)
+response = falcon.command("QueryDevicesByFilterScroll", parameters=PARAMS)
 print(response)
 ```
 
@@ -514,14 +514,14 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.query_devices_by_filter(offset=integer,
                                           limit=integer,
-                                          sort='string',
-                                          filter='string'
+                                          sort="string",
+                                          filter="string"
                                           )
 print(response)
 
@@ -532,14 +532,14 @@ print(response)
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id='API_CLIENT_ID_HERE',
-               client_secret='API_CLIENT_SECRET_HERE'
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
                )
 
 response = falcon.QueryDevicesByFilter(offset=integer,
                                        limit=integer,
-                                       sort='string',
-                                       filter='string'
+                                       sort="string",
+                                       filter="string"
                                        )
 print(response)
 
@@ -550,18 +550,18 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'offset': integer,
-    'limit': integer,
-    'sort': 'string',
-    'filter': 'string'
+    "offset": integer,
+    "limit": integer,
+    "sort": "string",
+    "filter": "string"
 }
 
-response = falcon.command('QueryDevicesByFilter', parameters=PARAMS)
+response = falcon.command("QueryDevicesByFilter", parameters=PARAMS)
 print(response)
 ```
 

@@ -38,13 +38,13 @@ Return information about Azure account registration
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_azure_account(scan_type='string', ids=id_list)
+response = falcon.get_azure_account(scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -54,13 +54,13 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMAzureAccount(scan_type='string', ids=id_list)
+response = falcon.GetCSPMAzureAccount(scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -70,17 +70,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'scan-type': 'string'
+    "scan-type": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMAzureAccount', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -103,12 +103,12 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_azure_account(body=BODY)
@@ -121,12 +121,12 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateCSPMAzureAccount(body=BODY)
@@ -139,15 +139,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateCSPMAzureAccount', body=BODY)
+response = falcon.command("CreateCSPMAzureAccount", body=BODY)
 print(response)
 ```
 
@@ -170,11 +170,11 @@ Update an Azure service account in our system by with the user-created client_id
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-response = falcon.update_azure_account_client_id(id='string')
+response = falcon.update_azure_account_client_id(id="string")
 print(response)
 
 ```
@@ -184,11 +184,11 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-response = falcon.UpdateCSPMAzureAccountClientID(id='string')
+response = falcon.UpdateCSPMAzureAccountClientID(id="string")
 print(response)
 
 ```
@@ -198,15 +198,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'id': 'string'
+    "id": "string"
 }
 
-response = falcon.command('UpdateCSPMAzureAccountClientID', parameters=PARAMS)
+response = falcon.command("UpdateCSPMAzureAccountClientID", parameters=PARAMS)
 print(response)
 ```
 
@@ -225,8 +225,8 @@ No parameters
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.get_azure_user_scripts_attachment()
@@ -239,8 +239,8 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.GetCSPMAzureUserScriptsAttachment()
@@ -253,11 +253,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMAzureUserScriptsAttachment')
+response = falcon.command("GetCSPMAzureUserScriptsAttachment")
 print(response)
 ```
 
@@ -277,8 +277,8 @@ No parameters
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.get_azure_user_scripts()
@@ -291,8 +291,8 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.GetCSPMAzureUserScripts()
@@ -305,11 +305,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMAzureUserScripts')
+response = falcon.command("GetCSPMAzureUserScripts")
 print(response)
 ```
 
@@ -333,13 +333,13 @@ Returns information about the current status of an GCP account.
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_gcp_account(scan_type='string', ids=id_list)
+response = falcon.get_gcp_account(scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -349,13 +349,13 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMCGPAccount(scan_type='string', ids=id_list)
+response = falcon.GetCSPMCGPAccount(scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -365,17 +365,17 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    'scan-type': 'string'
+    "scan-type": "string"
 }
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('GetCSPMCGPAccount', parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMCGPAccount", parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -398,12 +398,12 @@ Creates a new account in our system for a customer and generates a new service a
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.create_gcp_account(body=BODY)
@@ -416,12 +416,12 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
 response = falcon.CreateCSPMGCPAccount(body=BODY)
@@ -434,15 +434,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    'Body Payload': 'See body description above'
+    "Body Payload": "See body description above"
 }
 
-response = falcon.command('CreateCSPMGCPAccount', body=BODY)
+response = falcon.command("CreateCSPMGCPAccount", body=BODY)
 print(response)
 ```
 
@@ -461,8 +461,8 @@ No parameters
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.get_gcp_user_scripts_attachment()
@@ -475,8 +475,8 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.GetCSPMGCPUserScriptsAttachment()
@@ -489,11 +489,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMGCPUserScriptsAttachment')
+response = falcon.command("GetCSPMGCPUserScriptsAttachment")
 print(response)
 ```
 
@@ -513,8 +513,8 @@ No parameters
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.get_gcp_user_scripts()
@@ -527,8 +527,8 @@ print(response)
 ```python
 from falconpy.d4c_registration import D4CRegistration
 
-falcon = D4CRegistration(client_id='API_CLIENT_ID_HERE',
-                         client_secret='API_CLIENT_SECRET_HERE'
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
                          )
 
 response = falcon.GetCSPMGCPUserScripts()
@@ -541,11 +541,11 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
-                    client_secret='API_CLIENT_SECRET_HERE'
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command('GetCSPMGCPUserScripts')
+response = falcon.command("GetCSPMGCPUserScripts")
 print(response)
 ```
 
