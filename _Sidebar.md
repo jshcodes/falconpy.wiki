@@ -2,6 +2,10 @@
 * [Discussions Board](../discussions)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
 * [Samples Collection](../tree/main/samples)
+* __Using FalconPy__
+    + [Authenticating](Authenticating-to-the-API)
+    + [Service Class usage basics](Basic-Service-Class-usage)
+    + [Uber Class usage basics](Basic-Uber-Class-usage)
 * __API Operations__
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
@@ -48,7 +52,5 @@
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
-* __Using FalconPy__
-    + [Authenticating](Authenticating-to-the-API)
-    + [Service Class usage basics](Basic-Service-Class-usage)
-    + [Uber Class usage basics](Basic-Uber-Class-usage)
+
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/csfalcon.png)
