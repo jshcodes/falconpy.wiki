@@ -32,8 +32,8 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
@@ -48,8 +48,8 @@ print(response)
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
@@ -64,8 +64,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -99,8 +99,8 @@ Discover all event streams in your environment
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 response = falcon.list_available_streams(appId='string', format='string')
@@ -113,8 +113,8 @@ print(response)
 ```python
 from falconpy.event_streams import EventStreams
 
-falcon = EventStreams(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = EventStreams(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 response = falcon.listAvailableStreamsOAuth2(appId='string', format='string')
@@ -127,8 +127,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

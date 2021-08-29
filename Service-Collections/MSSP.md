@@ -52,8 +52,8 @@ Get link to child customer by child CID(s)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -68,8 +68,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -84,8 +84,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -113,8 +113,8 @@ Get CID Group members by CID Group IDs.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.get_cid_group_members_by(cid_group_ids=['string', 'string'])
@@ -127,8 +127,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.getCIDGroupMembersBy(cid_group_ids=['string', 'string'])
@@ -141,8 +141,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -175,8 +175,8 @@ Add new CID Group member.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -193,8 +193,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -211,8 +211,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -242,8 +242,8 @@ Delete CID Group members entry.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -260,8 +260,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -278,8 +278,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -309,8 +309,8 @@ Get CID Group(s) by ID(s).
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.get_cid_group_by_id(cid_group_ids=['string', 'string'])
@@ -323,8 +323,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.getCIDGroupById(cid_group_ids=['string', 'string'])
@@ -337,8 +337,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -371,8 +371,8 @@ Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -389,8 +389,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -407,8 +407,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -438,8 +438,8 @@ Delete CID Group(s) by ID(s).
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.delete_cid_groups(cid_group_ids=['string', 'string'])
@@ -452,8 +452,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.deleteCIDGroups(cid_group_ids=['string', 'string'])
@@ -466,8 +466,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -500,8 +500,8 @@ Update existing CID Group(s). CID Group ID is expected for each CID Group defini
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -518,8 +518,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -536,8 +536,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -567,8 +567,8 @@ Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -583,8 +583,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -599,8 +599,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -628,8 +628,8 @@ Assign new MSSP Role(s) between User Group and CID Group. It does not revoke exi
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -646,8 +646,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -664,8 +664,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -695,8 +695,8 @@ Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID a
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -713,8 +713,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -731,8 +731,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -762,8 +762,8 @@ Get User Group members by User Group ID(s).
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.get_user_group_members_by_id(user_group_ids='string')
@@ -776,8 +776,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.getUserGroupMembersByID(user_group_ids='string')
@@ -790,8 +790,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -821,8 +821,8 @@ Add new User Group member. Maximum 500 members allowed per User Group.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -839,8 +839,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -857,8 +857,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -888,8 +888,8 @@ Delete User Group members entry.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -906,8 +906,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -924,8 +924,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -955,8 +955,8 @@ Get User Group by ID(s).
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.get_user_groups_by_id(user_group_ids=['string', 'string'])
@@ -969,8 +969,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.getUserGroupsByID(user_group_ids=['string', 'string'])
@@ -983,8 +983,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1017,8 +1017,8 @@ Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -1035,8 +1035,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -1053,8 +1053,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -1084,8 +1084,8 @@ Delete User Group(s) by ID(s).
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.delete_user_groups(user_group_ids=['string', 'string'])
@@ -1098,8 +1098,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.deleteUserGroups(user_group_ids=['string', 'string'])
@@ -1112,8 +1112,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1146,8 +1146,8 @@ Update existing User Group(s). User Group ID is expected for each User Group def
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -1164,8 +1164,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 BODY = {
@@ -1182,8 +1182,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -1215,8 +1215,8 @@ Query for customers linked as children
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_children(sort='string',
@@ -1232,8 +1232,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryChildren(sort='string',
@@ -1249,8 +1249,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1285,8 +1285,8 @@ Query a CID Groups members by associated CID.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_cid_group_members(cid='string',
@@ -1303,8 +1303,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryCIDGroupMembers(cid='string',
@@ -1321,8 +1321,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1358,8 +1358,8 @@ Query CID Groups.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_cid_groups(name='string',
@@ -1376,8 +1376,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryCIDGroups(name='string',
@@ -1394,8 +1394,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1433,8 +1433,8 @@ Query MSSP Role assignment. At least one of CID Group ID or User Group ID should
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_roles(user_group_id='string',
@@ -1453,8 +1453,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryRoles(user_group_id='string',
@@ -1473,8 +1473,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1512,8 +1512,8 @@ Query User Group member by User UUID.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_user_group_members(user_uuid='string',
@@ -1530,8 +1530,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryUserGroupMembers(user_uuid='string',
@@ -1548,8 +1548,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -1585,8 +1585,8 @@ Query User Groups.
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.query_user_groups(name='string',
@@ -1603,8 +1603,8 @@ print(response)
 ```python
 from falconpy.mssp import FlightControl
 
-falcon = FlightControl(client_id=falcon_client_id,
-                       client_secret=falcon_client_secret
+falcon = FlightControl(client_id='API_CLIENT_ID_HERE',
+                       client_secret='API_CLIENT_SECRET_HERE'
                        )
 
 response = falcon.queryUserGroups(name='string',
@@ -1621,8 +1621,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

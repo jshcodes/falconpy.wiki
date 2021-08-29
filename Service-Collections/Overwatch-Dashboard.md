@@ -33,8 +33,8 @@ Get the total number of detections pushed across all customers
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.aggregates_detections_global_counts(filter='string')
@@ -47,8 +47,8 @@ print(response)
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.AggregatesDetectionsGlobalCounts(filter='string')
@@ -61,8 +61,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -92,8 +92,8 @@ Get OverWatch detection event collection info by providing an aggregate query
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -110,8 +110,8 @@ print(response)
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -128,8 +128,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -159,8 +159,8 @@ Get aggregate OverWatch detection event info by providing an aggregate query
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -177,8 +177,8 @@ print(response)
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -195,8 +195,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -226,8 +226,8 @@ Get the total number of incidents pushed across all customers
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.aggregates_incidents_global_counts(filter='string')
@@ -240,8 +240,8 @@ print(response)
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.AggregatesIncidentsGlobalCounts(filter='string')
@@ -254,8 +254,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -285,8 +285,8 @@ Get the total number of OverWatch events across all customers
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.aggregates_events_global_counts(filter='string')
@@ -299,8 +299,8 @@ print(response)
 ```python
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = OverwatchDashboard(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.AggregatesOWEventsGlobalCounts(filter='string')
@@ -313,8 +313,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

@@ -42,8 +42,8 @@ Retrieve aggregate allowlist ticket values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -60,8 +60,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -78,8 +78,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -109,8 +109,8 @@ Retrieve aggregate blocklist ticket values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -127,8 +127,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -145,8 +145,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -176,8 +176,8 @@ Retrieve aggregate detection values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -194,8 +194,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -212,8 +212,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -243,8 +243,8 @@ Retrieve aggregate host/devices count based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -261,8 +261,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -279,8 +279,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -310,8 +310,8 @@ Retrieve aggregate escalation ticket values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -328,8 +328,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -346,8 +346,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -377,8 +377,8 @@ Retrieve aggregate incident values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -395,8 +395,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -413,8 +413,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -444,8 +444,8 @@ Retrieve aggregate remediation ticket values based on the matched filter
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -462,8 +462,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 BODY = {
@@ -480,8 +480,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -514,8 +514,8 @@ Retrieve allowlist tickets that match the provided filter criteria with scrollin
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_allow_list_filter(limit=integer,
@@ -532,8 +532,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryAllowListFilter(limit=integer,
@@ -550,8 +550,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -587,8 +587,8 @@ Retrieve block listtickets that match the provided filter criteria with scrollin
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_block_list_filter(limit=integer,
@@ -605,8 +605,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryBlockListFilter(limit=integer,
@@ -623,8 +623,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -660,8 +660,8 @@ Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolli
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_detection_ids_by_filter(limit=integer,
@@ -678,8 +678,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryDetectionIdsByFilter(limit=integer,
@@ -696,8 +696,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -733,8 +733,8 @@ Retrieve device count collection Ids that match the provided FQL filter, criteri
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.get_device_count_collection_queries_by_filter(limit=integer,
@@ -751,8 +751,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.GetDeviceCountCollectionQueriesByFilter(limit=integer,
@@ -769,8 +769,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -806,8 +806,8 @@ Retrieve escalation tickets that match the provided filter criteria with scrolli
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_escalations_filter(limit=integer,
@@ -824,8 +824,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryEscalationsFilter(limit=integer,
@@ -842,8 +842,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -879,8 +879,8 @@ Retrieve incidents that match the provided filter criteria with scrolling enable
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_incident_ids_by_filter(limit=integer,
@@ -897,8 +897,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryIncidentIdsByFilter(limit=integer,
@@ -915,8 +915,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -952,8 +952,8 @@ Retrieve remediation tickets that match the provided filter criteria with scroll
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.query_remediations_filter(limit=integer,
@@ -970,8 +970,8 @@ print(response)
 ```python
 from falconpy.falcon_complete_dashboard import CompleteDashboard
 
-falcon = CompleteDashboard(client_id=falcon_client_id,
-                           client_secret=falcon_client_secret
+falcon = CompleteDashboard(client_id='API_CLIENT_ID_HERE',
+                           client_secret='API_CLIENT_SECRET_HERE'
                            )
 
 response = falcon.QueryRemediationsFilter(limit=integer,
@@ -988,8 +988,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

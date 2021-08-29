@@ -29,8 +29,8 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 ```python
 from falconpy.identity_protection import IdentityProtection
 
-falcon = IdentityProtection(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = IdentityProtection(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 HEADERS = {
@@ -47,8 +47,8 @@ print(response)
 ```python
 from falconpy.identity_protection import IdentityProtection
 
-falcon = IdentityProtection(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = IdentityProtection(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 HEADERS = {
@@ -65,15 +65,15 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 HEADERS = {
     'Authorization': 'string'
 }
 
-response = falcon.command('api.preempt.proxy.post.graphql', headers=HEADERS)
+response = falcon.command('api_preempt_proxy_post_graphql', headers=HEADERS)
 print(response)
 ```
 

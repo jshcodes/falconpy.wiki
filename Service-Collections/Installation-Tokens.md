@@ -36,8 +36,8 @@ Gets the details of one or more audit events by id.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -52,8 +52,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -78,8 +78,8 @@ No parameters
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.customer_settings_read()
@@ -92,8 +92,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('customer-settings-read')
@@ -119,8 +119,8 @@ Gets the details of one or more tokens by id.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -135,8 +135,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -164,8 +164,8 @@ Creates a token.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -182,8 +182,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -212,8 +212,8 @@ Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/e
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -228,8 +228,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -258,8 +258,8 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -278,8 +278,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -314,8 +314,8 @@ Search for audit events by providing an FQL filter and paging details.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.audit_events_query(offset=integer,
@@ -332,8 +332,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -369,8 +369,8 @@ Search for tokens by providing an FQL filter and paging details.
 ```python
 from falconpy.installation_tokens import InstallationTokens
 
-falcon = InstallationTokens(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = InstallationTokens(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.tokens_query(offset=integer,
@@ -387,8 +387,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

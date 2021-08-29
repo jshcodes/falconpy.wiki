@@ -40,8 +40,8 @@ Provides a list of AWS accounts.
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -60,8 +60,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -80,8 +80,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -115,8 +115,8 @@ Creates a new AWS account in our system for a customer and generates the install
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 BODY = {
@@ -133,8 +133,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 BODY = {
@@ -151,8 +151,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -182,8 +182,8 @@ Delete AWS accounts.
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -198,8 +198,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -214,8 +214,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -244,8 +244,8 @@ Updates the AWS account per the query parameters provided
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -260,8 +260,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -276,8 +276,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -309,8 +309,8 @@ Provides the cloud locations acknowledged by the Kubernetes Protection service
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.get_locations(clouds=['string', 'string'])
@@ -323,8 +323,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.GetLocations(clouds=['string', 'string'])
@@ -337,8 +337,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -371,8 +371,8 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.get_helm_values_yaml(cluster_name='string')
@@ -385,8 +385,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.GetHelmValuesYaml(cluster_name='string')
@@ -399,8 +399,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -427,8 +427,8 @@ No parameters
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.regenerate()
@@ -441,8 +441,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.RegenerateAPIKey()
@@ -455,8 +455,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('RegenerateAPIKey')
@@ -487,8 +487,8 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.get_clusters(cluster_names=['string', 'string'],
@@ -507,8 +507,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.GetClusters(cluster_names=['string', 'string'],
@@ -527,8 +527,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -572,8 +572,8 @@ Triggers a dry run or a full scan of a customer's kubernetes footprint
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.trigger_scan(scan_type='string')
@@ -586,8 +586,8 @@ print(response)
 ```python
 from falconpy.kubernetes_protection import KubernetesProtection
 
-falcon = KubernetesProtection(client_id=falcon_client_id,
-                              client_secret=falcon_client_secret
+falcon = KubernetesProtection(client_id='API_CLIENT_ID_HERE',
+                              client_secret='API_CLIENT_SECRET_HERE'
                               )
 
 response = falcon.TriggerScan(scan_type='string')
@@ -600,8 +600,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

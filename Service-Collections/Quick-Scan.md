@@ -32,8 +32,8 @@ Get scans aggregations as specified via json in request body.
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -50,8 +50,8 @@ print(response)
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -68,8 +68,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -98,8 +98,8 @@ Check the status of a volume scan. Time required for analysis increases with the
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -114,8 +114,8 @@ print(response)
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -130,8 +130,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -158,8 +158,8 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -176,8 +176,8 @@ print(response)
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -194,8 +194,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -227,8 +227,8 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.query_submissions(filter='string',
@@ -245,8 +245,8 @@ print(response)
 ```python
 from falconpy.quick_scan import QuickScan
 
-falcon = QuickScan(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = QuickScan(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.QuerySubmissionsMixin0(filter='string',
@@ -263,8 +263,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

@@ -37,8 +37,8 @@ Query environment wide CrowdScore and return the entity data
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.crowdscore(filter='string',
@@ -55,8 +55,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.CrowdScore(filter='string',
@@ -73,8 +73,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -107,8 +107,8 @@ Get details on behaviors by providing behavior IDs
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -125,8 +125,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -143,8 +143,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -174,8 +174,8 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -192,8 +192,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -210,8 +210,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -241,8 +241,8 @@ Get details on incidents by providing incident IDs
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -259,8 +259,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 BODY = {
@@ -277,8 +277,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -311,8 +311,8 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.query_behaviors(filter='string',
@@ -329,8 +329,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.QueryBehaviors(filter='string',
@@ -347,8 +347,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -384,8 +384,8 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.query_incidents(sort='string',
@@ -402,8 +402,8 @@ print(response)
 ```python
 from falconpy.incidents import Incidents
 
-falcon = Incidents(client_id=falcon_client_id,
-                   client_secret=falcon_client_secret
+falcon = Incidents(client_id='API_CLIENT_ID_HERE',
+                   client_secret='API_CLIENT_SECRET_HERE'
                    )
 
 response = falcon.QueryIncidents(sort='string',
@@ -420,8 +420,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

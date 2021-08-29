@@ -32,8 +32,8 @@ Get a set of ML Exclusions by specifying their IDs
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -48,8 +48,8 @@ print(response)
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -64,8 +64,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -92,8 +92,8 @@ Create the ML exclusions
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 BODY = {
@@ -110,8 +110,8 @@ print(response)
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 BODY = {
@@ -128,8 +128,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -159,8 +159,8 @@ Delete the ML exclusions by id
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -175,8 +175,8 @@ print(response)
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -191,8 +191,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -223,8 +223,8 @@ Update the ML exclusions
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 BODY = {
@@ -241,8 +241,8 @@ print(response)
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 BODY = {
@@ -259,8 +259,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -292,8 +292,8 @@ Search for ML exclusions.
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 response = falcon.query_exclusions(filter='string',
@@ -310,8 +310,8 @@ print(response)
 ```python
 from falconpy.ml_exclusions import MLExclusions
 
-falcon = MLExclusions(client_id=falcon_client_id,
-                      client_secret=falcon_client_secret
+falcon = MLExclusions(client_id='API_CLIENT_ID_HERE',
+                      client_secret='API_CLIENT_SECRET_HERE'
                       )
 
 response = falcon.queryMLExclusionsV1(filter='string',
@@ -328,8 +328,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

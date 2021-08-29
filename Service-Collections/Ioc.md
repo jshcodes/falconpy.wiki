@@ -39,8 +39,8 @@ Get Combined for Indicators.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 response = falcon.indicator_combined(filter='string',
@@ -59,8 +59,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 response = falcon.indicator_combined_v1(filter='string',
@@ -79,8 +79,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -92,7 +92,7 @@ PARAMS = {
     'from_parent': boolean
 }
 
-response = falcon.command('indicator.combined.v1', parameters=PARAMS)
+response = falcon.command('indicator_combined_v1', parameters=PARAMS)
 print(response)
 ```
 
@@ -115,8 +115,8 @@ Get Indicators by ids.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -131,8 +131,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -147,13 +147,13 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('indicator.get.v1', ids=id_list)
+response = falcon.command('indicator_get_v1', ids=id_list)
 print(response)
 ```
 
@@ -178,8 +178,8 @@ Create Indicators.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 BODY = {
@@ -196,8 +196,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 BODY = {
@@ -214,8 +214,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -227,7 +227,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-response = falcon.command('indicator.create.v1', parameters=PARAMS, body=BODY)
+response = falcon.command('indicator_create_v1', parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -252,8 +252,8 @@ Delete Indicators by ids.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -268,8 +268,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -284,8 +284,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -295,7 +295,7 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command('indicator.delete.v1', parameters=PARAMS, ids=id_list)
+response = falcon.command('indicator_delete_v1', parameters=PARAMS, ids=id_list)
 print(response)
 ```
 
@@ -320,8 +320,8 @@ Update Indicators.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 BODY = {
@@ -338,8 +338,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 BODY = {
@@ -356,8 +356,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -369,7 +369,7 @@ BODY = {
     'Body Payload': 'See body description above'
 }
 
-response = falcon.command('indicator.update.v1', parameters=PARAMS, body=BODY)
+response = falcon.command('indicator_update_v1', parameters=PARAMS, body=BODY)
 print(response)
 ```
 
@@ -396,8 +396,8 @@ Search for Indicators.
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 response = falcon.indicator_search(filter='string',
@@ -415,8 +415,8 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = IOC(client_id=falcon_client_id,
-             client_secret=falcon_client_secret
+falcon = IOC(client_id='API_CLIENT_ID_HERE',
+             client_secret='API_CLIENT_SECRET_HERE'
              )
 
 response = falcon.indicator_search_v1(filter='string',
@@ -434,8 +434,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -446,7 +446,7 @@ PARAMS = {
     'after': 'string'
 }
 
-response = falcon.command('indicator.search.v1', parameters=PARAMS)
+response = falcon.command('indicator_search_v1', parameters=PARAMS)
 print(response)
 ```
 

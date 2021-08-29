@@ -40,8 +40,8 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.query_aws_accounts(limit=integer,
@@ -58,8 +58,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.QueryAWSAccounts(limit=integer,
@@ -76,8 +76,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -107,8 +107,8 @@ No parameters
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.get_aws_settings()
@@ -121,8 +121,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.GetAWSSettings()
@@ -135,8 +135,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('GetAWSSettings')
@@ -162,8 +162,8 @@ Retrieve a set of AWS Accounts by specifying their IDs
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -178,8 +178,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -194,8 +194,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -224,8 +224,8 @@ Provision AWS Accounts by specifying details about the accounts to provision
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -242,8 +242,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -260,8 +260,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -295,8 +295,8 @@ Delete a set of AWS Accounts by specifying their IDs
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -311,8 +311,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -327,8 +327,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -356,8 +356,8 @@ Update AWS Accounts by specifying the ID of the account and details to update
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -374,8 +374,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -392,8 +392,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -423,8 +423,8 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -441,8 +441,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 BODY = {
@@ -459,8 +459,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -490,8 +490,8 @@ Performs an Access Verification check on the specified AWS Account IDs
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -506,8 +506,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -522,8 +522,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -554,8 +554,8 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.query_aws_accounts_for_ids(limit=integer,
@@ -572,8 +572,8 @@ print(response)
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = CloudConnectAWS(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.QueryAWSAccountsForIDs(limit=integer,
@@ -590,8 +590,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

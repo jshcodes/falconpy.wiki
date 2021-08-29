@@ -47,8 +47,8 @@ Aggregate events for customer
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -65,8 +65,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -95,8 +95,8 @@ Aggregate rules within a policy for customer
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -113,8 +113,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -143,8 +143,8 @@ Aggregate rule groups for customer
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -161,8 +161,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -191,8 +191,8 @@ Aggregate rules for customer
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -209,8 +209,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -239,8 +239,8 @@ Get events entities by ID and optionally version
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -255,8 +255,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -283,8 +283,8 @@ Get the firewall field specifications by ID
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -299,8 +299,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -327,8 +327,8 @@ Get platforms by ID, e.g., windows or mac or droid
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -343,8 +343,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -371,8 +371,8 @@ Get policy container entities by policy ID
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -387,8 +387,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -416,8 +416,8 @@ Update an identified policy container
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -434,8 +434,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -464,8 +464,8 @@ Get rule group entities by ID. These groups do not contain their rule entites, j
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -480,8 +480,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -512,8 +512,8 @@ Create new rule group on a platform for a customer with a name and description, 
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -533,8 +533,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -570,8 +570,8 @@ Delete rule group entities by ID
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -586,8 +586,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -620,8 +620,8 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 BODY = {
@@ -638,8 +638,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -672,8 +672,8 @@ Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -688,8 +688,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -721,8 +721,8 @@ Find all event IDs matching the query with filter
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_events(sort='string',
@@ -741,8 +741,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -778,8 +778,8 @@ Get the firewall field specification IDs for the provided platform
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_firewall_fields(platform_id='string',
@@ -795,8 +795,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -828,8 +828,8 @@ Get the list of platform names
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_platforms(offset='string', limit=integer)
@@ -842,8 +842,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -878,8 +878,8 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_policy_rules(id='string',
@@ -898,8 +898,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -938,8 +938,8 @@ Find all rule group IDs matching the query with filter
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_rule_groups(sort='string',
@@ -958,8 +958,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -998,8 +998,8 @@ Find all rule IDs matching the query with filter
 ```python
 from falconpy.firewall_management import FirewallManagement
 
-falcon = FirewallManagement(client_id=falcon_client_id,
-                            client_secret=falcon_client_secret
+falcon = FirewallManagement(client_id='API_CLIENT_ID_HERE',
+                            client_secret='API_CLIENT_SECRET_HERE'
                             )
 
 response = falcon.query_rules(sort='string',
@@ -1018,8 +1018,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

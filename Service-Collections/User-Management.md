@@ -40,8 +40,8 @@ Get info about a role
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -56,8 +56,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -72,8 +72,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -102,8 +102,8 @@ Assign one or more roles to a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -120,8 +120,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -138,8 +138,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -174,8 +174,8 @@ Revoke one or more roles from a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -190,8 +190,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -206,8 +206,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -236,8 +236,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.get_available_role_ids()
@@ -250,8 +250,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.GetAvailableRoleIds()
@@ -264,8 +264,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('GetAvailableRoleIds')
@@ -291,8 +291,8 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.get_user_role_ids(user_uuid='string')
@@ -305,8 +305,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.GetUserRoleIds(user_uuid='string')
@@ -319,8 +319,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -350,8 +350,8 @@ Get info about a user
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -366,8 +366,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -382,8 +382,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -411,8 +411,8 @@ Create a new user. After creating a user, assign one or more roles with POST /us
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -429,8 +429,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -447,8 +447,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -478,8 +478,8 @@ Delete a user permanently
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.delete_user(user_uuid='string')
@@ -492,8 +492,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.DeleteUser(user_uuid='string')
@@ -506,8 +506,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -538,8 +538,8 @@ Modify an existing user's first or last name
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -556,8 +556,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 BODY = {
@@ -574,8 +574,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
@@ -606,8 +606,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.retrieve_emails_by_cid()
@@ -620,8 +620,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.RetrieveEmailsByCID()
@@ -634,8 +634,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('RetrieveEmailsByCID')
@@ -658,8 +658,8 @@ No parameters
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.retrieve_user_uuids_by_cid()
@@ -672,8 +672,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.RetrieveUserUUIDsByCID()
@@ -686,8 +686,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('RetrieveUserUUIDsByCID')
@@ -713,8 +713,8 @@ Get a user's ID by providing a username (usually an email address)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.retrieve_user_uuid(uid=['string', 'string'])
@@ -727,8 +727,8 @@ print(response)
 ```python
 from falconpy.user_management import UserManagement
 
-falcon = UserManagement(client_id=falcon_client_id,
-                        client_secret=falcon_client_secret
+falcon = UserManagement(client_id='API_CLIENT_ID_HERE',
+                        client_secret='API_CLIENT_SECRET_HERE'
                         )
 
 response = falcon.RetrieveUserUUID(uid=['string', 'string'])
@@ -741,8 +741,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

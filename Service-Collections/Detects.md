@@ -32,8 +32,8 @@ Get detect aggregates as specified via json in request body.
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -50,8 +50,8 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -68,8 +68,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -99,8 +99,8 @@ Modify the state, assignee, and visibility of detections
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -117,8 +117,8 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -135,8 +135,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -166,8 +166,8 @@ View information about detections
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -184,8 +184,8 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 BODY = {
@@ -202,8 +202,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 BODY = {
@@ -236,8 +236,8 @@ Search for detection IDs that match a given query
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 response = falcon.query_detects(offset=integer,
@@ -255,8 +255,8 @@ print(response)
 ```python
 from falconpy.detects import Detects
 
-falcon = Detects(client_id=falcon_client_id,
-                 client_secret=falcon_client_secret
+falcon = Detects(client_id='API_CLIENT_ID_HERE',
+                 client_secret='API_CLIENT_SECRET_HERE'
                  )
 
 response = falcon.QueryDetects(offset=integer,
@@ -274,8 +274,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {

@@ -25,8 +25,8 @@ No parameters
 ```python
 from falconpy.falcon_container import FalconContainer
 
-falcon = FalconContainer(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = FalconContainer(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.get_credentials()
@@ -39,8 +39,8 @@ print(response)
 ```python
 from falconpy.falcon_container import FalconContainer
 
-falcon = FalconContainer(client_id=falcon_client_id,
-                         client_secret=falcon_client_secret
+falcon = FalconContainer(client_id='API_CLIENT_ID_HERE',
+                         client_secret='API_CLIENT_SECRET_HERE'
                          )
 
 response = falcon.GetCredentials()
@@ -53,8 +53,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('GetCredentials')

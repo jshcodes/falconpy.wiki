@@ -30,8 +30,8 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 ```python
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id=falcon_client_id,
-                             client_secret=falcon_client_secret
+falcon = ZeroTrustAssessment(client_id='API_CLIENT_ID_HERE',
+                             client_secret='API_CLIENT_SECRET_HERE'
                              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -46,8 +46,8 @@ print(response)
 ```python
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id=falcon_client_id,
-                             client_secret=falcon_client_secret
+falcon = ZeroTrustAssessment(client_id='API_CLIENT_ID_HERE',
+                             client_secret='API_CLIENT_SECRET_HERE'
                              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,8 +62,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -88,8 +88,8 @@ No parameters
 ```python
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id=falcon_client_id,
-                             client_secret=falcon_client_secret
+falcon = ZeroTrustAssessment(client_id='API_CLIENT_ID_HERE',
+                             client_secret='API_CLIENT_SECRET_HERE'
                              )
 
 response = falcon.get_compliance()
@@ -102,8 +102,8 @@ print(response)
 ```python
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id=falcon_client_id,
-                             client_secret=falcon_client_secret
+falcon = ZeroTrustAssessment(client_id='API_CLIENT_ID_HERE',
+                             client_secret='API_CLIENT_SECRET_HERE'
                              )
 
 response = falcon.getComplianceV1()
@@ -116,8 +116,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 response = falcon.command('getComplianceV1')

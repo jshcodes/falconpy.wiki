@@ -30,8 +30,8 @@ Get details on remediation by providing one or more IDs
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -46,8 +46,8 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,8 +62,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -90,8 +90,8 @@ Get details on vulnerabilities by providing one or more IDs
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -106,8 +106,8 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -122,8 +122,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -153,8 +153,8 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 response = falcon.query_vulnerabilities(after='string',
@@ -171,8 +171,8 @@ print(response)
 ```python
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
-falcon = SensorVulnerabilities(client_id=falcon_client_id,
-                               client_secret=falcon_client_secret
+falcon = SensorVulnerabilities(client_id='API_CLIENT_ID_HERE',
+                               client_secret='API_CLIENT_SECRET_HERE'
                                )
 
 response = falcon.queryVulnerabilities(after='string',
@@ -189,8 +189,8 @@ print(response)
 ```python
 from falconpy.api_complete import APIHarness
 
-falcon = APIHarness(client_id=falcon_client_id,
-                    client_secret=falcon_client_secret
+falcon = APIHarness(client_id='API_CLIENT_ID_HERE',
+                    client_secret='API_CLIENT_SECRET_HERE'
                     )
 
 PARAMS = {
