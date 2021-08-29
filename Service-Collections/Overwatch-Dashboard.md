@@ -30,7 +30,7 @@ Get the total number of detections pushed across all customers
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -44,7 +44,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -58,7 +58,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -89,7 +89,7 @@ Get OverWatch detection event collection info by providing an aggregate query
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -107,7 +107,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -125,7 +125,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -156,7 +156,7 @@ Get aggregate OverWatch detection event info by providing an aggregate query
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -174,7 +174,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -192,7 +192,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -223,7 +223,7 @@ Get the total number of incidents pushed across all customers
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -237,7 +237,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -251,7 +251,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -282,7 +282,7 @@ Get the total number of OverWatch events across all customers
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -296,7 +296,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.overwatch_dashboard import OverwatchDashboard
 
 falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
@@ -310,7 +310,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

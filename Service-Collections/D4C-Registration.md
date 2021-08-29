@@ -35,7 +35,7 @@ Return information about Azure account registration
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -51,7 +51,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -67,7 +67,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -100,7 +100,7 @@ Creates a new account in our system for a customer and generates a script for th
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -118,7 +118,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -136,7 +136,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -167,7 +167,7 @@ Update an Azure service account in our system by with the user-created client_id
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -181,7 +181,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -195,7 +195,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -222,7 +222,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -236,7 +236,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -250,7 +250,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -274,7 +274,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -288,7 +288,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -302,7 +302,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -330,7 +330,7 @@ Returns information about the current status of an GCP account.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -346,7 +346,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -362,7 +362,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -395,7 +395,7 @@ Creates a new account in our system for a customer and generates a new service a
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -413,7 +413,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -431,7 +431,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -458,7 +458,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -472,7 +472,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -486,7 +486,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -510,7 +510,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -524,7 +524,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.d4c_registration import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
@@ -538,7 +538,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

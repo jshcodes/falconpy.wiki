@@ -29,7 +29,7 @@ Get detect aggregates as specified via json in request body.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -47,7 +47,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -65,7 +65,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -96,7 +96,7 @@ Modify the state, assignee, and visibility of detections
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -114,7 +114,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -132,7 +132,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -163,7 +163,7 @@ View information about detections
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -181,7 +181,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -199,7 +199,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -233,7 +233,7 @@ Search for detection IDs that match a given query
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -252,7 +252,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.detects import Detects
 
 falcon = Detects(client_id="API_CLIENT_ID_HERE",
@@ -271,7 +271,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

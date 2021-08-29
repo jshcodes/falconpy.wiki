@@ -33,7 +33,7 @@ Retrieve details about recent login sessions for a set of devices.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -51,7 +51,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -69,7 +69,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -99,7 +99,7 @@ Retrieve history of IP and MAC addresses of devices.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -117,7 +117,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -135,7 +135,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -167,7 +167,7 @@ Take various actions on the hosts in your environment. Contain or lift containme
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -185,7 +185,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -203,7 +203,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -238,7 +238,7 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -256,7 +256,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -274,7 +274,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -304,7 +304,7 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -320,7 +320,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -336,7 +336,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -367,7 +367,7 @@ Retrieve hidden hosts that match the provided filter criteria.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -385,7 +385,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -403,7 +403,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -439,7 +439,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -457,7 +457,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -475,7 +475,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -511,7 +511,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -529,7 +529,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.hosts import Hosts
 
 falcon = Hosts(client_id="API_CLIENT_ID_HERE",
@@ -547,7 +547,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

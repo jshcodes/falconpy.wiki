@@ -37,7 +37,7 @@ Get info about a role
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -53,7 +53,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -69,7 +69,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -99,7 +99,7 @@ Assign one or more roles to a user
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -117,7 +117,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -135,7 +135,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -171,7 +171,7 @@ Revoke one or more roles from a user
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -187,7 +187,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -203,7 +203,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -233,7 +233,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -247,7 +247,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -261,7 +261,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -288,7 +288,7 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -302,7 +302,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -316,7 +316,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -347,7 +347,7 @@ Get info about a user
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -363,7 +363,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -379,7 +379,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -408,7 +408,7 @@ Create a new user. After creating a user, assign one or more roles with POST /us
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -426,7 +426,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -444,7 +444,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -475,7 +475,7 @@ Delete a user permanently
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -489,7 +489,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -503,7 +503,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -535,7 +535,7 @@ Modify an existing user's first or last name
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -553,7 +553,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -571,7 +571,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -603,7 +603,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -617,7 +617,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -631,7 +631,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -655,7 +655,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -669,7 +669,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -683,7 +683,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -710,7 +710,7 @@ Get a user's ID by providing a username (usually an email address)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -724,7 +724,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.user_management import UserManagement
 
 falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
@@ -738,7 +738,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

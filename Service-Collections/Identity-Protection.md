@@ -26,7 +26,7 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.identity_protection import IdentityProtection
 
 falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
@@ -44,7 +44,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.identity_protection import IdentityProtection
 
 falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
@@ -62,7 +62,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

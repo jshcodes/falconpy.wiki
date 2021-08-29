@@ -29,7 +29,7 @@ Get scans aggregations as specified via json in request body.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -47,7 +47,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -65,7 +65,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -95,7 +95,7 @@ Check the status of a volume scan. Time required for analysis increases with the
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -111,7 +111,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -127,7 +127,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -155,7 +155,7 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -173,7 +173,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -191,7 +191,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -224,7 +224,7 @@ Find IDs for submitted scans by providing an FQL filter and paging details. Retu
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -242,7 +242,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.quick_scan import QuickScan
 
 falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
@@ -260,7 +260,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

@@ -43,7 +43,7 @@ Get info about actors that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -63,7 +63,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -83,7 +83,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -126,7 +126,7 @@ Get info about indicators that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -146,7 +146,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -166,7 +166,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -206,7 +206,7 @@ Get info about reports that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -226,7 +226,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -246,7 +246,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -285,7 +285,7 @@ Retrieve specific actors using their actor IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -301,7 +301,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -317,7 +317,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -353,7 +353,7 @@ Retrieve specific indicators using their indicator IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -371,7 +371,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -389,7 +389,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -419,7 +419,7 @@ Return a Report PDF attachment
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -433,7 +433,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -447,7 +447,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -478,7 +478,7 @@ Retrieve specific reports using their report IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -494,7 +494,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -510,7 +510,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -547,7 +547,7 @@ Download earlier rule sets.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -565,7 +565,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -583,7 +583,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -620,7 +620,7 @@ Download the latest rule set.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -638,7 +638,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -656,7 +656,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -691,7 +691,7 @@ Retrieve details for rule sets for the specified ids.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -707,7 +707,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -723,7 +723,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -755,7 +755,7 @@ Get actor IDs that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -774,7 +774,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -793,7 +793,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -832,7 +832,7 @@ Get indicators IDs that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -852,7 +852,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -872,7 +872,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -911,7 +911,7 @@ Get report IDs that match provided FQL filters.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -930,7 +930,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -949,7 +949,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -992,7 +992,7 @@ Search for rule IDs that match provided filter criteria.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -1016,7 +1016,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.intel import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
@@ -1040,7 +1040,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

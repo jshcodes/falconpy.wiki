@@ -27,7 +27,7 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
@@ -43,7 +43,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
@@ -59,7 +59,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -85,7 +85,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
@@ -99,7 +99,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.zero_trust_assessment import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
@@ -113,7 +113,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

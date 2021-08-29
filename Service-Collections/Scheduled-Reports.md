@@ -27,7 +27,7 @@ Retrieve scheduled reports for the provided report IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.scheduled_reports import ScheduledReports
 
 falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
@@ -43,7 +43,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.scheduled_reports import ScheduledReports
 
 falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
@@ -59,7 +59,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -92,7 +92,7 @@ Find all report IDs matching the query with filter
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.scheduled_reports import ScheduledReports
 
 falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
@@ -111,7 +111,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.scheduled_reports import ScheduledReports
 
 falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
@@ -130,7 +130,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

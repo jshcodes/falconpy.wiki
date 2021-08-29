@@ -27,7 +27,7 @@ Get details on remediation by providing one or more IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -43,7 +43,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -59,7 +59,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -87,7 +87,7 @@ Get details on vulnerabilities by providing one or more IDs
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -103,7 +103,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -119,7 +119,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -150,7 +150,7 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -168,7 +168,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
@@ -186,7 +186,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

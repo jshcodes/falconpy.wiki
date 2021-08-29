@@ -49,7 +49,7 @@ Get link to child customer by child CID(s)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -65,7 +65,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -81,7 +81,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -110,7 +110,7 @@ Get CID Group members by CID Group IDs.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -124,7 +124,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -138,7 +138,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -172,7 +172,7 @@ Add new CID Group member.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -190,7 +190,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -208,7 +208,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -239,7 +239,7 @@ Delete CID Group members entry.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -257,7 +257,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -275,7 +275,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -306,7 +306,7 @@ Get CID Group(s) by ID(s).
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -320,7 +320,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -334,7 +334,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -368,7 +368,7 @@ Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -386,7 +386,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -404,7 +404,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -435,7 +435,7 @@ Delete CID Group(s) by ID(s).
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -449,7 +449,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -463,7 +463,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -497,7 +497,7 @@ Update existing CID Group(s). CID Group ID is expected for each CID Group defini
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -515,7 +515,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -533,7 +533,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -564,7 +564,7 @@ Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -580,7 +580,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -596,7 +596,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -625,7 +625,7 @@ Assign new MSSP Role(s) between User Group and CID Group. It does not revoke exi
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -643,7 +643,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -661,7 +661,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -692,7 +692,7 @@ Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID a
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -710,7 +710,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -728,7 +728,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -759,7 +759,7 @@ Get User Group members by User Group ID(s).
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -773,7 +773,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -787,7 +787,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -818,7 +818,7 @@ Add new User Group member. Maximum 500 members allowed per User Group.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -836,7 +836,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -854,7 +854,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -885,7 +885,7 @@ Delete User Group members entry.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -903,7 +903,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -921,7 +921,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -952,7 +952,7 @@ Get User Group by ID(s).
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -966,7 +966,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -980,7 +980,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1014,7 +1014,7 @@ Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1032,7 +1032,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1050,7 +1050,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1081,7 +1081,7 @@ Delete User Group(s) by ID(s).
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1095,7 +1095,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1109,7 +1109,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1143,7 +1143,7 @@ Update existing User Group(s). User Group ID is expected for each User Group def
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1161,7 +1161,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1179,7 +1179,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1212,7 +1212,7 @@ Query for customers linked as children
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1229,7 +1229,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1246,7 +1246,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1282,7 +1282,7 @@ Query a CID Groups members by associated CID.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1300,7 +1300,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1318,7 +1318,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1355,7 +1355,7 @@ Query CID Groups.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1373,7 +1373,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1391,7 +1391,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1430,7 +1430,7 @@ Query MSSP Role assignment. At least one of CID Group ID or User Group ID should
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1450,7 +1450,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1470,7 +1470,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1509,7 +1509,7 @@ Query User Group member by User UUID.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1527,7 +1527,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1545,7 +1545,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -1582,7 +1582,7 @@ Query User Groups.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1600,7 +1600,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.mssp import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
@@ -1618,7 +1618,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

@@ -35,7 +35,7 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -53,7 +53,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -71,7 +71,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -106,7 +106,7 @@ Get a short summary version of a sandbox report.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -122,7 +122,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -138,7 +138,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -166,7 +166,7 @@ Get a full sandbox report.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -182,7 +182,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -198,7 +198,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -226,7 +226,7 @@ Delete report based on the report ID. Operation can be checked for success by po
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -242,7 +242,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -258,7 +258,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -286,7 +286,7 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -302,7 +302,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -318,7 +318,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -346,7 +346,7 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -364,7 +364,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -382,7 +382,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -415,7 +415,7 @@ Find sandbox reports by providing an FQL filter and paging details. Returns a se
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -433,7 +433,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -451,7 +451,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -487,7 +487,7 @@ Find submission IDs for uploaded files by providing an FQL filter and paging det
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -505,7 +505,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -523,7 +523,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -557,7 +557,7 @@ Retrieves the file associated with the given ID (SHA256)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -573,7 +573,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -589,7 +589,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -625,7 +625,7 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -645,7 +645,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -665,7 +665,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -697,7 +697,7 @@ Removes a sample, including file, meta and submissions from the collection
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -713,7 +713,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -729,7 +729,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -758,7 +758,7 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -776,7 +776,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.falconx_sandbox import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
@@ -794,7 +794,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

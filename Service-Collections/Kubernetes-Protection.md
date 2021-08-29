@@ -37,7 +37,7 @@ Provides a list of AWS accounts.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -57,7 +57,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -77,7 +77,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -112,7 +112,7 @@ Creates a new AWS account in our system for a customer and generates the install
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -130,7 +130,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -148,7 +148,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -179,7 +179,7 @@ Delete AWS accounts.
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -195,7 +195,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -211,7 +211,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -241,7 +241,7 @@ Updates the AWS account per the query parameters provided
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -257,7 +257,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -273,7 +273,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -306,7 +306,7 @@ Provides the cloud locations acknowledged by the Kubernetes Protection service
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -320,7 +320,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -334,7 +334,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -368,7 +368,7 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -382,7 +382,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -396,7 +396,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -424,7 +424,7 @@ No parameters
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -438,7 +438,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -452,7 +452,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -484,7 +484,7 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -504,7 +504,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -524,7 +524,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -569,7 +569,7 @@ Triggers a dry run or a full scan of a customer's kubernetes footprint
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -583,7 +583,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.kubernetes_protection import KubernetesProtection
 
 falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
@@ -597,7 +597,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

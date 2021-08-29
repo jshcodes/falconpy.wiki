@@ -35,7 +35,7 @@ Number of hosts in your customer account that have observed a given custom IOC
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -49,7 +49,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -63,7 +63,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -96,7 +96,7 @@ print(response)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -110,7 +110,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -124,7 +124,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -156,7 +156,7 @@ print(response)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -174,7 +174,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -192,7 +192,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -224,7 +224,7 @@ print(response)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -238,7 +238,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -252,7 +252,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -286,7 +286,7 @@ print(response)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -304,7 +304,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -322,7 +322,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -361,7 +361,7 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -379,7 +379,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -397,7 +397,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -440,7 +440,7 @@ print(response)
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -464,7 +464,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -488,7 +488,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -532,7 +532,7 @@ Search for processes associated with a custom IOC
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -551,7 +551,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -570,7 +570,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
@@ -604,7 +604,7 @@ For the provided ProcessID retrieve the process details
 
 ##### Service class example (PEP8 syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -620,7 +620,7 @@ print(response)
 
 ##### Service class example (Operation ID syntax)
 
-```python
+```python3
 from falconpy.iocs import Iocs
 
 falcon = Iocs(client_id="API_CLIENT_ID_HERE",
@@ -636,7 +636,7 @@ print(response)
 
 ##### Uber class example
 
-```python
+```python3
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
