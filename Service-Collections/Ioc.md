@@ -501,9 +501,9 @@ Number of hosts in your customer account that have observed a given custom IOC
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.devices_count(type="string", value="string")
 print(response)
@@ -515,9 +515,9 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.DevicesCount(type="string", value="string")
 print(response)
@@ -568,9 +568,9 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.devices_ran_on(type="string",
                                  value="string",
@@ -586,9 +586,9 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.DevicesRanOn(type="string",
                                value="string",
@@ -646,9 +646,9 @@ Search for processes associated with a custom IOC
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.processes_ran_on(type="string",
                                    value="string",
@@ -665,9 +665,9 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 response = falcon.ProcessesRanOn(type="string",
                                  value="string",
@@ -722,9 +722,9 @@ For the provided ProcessID retrieve the process details
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -738,9 +738,9 @@ print(response)
 ```python
 from falconpy.ioc import IOC
 
-falcon = Iocs(client_id="API_CLIENT_ID_HERE",
-              client_secret="API_CLIENT_SECRET_HERE"
-              )
+falcon = IOC(client_id="API_CLIENT_ID_HERE",
+             client_secret="API_CLIENT_SECRET_HERE"
+             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
