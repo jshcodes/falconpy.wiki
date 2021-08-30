@@ -2,14 +2,14 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Report Executions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[report_executions_download_get](#report_executions_download_get)__</td></tr><tr><td>PEP8</td><td>[get_download](#report_executions_download_get)</td></tr></table> | Get report entity download |
-| <table><tr><td colspan='2'>__[report_executions_get](#report_executions_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#report_executions_get)</td></tr></table> | Retrieve report details for the provided report IDs. |
-| <table><tr><td colspan='2'>__[report_executions_query](#report_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#report_executions_query)</td></tr></table> | Find all report execution IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[report_executions_download_get](#reportexecutionsdownloadget)__</td></tr><tr><td>PEP8</td><td>[get_download](#reportexecutionsdownloadget)</td></tr></table> | Get report entity download |
+| <table><tr><td colspan='2'>__[report_executions_get](#reportexecutionsget)__</td></tr><tr><td>PEP8</td><td>[get_reports](#reportexecutionsget)</td></tr></table> | Retrieve report details for the provided report IDs. |
+| <table><tr><td colspan='2'>__[report_executions_query](#reportexecutionsquery)__</td></tr><tr><td>PEP8</td><td>[query_reports](#reportexecutionsquery)</td></tr></table> | Find all report execution IDs matching the query with filter |
 
 
 ### report_executions_download_get
@@ -40,9 +40,10 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_download(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_download(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -56,9 +57,10 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.report_executions_download_get(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.report_executions_download_get(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -72,8 +74,10 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+save_file = "some_file.ext"
+
 response = falcon.command("report_executions_download_get", ids=id_list)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### report_executions_get
@@ -138,6 +142,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("report_executions_get", ids=id_list)
 print(response)
+
 ```
 
 ### report_executions_query
@@ -218,5 +223,6 @@ PARAMS = {
 
 response = falcon.command("report_executions_query", parameters=PARAMS)
 print(response)
+
 ```
 

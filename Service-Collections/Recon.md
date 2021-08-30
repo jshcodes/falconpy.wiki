@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Recon service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -96,6 +96,7 @@ BODY = {
 
 response = falcon.command("AggregateNotificationsV1", body=BODY)
 print(response)
+
 ```
 
 ### PreviewRuleV1
@@ -165,6 +166,7 @@ BODY = {
 
 response = falcon.command("PreviewRuleV1", body=BODY)
 print(response)
+
 ```
 
 ### GetActionsV1
@@ -228,6 +230,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetActionsV1", ids=id_list)
 print(response)
+
 ```
 
 ### CreateActionsV1
@@ -298,6 +301,7 @@ BODY = {
 
 response = falcon.command("CreateActionsV1", body=BODY)
 print(response)
+
 ```
 
 ### DeleteActionV1
@@ -359,6 +363,7 @@ PARAMS = {
 
 response = falcon.command("DeleteActionV1", parameters=PARAMS)
 print(response)
+
 ```
 
 ### UpdateActionV1
@@ -429,6 +434,7 @@ BODY = {
 
 response = falcon.command("UpdateActionV1", body=BODY)
 print(response)
+
 ```
 
 ### GetNotificationsDetailedTranslatedV1
@@ -492,6 +498,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetNotificationsDetailedTranslatedV1", ids=id_list)
 print(response)
+
 ```
 
 ### GetNotificationsDetailedV1
@@ -555,6 +562,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetNotificationsDetailedV1", ids=id_list)
 print(response)
+
 ```
 
 ### GetNotificationsTranslatedV1
@@ -618,6 +626,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetNotificationsTranslatedV1", ids=id_list)
 print(response)
+
 ```
 
 ### GetNotificationsV1
@@ -681,6 +690,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetNotificationsV1", ids=id_list)
 print(response)
+
 ```
 
 ### DeleteNotificationsV1
@@ -744,6 +754,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteNotificationsV1", ids=id_list)
 print(response)
+
 ```
 
 ### UpdateNotificationsV1
@@ -814,6 +825,7 @@ BODY = {
 
 response = falcon.command("UpdateNotificationsV1", body=BODY)
 print(response)
+
 ```
 
 ### GetRulesV1
@@ -877,6 +889,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetRulesV1", ids=id_list)
 print(response)
+
 ```
 
 ### CreateRulesV1
@@ -946,6 +959,7 @@ BODY = {
 
 response = falcon.command("CreateRulesV1", body=BODY)
 print(response)
+
 ```
 
 ### DeleteRulesV1
@@ -1009,6 +1023,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteRulesV1", ids=id_list)
 print(response)
+
 ```
 
 ### UpdateRulesV1
@@ -1078,6 +1093,7 @@ BODY = {
 
 response = falcon.command("UpdateRulesV1", body=BODY)
 print(response)
+
 ```
 
 ### QueryActionsV1
@@ -1157,6 +1173,7 @@ PARAMS = {
 
 response = falcon.command("QueryActionsV1", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryNotificationsV1
@@ -1236,6 +1253,7 @@ PARAMS = {
 
 response = falcon.command("QueryNotificationsV1", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryRulesV1
@@ -1315,5 +1333,6 @@ PARAMS = {
 
 response = falcon.command("QueryRulesV1", parameters=PARAMS)
 print(response)
+
 ```
 

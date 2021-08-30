@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the MSSP (Flight Control) service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -95,6 +95,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getChildren", ids=id_list)
 print(response)
+
 ```
 
 ### getCIDGroupMembersBy
@@ -160,6 +161,7 @@ PARAMS = {
 
 response = falcon.command("getCIDGroupMembersBy", parameters=PARAMS)
 print(response)
+
 ```
 
 ### addCIDGroupMembers
@@ -230,6 +232,7 @@ BODY = {
 
 response = falcon.command("addCIDGroupMembers", body=BODY)
 print(response)
+
 ```
 
 ### deleteCIDGroupMembers
@@ -300,6 +303,7 @@ BODY = {
 
 response = falcon.command("deleteCIDGroupMembers", body=BODY)
 print(response)
+
 ```
 
 ### getCIDGroupById
@@ -365,6 +369,7 @@ PARAMS = {
 
 response = falcon.command("getCIDGroupById", parameters=PARAMS)
 print(response)
+
 ```
 
 ### createCIDGroups
@@ -435,6 +440,7 @@ BODY = {
 
 response = falcon.command("createCIDGroups", body=BODY)
 print(response)
+
 ```
 
 ### deleteCIDGroups
@@ -500,6 +506,7 @@ PARAMS = {
 
 response = falcon.command("deleteCIDGroups", parameters=PARAMS)
 print(response)
+
 ```
 
 ### updateCIDGroups
@@ -570,6 +577,7 @@ BODY = {
 
 response = falcon.command("updateCIDGroups", body=BODY)
 print(response)
+
 ```
 
 ### getRolesByID
@@ -634,6 +642,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getRolesByID", ids=id_list)
 print(response)
+
 ```
 
 ### addRole
@@ -704,6 +713,7 @@ BODY = {
 
 response = falcon.command("addRole", body=BODY)
 print(response)
+
 ```
 
 ### deletedRoles
@@ -774,6 +784,7 @@ BODY = {
 
 response = falcon.command("deletedRoles", body=BODY)
 print(response)
+
 ```
 
 ### getUserGroupMembersByID
@@ -836,6 +847,7 @@ PARAMS = {
 
 response = falcon.command("getUserGroupMembersByID", parameters=PARAMS)
 print(response)
+
 ```
 
 ### addUserGroupMembers
@@ -906,6 +918,7 @@ BODY = {
 
 response = falcon.command("addUserGroupMembers", body=BODY)
 print(response)
+
 ```
 
 ### deleteUserGroupMembers
@@ -976,6 +989,7 @@ BODY = {
 
 response = falcon.command("deleteUserGroupMembers", body=BODY)
 print(response)
+
 ```
 
 ### getUserGroupsByID
@@ -1041,6 +1055,7 @@ PARAMS = {
 
 response = falcon.command("getUserGroupsByID", parameters=PARAMS)
 print(response)
+
 ```
 
 ### createUserGroups
@@ -1111,6 +1126,7 @@ BODY = {
 
 response = falcon.command("createUserGroups", body=BODY)
 print(response)
+
 ```
 
 ### deleteUserGroups
@@ -1176,6 +1192,7 @@ PARAMS = {
 
 response = falcon.command("deleteUserGroups", parameters=PARAMS)
 print(response)
+
 ```
 
 ### updateUserGroups
@@ -1246,6 +1263,7 @@ BODY = {
 
 response = falcon.command("updateUserGroups", body=BODY)
 print(response)
+
 ```
 
 ### queryChildren
@@ -1318,6 +1336,7 @@ PARAMS = {
 
 response = falcon.command("queryChildren", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCIDGroupMembers
@@ -1394,6 +1413,7 @@ PARAMS = {
 
 response = falcon.command("queryCIDGroupMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCIDGroups
@@ -1470,6 +1490,7 @@ PARAMS = {
 
 response = falcon.command("queryCIDGroups", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryRoles
@@ -1554,6 +1575,7 @@ PARAMS = {
 
 response = falcon.command("queryRoles", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryUserGroupMembers
@@ -1630,6 +1652,7 @@ PARAMS = {
 
 response = falcon.command("queryUserGroupMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryUserGroups
@@ -1706,5 +1729,6 @@ PARAMS = {
 
 response = falcon.command("queryUserGroups", parameters=PARAMS)
 print(response)
+
 ```
 

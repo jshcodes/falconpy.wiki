@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Falconx Sandbox service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -92,6 +92,7 @@ HEADERS = {
 
 response = falcon.command("GetArtifacts", parameters=PARAMS, headers=HEADERS)
 print(response)
+
 ```
 
 ### GetSummaryReports
@@ -155,6 +156,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetSummaryReports", ids=id_list)
 print(response)
+
 ```
 
 ### GetReports
@@ -218,6 +220,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetReports", ids=id_list)
 print(response)
+
 ```
 
 ### DeleteReport
@@ -281,6 +284,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteReport", ids=id_list)
 print(response)
+
 ```
 
 ### GetSubmissions
@@ -344,6 +348,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetSubmissions", ids=id_list)
 print(response)
+
 ```
 
 ### Submit
@@ -413,6 +418,7 @@ BODY = {
 
 response = falcon.command("Submit", body=BODY)
 print(response)
+
 ```
 
 ### QueryReports
@@ -488,6 +494,7 @@ PARAMS = {
 
 response = falcon.command("QueryReports", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QuerySubmissions
@@ -563,6 +570,7 @@ PARAMS = {
 
 response = falcon.command("QuerySubmissions", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetSampleV2
@@ -593,9 +601,10 @@ falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_sample(password_protected=boolean, ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_sample(password_protected=boolean, ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -609,9 +618,10 @@ falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetSampleV2(password_protected=boolean, ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetSampleV2(password_protected=boolean, ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -629,8 +639,10 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetSampleV2", parameters=PARAMS, ids=id_list)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### UploadSampleV2
@@ -668,7 +680,9 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.upload_sample(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.upload_sample(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -688,7 +702,9 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.UploadSampleV2(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.UploadSampleV2(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -708,8 +724,11 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.command("UploadSampleV2", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.command("UploadSampleV2", data=PAYLOAD, files=file_upload)
 print(response)
+
 ```
 
 ### DeleteSampleV2
@@ -773,6 +792,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteSampleV2", ids=id_list)
 print(response)
+
 ```
 
 ### QuerySampleV1
@@ -843,5 +863,6 @@ BODY = {
 
 response = falcon.command("QuerySampleV1", body=BODY)
 print(response)
+
 ```
 

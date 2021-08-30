@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Device Control Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -96,6 +96,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedDeviceControlPolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedDeviceControlPolicies
@@ -171,6 +172,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedDeviceControlPolicies", parameters=PARAMS)
 print(response)
+
 ```
 
 ### performDeviceControlPoliciesAction
@@ -245,6 +247,7 @@ BODY = {
 
 response = falcon.command("performDeviceControlPoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### setDeviceControlPoliciesPrecedence
@@ -314,6 +317,7 @@ BODY = {
 
 response = falcon.command("setDeviceControlPoliciesPrecedence", body=BODY)
 print(response)
+
 ```
 
 ### getDeviceControlPolicies
@@ -377,6 +381,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getDeviceControlPolicies", ids=id_list)
 print(response)
+
 ```
 
 ### createDeviceControlPolicies
@@ -446,6 +451,7 @@ BODY = {
 
 response = falcon.command("createDeviceControlPolicies", body=BODY)
 print(response)
+
 ```
 
 ### deleteDeviceControlPolicies
@@ -509,6 +515,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteDeviceControlPolicies", ids=id_list)
 print(response)
+
 ```
 
 ### updateDeviceControlPolicies
@@ -578,6 +585,7 @@ BODY = {
 
 response = falcon.command("updateDeviceControlPolicies", body=BODY)
 print(response)
+
 ```
 
 ### queryDeviceControlPolicyMembers
@@ -657,6 +665,7 @@ PARAMS = {
 
 response = falcon.command("queryDeviceControlPolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryDeviceControlPolicies
@@ -732,5 +741,6 @@ PARAMS = {
 
 response = falcon.command("queryDeviceControlPolicies", parameters=PARAMS)
 print(response)
+
 ```
 

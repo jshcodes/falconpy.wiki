@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Cloud Connect AWS service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -92,6 +92,7 @@ PARAMS = {
 
 response = falcon.command("QueryAWSAccounts", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetAWSSettings
@@ -147,6 +148,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetAWSSettings")
 print(response)
+
 ```
 
 ### GetAWSAccounts
@@ -211,6 +213,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetAWSAccounts", ids=id_list)
 print(response)
+
 ```
 
 ### ProvisionAWSAccounts
@@ -286,6 +289,7 @@ BODY = {
 
 response = falcon.command("ProvisionAWSAccounts", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### DeleteAWSAccounts
@@ -350,6 +354,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteAWSAccounts", ids=id_list)
 print(response)
+
 ```
 
 ### UpdateAWSAccounts
@@ -420,6 +425,7 @@ BODY = {
 
 response = falcon.command("UpdateAWSAccounts", body=BODY)
 print(response)
+
 ```
 
 ### CreateOrUpdateAWSSettings
@@ -490,6 +496,7 @@ BODY = {
 
 response = falcon.command("CreateOrUpdateAWSSettings", body=BODY)
 print(response)
+
 ```
 
 ### VerifyAWSAccountAccess
@@ -554,6 +561,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("VerifyAWSAccountAccess", ids=id_list)
 print(response)
+
 ```
 
 ### QueryAWSAccountsForIDs
@@ -630,5 +638,6 @@ PARAMS = {
 
 response = falcon.command("QueryAWSAccountsForIDs", parameters=PARAMS)
 print(response)
+
 ```
 

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sensor Visibility Exclusions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -75,6 +75,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getSensorVisibilityExclusionsV1", ids=id_list)
 print(response)
+
 ```
 
 ### createSVExclusionsV1
@@ -144,6 +145,7 @@ BODY = {
 
 response = falcon.command("createSVExclusionsV1", body=BODY)
 print(response)
+
 ```
 
 ### deleteSensorVisibilityExclusionsV1
@@ -212,6 +214,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteSensorVisibilityExclusionsV1", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### updateSensorVisibilityExclusionsV1
@@ -281,6 +284,7 @@ BODY = {
 
 response = falcon.command("updateSensorVisibilityExclusionsV1", body=BODY)
 print(response)
+
 ```
 
 ### querySensorVisibilityExclusionsV1
@@ -356,5 +360,6 @@ PARAMS = {
 
 response = falcon.command("querySensorVisibilityExclusionsV1", parameters=PARAMS)
 print(response)
+
 ```
 

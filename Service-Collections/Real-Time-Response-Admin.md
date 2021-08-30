@@ -2,23 +2,23 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Real Time Response Admin service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[BatchAdminCmd](#batchadmincmd)__</td></tr><tr><td>PEP8</td><td>[batch_admin_command](#batchadmincmd)</td></tr></table> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
-| <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_admin_command_status](#rtr_checkadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
-| <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtr_executeadmincommand)__</td></tr><tr><td>PEP8</td><td>[execute_admin_command](#rtr_executeadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
-| <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtr_getput_files)__</td></tr><tr><td>PEP8</td><td>[get_put_files](#rtr_getput_files)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
-| <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtr_createput_files)__</td></tr><tr><td>PEP8</td><td>[create_put_files](#rtr_createput_files)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
-| <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
-| <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
-| <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
-| <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtr_updatescripts)__</td></tr><tr><td>PEP8</td><td>[update_scripts](#rtr_updatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
-| <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtr_listput_files)__</td></tr><tr><td>PEP8</td><td>[list_put_files](#rtr_listput_files)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
-| <table><tr><td colspan='2'>__[RTR_ListScripts](#rtr_listscripts)__</td></tr><tr><td>PEP8</td><td>[list_scripts](#rtr_listscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtrcheckadmincommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_admin_command_status](#rtrcheckadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtrexecuteadmincommand)__</td></tr><tr><td>PEP8</td><td>[execute_admin_command](#rtrexecuteadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtrgetputfiles)__</td></tr><tr><td>PEP8</td><td>[get_put_files](#rtrgetputfiles)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtrcreateputfiles)__</td></tr><tr><td>PEP8</td><td>[create_put_files](#rtrcreateputfiles)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtrdeleteputfiles)__</td></tr><tr><td>PEP8</td><td>[delete_put_files](#rtrdeleteputfiles)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| <table><tr><td colspan='2'>__[RTR_GetScripts](#rtrgetscripts)__</td></tr><tr><td>PEP8</td><td>[get_scripts](#rtrgetscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtrcreatescripts)__</td></tr><tr><td>PEP8</td><td>[create_scripts](#rtrcreatescripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtrdeletescripts)__</td></tr><tr><td>PEP8</td><td>[delete_scripts](#rtrdeletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtrupdatescripts)__</td></tr><tr><td>PEP8</td><td>[update_scripts](#rtrupdatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
+| <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtrlistputfiles)__</td></tr><tr><td>PEP8</td><td>[list_put_files](#rtrlistputfiles)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
+| <table><tr><td colspan='2'>__[RTR_ListScripts](#rtrlistscripts)__</td></tr><tr><td>PEP8</td><td>[list_scripts](#rtrlistscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 
 
 ### BatchAdminCmd
@@ -95,6 +95,7 @@ BODY = {
 
 response = falcon.command("BatchAdminCmd", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### RTR_CheckAdminCommandStatus
@@ -158,6 +159,7 @@ PARAMS = {
 
 response = falcon.command("RTR_CheckAdminCommandStatus", parameters=PARAMS)
 print(response)
+
 ```
 
 ### RTR_ExecuteAdminCommand
@@ -227,6 +229,7 @@ BODY = {
 
 response = falcon.command("RTR_ExecuteAdminCommand", body=BODY)
 print(response)
+
 ```
 
 ### RTR_GetPut_Files
@@ -290,6 +293,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RTR_GetPut_Files", ids=id_list)
 print(response)
+
 ```
 
 ### RTR_CreatePut_Files
@@ -327,7 +331,9 @@ PAYLOAD = {
     "comments_for_audit_log": "string"
 }
 
-response = falcon.create_put_files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.create_put_files(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -347,7 +353,9 @@ PAYLOAD = {
     "comments_for_audit_log": "string"
 }
 
-response = falcon.RTR_CreatePut_Files(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.RTR_CreatePut_Files(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -367,8 +375,11 @@ PAYLOAD = {
     "comments_for_audit_log": "string"
 }
 
-response = falcon.command("RTR_CreatePut_Files", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.command("RTR_CreatePut_Files", data=PAYLOAD, files=file_upload)
 print(response)
+
 ```
 
 ### RTR_DeletePut_Files
@@ -432,6 +443,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RTR_DeletePut_Files", ids=id_list)
 print(response)
+
 ```
 
 ### RTR_GetScripts
@@ -495,6 +507,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RTR_GetScripts", ids=id_list)
 print(response)
+
 ```
 
 ### RTR_CreateScripts
@@ -541,7 +554,9 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.create_scripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.create_scripts(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -567,7 +582,9 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.RTR_CreateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.RTR_CreateScripts(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -593,8 +610,11 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command("RTR_CreateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.command("RTR_CreateScripts", data=PAYLOAD, files=file_upload)
 print(response)
+
 ```
 
 ### RTR_DeleteScripts
@@ -658,6 +678,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RTR_DeleteScripts", ids=id_list)
 print(response)
+
 ```
 
 ### RTR_UpdateScripts
@@ -706,7 +727,9 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.update_scripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.update_scripts(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -733,7 +756,9 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.RTR_UpdateScripts(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.RTR_UpdateScripts(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -760,8 +785,11 @@ PAYLOAD = {
     ]
 }
 
-response = falcon.command("RTR_UpdateScripts", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.command("RTR_UpdateScripts", data=PAYLOAD, files=file_upload)
 print(response)
+
 ```
 
 ### RTR_ListPut_Files
@@ -837,6 +865,7 @@ PARAMS = {
 
 response = falcon.command("RTR_ListPut_Files", parameters=PARAMS)
 print(response)
+
 ```
 
 ### RTR_ListScripts
@@ -912,5 +941,6 @@ PARAMS = {
 
 response = falcon.command("RTR_ListScripts", parameters=PARAMS)
 print(response)
+
 ```
 

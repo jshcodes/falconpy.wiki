@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Intel service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -107,6 +107,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelActorEntities", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIntelIndicatorEntities
@@ -190,6 +191,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelIndicatorEntities", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIntelReportEntities
@@ -276,6 +278,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelReportEntities", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetIntelActorEntities
@@ -347,6 +350,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelActorEntities", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### GetIntelIndicatorEntities
@@ -417,6 +421,7 @@ BODY = {
 
 response = falcon.command("GetIntelIndicatorEntities", body=BODY)
 print(response)
+
 ```
 
 ### GetIntelReportPDF
@@ -444,9 +449,10 @@ falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.get_report_pdf(id="string")
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_report_pdf(id="string")
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -458,9 +464,10 @@ falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.GetIntelReportPDF(id="string")
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetIntelReportPDF(id="string")
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -476,8 +483,10 @@ PARAMS = {
     "id": "string"
 }
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetIntelReportPDF", parameters=PARAMS)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### GetIntelReportEntities
@@ -549,6 +558,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelReportEntities", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### GetIntelRuleFile
@@ -582,9 +592,10 @@ HEADERS = {
     "Accept": "string"
 }
 
-response = falcon.get_rule_file(id=integer, format="string", headers=HEADERS)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_rule_file(id=integer, format="string", headers=HEADERS)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -600,9 +611,10 @@ HEADERS = {
     "Accept": "string"
 }
 
-response = falcon.GetIntelRuleFile(id=integer, format="string", headers=HEADERS)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetIntelRuleFile(id=integer, format="string", headers=HEADERS)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -623,8 +635,10 @@ HEADERS = {
     "Accept": "string"
 }
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetIntelRuleFile", parameters=PARAMS, headers=HEADERS)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### GetLatestIntelRuleFile
@@ -658,9 +672,10 @@ HEADERS = {
     "Accept": "string"
 }
 
-response = falcon.get_latest_rule_file(type="string", format="string", headers=HEADERS)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_latest_rule_file(type="string", format="string", headers=HEADERS)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -676,9 +691,10 @@ HEADERS = {
     "Accept": "string"
 }
 
-response = falcon.GetLatestIntelRuleFile(type="string", format="string", headers=HEADERS)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetLatestIntelRuleFile(type="string", format="string", headers=HEADERS)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -699,8 +715,10 @@ HEADERS = {
     "Accept": "string"
 }
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS, headers=HEADERS)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### GetIntelRuleEntities
@@ -764,6 +782,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelRuleEntities", ids=id_list)
 print(response)
+
 ```
 
 ### QueryIntelActorIds
@@ -843,6 +862,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelActorIds", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIntelIndicatorIds
@@ -926,6 +946,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelIndicatorIds", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIntelReportIds
@@ -1005,6 +1026,7 @@ PARAMS = {
 
 response = falcon.command("QueryIntelReportIds", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIntelRuleIds
@@ -1113,5 +1135,6 @@ PARAMS = {
 
 response = falcon.command("QueryIntelRuleIds", parameters=PARAMS)
 print(response)
+
 ```
 

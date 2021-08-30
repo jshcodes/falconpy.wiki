@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Response Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -96,6 +96,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedRTResponsePolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedRTResponsePolicies
@@ -171,6 +172,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedRTResponsePolicies", parameters=PARAMS)
 print(response)
+
 ```
 
 ### performRTResponsePoliciesAction
@@ -245,6 +247,7 @@ BODY = {
 
 response = falcon.command("performRTResponsePoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### setRTResponsePoliciesPrecedence
@@ -314,6 +317,7 @@ BODY = {
 
 response = falcon.command("setRTResponsePoliciesPrecedence", body=BODY)
 print(response)
+
 ```
 
 ### getRTResponsePolicies
@@ -377,6 +381,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getRTResponsePolicies", ids=id_list)
 print(response)
+
 ```
 
 ### createRTResponsePolicies
@@ -446,6 +451,7 @@ BODY = {
 
 response = falcon.command("createRTResponsePolicies", body=BODY)
 print(response)
+
 ```
 
 ### deleteRTResponsePolicies
@@ -509,6 +515,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteRTResponsePolicies", ids=id_list)
 print(response)
+
 ```
 
 ### updateRTResponsePolicies
@@ -578,6 +585,7 @@ BODY = {
 
 response = falcon.command("updateRTResponsePolicies", body=BODY)
 print(response)
+
 ```
 
 ### queryRTResponsePolicyMembers
@@ -657,6 +665,7 @@ PARAMS = {
 
 response = falcon.command("queryRTResponsePolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryRTResponsePolicies
@@ -732,5 +741,6 @@ PARAMS = {
 
 response = falcon.command("queryRTResponsePolicies", parameters=PARAMS)
 print(response)
+
 ```
 

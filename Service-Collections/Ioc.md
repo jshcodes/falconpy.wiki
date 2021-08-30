@@ -2,17 +2,17 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Ioc service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
-| <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
-| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
-| <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicatorcombinedv1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicatorcombinedv1)</td></tr></table> | Get Combined for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_get_v1](#indicatorgetv1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicatorgetv1)</td></tr></table> | Get Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_create_v1](#indicatorcreatev1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicatorcreatev1)</td></tr></table> | Create Indicators. |
+| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicatordeletev1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicatordeletev1)</td></tr></table> | Delete Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_update_v1](#indicatorupdatev1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicatorupdatev1)</td></tr></table> | Update Indicators. |
+| <table><tr><td colspan='2'>__[indicator_search_v1](#indicatorsearchv1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicatorsearchv1)</td></tr></table> | Search for Indicators. |
 
 
 ### indicator_combined_v1
@@ -97,6 +97,7 @@ PARAMS = {
 
 response = falcon.command("indicator_combined_v1", parameters=PARAMS)
 print(response)
+
 ```
 
 ### indicator_get_v1
@@ -161,6 +162,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("indicator_get_v1", ids=id_list)
 print(response)
+
 ```
 
 ### indicator_create_v1
@@ -238,6 +240,7 @@ BODY = {
 
 response = falcon.command("indicator_create_v1", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### indicator_delete_v1
@@ -309,6 +312,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("indicator_delete_v1", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### indicator_update_v1
@@ -386,6 +390,7 @@ BODY = {
 
 response = falcon.command("indicator_update_v1", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### indicator_search_v1
@@ -466,5 +471,6 @@ PARAMS = {
 
 response = falcon.command("indicator_search_v1", parameters=PARAMS)
 print(response)
+
 ```
 

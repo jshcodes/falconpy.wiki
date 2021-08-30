@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the User Management service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -83,6 +83,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetRoles", ids=id_list)
 print(response)
+
 ```
 
 ### GrantUserRoleIds
@@ -158,6 +159,7 @@ BODY = {
 
 response = falcon.command("GrantUserRoleIds", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### RevokeUserRoleIds
@@ -227,6 +229,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RevokeUserRoleIds", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### GetAvailableRoleIds
@@ -282,6 +285,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetAvailableRoleIds")
 print(response)
+
 ```
 
 ### GetUserRoleIds
@@ -344,6 +348,7 @@ PARAMS = {
 
 response = falcon.command("GetUserRoleIds", parameters=PARAMS)
 print(response)
+
 ```
 
 ### RetrieveUser
@@ -408,6 +413,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RetrieveUser", ids=id_list)
 print(response)
+
 ```
 
 ### CreateUser
@@ -478,6 +484,7 @@ BODY = {
 
 response = falcon.command("CreateUser", body=BODY)
 print(response)
+
 ```
 
 ### DeleteUser
@@ -540,6 +547,7 @@ PARAMS = {
 
 response = falcon.command("DeleteUser", parameters=PARAMS)
 print(response)
+
 ```
 
 ### UpdateUser
@@ -615,6 +623,7 @@ BODY = {
 
 response = falcon.command("UpdateUser", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### RetrieveEmailsByCID
@@ -670,6 +679,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("RetrieveEmailsByCID")
 print(response)
+
 ```
 
 ### RetrieveUserUUIDsByCID
@@ -725,6 +735,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("RetrieveUserUUIDsByCID")
 print(response)
+
 ```
 
 ### RetrieveUserUUID
@@ -790,5 +801,6 @@ PARAMS = {
 
 response = falcon.command("RetrieveUserUUID", parameters=PARAMS)
 print(response)
+
 ```
 

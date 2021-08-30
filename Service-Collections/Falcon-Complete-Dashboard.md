@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Falcon Complete Dashboard service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -91,6 +91,7 @@ BODY = {
 
 response = falcon.command("AggregateAllowList", body=BODY)
 print(response)
+
 ```
 
 ### AggregateBlockList
@@ -161,6 +162,7 @@ BODY = {
 
 response = falcon.command("AggregateBlockList", body=BODY)
 print(response)
+
 ```
 
 ### AggregateDetections
@@ -231,6 +233,7 @@ BODY = {
 
 response = falcon.command("AggregateDetections", body=BODY)
 print(response)
+
 ```
 
 ### AggregateDeviceCountCollection
@@ -301,6 +304,7 @@ BODY = {
 
 response = falcon.command("AggregateDeviceCountCollection", body=BODY)
 print(response)
+
 ```
 
 ### AggregateEscalations
@@ -371,6 +375,7 @@ BODY = {
 
 response = falcon.command("AggregateEscalations", body=BODY)
 print(response)
+
 ```
 
 ### AggregateFCIncidents
@@ -441,6 +446,7 @@ BODY = {
 
 response = falcon.command("AggregateFCIncidents", body=BODY)
 print(response)
+
 ```
 
 ### AggregateRemediations
@@ -511,6 +517,7 @@ BODY = {
 
 response = falcon.command("AggregateRemediations", body=BODY)
 print(response)
+
 ```
 
 ### QueryAllowListFilter
@@ -587,6 +594,7 @@ PARAMS = {
 
 response = falcon.command("QueryAllowListFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryBlockListFilter
@@ -663,6 +671,7 @@ PARAMS = {
 
 response = falcon.command("QueryBlockListFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryDetectionIdsByFilter
@@ -739,6 +748,7 @@ PARAMS = {
 
 response = falcon.command("QueryDetectionIdsByFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetDeviceCountCollectionQueriesByFilter
@@ -815,6 +825,7 @@ PARAMS = {
 
 response = falcon.command("GetDeviceCountCollectionQueriesByFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryEscalationsFilter
@@ -891,6 +902,7 @@ PARAMS = {
 
 response = falcon.command("QueryEscalationsFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIncidentIdsByFilter
@@ -967,6 +979,7 @@ PARAMS = {
 
 response = falcon.command("QueryIncidentIdsByFilter", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryRemediationsFilter
@@ -1043,5 +1056,6 @@ PARAMS = {
 
 response = falcon.command("QueryRemediationsFilter", parameters=PARAMS)
 print(response)
+
 ```
 

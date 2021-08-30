@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Detects service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -81,6 +81,7 @@ BODY = {
 
 response = falcon.command("GetAggregateDetects", body=BODY)
 print(response)
+
 ```
 
 ### UpdateDetectsByIdsV2
@@ -151,6 +152,7 @@ BODY = {
 
 response = falcon.command("UpdateDetectsByIdsV2", body=BODY)
 print(response)
+
 ```
 
 ### GetDetectSummaries
@@ -221,6 +223,7 @@ BODY = {
 
 response = falcon.command("GetDetectSummaries", body=BODY)
 print(response)
+
 ```
 
 ### QueryDetects
@@ -300,5 +303,6 @@ PARAMS = {
 
 response = falcon.command("QueryDetects", parameters=PARAMS)
 print(response)
+
 ```
 

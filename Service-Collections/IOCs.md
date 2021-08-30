@@ -2,20 +2,20 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the IOCs service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) [![Deprecated](https://img.shields.io/badge/-deprecated-red)](ioc)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
-| <table><tr><td colspan='2'>__[GetIOC](#getioc)__</td></tr><tr><td>PEP8</td><td>[get_ioc](#getioc)</td></tr></table> | *** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/entities/indicators/v1). *** Get an IOC by providing a type and value. |
-| <table><tr><td colspan='2'>__[CreateIOC](#createioc)__</td></tr><tr><td>PEP8</td><td>[create_ioc](#createioc)</td></tr></table> | *** DEPRECATED *** Use the new IOC Management endpoint (POST /iocs/entities/indicators/v1). *** Create a new IOC. |
-| <table><tr><td colspan='2'>__[DeleteIOC](#deleteioc)__</td></tr><tr><td>PEP8</td><td>[delete_ioc](#deleteioc)</td></tr></table> | *** DEPRECATED *** Use the new IOC Management endpoint (DELETE /iocs/entities/indicators/v1). *** Delete an IOC by providing a type and value. |
-| <table><tr><td colspan='2'>__[UpdateIOC](#updateioc)__</td></tr><tr><td>PEP8</td><td>[update_ioc](#updateioc)</td></tr></table> | *** DEPRECATED *** Use the new IOC Management endpoint (PATCH /iocs/entities/indicators/v1). *** Update an IOC by providing a type and value. |
+| <table><tr><td colspan='2'>__[GetIOC](#getioc)__</td></tr><tr><td>PEP8</td><td>[get_ioc](#getioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) method and is no longer used. |
+| <table><tr><td colspan='2'>__[CreateIOC](#createioc)__</td></tr><tr><td>PEP8</td><td>[create_ioc](#createioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) method and is no longer used. |
+| <table><tr><td colspan='2'>__[DeleteIOC](#deleteioc)__</td></tr><tr><td>PEP8</td><td>[delete_ioc](#deleteioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) method and is no longer used. |
+| <table><tr><td colspan='2'>__[UpdateIOC](#updateioc)__</td></tr><tr><td>PEP8</td><td>[update_ioc](#updateioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) method and is no longer used. |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
-| <table><tr><td colspan='2'>__[QueryIOCs](#queryiocs)__</td></tr><tr><td>PEP8</td><td>[query_iocs](#queryiocs)</td></tr></table> | *** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/queries/indicators/v1). *** Search the custom IOCs in your customer account. |
+| <table><tr><td colspan='2'>__[QueryIOCs](#queryiocs)__</td></tr><tr><td>PEP8</td><td>[query_iocs](#queryiocs)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) method and is no longer used. |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
-| <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
+| <table><tr><td colspan='2'>__[entities_processes](#entitiesprocesses)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entitiesprocesses)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 
 ### DevicesCount
@@ -80,10 +80,12 @@ PARAMS = {
 
 response = falcon.command("DevicesCount", parameters=PARAMS)
 print(response)
+
 ```
 
-### GetIOC
-*** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/entities/indicators/v1). *** Get an IOC by providing a type and value.
+### GetIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+This method is deprecated.
+This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) method and is no longer used.
 
 #### PEP8 method name
 *get_ioc*
@@ -144,10 +146,12 @@ PARAMS = {
 
 response = falcon.command("GetIOC", parameters=PARAMS)
 print(response)
+
 ```
 
-### CreateIOC
-*** DEPRECATED *** Use the new IOC Management endpoint (POST /iocs/entities/indicators/v1). *** Create a new IOC.
+### CreateIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+This method is deprecated.
+This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) method and is no longer used.
 
 #### PEP8 method name
 *create_ioc*
@@ -214,10 +218,12 @@ BODY = {
 
 response = falcon.command("CreateIOC", body=BODY)
 print(response)
+
 ```
 
-### DeleteIOC
-*** DEPRECATED *** Use the new IOC Management endpoint (DELETE /iocs/entities/indicators/v1). *** Delete an IOC by providing a type and value.
+### DeleteIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+This method is deprecated.
+This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) method and is no longer used.
 
 #### PEP8 method name
 *delete_ioc*
@@ -278,10 +284,12 @@ PARAMS = {
 
 response = falcon.command("DeleteIOC", parameters=PARAMS)
 print(response)
+
 ```
 
-### UpdateIOC
-*** DEPRECATED *** Use the new IOC Management endpoint (PATCH /iocs/entities/indicators/v1). *** Update an IOC by providing a type and value.
+### UpdateIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+This method is deprecated.
+This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) method and is no longer used.
 
 #### PEP8 method name
 *update_ioc*
@@ -355,6 +363,7 @@ BODY = {
 
 response = falcon.command("UpdateIOC", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### DevicesRanOn
@@ -431,10 +440,12 @@ PARAMS = {
 
 response = falcon.command("DevicesRanOn", parameters=PARAMS)
 print(response)
+
 ```
 
-### QueryIOCs
-*** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/queries/indicators/v1). *** Search the custom IOCs in your customer account.
+### QueryIOCs  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+This method is deprecated.
+This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) method and is no longer used.
 
 #### PEP8 method name
 *query_iocs*
@@ -531,6 +542,7 @@ PARAMS = {
 
 response = falcon.command("QueryIOCs", parameters=PARAMS)
 print(response)
+
 ```
 
 ### ProcessesRanOn
@@ -611,6 +623,7 @@ PARAMS = {
 
 response = falcon.command("ProcessesRanOn", parameters=PARAMS)
 print(response)
+
 ```
 
 ### entities_processes
@@ -674,5 +687,6 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("entities_processes", ids=id_list)
 print(response)
+
 ```
 

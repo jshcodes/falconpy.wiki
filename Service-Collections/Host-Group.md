@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Host Group service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -95,6 +95,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedGroupMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedHostGroups
@@ -170,6 +171,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedHostGroups", parameters=PARAMS)
 print(response)
+
 ```
 
 ### performGroupAction
@@ -244,6 +246,7 @@ BODY = {
 
 response = falcon.command("performGroupAction", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### getHostGroups
@@ -307,6 +310,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getHostGroups", ids=id_list)
 print(response)
+
 ```
 
 ### createHostGroups
@@ -376,6 +380,7 @@ BODY = {
 
 response = falcon.command("createHostGroups", body=BODY)
 print(response)
+
 ```
 
 ### deleteHostGroups
@@ -439,6 +444,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteHostGroups", ids=id_list)
 print(response)
+
 ```
 
 ### updateHostGroups
@@ -508,6 +514,7 @@ BODY = {
 
 response = falcon.command("updateHostGroups", body=BODY)
 print(response)
+
 ```
 
 ### queryGroupMembers
@@ -587,6 +594,7 @@ PARAMS = {
 
 response = falcon.command("queryGroupMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryHostGroups
@@ -662,5 +670,6 @@ PARAMS = {
 
 response = falcon.command("queryHostGroups", parameters=PARAMS)
 print(response)
+
 ```
 

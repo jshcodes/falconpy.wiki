@@ -2,13 +2,13 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Scheduled Reports service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduled_reports_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#scheduled_reports_get)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
-| <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduled_reports_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#scheduled_reports_query)</td></tr></table> | Find all report IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduledreportsget)__</td></tr><tr><td>PEP8</td><td>[get_reports](#scheduledreportsget)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
+| <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduledreportsquery)__</td></tr><tr><td>PEP8</td><td>[query_reports](#scheduledreportsquery)</td></tr></table> | Find all report IDs matching the query with filter |
 
 
 ### scheduled_reports_get
@@ -73,6 +73,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("scheduled_reports_get", ids=id_list)
 print(response)
+
 ```
 
 ### scheduled_reports_query
@@ -153,5 +154,6 @@ PARAMS = {
 
 response = falcon.command("scheduled_reports_query", parameters=PARAMS)
 print(response)
+
 ```
 

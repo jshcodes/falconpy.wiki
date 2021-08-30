@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Kubernetes Protection service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -97,6 +97,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetAWSAccountsMixin0", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### CreateAWSAccount
@@ -167,6 +168,7 @@ BODY = {
 
 response = falcon.command("CreateAWSAccount", body=BODY)
 print(response)
+
 ```
 
 ### DeleteAWSAccountsMixin0
@@ -231,6 +233,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteAWSAccountsMixin0", ids=id_list)
 print(response)
+
 ```
 
 ### UpdateAWSAccount
@@ -300,6 +303,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("UpdateAWSAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### GetLocations
@@ -365,6 +369,7 @@ PARAMS = {
 
 response = falcon.command("GetLocations", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetHelmValuesYaml
@@ -427,6 +432,7 @@ PARAMS = {
 
 response = falcon.command("GetHelmValuesYaml", parameters=PARAMS)
 print(response)
+
 ```
 
 ### RegenerateAPIKey
@@ -482,6 +488,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("RegenerateAPIKey")
 print(response)
+
 ```
 
 ### GetClusters
@@ -575,6 +582,7 @@ PARAMS = {
 
 response = falcon.command("GetClusters", parameters=PARAMS)
 print(response)
+
 ```
 
 ### TriggerScan
@@ -637,5 +645,6 @@ PARAMS = {
 
 response = falcon.command("TriggerScan", parameters=PARAMS)
 print(response)
+
 ```
 

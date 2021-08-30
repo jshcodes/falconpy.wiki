@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sample Uploads service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -40,9 +40,10 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_sample(password_protected=boolean, ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_sample(password_protected=boolean, ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -56,9 +57,10 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetSampleV3(password_protected=boolean, ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetSampleV3(password_protected=boolean, ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -76,8 +78,10 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetSampleV3", parameters=PARAMS, ids=id_list)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### UploadSampleV3
@@ -115,7 +119,9 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.upload_sample(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.upload_sample(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -135,7 +141,9 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.UploadSampleV3(data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.UploadSampleV3(data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
@@ -155,8 +163,11 @@ PAYLOAD = {
     "is_confidential": boolean
 }
 
-response = falcon.command("UploadSampleV3", data=PAYLOAD, files=[('file', ('testfile.jpg', open('testfile.jpg','rb').read(), 'image/jpg'))])
+file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+
+response = falcon.command("UploadSampleV3", data=PAYLOAD, files=file_upload)
 print(response)
+
 ```
 
 ### DeleteSampleV3
@@ -220,5 +231,6 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteSampleV3", ids=id_list)
 print(response)
+
 ```
 

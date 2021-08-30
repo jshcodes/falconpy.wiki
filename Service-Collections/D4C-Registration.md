@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the D4C Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -85,6 +85,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### CreateCSPMAzureAccount
@@ -155,6 +156,7 @@ BODY = {
 
 response = falcon.command("CreateCSPMAzureAccount", body=BODY)
 print(response)
+
 ```
 
 ### UpdateCSPMAzureAccountClientID
@@ -217,6 +219,7 @@ PARAMS = {
 
 response = falcon.command("UpdateCSPMAzureAccountClientID", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetCSPMAzureUserScriptsAttachment
@@ -271,6 +274,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment")
 print(response)
+
 ```
 
 ### GetCSPMAzureUserScripts
@@ -326,6 +330,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMAzureUserScripts")
 print(response)
+
 ```
 
 ### GetCSPMCGPAccount
@@ -395,6 +400,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetCSPMCGPAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### CreateCSPMGCPAccount
@@ -465,6 +471,7 @@ BODY = {
 
 response = falcon.command("CreateCSPMGCPAccount", body=BODY)
 print(response)
+
 ```
 
 ### GetCSPMGCPUserScriptsAttachment
@@ -519,6 +526,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMGCPUserScriptsAttachment")
 print(response)
+
 ```
 
 ### GetCSPMGCPUserScripts
@@ -574,5 +582,6 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMGCPUserScripts")
 print(response)
+
 ```
 

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Prevention Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -96,6 +96,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedPreventionPolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedPreventionPolicies
@@ -171,6 +172,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedPreventionPolicies", parameters=PARAMS)
 print(response)
+
 ```
 
 ### performPreventionPoliciesAction
@@ -245,6 +247,7 @@ BODY = {
 
 response = falcon.command("performPreventionPoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### setPreventionPoliciesPrecedence
@@ -314,6 +317,7 @@ BODY = {
 
 response = falcon.command("setPreventionPoliciesPrecedence", body=BODY)
 print(response)
+
 ```
 
 ### getPreventionPolicies
@@ -377,6 +381,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getPreventionPolicies", ids=id_list)
 print(response)
+
 ```
 
 ### createPreventionPolicies
@@ -446,6 +451,7 @@ BODY = {
 
 response = falcon.command("createPreventionPolicies", body=BODY)
 print(response)
+
 ```
 
 ### deletePreventionPolicies
@@ -509,6 +515,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deletePreventionPolicies", ids=id_list)
 print(response)
+
 ```
 
 ### updatePreventionPolicies
@@ -578,6 +585,7 @@ BODY = {
 
 response = falcon.command("updatePreventionPolicies", body=BODY)
 print(response)
+
 ```
 
 ### queryPreventionPolicyMembers
@@ -657,6 +665,7 @@ PARAMS = {
 
 response = falcon.command("queryPreventionPolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryPreventionPolicies
@@ -732,5 +741,6 @@ PARAMS = {
 
 response = falcon.command("queryPreventionPolicies", parameters=PARAMS)
 print(response)
+
 ```
 

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the CSPM Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -122,6 +122,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetCSPMAwsAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### CreateCSPMAwsAccount
@@ -192,6 +193,7 @@ BODY = {
 
 response = falcon.command("CreateCSPMAwsAccount", body=BODY)
 print(response)
+
 ```
 
 ### DeleteCSPMAwsAccount
@@ -264,6 +266,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteCSPMAwsAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### PatchCSPMAwsAccount
@@ -334,6 +337,7 @@ BODY = {
 
 response = falcon.command("PatchCSPMAwsAccount", body=BODY)
 print(response)
+
 ```
 
 ### GetCSPMAwsConsoleSetupURLs
@@ -389,6 +393,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMAwsConsoleSetupURLs")
 print(response)
+
 ```
 
 ### GetCSPMAwsAccountScriptsAttachment
@@ -443,6 +448,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetCSPMAwsAccountScriptsAttachment")
 print(response)
+
 ```
 
 ### GetCSPMAzureAccount
@@ -528,6 +534,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
 print(response)
+
 ```
 
 ### CreateCSPMAzureAccount
@@ -598,6 +605,7 @@ BODY = {
 
 response = falcon.command("CreateCSPMAzureAccount", body=BODY)
 print(response)
+
 ```
 
 ### DeleteCSPMAzureAccount
@@ -662,6 +670,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteCSPMAzureAccount", ids=id_list)
 print(response)
+
 ```
 
 ### UpdateCSPMAzureAccountClientID
@@ -739,6 +748,7 @@ BODY = {
 
 response = falcon.command("UpdateCSPMAzureAccountClientID", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### UpdateCSPMAzureTenantDefaultSubscriptionID
@@ -802,6 +812,7 @@ PARAMS = {
 
 response = falcon.command("UpdateCSPMAzureTenantDefaultSubscriptionID", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetCSPMAzureUserScriptsAttachment
@@ -863,6 +874,7 @@ PARAMS = {
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetIOAEvents
@@ -966,6 +978,7 @@ PARAMS = {
 
 response = falcon.command("GetIOAEvents", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetIOAUsers
@@ -1054,6 +1067,7 @@ PARAMS = {
 
 response = falcon.command("GetIOAUsers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetCSPMPolicy
@@ -1118,6 +1132,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetCSPMPolicy", ids=id_list)
 print(response)
+
 ```
 
 ### GetCSPMPolicySettings
@@ -1190,6 +1205,7 @@ PARAMS = {
 
 response = falcon.command("GetCSPMPolicySettings", parameters=PARAMS)
 print(response)
+
 ```
 
 ### UpdateCSPMPolicySettings
@@ -1260,6 +1276,7 @@ BODY = {
 
 response = falcon.command("UpdateCSPMPolicySettings", body=BODY)
 print(response)
+
 ```
 
 ### GetCSPMScanSchedule
@@ -1325,6 +1342,7 @@ PARAMS = {
 
 response = falcon.command("GetCSPMScanSchedule", parameters=PARAMS)
 print(response)
+
 ```
 
 ### UpdateCSPMScanSchedule
@@ -1395,5 +1413,6 @@ BODY = {
 
 response = falcon.command("UpdateCSPMScanSchedule", body=BODY)
 print(response)
+
 ```
 

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sensor Update Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -92,6 +92,7 @@ BODY = {
 
 response = falcon.command("revealUninstallToken", body=BODY)
 print(response)
+
 ```
 
 ### queryCombinedSensorUpdateBuilds
@@ -153,6 +154,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedSensorUpdateBuilds", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedSensorUpdatePolicyMembers
@@ -232,6 +234,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedSensorUpdatePolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedSensorUpdatePolicies
@@ -307,6 +310,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedSensorUpdatePolicies", parameters=PARAMS)
 print(response)
+
 ```
 
 ### queryCombinedSensorUpdatePoliciesV2
@@ -382,6 +386,7 @@ PARAMS = {
 
 response = falcon.command("queryCombinedSensorUpdatePoliciesV2", parameters=PARAMS)
 print(response)
+
 ```
 
 ### performSensorUpdatePoliciesAction
@@ -456,6 +461,7 @@ BODY = {
 
 response = falcon.command("performSensorUpdatePoliciesAction", parameters=PARAMS, body=BODY)
 print(response)
+
 ```
 
 ### setSensorUpdatePoliciesPrecedence
@@ -525,6 +531,7 @@ BODY = {
 
 response = falcon.command("setSensorUpdatePoliciesPrecedence", body=BODY)
 print(response)
+
 ```
 
 ### getSensorUpdatePolicies
@@ -588,6 +595,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getSensorUpdatePolicies", ids=id_list)
 print(response)
+
 ```
 
 ### createSensorUpdatePolicies
@@ -657,6 +665,7 @@ BODY = {
 
 response = falcon.command("createSensorUpdatePolicies", body=BODY)
 print(response)
+
 ```
 
 ### deleteSensorUpdatePolicies
@@ -720,6 +729,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteSensorUpdatePolicies", ids=id_list)
 print(response)
+
 ```
 
 ### updateSensorUpdatePolicies
@@ -789,6 +799,7 @@ BODY = {
 
 response = falcon.command("updateSensorUpdatePolicies", body=BODY)
 print(response)
+
 ```
 
 ### getSensorUpdatePoliciesV2
@@ -852,6 +863,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getSensorUpdatePoliciesV2", ids=id_list)
 print(response)
+
 ```
 
 ### createSensorUpdatePoliciesV2
@@ -921,6 +933,7 @@ BODY = {
 
 response = falcon.command("createSensorUpdatePoliciesV2", body=BODY)
 print(response)
+
 ```
 
 ### updateSensorUpdatePoliciesV2
@@ -990,6 +1003,7 @@ BODY = {
 
 response = falcon.command("updateSensorUpdatePoliciesV2", body=BODY)
 print(response)
+
 ```
 
 ### querySensorUpdatePolicyMembers
@@ -1069,6 +1083,7 @@ PARAMS = {
 
 response = falcon.command("querySensorUpdatePolicyMembers", parameters=PARAMS)
 print(response)
+
 ```
 
 ### querySensorUpdatePolicies
@@ -1144,5 +1159,6 @@ PARAMS = {
 
 response = falcon.command("querySensorUpdatePolicies", parameters=PARAMS)
 print(response)
+
 ```
 

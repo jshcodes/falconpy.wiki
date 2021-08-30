@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Incidents service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -89,6 +89,7 @@ PARAMS = {
 
 response = falcon.command("CrowdScore", parameters=PARAMS)
 print(response)
+
 ```
 
 ### GetBehaviors
@@ -159,6 +160,7 @@ BODY = {
 
 response = falcon.command("GetBehaviors", body=BODY)
 print(response)
+
 ```
 
 ### PerformIncidentAction
@@ -229,6 +231,7 @@ BODY = {
 
 response = falcon.command("PerformIncidentAction", body=BODY)
 print(response)
+
 ```
 
 ### GetIncidents
@@ -299,6 +302,7 @@ BODY = {
 
 response = falcon.command("GetIncidents", body=BODY)
 print(response)
+
 ```
 
 ### QueryBehaviors
@@ -375,6 +379,7 @@ PARAMS = {
 
 response = falcon.command("QueryBehaviors", parameters=PARAMS)
 print(response)
+
 ```
 
 ### QueryIncidents
@@ -451,5 +456,6 @@ PARAMS = {
 
 response = falcon.command("QueryIncidents", parameters=PARAMS)
 print(response)
+
 ```
 

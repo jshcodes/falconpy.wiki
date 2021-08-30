@@ -2,19 +2,19 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Installation Tokens service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[audit_events_read](#audit_events_read)__</td></tr><tr><td>PEP8</td><td>[audit_events_read](#audit_events_read)</td></tr></table> | Gets the details of one or more audit events by id. |
-| <table><tr><td colspan='2'>__[customer_settings_read](#customer_settings_read)__</td></tr><tr><td>PEP8</td><td>[customer_settings_read](#customer_settings_read)</td></tr></table> | Check current installation token settings. |
-| <table><tr><td colspan='2'>__[tokens_read](#tokens_read)__</td></tr><tr><td>PEP8</td><td>[tokens_read](#tokens_read)</td></tr></table> | Gets the details of one or more tokens by id. |
-| <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
-| <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
-| <table><tr><td colspan='2'>__[tokens_update](#tokens_update)__</td></tr><tr><td>PEP8</td><td>[tokens_update](#tokens_update)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing an FQL filter and paging details. |
-| <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing an FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[audit_events_read](#auditeventsread)__</td></tr><tr><td>PEP8</td><td>[audit_events_read](#auditeventsread)</td></tr></table> | Gets the details of one or more audit events by id. |
+| <table><tr><td colspan='2'>__[customer_settings_read](#customersettingsread)__</td></tr><tr><td>PEP8</td><td>[customer_settings_read](#customersettingsread)</td></tr></table> | Check current installation token settings. |
+| <table><tr><td colspan='2'>__[tokens_read](#tokensread)__</td></tr><tr><td>PEP8</td><td>[tokens_read](#tokensread)</td></tr></table> | Gets the details of one or more tokens by id. |
+| <table><tr><td colspan='2'>__[tokens_create](#tokenscreate)__</td></tr><tr><td>PEP8</td><td>[tokens_create](#tokenscreate)</td></tr></table> | Creates a token. |
+| <table><tr><td colspan='2'>__[tokens_delete](#tokensdelete)__</td></tr><tr><td>PEP8</td><td>[tokens_delete](#tokensdelete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
+| <table><tr><td colspan='2'>__[tokens_update](#tokensupdate)__</td></tr><tr><td>PEP8</td><td>[tokens_update](#tokensupdate)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
+| <table><tr><td colspan='2'>__[audit_events_query](#auditeventsquery)__</td></tr><tr><td>PEP8</td><td>[audit_events_query](#auditeventsquery)</td></tr></table> | Search for audit events by providing an FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[tokens_query](#tokensquery)__</td></tr><tr><td>PEP8</td><td>[tokens_query](#tokensquery)</td></tr></table> | Search for tokens by providing an FQL filter and paging details. |
 
 
 ### audit_events_read
@@ -63,6 +63,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("audit_events_read", ids=id_list)
 print(response)
+
 ```
 
 ### customer_settings_read
@@ -104,6 +105,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("customer_settings_read")
 print(response)
+
 ```
 
 ### tokens_read
@@ -152,6 +154,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_read", ids=id_list)
 print(response)
+
 ```
 
 ### tokens_create
@@ -204,6 +207,7 @@ BODY = {
 
 response = falcon.command("tokens_create", body=BODY)
 print(response)
+
 ```
 
 ### tokens_delete
@@ -251,6 +255,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_delete", ids=id_list)
 print(response)
+
 ```
 
 ### tokens_update
@@ -308,6 +313,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_update", body=BODY, ids=id_list)
 print(response)
+
 ```
 
 ### audit_events_query
@@ -366,6 +372,7 @@ PARAMS = {
 
 response = falcon.command("audit_events_query", parameters=PARAMS)
 print(response)
+
 ```
 
 ### tokens_query
@@ -424,5 +431,6 @@ PARAMS = {
 
 response = falcon.command("tokens_query", parameters=PARAMS)
 print(response)
+
 ```
 

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Malquery service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Uber class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 
 ## Table of Contents
 | Operation ID | Description |
@@ -70,6 +70,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 response = falcon.command("GetMalQueryQuotasV1")
 print(response)
+
 ```
 
 ### PostMalQueryFuzzySearchV1
@@ -140,6 +141,7 @@ BODY = {
 
 response = falcon.command("PostMalQueryFuzzySearchV1", body=BODY)
 print(response)
+
 ```
 
 ### GetMalQueryDownloadV1
@@ -169,9 +171,10 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_download(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_download(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -185,9 +188,10 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetMalQueryDownloadV1(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetMalQueryDownloadV1(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -201,8 +205,10 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetMalQueryDownloadV1", ids=id_list)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### GetMalQueryMetadataV1
@@ -266,6 +272,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetMalQueryMetadataV1", ids=id_list)
 print(response)
+
 ```
 
 ### GetMalQueryRequestV1
@@ -329,6 +336,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetMalQueryRequestV1", ids=id_list)
 print(response)
+
 ```
 
 ### GetMalQueryEntitiesSamplesFetchV1
@@ -358,9 +366,10 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_samples(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.get_samples(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -374,9 +383,10 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetMalQueryEntitiesSamplesFetchV1(ids=id_list)
-print(response)
+save_file = "some_file.ext"
 
+response = falcon.GetMalQueryEntitiesSamplesFetchV1(ids=id_list)
+open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
@@ -390,8 +400,10 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+save_file = "some_file.ext"
+
 response = falcon.command("GetMalQueryEntitiesSamplesFetchV1", ids=id_list)
-print(response)
+open(save_file, 'wb').write(response)
 ```
 
 ### PostMalQueryEntitiesSamplesMultidownloadV1
@@ -462,6 +474,7 @@ BODY = {
 
 response = falcon.command("PostMalQueryEntitiesSamplesMultidownloadV1", body=BODY)
 print(response)
+
 ```
 
 ### PostMalQueryExactSearchV1
@@ -532,6 +545,7 @@ BODY = {
 
 response = falcon.command("PostMalQueryExactSearchV1", body=BODY)
 print(response)
+
 ```
 
 ### PostMalQueryHuntV1
@@ -602,5 +616,6 @@ BODY = {
 
 response = falcon.command("PostMalQueryHuntV1", body=BODY)
 print(response)
+
 ```
 
