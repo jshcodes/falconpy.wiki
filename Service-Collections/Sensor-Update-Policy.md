@@ -44,7 +44,7 @@ Reveals an uninstall token for a specific device. To retrieve the bulk maintenan
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -62,7 +62,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -114,7 +114,7 @@ Retrieve available builds for use with Sensor Update Policies
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -128,7 +128,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -180,7 +180,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -199,7 +199,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -259,7 +259,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -277,7 +277,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -335,7 +335,7 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -353,7 +353,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -409,7 +409,7 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -427,7 +427,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -483,7 +483,7 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -501,7 +501,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -553,7 +553,7 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -569,7 +569,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -617,7 +617,7 @@ Create Sensor Update Policies by specifying details about the policy to create
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -635,7 +635,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -687,7 +687,7 @@ Delete a set of Sensor Update Policies by specifying their IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -703,7 +703,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -751,7 +751,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -769,7 +769,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -821,7 +821,7 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -837,7 +837,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -885,7 +885,7 @@ Create Sensor Update Policies by specifying details about the policy to create w
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -903,7 +903,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -955,7 +955,7 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -973,7 +973,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1029,7 +1029,7 @@ Search for members of a Sensor Update Policy in your environment by providing an
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1048,7 +1048,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1108,7 +1108,7 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1126,7 +1126,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policies import SensorUpdatePolicy
+from falconpy.sensor_update_policy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
