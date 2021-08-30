@@ -1,3 +1,6 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+
 # Basic Uber class usage
 The Uber class abstracts token administration allowing the developer to skip this step entirely if desired.
 > You will not authenticate until your first request to the API is made. If you check your authentication status,
