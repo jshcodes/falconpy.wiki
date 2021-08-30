@@ -29,10 +29,12 @@ The following definitions are utilized for terms used throughout this repository
 | PEP8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
 | PR | Shorthand abbreviation for _Pull Request_. |
 | Release | A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/). |
+| RTR | Shorthand abbreviation for _Real Time Response_. |
 | Service Class | A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. |
 | Uber Class | A standalone FalconPy class that provides a singular harness to every service collection within the CrowdStrike API. |
 | Unit test | A single test performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations. |
 | Unit testing / Unit test series | A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository. |
+| ZTA | Shorthand abbreviation for Zero Trust Assessment |
 
 ## Updates
 Is there a term referenced within this repository that you feel needs a definition?  Let us know by posting to our [discussion board](../discussions/categories/ideas)!
