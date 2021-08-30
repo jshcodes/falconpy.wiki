@@ -7,8 +7,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduledreportsget)__</td></tr><tr><td>PEP8</td><td>[get_reports](#scheduledreportsget)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
-| <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduledreportsquery)__</td></tr><tr><td>PEP8</td><td>[query_reports](#scheduledreportsquery)</td></tr></table> | Find all report IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduled_reports_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#scheduled_reports_get)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
+| <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduled_reports_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#scheduled_reports_query)</td></tr></table> | Find all report IDs matching the query with filter |
 
 
 ### scheduled_reports_get

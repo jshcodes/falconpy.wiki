@@ -7,14 +7,14 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[audit_events_read](#auditeventsread)__</td></tr><tr><td>PEP8</td><td>[audit_events_read](#auditeventsread)</td></tr></table> | Gets the details of one or more audit events by id. |
-| <table><tr><td colspan='2'>__[customer_settings_read](#customersettingsread)__</td></tr><tr><td>PEP8</td><td>[customer_settings_read](#customersettingsread)</td></tr></table> | Check current installation token settings. |
-| <table><tr><td colspan='2'>__[tokens_read](#tokensread)__</td></tr><tr><td>PEP8</td><td>[tokens_read](#tokensread)</td></tr></table> | Gets the details of one or more tokens by id. |
-| <table><tr><td colspan='2'>__[tokens_create](#tokenscreate)__</td></tr><tr><td>PEP8</td><td>[tokens_create](#tokenscreate)</td></tr></table> | Creates a token. |
-| <table><tr><td colspan='2'>__[tokens_delete](#tokensdelete)__</td></tr><tr><td>PEP8</td><td>[tokens_delete](#tokensdelete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
-| <table><tr><td colspan='2'>__[tokens_update](#tokensupdate)__</td></tr><tr><td>PEP8</td><td>[tokens_update](#tokensupdate)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| <table><tr><td colspan='2'>__[audit_events_query](#auditeventsquery)__</td></tr><tr><td>PEP8</td><td>[audit_events_query](#auditeventsquery)</td></tr></table> | Search for audit events by providing an FQL filter and paging details. |
-| <table><tr><td colspan='2'>__[tokens_query](#tokensquery)__</td></tr><tr><td>PEP8</td><td>[tokens_query](#tokensquery)</td></tr></table> | Search for tokens by providing an FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[audit_events_read](#audit_events_read)__</td></tr><tr><td>PEP8</td><td>[audit_events_read](#audit_events_read)</td></tr></table> | Gets the details of one or more audit events by id. |
+| <table><tr><td colspan='2'>__[customer_settings_read](#customer_settings_read)__</td></tr><tr><td>PEP8</td><td>[customer_settings_read](#customer_settings_read)</td></tr></table> | Check current installation token settings. |
+| <table><tr><td colspan='2'>__[tokens_read](#tokens_read)__</td></tr><tr><td>PEP8</td><td>[tokens_read](#tokens_read)</td></tr></table> | Gets the details of one or more tokens by id. |
+| <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
+| <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
+| <table><tr><td colspan='2'>__[tokens_update](#tokens_update)__</td></tr><tr><td>PEP8</td><td>[tokens_update](#tokens_update)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
+| <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing an FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing an FQL filter and paging details. |
 
 
 ### audit_events_read

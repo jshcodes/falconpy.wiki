@@ -7,25 +7,25 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[get_patterns](#getpatterns)__</td></tr><tr><td>PEP8</td><td>[get_patterns](#getpatterns)</td></tr></table> | Get pattern severities by ID. |
-| <table><tr><td colspan='2'>__[get_platformsMixin0](#getplatformsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_platforms](#getplatformsmixin0)</td></tr></table> | Get platforms by ID. |
-| <table><tr><td colspan='2'>__[get_rule_groupsMixin0](#getrulegroupsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#getrulegroupsmixin0)</td></tr></table> | Get rule groups by ID. |
-| <table><tr><td colspan='2'>__[create_rule_groupMixin0](#createrulegroupmixin0)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#createrulegroupmixin0)</td></tr></table> | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
-| <table><tr><td colspan='2'>__[delete_rule_groupsMixin0](#deleterulegroupsmixin0)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#deleterulegroupsmixin0)</td></tr></table> | Delete rule groups by ID. |
-| <table><tr><td colspan='2'>__[update_rule_groupMixin0](#updaterulegroupmixin0)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#updaterulegroupmixin0)</td></tr></table> | Update a rule group. The following properties can be modified: name, description, enabled. |
-| <table><tr><td colspan='2'>__[get_rule_types](#getruletypes)__</td></tr><tr><td>PEP8</td><td>[get_rule_types](#getruletypes)</td></tr></table> | Get rule types by ID. |
-| <table><tr><td colspan='2'>__[get_rules_get](#getrulesget)__</td></tr><tr><td>PEP8</td><td>[get_rules_get](#getrulesget)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. |
-| <table><tr><td colspan='2'>__[get_rulesMixin0](#getrulesmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rules](#getrulesmixin0)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
-| <table><tr><td colspan='2'>__[create_rule](#createrule)__</td></tr><tr><td>PEP8</td><td>[create_rule](#createrule)</td></tr></table> | Create a rule within a rule group. Returns the rule. |
-| <table><tr><td colspan='2'>__[delete_rules](#deleterules)__</td></tr><tr><td>PEP8</td><td>[delete_rules](#deleterules)</td></tr></table> | Delete rules from a rule group by ID. |
-| <table><tr><td colspan='2'>__[update_rules](#updaterules)__</td></tr><tr><td>PEP8</td><td>[update_rules](#updaterules)</td></tr></table> | Update rules within a rule group. Return the updated rules. |
+| <table><tr><td colspan='2'>__[get_patterns](#get_patterns)__</td></tr><tr><td>PEP8</td><td>[get_patterns](#get_patterns)</td></tr></table> | Get pattern severities by ID. |
+| <table><tr><td colspan='2'>__[get_platformsMixin0](#get_platformsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_platforms](#get_platformsmixin0)</td></tr></table> | Get platforms by ID. |
+| <table><tr><td colspan='2'>__[get_rule_groupsMixin0](#get_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#get_rule_groupsmixin0)</td></tr></table> | Get rule groups by ID. |
+| <table><tr><td colspan='2'>__[create_rule_groupMixin0](#create_rule_groupmixin0)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#create_rule_groupmixin0)</td></tr></table> | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
+| <table><tr><td colspan='2'>__[delete_rule_groupsMixin0](#delete_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#delete_rule_groupsmixin0)</td></tr></table> | Delete rule groups by ID. |
+| <table><tr><td colspan='2'>__[update_rule_groupMixin0](#update_rule_groupmixin0)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#update_rule_groupmixin0)</td></tr></table> | Update a rule group. The following properties can be modified: name, description, enabled. |
+| <table><tr><td colspan='2'>__[get_rule_types](#get_rule_types)__</td></tr><tr><td>PEP8</td><td>[get_rule_types](#get_rule_types)</td></tr></table> | Get rule types by ID. |
+| <table><tr><td colspan='2'>__[get_rules_get](#get_rules_get)__</td></tr><tr><td>PEP8</td><td>[get_rules_get](#get_rules_get)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. |
+| <table><tr><td colspan='2'>__[get_rulesMixin0](#get_rulesmixin0)__</td></tr><tr><td>PEP8</td><td>[get_rules](#get_rulesmixin0)</td></tr></table> | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
+| <table><tr><td colspan='2'>__[create_rule](#create_rule)__</td></tr><tr><td>PEP8</td><td>[create_rule](#create_rule)</td></tr></table> | Create a rule within a rule group. Returns the rule. |
+| <table><tr><td colspan='2'>__[delete_rules](#delete_rules)__</td></tr><tr><td>PEP8</td><td>[delete_rules](#delete_rules)</td></tr></table> | Delete rules from a rule group by ID. |
+| <table><tr><td colspan='2'>__[update_rules](#update_rules)__</td></tr><tr><td>PEP8</td><td>[update_rules](#update_rules)</td></tr></table> | Update rules within a rule group. Return the updated rules. |
 | <table><tr><td colspan='2'>__[validate](#validate)__</td></tr><tr><td>PEP8</td><td>[validate](#validate)</td></tr></table> | Validates field values and checks for matches if a test string is provided. |
-| <table><tr><td colspan='2'>__[query_patterns](#querypatterns)__</td></tr><tr><td>PEP8</td><td>[query_patterns](#querypatterns)</td></tr></table> | Get all pattern severity IDs. |
-| <table><tr><td colspan='2'>__[query_platformsMixin0](#queryplatformsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_platforms](#queryplatformsmixin0)</td></tr></table> | Get all platform IDs. |
-| <table><tr><td colspan='2'>__[query_rule_groups_full](#queryrulegroupsfull)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups_full](#queryrulegroupsfull)</td></tr></table> | Find all rule groups matching the query with optional filter. |
-| <table><tr><td colspan='2'>__[query_rule_groupsMixin0](#queryrulegroupsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#queryrulegroupsmixin0)</td></tr></table> | Finds all rule group IDs matching the query with optional filter. |
-| <table><tr><td colspan='2'>__[query_rule_types](#queryruletypes)__</td></tr><tr><td>PEP8</td><td>[query_rule_types](#queryruletypes)</td></tr></table> | Get all rule type IDs. |
-| <table><tr><td colspan='2'>__[query_rulesMixin0](#queryrulesmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queryrulesmixin0)</td></tr></table> | Finds all rule IDs matching the query with optional filter. |
+| <table><tr><td colspan='2'>__[query_patterns](#query_patterns)__</td></tr><tr><td>PEP8</td><td>[query_patterns](#query_patterns)</td></tr></table> | Get all pattern severity IDs. |
+| <table><tr><td colspan='2'>__[query_platformsMixin0](#query_platformsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_platforms](#query_platformsmixin0)</td></tr></table> | Get all platform IDs. |
+| <table><tr><td colspan='2'>__[query_rule_groups_full](#query_rule_groups_full)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups_full](#query_rule_groups_full)</td></tr></table> | Find all rule groups matching the query with optional filter. |
+| <table><tr><td colspan='2'>__[query_rule_groupsMixin0](#query_rule_groupsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#query_rule_groupsmixin0)</td></tr></table> | Finds all rule group IDs matching the query with optional filter. |
+| <table><tr><td colspan='2'>__[query_rule_types](#query_rule_types)__</td></tr><tr><td>PEP8</td><td>[query_rule_types](#query_rule_types)</td></tr></table> | Get all rule type IDs. |
+| <table><tr><td colspan='2'>__[query_rulesMixin0](#query_rulesmixin0)__</td></tr><tr><td>PEP8</td><td>[query_rules](#query_rulesmixin0)</td></tr></table> | Finds all rule IDs matching the query with optional filter. |
 
 
 ### get_patterns

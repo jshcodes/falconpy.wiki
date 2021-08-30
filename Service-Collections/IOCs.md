@@ -17,7 +17,7 @@
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <table><tr><td colspan='2'>__[QueryIOCs](#queryiocs)__</td></tr><tr><td>PEP8</td><td>[query_iocs](#queryiocs)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
-| <table><tr><td colspan='2'>__[entities_processes](#entitiesprocesses)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entitiesprocesses)</td></tr></table> | For the provided ProcessID retrieve the process details |
+| <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 
 ### DevicesCount

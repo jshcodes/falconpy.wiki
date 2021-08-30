@@ -7,26 +7,26 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregate_events](#aggregateevents)__</td></tr><tr><td>PEP8</td><td>[aggregate_events](#aggregateevents)</td></tr></table> | Aggregate events for customer |
-| <table><tr><td colspan='2'>__[aggregate_policy_rules](#aggregatepolicyrules)__</td></tr><tr><td>PEP8</td><td>[aggregate_policy_rules](#aggregatepolicyrules)</td></tr></table> | Aggregate rules within a policy for customer |
-| <table><tr><td colspan='2'>__[aggregate_rule_groups](#aggregaterulegroups)__</td></tr><tr><td>PEP8</td><td>[aggregate_rule_groups](#aggregaterulegroups)</td></tr></table> | Aggregate rule groups for customer |
-| <table><tr><td colspan='2'>__[aggregate_rules](#aggregaterules)__</td></tr><tr><td>PEP8</td><td>[aggregate_rules](#aggregaterules)</td></tr></table> | Aggregate rules for customer |
-| <table><tr><td colspan='2'>__[get_events](#getevents)__</td></tr><tr><td>PEP8</td><td>[get_events](#getevents)</td></tr></table> | Get events entities by ID and optionally version |
-| <table><tr><td colspan='2'>__[get_firewall_fields](#getfirewallfields)__</td></tr><tr><td>PEP8</td><td>[get_firewall_fields](#getfirewallfields)</td></tr></table> | Get the firewall field specifications by ID |
-| <table><tr><td colspan='2'>__[get_platforms](#getplatforms)__</td></tr><tr><td>PEP8</td><td>[get_platforms](#getplatforms)</td></tr></table> | Get platforms by ID, e.g., windows or mac or droid |
-| <table><tr><td colspan='2'>__[get_policy_containers](#getpolicycontainers)__</td></tr><tr><td>PEP8</td><td>[get_policy_containers](#getpolicycontainers)</td></tr></table> | Get policy container entities by policy ID |
-| <table><tr><td colspan='2'>__[update_policy_container](#updatepolicycontainer)__</td></tr><tr><td>PEP8</td><td>[update_policy_container](#updatepolicycontainer)</td></tr></table> | Update an identified policy container |
-| <table><tr><td colspan='2'>__[get_rule_groups](#getrulegroups)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#getrulegroups)</td></tr></table> | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
-| <table><tr><td colspan='2'>__[create_rule_group](#createrulegroup)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#createrulegroup)</td></tr></table> | Create new rule group on a platform for a customer with a name and description, and return the ID |
-| <table><tr><td colspan='2'>__[delete_rule_groups](#deleterulegroups)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#deleterulegroups)</td></tr></table> | Delete rule group entities by ID |
-| <table><tr><td colspan='2'>__[update_rule_group](#updaterulegroup)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#updaterulegroup)</td></tr></table> | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
-| <table><tr><td colspan='2'>__[get_rules](#getrules)__</td></tr><tr><td>PEP8</td><td>[get_rules](#getrules)</td></tr></table> | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
-| <table><tr><td colspan='2'>__[query_events](#queryevents)__</td></tr><tr><td>PEP8</td><td>[query_events](#queryevents)</td></tr></table> | Find all event IDs matching the query with filter |
-| <table><tr><td colspan='2'>__[query_firewall_fields](#queryfirewallfields)__</td></tr><tr><td>PEP8</td><td>[query_firewall_fields](#queryfirewallfields)</td></tr></table> | Get the firewall field specification IDs for the provided platform |
-| <table><tr><td colspan='2'>__[query_platforms](#queryplatforms)__</td></tr><tr><td>PEP8</td><td>[query_platforms](#queryplatforms)</td></tr></table> | Get the list of platform names |
-| <table><tr><td colspan='2'>__[query_policy_rules](#querypolicyrules)__</td></tr><tr><td>PEP8</td><td>[query_policy_rules](#querypolicyrules)</td></tr></table> | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
-| <table><tr><td colspan='2'>__[query_rule_groups](#queryrulegroups)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#queryrulegroups)</td></tr></table> | Find all rule group IDs matching the query with filter |
-| <table><tr><td colspan='2'>__[query_rules](#queryrules)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queryrules)</td></tr></table> | Find all rule IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[aggregate_events](#aggregate_events)__</td></tr><tr><td>PEP8</td><td>[aggregate_events](#aggregate_events)</td></tr></table> | Aggregate events for customer |
+| <table><tr><td colspan='2'>__[aggregate_policy_rules](#aggregate_policy_rules)__</td></tr><tr><td>PEP8</td><td>[aggregate_policy_rules](#aggregate_policy_rules)</td></tr></table> | Aggregate rules within a policy for customer |
+| <table><tr><td colspan='2'>__[aggregate_rule_groups](#aggregate_rule_groups)__</td></tr><tr><td>PEP8</td><td>[aggregate_rule_groups](#aggregate_rule_groups)</td></tr></table> | Aggregate rule groups for customer |
+| <table><tr><td colspan='2'>__[aggregate_rules](#aggregate_rules)__</td></tr><tr><td>PEP8</td><td>[aggregate_rules](#aggregate_rules)</td></tr></table> | Aggregate rules for customer |
+| <table><tr><td colspan='2'>__[get_events](#get_events)__</td></tr><tr><td>PEP8</td><td>[get_events](#get_events)</td></tr></table> | Get events entities by ID and optionally version |
+| <table><tr><td colspan='2'>__[get_firewall_fields](#get_firewall_fields)__</td></tr><tr><td>PEP8</td><td>[get_firewall_fields](#get_firewall_fields)</td></tr></table> | Get the firewall field specifications by ID |
+| <table><tr><td colspan='2'>__[get_platforms](#get_platforms)__</td></tr><tr><td>PEP8</td><td>[get_platforms](#get_platforms)</td></tr></table> | Get platforms by ID, e.g., windows or mac or droid |
+| <table><tr><td colspan='2'>__[get_policy_containers](#get_policy_containers)__</td></tr><tr><td>PEP8</td><td>[get_policy_containers](#get_policy_containers)</td></tr></table> | Get policy container entities by policy ID |
+| <table><tr><td colspan='2'>__[update_policy_container](#update_policy_container)__</td></tr><tr><td>PEP8</td><td>[update_policy_container](#update_policy_container)</td></tr></table> | Update an identified policy container |
+| <table><tr><td colspan='2'>__[get_rule_groups](#get_rule_groups)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#get_rule_groups)</td></tr></table> | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
+| <table><tr><td colspan='2'>__[create_rule_group](#create_rule_group)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#create_rule_group)</td></tr></table> | Create new rule group on a platform for a customer with a name and description, and return the ID |
+| <table><tr><td colspan='2'>__[delete_rule_groups](#delete_rule_groups)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#delete_rule_groups)</td></tr></table> | Delete rule group entities by ID |
+| <table><tr><td colspan='2'>__[update_rule_group](#update_rule_group)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#update_rule_group)</td></tr></table> | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| <table><tr><td colspan='2'>__[get_rules](#get_rules)__</td></tr><tr><td>PEP8</td><td>[get_rules](#get_rules)</td></tr></table> | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| <table><tr><td colspan='2'>__[query_events](#query_events)__</td></tr><tr><td>PEP8</td><td>[query_events](#query_events)</td></tr></table> | Find all event IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[query_firewall_fields](#query_firewall_fields)__</td></tr><tr><td>PEP8</td><td>[query_firewall_fields](#query_firewall_fields)</td></tr></table> | Get the firewall field specification IDs for the provided platform |
+| <table><tr><td colspan='2'>__[query_platforms](#query_platforms)__</td></tr><tr><td>PEP8</td><td>[query_platforms](#query_platforms)</td></tr></table> | Get the list of platform names |
+| <table><tr><td colspan='2'>__[query_policy_rules](#query_policy_rules)__</td></tr><tr><td>PEP8</td><td>[query_policy_rules](#query_policy_rules)</td></tr></table> | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
+| <table><tr><td colspan='2'>__[query_rule_groups](#query_rule_groups)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#query_rule_groups)</td></tr></table> | Find all rule group IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[query_rules](#query_rules)__</td></tr><tr><td>PEP8</td><td>[query_rules](#query_rules)</td></tr></table> | Find all rule IDs matching the query with filter |
 
 
 ### aggregate_events
