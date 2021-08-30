@@ -3,15 +3,41 @@ The Uber class abstracts token administration allowing the developer to skip thi
 > You will not authenticate until your first request to the API is made. If you check your authentication status,
 your token or your token_expiration before doing so, the results will be __False__.
 
+The Uber class supports `Direct Authentication` and `Credential Authentication`.
+
+### Direct Authentication
+This also works for the Uber Class.
 ```python
-from falconpy import api_complete as FalconSDK
-falcon = FalconSDK.APIHarness(creds={
-        'client_id': falcon_client_id,
-        'client_secret': falcon_client_secret
-    }
-)
-account_list = falcon.command(action="QueryAWSAccounts", parameters={ "limit" : "100" })
+from falconpy.api_complete import APIHarness
+
+auth = APIHarness(client_id="CLIENT_ID_HERE",
+                  client_secret="CLIENT_SECRET_HERE"
+                  )
+
+PARAMS = {"limit": 100}
+
+account_list = falcon.command(action="QueryAWSAccounts", parameters=PARAMS)
+
 print(account_list)
+# Only de-auth when you are done interacting with the API
+falcon.deauthenticate()
+```
+
+### Credential Authentication
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(creds={
+            'client_id': falcon_client_id,
+            'client_secret': falcon_client_secret
+            })
+
+PARAMS = {"limit": 100}
+
+account_list = falcon.command(action="QueryAWSAccounts", parameters=PARAMS)
+
+print(account_list)
+# Only de-auth when you are done interacting with the API
 falcon.deauthenticate()
 ```
 
@@ -100,13 +126,13 @@ falcon.deauthenticate()
 
 Authorization status and the token are still available via the Uber class as constants.
 ```python
-from falconpy import api_complete as FalconSDK
-falcon = FalconSDK.APIHarness(creds={
-        'client_id': falcon_client_id,
-        'client_secret': falcon_client_secret
-    }
-)
+from falconpy.api_complete import APIHarness
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE"
+                    )
+
 falcon.authenticate()
+
 if falcon.authenticated:
     print(falcon.token)
 ```

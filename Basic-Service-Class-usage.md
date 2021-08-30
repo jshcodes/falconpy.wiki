@@ -1,63 +1,70 @@
 # Basic Service Class usage
 Service Classes support multiple methods of authentication depending on the needs of your solution.
++ [Direct Authentication](#direct-authentication)
 + [Credential Authentication](#credential-authentication)
 + [Object Authentcation](#object-authentication)
 + [Legacy Authentication](#legacy-authentication)
 - [Example Results](#example-result)
 
+## Direct Authentication
+Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
+```python
+from falconpy.cloud_connect_aws import CloudConnectAWS
+auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                       client_secret="CLIENT_SECRET_HERE"
+                       )
+```
+
 ## Credential Authentication
 Credential Authentication allows you to pass your credentials directly to the Service Class when you create it.
 ```python
-from falconpy import cloud_connect_aws as FalconAWS
-authorization = FalconAWS.Cloud_Connect_AWS(creds={
+from falconpy.cloud_connect_aws import CloudConnectAWS
+auth = CloudConnectAWS(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
-    }
-)
+    })
 ```
 
 ## Object Authentication
 Object Authentication allows you to create an instance of the OAuth2 Service Class, authenticate, and then use
 this object to interact with other API service collections.
 ```python
-from falconpy import oauth2 as FalconAuth
-from falconpy import cloud_connect_aws as FalconAWS
-authorization = FalconAuth.OAuth2(creds={
+from falconpy.oauth2 import OAuth2
+from falconpy.cloud_connect_aws import CloudConnectAWS
+authorization = OAuth2(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
-    }
-)
-falcon = FalconAWS.Cloud_Connect_AWS(auth_object=authorization)
+    })
+falcon = CloudConnectAWS(auth_object=authorization)
 ```
 
 ## Legacy Authentication
 In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token.
 ```python
-from falconpy import oauth2 as FalconAuth
-from falconpy import cloud_connect_aws as FalconAWS   
-authorization = FalconAuth.OAuth2(creds={
+from falconpy.oauth2 import OAuth2
+from falconpy.cloud_connect_aws import CloudConnectAWS
+authorization = OAuth2(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
-    }
-)
+    })
 try:
     token = authorization.token()["body"]["access_token"]
-    falcon = FalconAWS.Cloud_Connect_AWS(access_token=token)
+    falcon = CloudConnectAWS(access_token=token)
 
 except:
     token = False
+    # Failure handling here
 ```
 
 ## Performing a request
-Once you have provided your API credentials (and authenticated if necessary)
-you are ready to interact with different API service collections.
+Once you have provided your API credentials (and authenticated if necessary) you are ready to interact with different API service collections.
 
-> This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike 
-> Falcon OAuth2 API regarding Amazon Web Service deployments.
+> This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike Falcon OAuth2 API regarding Amazon Web Service deployments.
 
 
 ```python
-account_list = falcon.QueryAWSAccounts(parameters={ "limit" : "100" })
+# You can use PEP8 or Operation ID syntax for this call
+account_list = falcon.query_aws_accounts(limit=100)
 print(account_list)
 ```
 
