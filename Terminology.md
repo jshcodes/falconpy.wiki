@@ -4,7 +4,7 @@ The following definitions are utilized for terms used throughout this repository
 | Term | Definition |
 | :--- | :--- |
 | Base URL | The base address used for API requests.<BR/>_**Example**: https://api.crowdstrike.com_ |
-| Bleeding Edge | A pre-release version of FalconPy available on the [test python index](https://test.pypi.org/project/crowdstrike-falconpy/). |
+| Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
 | Class | In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small> |
 | Endpoint | A URL target used to perform a specific API operation. |
 | Endpoint Module | The sub-module within FalconPy that contains definitions for every endpoint within the CrowdStrike API. |
