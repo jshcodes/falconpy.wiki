@@ -9,10 +9,10 @@
 | [Host Group](#Host-Group) | [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) |
 | [IOA Exclusions](#IOA-Exclusions) | [IOC](#IOC) | [IOCs](#IOCs) | [Installation Tokens](#Installation-Tokens) |
 | [Intel](#Intel) | [Kubernetes Protection](#Kubernetes-Protection) | [Malquery](#Malquery) | [ML Exclusions](#ML-Exclusions) |
-| [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policies](#Prevention-Policies) |
+| [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policy](#Prevention-Policy) |
 | [Quarantine](#Quarantine) | [Quick Scan](#Quick-Scan) | [Real Time Response](#Real-Time-Response) | [Real Time Response Admin](#Real-Time-Response-Admin) |
 | [Recon](#Recon) | [Report Executions](#Report-Executions) | [Response Policies](#Response-Policies) | [Sample Uploads](#Sample-Uploads) |
-| [Scheduled Reports](#Scheduled-Reports) | [Sensor Download](#Sensor-Download) | [Sensor Update Policies](#Sensor-Update-Policies) | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) |
+| [Scheduled Reports](#Scheduled-Reports) | [Sensor Download](#Sensor-Download) | [Sensor Update Policy](#Sensor-Update-Policy) | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) |
 | [Spotlight Vulnerabilities](#Spotlight-Vulnerabilities) | [User Management](#User-Management) | [Zero Trust Assessment](#Zero-Trust-Assessment) | |
 
 
