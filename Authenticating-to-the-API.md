@@ -4,12 +4,14 @@
 # Authenticating to the API
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
-> The Uber class only supports `Credential Authentication` and `Direct Authentication`.
+> These examples only focus on authentication. Review [Environment Configuration](Environment-Configuration) for details regarding other keywords that can be specified during object creation to customize functionality for your environment.
 
 * [Direct Authentication](#direct-authentication)
 * [Credential Authentication](#credential-authentication)
 * [Object Authentication](#object-authentication)
 * [Legacy Authentication](#legacy-authentication)
+
+> <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
 
 ## Direct Authentication
 As of [version 0.6.2](../releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
