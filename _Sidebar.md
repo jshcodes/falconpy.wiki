@@ -9,9 +9,9 @@
     + [Service Class usage basics](Basic-Service-Class-usage)
     + [Uber Class usage basics](Basic-Uber-Class-usage)
 * __API Operations__
+    + [Overview](Operations)
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
-    + [Overview](Operations)
 * __Service Collections__
     + [Cloud Connect AWS](Cloud-Connect-AWS)
     + [CPSM Registration](CSPM-Registration)
