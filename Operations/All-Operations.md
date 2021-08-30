@@ -1,6 +1,6 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
-# Alphabetical list of all CrowdStrike OAuth2 API operations
+# Alphabetical list of all CrowdStrike API operations
 | Operation ID | Service Collection | Description |
 | :--- | :--- | :--- |
 | <a href='quarantine#ActionUpdateCount' title='ActionUpdateCount'>ActionUpdateCount</a> | Quarantine | Returns count of potentially affected quarantined files for each action. |
