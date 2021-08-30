@@ -7,10 +7,10 @@ There are multiple types of payloads that are consumed by CrowdStrike API endpoi
 + [Query string](#Query-string-payloads)
     - [Parameter Abstraction](#Parameter-Abstraction)
 + [Form data](#Form-data-payloads)
-+ [Headers](#Header-payloads)
 + [File data](#File-data-payloads)
     - [Raw file data](#Raw-file-data)
     - [File arrays](#File-arrays)
+* [Headers](#Customizing-headers)
 
 ## Body payloads
 Body payloads are typically used for __PATCH__, __POST__, __PUT__ and __UPDATE__ operations, but this is not a hard restriction. They are either JSON formatted or binary depending on the endpoint.
@@ -113,27 +113,6 @@ print(response)
 
 ```
 
-## Header payloads
-Custom header payloads can be used with any endpoint and any HTTP method. Most operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Typically custom header payloads are used to specify content type, but can be used for other purposes.
-
-#### Example
-```python
-from falconpy.falconx_sandbox import FalconXSandbox
-
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
-                        )
-
-HEADERS = {
-    "Accept-Encoding": "gzip"
-}
-
-save_file = "downloaded.gz"
-
-response = falcon.get_artifacts(id="123456", name="testfile.gz", headers=HEADERS)
-open(save_file, 'wb').write(response)
-```
-
 ## File data payloads
 There are two types of file data payloads, raw file data and file arrays.
 
@@ -194,4 +173,25 @@ response = falcon.create_scripts(data=PAYLOAD, files=file_upload)
 print(response)
 
 
+```
+
+## Customizing headers
+Custom headers can be used with any endpoint and any HTTP method. Most operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Typically custom headers are used to specify content type, but can be used for other payload delivery purposes.
+
+#### Example
+```python
+from falconpy.falconx_sandbox import FalconXSandbox
+
+falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
+                        client_secret="API_CLIENT_SECRET_HERE"
+                        )
+
+HEADERS = {
+    "Accept-Encoding": "gzip"
+}
+
+save_file = "downloaded.gz"
+
+response = falcon.get_artifacts(id="123456", name="testfile.gz", headers=HEADERS)
+open(save_file, 'wb').write(response)
 ```
