@@ -1,39 +1,69 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
+
 # Authenticating to the API
-FalconPy is designed to make authentication and token management easy
-and supports multiple methods of providing your API credentials.
+FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
-> The Uber class only supports `Credential Authentication`.
+> The Uber class only supports `Credential Authentication` and `Direct Authentication`.
 
+* [Direct Authentication](#direct-authentication)
 * [Credential Authentication](#credential-authentication)
 * [Object Authentication](#object-authentication)
 * [Legacy Authentication](#legacy-authentication)
 
+## Direct Authentication
+As of [version 0.6.2](../releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
++ This method is supported in Service Classes and the Uber Class.
++ You do not need to call the `authenticate()` method before making your first request.
++ Your token and your authentication status will not be valid / True until the first request is made.
+### Service Class Example (Hosts)
+```python
+from falconpy.hosts import Hosts
+
+falcon = Hosts(client_id="CLIENT_ID_HERE",
+               client_secret="CLIENT_SECRET_HERE"
+               )
+
+# You can use PEP8 or Operation ID syntax for this call
+response = falcon.query_devices_by_filter()
+```
+
+### Uber Class Example (Hosts)
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command('QueryDevicesByFilter')
+print(response)
+```
+
 ## Credential Authentication
-As of [version 0.4.0](../releases/tag/v0.4.0), `Credential Authentication` is the standard method used for authenticating.
-+ This method is supported in Service Classes and the Uber class.
++ This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
 
 ### Service Class Example (Cloud Connect AWS)
 ```python
-from falconpy import cloud_connect_aws as FalconAWS
+from falconpy.cloud_connect_aws import CloudConnectAWS
 
-falcon = FalconAWS.Cloud_Connect_AWS(creds={
+falcon = CloudConnectAWS(creds={
      'client_id': falcon_client_id,
      'client_secret': falcon_client_secret
 })
 
+# You can use PEP8 or Operation ID syntax for this call
 response = falcon.QueryAWSAccounts()
 print(response)
 ```
 
 ### Uber Class Example (Cloud Connect AWS)
 ```python
-from falconpy import api_complete as FalconSDK
+from falconpy.api_complete import APIHarness
 
-falcon = FalconSDK.APIHarness(creds={
+falcon = APIHarness(creds={
       'client_id': falcon_client_id,
       'client_secret': falcon_client_secret
    }
@@ -44,34 +74,35 @@ print(response)
 ```
 
 ## Object Authentication
-`Object Authentication` allows you to authenticate to the API, and then pass the returned
-authentication object to other Service Classes, allowing developers to easily authenticate
-to multiple API service collection with the same token.
+`Object Authentication` allows you to authenticate to the API, and then pass the returned authentication object to other Service Classes, allowing developers to easily authenticate to multiple API service collection with the same token.
 + Object Authentication is only supported in __Service Classes__.
 
 ### Example (Cloud Connect AWS and Detects)
 ```python
 
-from falconpy import oauth2 as FalconAuth
-from falconpy import cloud_connect_aws as FalconAWS
+from falconpy.oauth2  import OAuth2
+from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy.detects import Detects
 
-auth = FalconAuth.OAuth2(creds={
-        'client_id': client_id,
-        'client_secret': client_secret
-    }
-)
+# You may also use Credential Authentication to
+# create the instance of the authentication object
+auth = OAuth2(client_id="CLIENT_ID_HERE",
+              client_secret="CLIENT_SECRET_HERE"
+              )
 
-falconAWS = FalconAWS.Cloud_Connect_AWS(auth_object=auth)
-print(json.dumps(falconAWS.QueryAWSAccounts(), indent=4))
+# The auth object is then passed when instantiating
+# subsequent Service Class objects
+falcon_aws = CloudConnectAWS(auth_object=auth)
+falcon_detects = Detects(auth_object=auth)
 
-falconDetects = FalconDetects.Detects(auth_object=auth)
-print(json.dumps(falconDetects.QueryDetects(), indent=4))
+# You can use PEP8 or Operation ID syntax for these calls
+print(falcon_aws.query_aws_accounts())
+print(falcon_detects.query_detects())
 ```
 
 ## Legacy Authentication
 Prior to [version 0.4.0](../releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
-This method authenticates by providing the token directly to the Service Class and requires
-the developer to handle authentication using the [OAuth2](oauth2) Service Class.
+This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 + Legacy Authentication is only supported in __Service Classes__.
 + This method of authentication **does not** support automatic token refresh.
 + This method of authentication __cannot__ automatically authenticate your first request.
@@ -79,22 +110,24 @@ the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 
 ### Example (FalconX Sandbox)
 ```python
-from falconpy import oauth2 as FalconAuth
-from falconpy import falconx_sandbox as FalconX
+from falconpy.oauth2 import OAuth2
+from falconpy.falconx_sandbox import FalconXSandbox
 
-authorization = FalconAuth.OAuth2(creds={
-     'client_id': falcon_client_id,
-     'client_secret': falcon_client_secret
-})
+# You may also use Credential Authentication to
+# create the instance of the authentication object
+auth = OAuth2(client_id="CLIENT_ID_HERE",
+              client_secret="CLIENT_SECRET_HERE"
+              )
 
 try:
-     token = authorization.token()['body']['access_token']
+     token = auth.token()['body']['access_token']
 except:
      token = False
 
 if token:
-    falcon = FalconX.FalconX_Sandbox(access_token=token)
+    falcon = FalconX_Sandbox(access_token=token)
 
+    # You can use PEP8 or Operation ID syntax for this call
     response = falcon.QueryReports()
     print(response)
 
