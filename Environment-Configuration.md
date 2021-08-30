@@ -1,7 +1,7 @@
 # Environment Configuration
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
-> These keywords may be mixed in any order or combination when creating an instance of the class. You will still need to provide authentication details based upon your selected [authentication method](Authentication-to-the-API).
+> These keywords may be mixed in any order or combination when creating an instance of the class. You will still need to provide authentication details based upon your selected [authentication method](Authenticating-to-the-API).
 
 | Name | Data type | Description |
 | :--- | :--- | :--- |
