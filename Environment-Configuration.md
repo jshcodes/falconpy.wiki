@@ -1,0 +1,179 @@
+# Environment Configuration
+The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
+
+> These keywords may be mixed in any order or combination when creating an instance of the class. You will still need to provide authentication details based upon your selected [authentication method](Authentication-to-the-API).
+
+| Name | Data type | Description |
+| :--- | :--- | :--- |
+| [`base_url`](#Base-URL) | String | The CrowdStrike base address target for API operations performed using this class.<BR/><BR/>Defaults to **_https://api.crowdstrike.com_**. |
+| [`proxy`](#Proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
+| [`ssl_verify`](#SSL-Verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
+| [`timeout`](#Timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
+
+## Usage examples
+Simple examples of these keywords being used to configure an environment.
+
+### Base URL
+The base_url keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
+
+> When not specified, the base_url keyword defaults to __https://api.crowdstrike.com__ (US-1) when creating an instance of any class.
+
+#### Service Class example
+```python
+from falconpy.recon import Recon
+
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE",
+               base_url="https://api.eu-1.crowdstrike.com"
+               )
+
+response = falcon.query_rules(limit=100, q="search-string")
+print(response)
+```
+
+#### Uber Class example
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    base_url="https://api.eu-1.crowdstrike.com"
+                    )
+PARAMS = {
+    "limit": 100,
+    "q": "search-string"
+}
+
+result = falcon.command("QueryRulesV1", parameters=PARAMS)
+print(result)
+```
+
+
+### Proxy
+For scenarios where you wish to route API request traffic through a proxy, or list of proxies, the _proxy_ keyword may be utilized.
+
+#### Service Class example
+```python
+from falconpy.detects import Detects
+
+falcon = Detects(client_id="CLIENT_ID_HERE",
+                 client_secret="CLIENT_SECRET_HERE",
+                 proxy={"http": "http://myproxy:8888",
+                        "https": "http://myotherproxy:8080"
+                        }
+                 )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.query_detects()
+print(result)
+```
+
+#### Uber Class example
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    proxy={"http": "http://myproxy:8888",
+                           "https": "http://myotherproxy:8080"
+                           }
+                    )
+
+result = falcon.command("QueryDetects")
+print(result)
+```
+
+### SSL Verify
+For environments where SSL verification cannot be performed at the application layer, you may disable SSL verification when creating your instance of the class.
+
+> When not specifically disabled, SSL Verification defaults to __True__ when creating an instance of any class.
+
+#### Service Class example
+```python
+from falconpy.hosts import Hosts
+
+falcon = Hosts(client_id="CLIENT_ID_HERE",
+               client_secret="CLIENT_SECRET_HERE",
+               ssl_verify=False
+               )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.query_devices_by_filter()
+print(result)
+```
+
+#### Uber Class example
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    ssl_verify=False
+                    )
+
+result = falcon.command("QueryDevicesByFilter")
+print(result)
+```
+
+### Timeout
+Specifying a global timeout for the entire operation.
+
+#### Service Class examples
+```python
+# Times out after thirty seconds for the entire operation
+from falconpy.cloud_connect_aws import CloudConnectAWS
+
+falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                         client_secret="CLIENT_SECRET_HERE",
+                         timeout=30
+                         )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.query_aws_accounts()
+print(result)
+```
+
+Specifying individual timeouts for connect and read operations.
+
+```python
+# Times out after 3 seconds for connect and 27 seconds for read
+from falconpy.cloud_connect_aws import CloudConnectAWS
+
+falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                   client_secret="CLIENT_SECRET_HERE",
+                   timeout=(3.05,26.95)
+                   )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.QueryAWSAccounts()
+print(result)
+```
+
+#### Uber Class examples
+```python
+# Times out after thirty seconds for the entire operation
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    timeout=30
+                    )
+
+result = falcon.command("QueryAWSAccounts")
+print(result)
+```
+
+Specifying individual timeouts for connect and read operations.
+
+```python
+# Times out after 3 seconds for connect and 27 seconds for read
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    timeout=(3.05,26.95)
+                    )
+
+result = falcon.command("QueryAWSAccounts")
+print(result)
+```
