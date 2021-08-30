@@ -31,7 +31,7 @@ The following definitions are utilized for terms used throughout this repository
 | Release | A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/). |
 | RTR | Shorthand abbreviation for _Real Time Response_. |
 | Service Class | A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. |
-| Uber Class | A standalone FalconPy class that provides a singular harness to every service collection within the CrowdStrike API. |
+| Uber Class | A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. |
 | Unit test | A single test performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations. |
 | Unit testing / Unit test series | A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository. |
 | ZTA | Shorthand abbreviation for Zero Trust Assessment |
