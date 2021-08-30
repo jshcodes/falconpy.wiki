@@ -41,7 +41,7 @@
     + [MSSP (Flight Control)](MSSP)
     + [OAuth2](OAuth2)
     + [Overwatch Dashboard](Overwatch-Dashboard)
-    + [Prevention Policy](Prevention-Policies)
+    + [Prevention Policy](Prevention-Policy)
     + [Quarantine](Quarantine)
     + [Quick Scan](Quick-Scan)
     + [Real Time Response](Real-Time-Response)

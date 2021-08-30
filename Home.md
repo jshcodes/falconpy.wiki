@@ -45,7 +45,7 @@ There are currently 43 service classes defined that provide an interface to indi
 | [mssp](mssp) | CrowdStrike Falcon Flight Control API |
 | [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
 | [overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
-| [prevention_policy](prevention-policies) | CrowdStrike Prevention Policy API |
+| [prevention_policy](prevention-policy) | CrowdStrike Prevention Policy API |
 | [quarantine](quarantine) | CrowdStrike Quarantine API |
 | [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
 | [real_time_response_admin](real-time-response-admin) | CrowdStrike Real Time Response (RTR) Administration API |
