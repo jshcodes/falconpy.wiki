@@ -13,7 +13,7 @@ The following definitions are utilized for terms used throughout this repository
 | Endpoint | A URL target used to perform a specific API operation. |
 | Endpoint Module | The sub-module within FalconPy that contains definitions for every endpoint within the CrowdStrike API. |
 | FalconDebug | A helper-class within FalconPy that facilitates payload and module debugging. |
-| HTTP Method | HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE)<BR/><BR/>The combination of Endpoint and HTTP Method define a specific API operation. |
+| HTTP Method | HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)<BR/><BR/>The combination of Endpoint and HTTP Method define a specific API operation. |
 | IDP | Shorthand abbreviation for _Identity Protection_. |
 | IOA | Shorthand abbreviation for _Indicator of Attack_. |
 | IOC | Shorthand abbreviation for _Indicator of Compromise_. |
