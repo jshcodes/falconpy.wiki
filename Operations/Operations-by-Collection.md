@@ -282,6 +282,7 @@
 | <a href='iocs#DevicesRanOn' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='iocs#QueryIOCs' title='QueryIOCs'>QueryIOCs</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <a href='iocs#ProcessesRanOn' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
+| <a href='iocs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
 
 ## Kubernetes Protection
 | Operation ID | Description |
