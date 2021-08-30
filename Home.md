@@ -1,6 +1,4 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-
-![PyPI - Downloads](https://img.shields.io/pypi/dm/crowdstrike-falconpy)
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Welcome to the FalconPy SDK Wiki 

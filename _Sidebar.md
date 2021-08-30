@@ -8,6 +8,7 @@
     + [Environment Configuration](Environment-Configuration)
     + [Service Class usage basics](Basic-Service-Class-usage)
     + [Uber Class usage basics](Basic-Uber-Class-usage)
+    + [Payload Handling](Payload-Handling)
 * __API Operations__
     + [Overview](Operations)
     + [Alphabetical listing](All-Operations)
