@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Discussions Board](../discussions)
 * [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal)
+* [Terminology](Terminology)
 * [Samples Collection](../tree/main/samples)
 * __Using FalconPy__
     + [Authenticating](Authenticating-to-the-API)
