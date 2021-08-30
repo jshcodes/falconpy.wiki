@@ -21,7 +21,6 @@ The following definitions are utilized for terms used throughout this repository
 | Issue | A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](../discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](../issues/new/choose) you encounter. |
 | Method | A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/><BR/>_**Examples**: query_detects, query_devices_by_filter_ |
 | ML | Machine Learning |
-| Service Collection | Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/><BR/>_**Examples**: Detects, Hosts, Real Time Response_ |
 | Operation | Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. |
 | Operation ID | Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. |
 | Package | Generic reference to the installation bundle for the FalconPy library. |
@@ -31,6 +30,7 @@ The following definitions are utilized for terms used throughout this repository
 | Release | A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/). |
 | RTR | Shorthand abbreviation for _Real Time Response_. |
 | Service Class | A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. |
+| Service Collection | Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/><BR/>_**Examples**: Detects, Hosts, Real Time Response_ |
 | Uber Class | A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. |
 | Unit test | A single test performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations. |
 | Unit testing / Unit test series | A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository. |
