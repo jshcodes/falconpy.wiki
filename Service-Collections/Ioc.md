@@ -16,7 +16,7 @@
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
-| <table><tr><td colspan='2'>__[entities_processes](#entitiesprocesses)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entitiesprocesses)</td></tr></table> | For the provided ProcessID retrieve the process details |
+| <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 
 ### indicator_combined_v1
