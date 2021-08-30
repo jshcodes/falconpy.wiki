@@ -7,7 +7,7 @@ The following definitions are utilized for terms used throughout this repository
 | Term | Definition |
 | :--- | :--- |
 | Action | GitHub-powered workflow to perform specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_
-| Base URL | The base address used for API requests.<BR/>_**Example**: https://api.crowdstrike.com_ |
+| Base URL | The base address used for API requests.<BR/><BR/>_**Example**: https://api.crowdstrike.com_ |
 | Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
 | Class | In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small> |
 | Endpoint | A URL target used to perform a specific API operation. |
@@ -19,9 +19,9 @@ The following definitions are utilized for terms used throughout this repository
 | IOC | Shorthand abbreviation for _Indicator of Compromise_. |
 | Instance | _**Context**: Instance of XXX Service Class_<BR/><BR/>To construct or instantiate a single object based off of a specific class definition. | 
 | Issue | A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](../discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](../issues/new/choose) you encounter. |
-| Method | A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/>_**Examples**: query_detects, query_devices_by_filter_ |
+| Method | A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/><BR/>_**Examples**: query_detects, query_devices_by_filter_ |
 | ML | Machine Learning |
-| Service Collection | Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/>_**Examples**: Detects, Hosts, Real Time Response_ |
+| Service Collection | Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/><BR/>_**Examples**: Detects, Hosts, Real Time Response_ |
 | Operation | Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. |
 | Operation ID | Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. |
 | Package | Generic reference to the installation bundle for the FalconPy library. |
