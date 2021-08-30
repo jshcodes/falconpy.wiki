@@ -10,12 +10,12 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
-| <table><tr><td colspan='2'>__[GetIOC](#getioc)__</td></tr><tr><td>PEP8</td><td>[get_ioc](#getioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) method and is no longer used. |
-| <table><tr><td colspan='2'>__[CreateIOC](#createioc)__</td></tr><tr><td>PEP8</td><td>[create_ioc](#createioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) method and is no longer used. |
-| <table><tr><td colspan='2'>__[DeleteIOC](#deleteioc)__</td></tr><tr><td>PEP8</td><td>[delete_ioc](#deleteioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) method and is no longer used. |
-| <table><tr><td colspan='2'>__[UpdateIOC](#updateioc)__</td></tr><tr><td>PEP8</td><td>[update_ioc](#updateioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) method and is no longer used. |
+| <table><tr><td colspan='2'>__[GetIOC](#getioc)__</td></tr><tr><td>PEP8</td><td>[get_ioc](#getioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) operation and is no longer used. |
+| <table><tr><td colspan='2'>__[CreateIOC](#createioc)__</td></tr><tr><td>PEP8</td><td>[create_ioc](#createioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used. |
+| <table><tr><td colspan='2'>__[DeleteIOC](#deleteioc)__</td></tr><tr><td>PEP8</td><td>[delete_ioc](#deleteioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used. |
+| <table><tr><td colspan='2'>__[UpdateIOC](#updateioc)__</td></tr><tr><td>PEP8</td><td>[update_ioc](#updateioc)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used. |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
-| <table><tr><td colspan='2'>__[QueryIOCs](#queryiocs)__</td></tr><tr><td>PEP8</td><td>[query_iocs](#queryiocs)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) method and is no longer used. |
+| <table><tr><td colspan='2'>__[QueryIOCs](#queryiocs)__</td></tr><tr><td>PEP8</td><td>[query_iocs](#queryiocs)</td></tr></table>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
 | <table><tr><td colspan='2'>__[entities_processes](#entitiesprocesses)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entitiesprocesses)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
@@ -87,7 +87,7 @@ print(response)
 
 ### GetIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 This method is deprecated.
-This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) method and is no longer used.
+This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) operation and is no longer used.
 
 #### PEP8 method name
 *get_ioc*
@@ -153,7 +153,7 @@ print(response)
 
 ### CreateIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 This method is deprecated.
-This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) method and is no longer used.
+This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used.
 
 #### PEP8 method name
 *create_ioc*
@@ -225,7 +225,7 @@ print(response)
 
 ### DeleteIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 This method is deprecated.
-This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) method and is no longer used.
+This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used.
 
 #### PEP8 method name
 *delete_ioc*
@@ -291,7 +291,7 @@ print(response)
 
 ### UpdateIOC  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 This method is deprecated.
-This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) method and is no longer used.
+This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used.
 
 #### PEP8 method name
 *update_ioc*
@@ -447,7 +447,7 @@ print(response)
 
 ### QueryIOCs  ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 This method is deprecated.
-This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) method and is no longer used.
+This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used.
 
 #### PEP8 method name
 *query_iocs*

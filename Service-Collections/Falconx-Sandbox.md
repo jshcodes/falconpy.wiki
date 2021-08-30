@@ -674,15 +674,14 @@ falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-PAYLOAD = {
-    "file_name": "string",
-    "comment": "string",
-    "is_confidential": boolean
-}
+FILENAME = 'test_file.ext'
+PAYLOAD = open(FILENAME, 'rb').read()
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
-
-response = falcon.upload_sample(data=PAYLOAD, files=file_upload)
+response = falcon.upload_sample(file_data=PAYLOAD,
+                                 file_name="string",
+                                 comment='string',
+                                 is_confidential=boolean
+                                 )
 print(response)
 
 ```
@@ -696,15 +695,14 @@ falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-PAYLOAD = {
-    "file_name": "string",
-    "comment": "string",
-    "is_confidential": boolean
-}
+FILENAME = 'test_file.ext'
+PAYLOAD = open(FILENAME, 'rb').read()
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
-
-response = falcon.UploadSampleV2(data=PAYLOAD, files=file_upload)
+response = falcon.UploadSampleV2(file_data=PAYLOAD,
+                                 file_name="string",
+                                 comment='string',
+                                 is_confidential=boolean
+                                 )
 print(response)
 
 ```
@@ -718,15 +716,20 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PAYLOAD = {
-    "file_name": "string",
+PARAMS = {
     "comment": "string",
     "is_confidential": boolean
 }
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+FILENAME = 'test_file.ext'
+PAYLOAD = open(FILENAME, 'rb').read()
 
-response = falcon.command("UploadSampleV2", data=PAYLOAD, files=file_upload)
+response = falcon.command("UploadSampleV2",
+                          data=PAYLOAD,
+                          file_name="string",
+                          parameters=PARAMS,
+                          content_type="application/octet-stream"
+                          )
 print(response)
 
 ```
