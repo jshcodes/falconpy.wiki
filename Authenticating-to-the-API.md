@@ -125,7 +125,7 @@ except:
      token = False
 
 if token:
-    falcon = FalconX_Sandbox(access_token=token)
+    falcon = FalconXSandbox(access_token=token)
 
     # You can use PEP8 or Operation ID syntax for this call
     response = falcon.QueryReports()
