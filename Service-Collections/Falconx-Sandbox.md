@@ -678,10 +678,10 @@ FILENAME = 'test_file.ext'
 PAYLOAD = open(FILENAME, 'rb').read()
 
 response = falcon.upload_sample(file_data=PAYLOAD,
-                                 file_name="string",
-                                 comment='string',
-                                 is_confidential=boolean
-                                 )
+                                file_name="string",
+                                comment='string',
+                                is_confidential=boolean
+                                )
 print(response)
 
 ```
