@@ -12,6 +12,7 @@ An operation is the act of performing a request against a specific endpoint with
 ## Operation IDs
 All operations within all API service collections have a unique string identifier that is specific to the one operation only. This ID is present within the CrowdStrike API swagger and is leveraged in several places within the FalconPy library.
 
++ Operation IDs are used to define the operation within this wiki, and to detail how it can be properly used.
 + Operation IDs can be used as methods within Service Classes. This is referred to as [_Operation ID Syntax_](#Operation-ID-Syntax).
 + Operation IDs are used to tell the Uber Class's `command` method which operation to perform. This can be provided as the first argument to the method, or as the keyword _action_.
     __Examples__
