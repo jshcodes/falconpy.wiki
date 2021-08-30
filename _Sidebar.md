@@ -36,7 +36,7 @@
     + [Kubernetes Protection](Kubernetes-Protection)
     + [MalQuery](MalQuery)
     + [ML Exclusions](ML-Exclusions)
-    + [MSSP](MSSP)
+    + [MSSP (Flight Control)](MSSP)
     + [OAuth2](OAuth2)
     + [Overwatch Dashboard](Overwatch-Dashboard)
     + [Prevention Policy](Prevention-Policies)
