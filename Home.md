@@ -44,7 +44,7 @@ There are currently 43 service classes defined that provide an interface to indi
 | [kubernetes_protection](kubernetes-protection) | CrowdStrike Kubernetes Protection API |
 | [malquery](malquery) | CrowdStrike Malquery API |
 | [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
-| [MSSP](mssp) | CrowdStrike Falcon Flight Control API |
+| [Flight Control](mssp) | CrowdStrike Falcon Flight Control API |
 | [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
 | [overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
 | [prevention_policy](prevention-policies) | CrowdStrike Prevention Policy API |
