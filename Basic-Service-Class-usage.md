@@ -10,6 +10,7 @@ Service Classes support multiple methods of authentication depending on the need
 Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
+
 auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                        client_secret="CLIENT_SECRET_HERE"
                        )
@@ -19,10 +20,11 @@ auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
 Credential Authentication allows you to pass your credentials directly to the Service Class when you create it.
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
+
 auth = CloudConnectAWS(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
-    })
+        })
 ```
 
 ## Object Authentication
@@ -31,10 +33,12 @@ this object to interact with other API service collections.
 ```python
 from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
+
 authorization = OAuth2(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
-    })
+        })
+
 falcon = CloudConnectAWS(auth_object=authorization)
 ```
 
@@ -43,14 +47,15 @@ In order to make use of legacy authentication, you will first need to create an 
 ```python
 from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
+
 authorization = OAuth2(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
     })
+
 try:
     token = authorization.token()["body"]["access_token"]
     falcon = CloudConnectAWS(access_token=token)
-
 except:
     token = False
     # Failure handling here
@@ -65,10 +70,15 @@ Once you have provided your API credentials (and authenticated if necessary) you
 ```python
 # You can use PEP8 or Operation ID syntax for this call
 account_list = falcon.query_aws_accounts(limit=100)
+# Show our results
 print(account_list)
 ```
 
 ## Example result
+Most API response results will be in the form of a JSON formatted dictionary. 
+
+> Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
+
 ```json
 {
     "status_code": 200,
