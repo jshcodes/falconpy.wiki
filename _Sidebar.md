@@ -5,6 +5,7 @@
 * [Samples Collection](../tree/main/samples)
 * __Using FalconPy__
     + [Authenticating](Authenticating-to-the-API)
+    + [Environment Configuration](Environment-Configuration)
     + [Service Class usage basics](Basic-Service-Class-usage)
     + [Uber Class usage basics](Basic-Uber-Class-usage)
 * __API Operations__
