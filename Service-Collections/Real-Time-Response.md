@@ -852,7 +852,7 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-save_file = "some_file.ext"
+save_file = "some_file.7z"
 
 response = falcon.get_extracted_file_contents(session_id="string",
                                               sha256="string",
@@ -870,7 +870,7 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-save_file = "some_file.ext"
+save_file = "some_file.7z"
 
 response = falcon.RTR_GetExtractedFileContents(session_id="string",
                                                sha256="string",
@@ -894,7 +894,7 @@ PARAMS = {
     "filename": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.7z"
 
 response = falcon.command("RTR_GetExtractedFileContents", parameters=PARAMS)
 open(save_file, 'wb').write(response)

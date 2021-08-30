@@ -366,7 +366,7 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.get_samples(ids=id_list)
 open(save_file, 'wb').write(response)
@@ -383,7 +383,7 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.GetMalQueryEntitiesSamplesFetchV1(ids=id_list)
 open(save_file, 'wb').write(response)
@@ -400,7 +400,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.command("GetMalQueryEntitiesSamplesFetchV1", ids=id_list)
 open(save_file, 'wb').write(response)

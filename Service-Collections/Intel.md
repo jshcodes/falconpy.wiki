@@ -592,7 +592,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.get_rule_file(id=integer, format="string", headers=HEADERS)
 open(save_file, 'wb').write(response)
@@ -611,7 +611,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.GetIntelRuleFile(id=integer, format="string", headers=HEADERS)
 open(save_file, 'wb').write(response)
@@ -635,7 +635,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.command("GetIntelRuleFile", parameters=PARAMS, headers=HEADERS)
 open(save_file, 'wb').write(response)
@@ -672,7 +672,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.get_latest_rule_file(type="string", format="string", headers=HEADERS)
 open(save_file, 'wb').write(response)
@@ -691,7 +691,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.GetLatestIntelRuleFile(type="string", format="string", headers=HEADERS)
 open(save_file, 'wb').write(response)
@@ -715,7 +715,7 @@ HEADERS = {
     "Accept": "string"
 }
 
-save_file = "some_file.ext"
+save_file = "some_file.zip"
 
 response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS, headers=HEADERS)
 open(save_file, 'wb').write(response)
