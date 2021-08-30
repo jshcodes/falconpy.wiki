@@ -13,6 +13,10 @@
 | <table><tr><td colspan='2'>__[indicator_delete_v1](#indicatordeletev1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicatordeletev1)</td></tr></table> | Delete Indicators by ids. |
 | <table><tr><td colspan='2'>__[indicator_update_v1](#indicatorupdatev1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicatorupdatev1)</td></tr></table> | Update Indicators. |
 | <table><tr><td colspan='2'>__[indicator_search_v1](#indicatorsearchv1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicatorsearchv1)</td></tr></table> | Search for Indicators. |
+| <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
+| <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
+| <table><tr><td colspan='2'>__[entities_processes](#entitiesprocesses)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entitiesprocesses)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 
 ### indicator_combined_v1
@@ -474,3 +478,289 @@ print(response)
 
 ```
 
+### DevicesCount
+Number of hosts in your customer account that have observed a given custom IOC
+
+#### PEP8 method name
+*devices_count*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
+| :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.devices_count(type="string", value="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.DevicesCount(type="string", value="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+PARAMS = {
+    "type": "string",
+    "value": "string"
+}
+
+response = falcon.command("DevicesCount", parameters=PARAMS)
+print(response)
+
+```
+
+### DevicesRanOn
+Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1
+
+#### PEP8 method name
+*devices_ran_on*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
+| :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+| | __limit__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the offset parameter to manage pagination of results. |
+| | __offset__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the limit parameter to manage pagination of results. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.devices_ran_on(type="string",
+                                 value="string",
+                                 limit="string",
+                                 offset="string"
+                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.DevicesRanOn(type="string",
+                               value="string",
+                               limit="string",
+                               offset="string"
+                               )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+PARAMS = {
+    "type": "string",
+    "value": "string",
+    "limit": "string",
+    "offset": "string"
+}
+
+response = falcon.command("DevicesRanOn", parameters=PARAMS)
+print(response)
+
+```
+
+### ProcessesRanOn
+Search for processes associated with a custom IOC
+
+#### PEP8 method name
+*processes_ran_on*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __type__ | query | _string_ |  The type of the indicator. Valid types include:  sha256: A hex-encoded sha256 hash string. Length - min: 64, max: 64.  md5: A hex-encoded md5 hash string. Length - min 32, max: 32.  domain: A domain name. Length - min: 1, max: 200.  ipv4: An IPv4 address. Must be a valid IP address.  ipv6: An IPv6 address. Must be a valid IP address.  |
+| :white_check_mark: | __value__ | query | _string_ | The string representation of the indicator |
+| :white_check_mark: | __device_id__ | query | _string_ | Specify a host's ID to return only processes from that host. Get a host's ID from GET /devices/queries/devices/v1, the Falcon console, or the Streaming API. |
+| | __limit__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the offset parameter to manage pagination of results. |
+| | __offset__ | query | _string_ | The first process to return, where 0 is the latest offset. Use with the limit parameter to manage pagination of results. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.processes_ran_on(type="string",
+                                   value="string",
+                                   device_id="string",
+                                   limit="string",
+                                   offset="string"
+                                   )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+response = falcon.ProcessesRanOn(type="string",
+                                 value="string",
+                                 device_id="string",
+                                 limit="string",
+                                 offset="string"
+                                 )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+PARAMS = {
+    "type": "string",
+    "value": "string",
+    "device_id": "string",
+    "limit": "string",
+    "offset": "string"
+}
+
+response = falcon.command("ProcessesRanOn", parameters=PARAMS)
+print(response)
+
+```
+
+### entities_processes
+For the provided ProcessID retrieve the process details
+
+#### PEP8 method name
+*entities_processes*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Parameters
+| Required | Name  | Type  | Datatype | Description |
+| :---: | :---- | :---- | :-------- | :---------- |
+| :white_check_mark: | __ids__ | query | array (_string_) | ProcessID for the running process you want to lookup |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.entities_processes(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = Iocs(client_id="API_CLIENT_ID_HERE",
+              client_secret="API_CLIENT_SECRET_HERE"
+              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.entities_processes(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("entities_processes", ids=id_list)
+print(response)
+
+```
