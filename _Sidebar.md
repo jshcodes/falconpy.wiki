@@ -30,7 +30,7 @@
     + [Intel](Intel)
     + [IOA Exclusions](IOA-Exclusions)
     + [IOC](IOC)
-    + [IOCs](IOCs) <small>[deprecated]</small>
+    + [IOCs](IOCs) <small>_deprecated_</small>
     + [Kubernetes Protection](Kubernetes-Protection)
     + [MalQuery](MalQuery)
     + [ML Exclusions](ML-Exclusions)
