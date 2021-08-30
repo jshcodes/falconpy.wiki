@@ -9,7 +9,8 @@ your token or your token_expiration before doing so, the results will be __False
 The Uber class supports `Direct Authentication` and `Credential Authentication`.
 
 ### Direct Authentication
-This also works for the Uber Class.
+Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
+
 ```python
 from falconpy.api_complete import APIHarness
 
@@ -27,6 +28,8 @@ falcon.deauthenticate()
 ```
 
 ### Credential Authentication
+Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
+
 ```python
 from falconpy.api_complete import APIHarness
 

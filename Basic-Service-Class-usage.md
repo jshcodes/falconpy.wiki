@@ -11,6 +11,7 @@ Service Classes support multiple methods of authentication depending on the need
 
 ## Direct Authentication
 Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
+
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
@@ -20,7 +21,8 @@ auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
 ```
 
 ## Credential Authentication
-Credential Authentication allows you to pass your credentials directly to the Service Class when you create it.
+Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
+
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
