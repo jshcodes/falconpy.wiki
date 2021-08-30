@@ -90,10 +90,10 @@
 | <a href='user-management#DeleteUser' title='DeleteUser'>DeleteUser</a> | [User Management](User-Management) | Delete a user permanently |
 | <a href='mssp#deleteUserGroupMembers' title='deleteUserGroupMembers'>deleteUserGroupMembers</a> | [MSSP (Flight Control)](MSSP) | Delete User Group members entry. |
 | <a href='mssp#deleteUserGroups' title='deleteUserGroups'>deleteUserGroups</a> | [MSSP (Flight Control)](MSSP) | Delete User Group(s) by ID(s). |
-| <a href='iocs#DevicesCount' title='DevicesCount'>DevicesCount</a> | [IOCs](IOCs) | Number of hosts in your customer account that have observed a given custom IOC |
-| <a href='iocs#DevicesRanOn' title='DevicesRanOn'>DevicesRanOn</a> | [IOCs](IOCs) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <a href='ioc#DevicesCount' title='DevicesCount'>DevicesCount</a> | [IOC](IOC) | Number of hosts in your customer account that have observed a given custom IOC |
+| <a href='ioc#DevicesRanOn' title='DevicesRanOn'>DevicesRanOn</a> | [IOC](IOC) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='sensor-download#DownloadSensorInstallerById' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | [Sensor Download](Sensor-Download) | Download sensor installer by SHA256 ID |
-| <a href='iocs#entities_processes' title='entities_processes'>entities_processes</a> | [IOCs](IOCs) | For the provided ProcessID retrieve the process details |
+| <a href='ioc#entities_processes' title='entities_processes'>entities_processes</a> | [IOC](IOC) | For the provided ProcessID retrieve the process details |
 | <a href='firewall-management#get_events' title='get_events'>get_events</a> | [Firewall Management](Firewall-Management) | Get events entities by ID and optionally version |
 | <a href='firewall-management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specifications by ID |
 | <a href='custom-ioa#get_patterns' title='get_patterns'>get_patterns</a> | [Custom IOA](Custom-IOA) | Get pattern severities by ID. |
@@ -215,7 +215,7 @@
 | <a href='malquery#PostMalQueryFuzzySearchV1' title='PostMalQueryFuzzySearchV1'>PostMalQueryFuzzySearchV1</a> | [MalQuery](Malquery) | Search Falcon MalQuery quickly, but with more potential for false positives. Search for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. |
 | <a href='malquery#PostMalQueryHuntV1' title='PostMalQueryHuntV1'>PostMalQueryHuntV1</a> | [MalQuery](Malquery) | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
 | <a href='recon#PreviewRuleV1' title='PreviewRuleV1'>PreviewRuleV1</a> | [Recon](Recon) | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
-| <a href='iocs#ProcessesRanOn' title='ProcessesRanOn'>ProcessesRanOn</a> | [IOCs](IOCs) | Search for processes associated with a custom IOC |
+| <a href='ioc#ProcessesRanOn' title='ProcessesRanOn'>ProcessesRanOn</a> | [IOC](IOC) | Search for processes associated with a custom IOC |
 | <a href='cloud-connect-aws#ProvisionAWSAccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Provision AWS Accounts by specifying details about the accounts to provision |
 | <a href='firewall-management#query_events' title='query_events'>query_events</a> | [Firewall Management](Firewall-Management) | Find all event IDs matching the query with filter |
 | <a href='firewall-management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
