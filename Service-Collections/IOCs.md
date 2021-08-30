@@ -4,6 +4,8 @@
 # Using the IOCs service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) [![Deprecated](https://img.shields.io/badge/-deprecated-red)](ioc)
 
+> This class has been superseded by the new [IOC](IOC) service class.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
