@@ -3,7 +3,7 @@
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Cloud Connect AWS](#cloud_connect_aws) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) | [D4C Registration](#D4C-Registration) |
+| [Cloud Connect AWS](#Cloud-Connect-AWS) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) | [D4C Registration](#D4C-Registration) |
 | [Detects](#Detects) | [Device Control Policies](#Device-Control-Policies) | [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) |
 | [Falcon Container](#Falcon-Container) | [Falconx Sandbox](#Falconx-Sandbox) | [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) |
 | [Host Group](#Host-Group) | [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) |
