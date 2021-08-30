@@ -22,5 +22,9 @@ The following definitions are utilized for terms used throughout this repository
 | Package | Generic reference to the installation bundle for the FalconPy library. |
 | Package Index | Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/), the Python Package Index. |
 | PEP8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
+| Release | A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/). |
 | Service Class | A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. |
 | Uber Class | A standalone FalconPy class that provides a singular harness to every service collection within the CrowdStrike API. |
+
+## Updates
+Is there a term referenced within this repository that you feel needs a definition?  Let us know by posting to our [discussion board](../discussions/categories/ideas)!
