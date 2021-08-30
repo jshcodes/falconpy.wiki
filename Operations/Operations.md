@@ -7,7 +7,7 @@ Throughout this repository, we frequently make references to _Operations_ or _Op
 ## Operation
 An operation is the act of performing a request against a specific endpoint within the CrowdStrike API. This is done by providing payloads using an allowed HTTP method to a specific API endpoint. Operations may use the same endpoint, or the same HTTP method as other operations, but no two combinations are ever duplicated. Although every operation will have it's own unique payload requirements, many operations will have matching payload formats or require no payload whatsoever.
 
-> For ease of use purposes, FalconPy intentionally abstracts the API endpoint and HTTP method for all API operations. This allows developers to only need the ID of the operation they wish to perform.
+> For ease of use purposes, FalconPy intentionally abstracts the API endpoint and HTTP method for all API operations. Developers only need the ID of the operation they wish to perform.
 
 ## Operation IDs
 All operations within all API service collections have a unique string identifier that is specific to the one operation only. This ID is present within the CrowdStrike API swagger and is leveraged in several places within the FalconPy library.
