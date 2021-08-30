@@ -266,17 +266,21 @@
 | <a href='ioc#indicator_delete_v1' title='indicator_delete_v1'>indicator_delete_v1</a> | Delete Indicators by ids. |
 | <a href='ioc#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | Update Indicators. |
 | <a href='ioc#indicator_search_v1' title='indicator_search_v1'>indicator_search_v1</a> | Search for Indicators. |
+| <a href='ioc#DevicesCount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
+| <a href='ioc#DevicesRanOn' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <a href='ioc#ProcessesRanOn' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
+| <a href='ioc#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
 
 ## IOCs
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='iocs#DevicesCount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
-| <a href='iocs#GetIOC' title='GetIOC'>GetIOC</a> | *** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/entities/indicators/v1). *** Get an IOC by providing a type and value. |
-| <a href='iocs#CreateIOC' title='CreateIOC'>CreateIOC</a> | *** DEPRECATED *** Use the new IOC Management endpoint (POST /iocs/entities/indicators/v1). *** Create a new IOC. |
-| <a href='iocs#DeleteIOC' title='DeleteIOC'>DeleteIOC</a> | *** DEPRECATED *** Use the new IOC Management endpoint (DELETE /iocs/entities/indicators/v1). *** Delete an IOC by providing a type and value. |
-| <a href='iocs#UpdateIOC' title='UpdateIOC'>UpdateIOC</a> | *** DEPRECATED *** Use the new IOC Management endpoint (PATCH /iocs/entities/indicators/v1). *** Update an IOC by providing a type and value. |
+| <a href='iocs#GetIOC' title='GetIOC'>GetIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) operation and is no longer used. |
+| <a href='iocs#CreateIOC' title='CreateIOC'>CreateIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used. |
+| <a href='iocs#DeleteIOC' title='DeleteIOC'>DeleteIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used. |
+| <a href='iocs#UpdateIOC' title='UpdateIOC'>UpdateIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used. |
 | <a href='iocs#DevicesRanOn' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
-| <a href='iocs#QueryIOCs' title='QueryIOCs'>QueryIOCs</a> | *** DEPRECATED *** Use the new IOC Management endpoint (GET /iocs/queries/indicators/v1). *** Search the custom IOCs in your customer account. |
+| <a href='iocs#QueryIOCs' title='QueryIOCs'>QueryIOCs</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <a href='iocs#ProcessesRanOn' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
 
 ## Kubernetes Protection
