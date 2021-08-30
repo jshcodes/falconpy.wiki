@@ -11,7 +11,7 @@ FalconPy leverages the Python Package Index for distribution, making installatio
 ## Installing the stable release
 Stable releases of FalconPy are available on the Python Package Index and are the default installation option:
 ```shell
-$ python3 -m pip install crowdstrike-falconpy
+python3 -m pip install crowdstrike-falconpy
 ```
 You may also call `pip3` directly to perform an installation:
 ```shell
@@ -24,27 +24,27 @@ with every merged pull request that has the string `[DEPLOY]` in the head of the
 
 To install this Bleeding Edge (development) version, you will need to use the _PyPI test index_:
 ```shell
-$ python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy
+python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy
 ```
 or:
 ```shell
-$ pip3 install -i https://test.pypi.org/simple crowdstrike-falconpy
+pip3 install -i https://test.pypi.org/simple crowdstrike-falconpy
 ```
 
 ## Upgrading
 Upgrading the package to the latest stable release follows a similar pattern:
 ```shell
-$ python3 -m pip install crowdstrike-falconpy --upgrade
+python3 -m pip install crowdstrike-falconpy --upgrade
 ```
 or:
 ```shell
-$ pip3 install crowdstrike-falconpy --upgrade
+pip3 install crowdstrike-falconpy --upgrade
 ```
 
 ## Upgrading to the Bleeding Edge version
 To upgrade to the Bleeding Edge version you can use the following command:
 ```shell
-$ python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy --upgrade
+python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy --upgrade
 ```
 or:
 ```shell
@@ -54,7 +54,7 @@ pip3 install -i https://test.pypi.org/simple crowdstrike-falconpy --upgrade
 ## Uninstalling and removing the package
 To uninstall and remove the FalconPy package entirely:
 ```shell
-$ python3 -m pip uninstall crowdstrike-falconpy
+python3 -m pip uninstall crowdstrike-falconpy
 ```
 or:
 ```shell
