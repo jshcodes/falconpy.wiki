@@ -7,12 +7,12 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicatorcombinedv1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicatorcombinedv1)</td></tr></table> | Get Combined for Indicators. |
-| <table><tr><td colspan='2'>__[indicator_get_v1](#indicatorgetv1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicatorgetv1)</td></tr></table> | Get Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_create_v1](#indicatorcreatev1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicatorcreatev1)</td></tr></table> | Create Indicators. |
-| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicatordeletev1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicatordeletev1)</td></tr></table> | Delete Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_update_v1](#indicatorupdatev1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicatorupdatev1)</td></tr></table> | Update Indicators. |
-| <table><tr><td colspan='2'>__[indicator_search_v1](#indicatorsearchv1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicatorsearchv1)</td></tr></table> | Search for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
+| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
+| <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
