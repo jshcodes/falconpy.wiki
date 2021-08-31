@@ -2,7 +2,13 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Basic Uber class usage
-The Uber class abstracts token administration allowing the developer to skip this step entirely if desired.
+
++ [Authentication](#Authentication)
++ [The command method](#The-command-method)
++ [API Responses](#API-Responses)
+
+## Authentication
+The Uber class abstracts token administration allowing the developer to skip the initial authentication step if desired.
 > You will not authenticate until your first request to the API is made. If you check your authentication status,
 your token or your token_expiration before doing so, the results will be __False__.
 
@@ -47,11 +53,52 @@ print(account_list)
 falcon.deauthenticate()
 ```
 
-## Example result
+### Additional constants
+Authorization status and the token are still available as constants.
+```python
+from falconpy.api_complete import APIHarness
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE"
+                    )
+
+falcon.authenticate()
+
+if falcon.authenticated:
+    print(falcon.token)
+```
+
+#### Example result
+```bash
+$ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
+```
+
+## The command method
+The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Classes](Basic-Service-Class-usage) handle.
+
+### Allowed arguments and keywords
+The command method accepts only one argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
+| Keyword | Description |
+| :--- | :--- |
+| action | Operation ID to perform. Can be omitted if passed as the first argument to the method. |
+| action_name | Name of the operation-specific action to perform. Only has effect on operations that require it. |
+| parameters| JSON formatted query string payload. |
+| body | JSON or binary formatted body payload. |
+| content_type | Forces the Content-Type header for the request being performed. |
+| data | JSON or binary formatted form data payload. |
+| files | [File array](Payload-Handling#File-arrays) formatted file data payload. |
+| file_name | Name of the file represented within a form or file data payload. |
+| headers | Dictionary of additional headers to add to request performed. |
+| ids | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. |
+| partition | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
+| override | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
+
+
+## API Responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
 > Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
 
+### Example
 ```json
 {
     "status_code": 200,
@@ -134,20 +181,4 @@ Most API response results will be in the form of a JSON formatted dictionary.
 }
 ```
 
-Authorization status and the token are still available via the Uber class as constants.
-```python
-from falconpy.api_complete import APIHarness
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE"
-                    )
 
-falcon.authenticate()
-
-if falcon.authenticated:
-    print(falcon.token)
-```
-
-## Example result
-```bash
-$ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
-```
