@@ -5,7 +5,7 @@
 
 + [Authentication](#Authentication)
 + [The command method](#The-command-method)
-+ [API Responses](#API-Responses)
++ [API Responses](#API-responses)
 
 ## Authentication
 The Uber class abstracts token administration allowing the developer to skip the initial authentication step if desired.
@@ -93,7 +93,7 @@ The command method accepts only one argument, which is assumed to be the `action
 | `override` | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
 
 
-## API Responses
+## API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
 > Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
