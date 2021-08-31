@@ -6,9 +6,10 @@
 * __Using FalconPy__
     + [Authenticating](Authenticating-to-the-API)
     + [Environment Configuration](Environment-Configuration)
-    + [Service Class usage basics](Basic-Service-Class-usage)
-    + [Uber Class usage basics](Basic-Uber-Class-usage)
     + [Payload Handling](Payload-Handling)
+    + [Using Service Classes](Basic-Service-Class-usage)
+    + [Using the Uber Class](Basic-Uber-Class-usage)
+    
 * __API Operations__
     + [Overview](Operations)
     + [Alphabetical listing](All-Operations)
