@@ -3,16 +3,16 @@
 
 # Basic Uber class usage
 
-+ [Authentication](#Authentication)
++ [Import and Authentication](#Import-and-Authentication)
 + [The command method](#The-command-method)
 + [API responses](#API-responses)
 
-## Authentication
+## Import and Authentication
+To make use of the Uber Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
+
 The Uber class leverages two [authentication methods](Authenticating-to-the-API), `Direct Authentication` and `Credential Authentication`. These methods abstract token administration and allow developers to skip the initial authentication step if desired.
 > You will not authenticate until your first request to the API is made. If you check your authentication status,
 your token or your token_expiration before doing so, the results will be __False__.
-
-
 
 ### Direct Authentication
 Direct Authentication allows you to pass your credentials to the class as keywords when you create it.
@@ -71,6 +71,9 @@ if falcon.authenticated:
 ```bash
 $ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
 ```
+
+### Aditional configuration options
+The Uber Class supports [custom environment configuration](Environment-Configuration) similar to Service Classes and provides full support for all environment configuration keywords.
 
 ## The command method
 The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Classes](Basic-Service-Class-usage) handle.
