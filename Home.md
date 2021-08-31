@@ -79,6 +79,16 @@ If you still have questions, feel free to reach out to us on the [discussion boa
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
 - [Samples Collection](../tree/main/samples)
 
+## Configuration
+FalconPy supports multiple [configuration options](Environment-Configuration) to customize functionality to meet your specific requirements.
+
+## Advanced topics
+More advanced details regarding FalconPy usage and functionality can be found in the following pages.
++ [API Operations Overview](Operations)
++ [Authentication](Authenticating-to-the-API)
++ [Glossary of Terms](Terminology)
++ [Payload Handling](Payload-Handling)
+
 ## CrowdStrike FalconPy is completely _free_
 ![PyPI - License](https://img.shields.io/pypi/l/crowdstrike-falconpy)
 
