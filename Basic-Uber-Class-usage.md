@@ -79,18 +79,18 @@ The Uber Class leverages a single method to make calls to the CrowdStrike API. T
 The command method accepts only one argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations#Operation-Ids). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
 | Keyword | Description |
 | :--- | :--- |
-| action | Operation ID to perform. Can be omitted if passed as the first argument to the method. |
-| action_name | Name of the operation-specific action to perform. Only has effect on operations that require it. |
-| parameters| JSON formatted query string payload. |
-| body | JSON or binary formatted body payload. |
-| content_type | Forces the Content-Type header for the request being performed. |
-| data | JSON or binary formatted form data payload. |
-| files | [File array](Payload-Handling#File-arrays) formatted file data payload. |
-| file_name | Name of the file represented within a form or file data payload. |
-| headers | Dictionary of additional headers to add to request performed. |
-| ids | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. |
-| partition | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
-| override | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
+| `action` | Operation ID to perform. Can be omitted if passed as the first argument to the method. |
+| `action_name` | Name of the operation-specific action to perform. Only has effect on operations that require it. |
+| `parameters` | JSON formatted query string payload. |
+| `body` | JSON or binary formatted body payload. |
+| `content_type` | Forces the Content-Type header for the request being performed. |
+| `data` | JSON or binary formatted form data payload. |
+| `files` | [File array](Payload-Handling#File-arrays) formatted file data payload. |
+| `file_name` | Name of the file represented within a form or file data payload. |
+| `headers` | Dictionary of additional headers to add to request performed. |
+| `ids` | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. |
+| `partition` | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
+| `override` | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
 
 
 ## API Responses
