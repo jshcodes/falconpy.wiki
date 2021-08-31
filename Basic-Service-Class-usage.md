@@ -2,14 +2,20 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Basic Service Class usage
++ [Import and Authentication](Import-and-Authentication)
++ [Performing a request](Performing-a-requests)
++ [API responses](API-responses)
+
+## Import and Authentication
+To make use of a Service Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
+
 Service Classes support multiple methods of authentication depending on the needs of your solution.
 + [Direct Authentication](#direct-authentication)
 + [Credential Authentication](#credential-authentication)
 + [Object Authentcation](#object-authentication)
 + [Legacy Authentication](#legacy-authentication)
-- [Example Results](#example-result)
 
-## Direct Authentication
+### Direct Authentication
 Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
 
 ```python
@@ -20,7 +26,7 @@ auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                        )
 ```
 
-## Credential Authentication
+### Credential Authentication
 Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
 
 ```python
@@ -32,7 +38,7 @@ auth = CloudConnectAWS(creds={
         })
 ```
 
-## Object Authentication
+### Object Authentication
 Object Authentication allows you to create an instance of the OAuth2 Service Class, authenticate, and then use
 this object to interact with other API service collections.
 ```python
@@ -47,7 +53,7 @@ authorization = OAuth2(creds={
 falcon = CloudConnectAWS(auth_object=authorization)
 ```
 
-## Legacy Authentication
+### Legacy Authentication
 In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token.
 ```python
 from falconpy.oauth2 import OAuth2
@@ -67,10 +73,9 @@ except:
 ```
 
 ## Performing a request
-Once you have provided your API credentials (and authenticated if necessary) you are ready to interact with different API service collections.
+Once you have provided your API credentials (and any necessary [customization options](Environment-Configuration)) you are ready to interact with different API service collections. Each Service Class has a method defined for every [Operation](Operations) within the [API service collection](Operations-by-Collection). Depending on the requirements of the operation, different [payloads](Payload-Handling) will also need to be specified at the time of the request. More detail regarding the requirements of specific API operations are provided in the related wiki page for the Service Class in question.
 
-> This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike Falcon OAuth2 API regarding Amazon Web Service deployments.
-
+> This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike OAuth2 API regarding Amazon Web Service deployments.
 
 ```python
 # You can use PEP8 or Operation ID syntax for this call
@@ -79,7 +84,7 @@ account_list = falcon.query_aws_accounts(limit=100)
 print(account_list)
 ```
 
-## Example result
+## API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
 > Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
