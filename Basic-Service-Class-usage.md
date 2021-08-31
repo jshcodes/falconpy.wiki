@@ -3,7 +3,7 @@
 
 # Using Service Classes
 + [Import and Authentication](#Import-and-Authentication)
-+ [Performing a request](#Performing-a-requests)
++ [Performing a request](#Performing-a-request)
 + [API responses](#API-responses)
 
 ## Import and Authentication
