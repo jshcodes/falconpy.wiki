@@ -1,7 +1,7 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
-# Basic Service Class usage
+# Using Service Classes
 + [Import and Authentication](Import-and-Authentication)
 + [Performing a request](Performing-a-requests)
 + [API responses](API-responses)
