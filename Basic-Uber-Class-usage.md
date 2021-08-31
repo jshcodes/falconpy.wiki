@@ -15,7 +15,7 @@ your token or your token_expiration before doing so, the results will be __False
 
 
 ### Direct Authentication
-Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
+Direct Authentication allows you to pass your credentials to the class as keywords when you create it.
 
 ```python
 from falconpy.api_complete import APIHarness
@@ -34,7 +34,7 @@ falcon.deauthenticate()
 ```
 
 ### Credential Authentication
-Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
+Credential Authentication allows you to pass your credentials as a dictionary to the class when you create it.
 
 ```python
 from falconpy.api_complete import APIHarness
