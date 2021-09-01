@@ -97,7 +97,7 @@ Once you have provided your API credentials (and any necessary [customization op
 ```python
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                        client_secret="CLIENT_SECRET_HERE"
                        )
 
