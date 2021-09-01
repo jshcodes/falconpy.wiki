@@ -32,6 +32,7 @@ The following definitions are utilized for terms used throughout this repository
 | RTR | Shorthand abbreviation for _Real Time Response_. |
 | Service Class | A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. <BR/><BR/>More detail regarding basic Service Class usage can be found [here](Basic-Service-Class-usage). |
 | Service Collection | Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/><BR/>_**Examples**: Detects, Hosts, Real Time Response_ |
+| Swagger | Swagger is a set of open-source tools built around the OpenAPI Specification that can help you design, build, document and consume REST APIs.<BR/><BR/> More detail regarding Swagger / OpenAPI Specification can be found [here](https://swagger.io/docs/specification/about/).|
 | Uber Class | A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. <BR/><BR/>More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Class-usage).|
 | Unit test | A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations. |
 | Unit testing / Unit test series | A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository. |
