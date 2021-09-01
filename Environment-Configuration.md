@@ -119,9 +119,11 @@ print(result)
 ```
 
 ### Timeout
-Specifying a global timeout for the entire operation.
+Timeouts can be specified for connect and read, or the entire operation.
 
 #### Service Class examples
+Specifying a global timeout for the entire operation.
+
 ```python
 # Times out after thirty seconds for the entire operation
 from falconpy.cloud_connect_aws import CloudConnectAWS
@@ -153,6 +155,8 @@ print(result)
 ```
 
 #### Uber Class examples
+Specifying a global timeout for the entire operation.
+
 ```python
 # Times out after thirty seconds for the entire operation
 from falconpy.api_complete import APIHarness
