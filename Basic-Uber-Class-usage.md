@@ -40,8 +40,8 @@ Credential Authentication allows you to pass your credentials as a dictionary to
 from falconpy.api_complete import APIHarness
 
 falcon = APIHarness(creds={
-            'client_id': falcon_client_id,
-            'client_secret': falcon_client_secret
+            "client_id": "CLIENT_ID_HERE",
+            "client_secret": "CLIENT_SECRET_HERE"
             })
 
 PARAMS = {"limit": 100}
