@@ -53,7 +53,24 @@ response = falcon.query_exclusions(parameters=PARAMS)
 print(response)
 ```
 
-Query string payloads must be specified to the Uber Class using the `parameters` keyword.
+### Parameter Abstraction
+The Parameter Abstraction feature was released in [version 0.5.4](../releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
+
+#### Example
+```python
+from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+
+falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
+                                    client_secret="API_CLIENT_SECRET_HERE"
+                                    )
+
+# Query string provided using parameter abstraction
+response = falcon.query_exclusions(limit=100)
+print(response)
+```
+
+
+> **NOTE!** The Uber Class does not currently support Parameter Abstraction. Query string payloads must be specified to the Uber Class using the `parameters` keyword.
 
 #### Example
 ```python
@@ -68,22 +85,6 @@ PARAMS = {
 }
 # Query string must be provided as a dictionary
 response = falcon.command("querySensorVisibilityExclusionsV1", parameters=PARAMS)
-print(response)
-```
-
-### Parameter Abstraction
-The Parameter Abstraction feature was released in [version 0.5.4](../releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
-
-#### Example
-```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
-
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
-                                    )
-
-# Query string provided using parameter abstraction
-response = falcon.query_exclusions(limit=100)
 print(response)
 ```
 
