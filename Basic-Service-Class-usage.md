@@ -33,8 +33,8 @@ Credential Authentication allows you to pass your credentials as a dictionary di
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 auth = CloudConnectAWS(creds={
-        'client_id': falcon_client_id,
-        'client_secret': falcon_client_secret
+        'client_id': "CLIENT_ID_HERE",
+        'client_secret': "CLIENT_SECRET_HERE"
         })
 ```
 
@@ -62,8 +62,8 @@ from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 auth = OAuth2(creds={
-        'client_id': falcon_client_id,
-        'client_secret': falcon_client_secret
+        'client_id': "CLIENT_ID_HERE",
+        'client_secret': "CLIENT_SECRET_HERE"
         })
 
 falcon = CloudConnectAWS(auth_object=auth)
@@ -77,8 +77,8 @@ from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
 authorization = OAuth2(creds={
-        'client_id': falcon_client_id,
-        'client_secret': falcon_client_secret
+        'client_id': "CLIENT_ID_HERE",
+        'client_secret': "CLIENT_SECRET_HERE"
     })
 
 try:
