@@ -17,7 +17,7 @@ The following definitions are utilized for terms used throughout this repository
 | IDP | Shorthand abbreviation for _Identity Protection_. |
 | IOA | Shorthand abbreviation for _Indicator of Attack_. |
 | IOC | Shorthand abbreviation for _Indicator of Compromise_. |
-| Instance | _**Context**: Instance of XXX Service Class_<BR/><BR/>A single object, constructed or instantiated using a specific class definition. | 
+| Instance | _**Context**: Instance of XYZ Service Class_<BR/><BR/>A single object, constructed or instantiated using a specific class definition. | 
 | Issue | A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](../discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](../issues/new/choose) you encounter. |
 | Method | A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/><BR/>_**Examples**: query_detects, query_devices_by_filter_ |
 | ML | Shorthand abbreviation for _Machine Learning_. |
