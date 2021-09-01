@@ -38,7 +38,7 @@ There are currently 43 service classes defined that provide an interface to indi
 | [intel](intel) | CrowdStrike Threat Intel API |
 | [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
 | [ioc](ioc) | CrowdStrike Custom Indicators of Compromise API |
-| [iocs](iocs) | CrowdStrike Custom Indicators of Compromise API |
+| [iocs](iocs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Custom Indicators of Compromise API |
 | [kubernetes_protection](kubernetes-protection) | CrowdStrike Kubernetes Protection API |
 | [malquery](malquery) | CrowdStrike Malquery API |
 | [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
