@@ -36,7 +36,7 @@ The following definitions are utilized for terms used throughout this repository
 | Uber Class | A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. <BR/><BR/>More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Class-usage).|
 | Unit test | A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations. |
 | Unit testing / Unit test series | A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository. |
-| ZTA | Shorthand abbreviation for Zero Trust Assessment. |
+| ZTA | Shorthand abbreviation for _Zero Trust Assessment_. |
 
 ## Updates
 Is there a term referenced within this repository that you feel needs a definition?  Let us know by posting to our [discussion board](../discussions/categories/ideas)!
