@@ -95,6 +95,12 @@ Once you have provided your API credentials (and any necessary [customization op
 > This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike OAuth2 API regarding Amazon Web Service deployments.
 
 ```python
+from falconpy.cloud_connect_aws import CloudConnectAWS
+
+auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                       client_secret="CLIENT_SECRET_HERE"
+                       )
+
 # You can use PEP8 or Operation ID syntax for this call
 account_list = falcon.query_aws_accounts(limit=100)
 # Show our results
