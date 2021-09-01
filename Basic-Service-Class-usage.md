@@ -40,21 +40,38 @@ auth = CloudConnectAWS(creds={
 
 ### Object Authentication
 Object Authentication allows you to create an instance of the OAuth2 Service Class, authenticate, and then use
-this object to interact with other API service collections.
+this object to interact with other API service collections. [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) may be used to authenticate to the OAuth2 Service Class.
+
+#### Object Authentication using keywords
+
 ```python
 from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
 
-authorization = OAuth2(creds={
+auth = OAuth2(client_id="CLIENT_ID_HERE",
+              client_secret="CLIENT_SECRET_HERE"
+              )
+
+falcon = CloudConnectAWS(auth_object=auth)
+```
+
+#### Object Authentication using a credential dictionary
+
+```python
+from falconpy.oauth2 import OAuth2
+from falconpy.cloud_connect_aws import CloudConnectAWS
+
+auth = OAuth2(creds={
         'client_id': falcon_client_id,
         'client_secret': falcon_client_secret
         })
 
-falcon = CloudConnectAWS(auth_object=authorization)
+falcon = CloudConnectAWS(auth_object=auth)
 ```
 
 ### Legacy Authentication
-In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token.
+In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token. You may use [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) when you create an instance of this class.
+
 ```python
 from falconpy.oauth2 import OAuth2
 from falconpy.cloud_connect_aws import CloudConnectAWS
