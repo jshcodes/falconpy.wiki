@@ -3,7 +3,9 @@
 
 # Falcon Query Language (FQL)
 Many of the CrowdStrike Falcon API endpoints support the use of Falcon Query Language (FQL) syntax to select and sort records or filter results.
+
 Standard FQL expression syntax follows the pattern: `<property>:[operator]<value>` when filtering or selecting records.
+
 Standard syntax for a FQL sort expression is: `sort:<property>.<direction>`.
 
 > Please note: Available FQL filters and their syntax may vary between API service collection.
