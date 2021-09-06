@@ -20,7 +20,7 @@ Standard syntax for a FQL sort expression is: `sort:<property>.<direction>`.
     - [Integer syntax](#integer-syntax)
     - [Multiple conditions](#filter-using-multiple-properties-and-conditions)
     - [Complex expressions](#complex-expressions)
-    - [Passing the filter keyword](#passing-filter-keyword)
+    - [Passing the filter keyword](#passing-the-filter-keyword)
 + [Sorting with FQL](#using-fql-in-a-sort)
 
 ## Properties
