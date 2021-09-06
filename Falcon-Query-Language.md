@@ -18,7 +18,7 @@ Standard syntax for a FQL sort expression is: `sort:<property>.<direction>`.
     - [Date syntax](#date-syntax)
     - [Boolean syntax](#boolean-syntax)
     - [Integer syntax](#integer-syntax)
-    - [Multiple conditions](#filter-using-multiple-properties-and-conditions)
+    - [Multiple conditions](#filtering-using-multiple-properties-and-conditions)
     - [Complex expressions](#complex-expressions)
     - [Passing the filter keyword](#passing-the-filter-keyword)
 + [Sorting with FQL](#using-fql-in-a-sort)
