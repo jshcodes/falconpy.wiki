@@ -215,7 +215,7 @@ Where direciton is either `asc` (ascending) or `desc` (descending).
 > Some APIs also accept the pipe (`|`) character to separate property_name and direction.
 
 ### Example usage
-This example returns a list of hosts, sorted ascending by hostname.
+This example returns a list of host IDs, sorted ascending by hostname.
 
 ```python
 from falconpy.hosts import Hosts
