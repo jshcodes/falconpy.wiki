@@ -110,7 +110,7 @@ property_name:[operator]'UTC_DATE_VALUE'
 ```
 
 #### Usage example
-This example returns a list of hosts that have not been seen since 12pm Zulu on August 31st, 2021
+This example returns a list of hosts that have not been seen since 12pm on August 31st, 2021
 ```python
 last_seen = "2021-08-31T12:00:00Z"
 
