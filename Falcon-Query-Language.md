@@ -57,7 +57,7 @@ Most API operations that are basic search queries support the `filter` parameter
 Syntax for using this parameter is specific depending on the data type.
 
 ### Usage example
-This example will retrieve the first AID returned for any host with a hostname attribute starting with our search string.
+This example will retrieve the first AID returned for any host with a hostname property starting with our search string.
 ```python
 from falconpy.hosts import Hosts
 
