@@ -57,7 +57,7 @@ Most API operations that are basic search queries support the `filter` parameter
 Syntax for using this parameter is specific depending on the data type.
 
 ### Usage example
-This example will retrieve the first AID returned for any host with a name starting with our search string.
+This example will retrieve the first AID returned for any host with a hostname attribute starting with our search string.
 ```python
 from falconpy.hosts import Hosts
 
@@ -85,9 +85,9 @@ property_name:'STRING_VALUE'
 Since we are performing a search where we want our attribute values to __equal to__ our search string, we
 do not need to define an operator.
 
-Next, since we wanted to perform a stemmed search, matching all hosts that might start with our search string.
-Many FQL filters will automatically returned stemmed searches like this, but we forced this behavior by
-passing the wildcard character `*` at the end of our string.
+Since we wanted to perform a stemmed search, matching all hosts that might start with our search string, 
+we also passed the wildcard character. Many FQL filters will automatically returned stemmed searches like this,
+but we forced this behavior by passing the wildcard character `*` at the end of our string.
 
 ```python
 property_name:'STRING_VALUE*'
