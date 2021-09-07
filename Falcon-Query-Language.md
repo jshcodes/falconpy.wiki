@@ -85,9 +85,9 @@ property_name:'STRING_VALUE'
 Since we are performing a search where we want our attribute values to __equal to__ our search string, we
 do not need to define an operator.
 
-Since we wanted to perform a stemmed search, matching all hosts that might start with our search string, 
-we also passed the wildcard character. Many FQL filters will automatically returned stemmed searches like this,
-but we forced this behavior by passing the wildcard character `*` at the end of our string.
+We also wanted to perform a stemmed search, matching all hosts that might start with our search string, 
+so we appended the wildcard character. Many FQL filters will automatically returned stemmed searches like
+this, but we forced this behavior by passing the wildcard character `*` at the end of our string.
 
 ```python
 property_name:'STRING_VALUE*'
