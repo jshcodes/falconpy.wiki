@@ -59,7 +59,7 @@
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __CrowdStrike SDKs__
-    + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - GoLang
+    + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - Go
     + [psFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
     + [pyFalcon](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
 
