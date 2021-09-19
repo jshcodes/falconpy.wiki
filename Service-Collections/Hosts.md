@@ -165,8 +165,8 @@ Take various actions on the hosts in your environment. Contain or lift containme
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __action_name__ | query | _string_ | Specify one of these actions:  - `contain` - This action contains the host, which stops any network communications to locations other than the CrowdStrike cloud and IPs specified in your [containment policy](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#containmentpolicy) - `lift_containment`: This action lifts containment on the host, which returns its network communications to normal - `hide_host`: This action will delete a host. After the host is deleted, no new detections for that host will be reported via UI or APIs - `unhide_host`: This action will restore a host. Detection reporting will resume after the host is restored |
-| | __body__ | body | _string_ | The host agent ID (AID) of the host you want to contain. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
-| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to contain. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service Classes only) |
+| | __body__ | body | _string_ | The host agent ID (AID) of the host you want to impact. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to impact. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service Classes only) |
 
 #### Usage
 In order to use this method, either a __body__ payload or the __ids__ keyword must be provided.
