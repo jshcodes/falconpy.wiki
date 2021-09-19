@@ -46,7 +46,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_device_login_history(ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.query_device_login_history(ids=id_list)
 print(response)
 
 ```
@@ -60,7 +62,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryDeviceLoginHistory(ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.QueryDeviceLoginHistory(ids=id_list)
 print(response)
 
 ```
@@ -112,7 +116,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_network_address_history(ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.query_network_address_history(ids=id_list)
 print(response)
 
 ```
@@ -126,7 +132,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryGetNetworkAddressHistoryV1(ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.QueryGetNetworkAddressHistoryV1(ids=id_list)
 print(response)
 
 ```
@@ -180,7 +188,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.perform_action(action_name="string", ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.perform_action(action_name="string", ids=id_list)
 print(response)
 
 ```
@@ -194,7 +204,9 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.PerformActionV2(action_name="string", ids="string or [list of strings]")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.PerformActionV2(action_name="string", ids=id_list)
 print(response)
 
 ```
@@ -237,7 +249,7 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __body__ | body | _string_ | _Uber class only_<BR/>__*Not* accepted when using the Service class__ |
-| :white_check_mark: | __action_name__ | query | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
+| :white_check_mark: | __action_name__ | body | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
 | :white_check_mark: | __ids__ | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
 | :white_check_mark: | __tags__ | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
 
@@ -253,10 +265,10 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.update_device_tags(action_name="string",
-                                     ids="string or [list of strings]",
-                                     tags="string or [list of strings]"
-                                     )
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+tag_list = 'TAG1,TAG2,TAG3'  # Can also pass a list here: ['TAG1', 'TAG2', 'TAG3']
+
+response = falcon.update_device_tags(action_name="string", ids=id_list, tags=tag_list)
 print(response)
 
 ```
@@ -270,10 +282,10 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.UpdateDeviceTags(action_name="string",
-                                   ids="string or [list of strings]",
-                                   tags="string or [list of strings]"
-                                   )
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+tag_list = 'TAG1,TAG2,TAG3'  # Can also pass a list here: ['TAG1', 'TAG2', 'TAG3']
+
+response = falcon.UpdateDeviceTags(action_name="string", ids=id_list, tags=tag_list)
 print(response)
 
 ```
