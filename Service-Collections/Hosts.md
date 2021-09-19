@@ -254,7 +254,7 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 | :white_check_mark: | __tags__ | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
 
 #### Usage
-This operation only supports the Uber class providing __body__ payloads directly. For the Hosts Service Class, you specify the necessary parameters as required keywords.
+This operation only supports the Uber class providing __body__ payloads directly. When using the Hosts Service Class, you specify the necessary parameters for this operation as required keywords.
 
 ##### Service class example (PEP8 syntax)
 
