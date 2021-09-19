@@ -46,7 +46,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_device_login_history(body=BODY, ids="string")
+response = falcon.query_device_login_history(ids="string")
 print(response)
 
 ```
@@ -60,7 +60,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryDeviceLoginHistory(body=BODY, ids="string")
+response = falcon.QueryDeviceLoginHistory(ids="string")
 print(response)
 
 ```
@@ -112,7 +112,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_network_address_history(body=BODY, ids="string")
+response = falcon.query_network_address_history(ids="string")
 print(response)
 
 ```
@@ -126,7 +126,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryGetNetworkAddressHistoryV1(body=BODY, ids="string")
+response = falcon.QueryGetNetworkAddressHistoryV1(ids="string")
 print(response)
 
 ```
@@ -253,7 +253,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.update_device_tags(body=BODY, action_name="string", ids="string", tags="string")
+response = falcon.update_device_tags(action_name="string", ids="string", tags="string")
 print(response)
 
 ```
@@ -267,7 +267,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.UpdateDeviceTags(body=BODY, action_name="string", ids="string", tags="string")
+response = falcon.UpdateDeviceTags(action_name="string", ids="string", tags="string")
 print(response)
 
 ```
