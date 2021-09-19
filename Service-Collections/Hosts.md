@@ -31,7 +31,7 @@ Retrieve details about recent login sessions for a set of devices.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __body__ | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
-| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service Classes only) |
+| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 
 #### Usage
@@ -46,7 +46,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_device_login_history(ids="string")
+response = falcon.query_device_login_history(ids="string or [list of strings]")
 print(response)
 
 ```
@@ -60,7 +60,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryDeviceLoginHistory(ids="string")
+response = falcon.QueryDeviceLoginHistory(ids="string or [list of strings]")
 print(response)
 
 ```
@@ -98,7 +98,7 @@ Retrieve history of IP and MAC addresses of devices.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | | __body__ | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
-| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service Classes only) |
+| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 #### Usage
 In order to use this method, either a __body__ payload or the __ids__ keyword must be provided.
@@ -112,7 +112,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.query_network_address_history(ids="string")
+response = falcon.query_network_address_history(ids="string or [list of strings]")
 print(response)
 
 ```
@@ -126,7 +126,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.QueryGetNetworkAddressHistoryV1(ids="string")
+response = falcon.QueryGetNetworkAddressHistoryV1(ids="string or [list of strings]")
 print(response)
 
 ```
@@ -166,7 +166,7 @@ Take various actions on the hosts in your environment. Contain or lift containme
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __action_name__ | query | _string_ | Specify one of these actions:  - `contain` - This action contains the host, which stops any network communications to locations other than the CrowdStrike cloud and IPs specified in your [containment policy](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#containmentpolicy) - `lift_containment`: This action lifts containment on the host, which returns its network communications to normal - `hide_host`: This action will delete a host. After the host is deleted, no new detections for that host will be reported via UI or APIs - `unhide_host`: This action will restore a host. Detection reporting will resume after the host is restored |
 | | __body__ | body | _string_ | The host agent ID (AID) of the host you want to impact. Get an agent ID from a detection, the Falcon console, or the Streaming API.  Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
-| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to impact. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service Classes only) |
+| | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to impact. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 #### Usage
 In order to use this method, either a __body__ payload or the __ids__ keyword must be provided.
@@ -180,7 +180,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.perform_action(action_name="string", ids="string")
+response = falcon.perform_action(action_name="string", ids="string or [list of strings]")
 print(response)
 
 ```
@@ -194,7 +194,7 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.PerformActionV2(action_name="string", ids="string")
+response = falcon.PerformActionV2(action_name="string", ids="string or [list of strings]")
 print(response)
 
 ```
@@ -236,10 +236,10 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __body__ | body | _string_ | _Uber class only_ |
-| :white_check_mark: | __action_name__ | query | _string_ | The action to perform. (`add` or `remove`). |
-| :white_check_mark: | __ids__ | body | _string_ or _list_ | The AID of the host(s) to update. |
-| :white_check_mark: | __tags__ | body | _string_ or _list_ | The tags to adjust on the host |
+| :white_check_mark: | __body__ | body | _string_ | _Uber class only_<BR/>__*Not* accepted when using the Service class__ |
+| :white_check_mark: | __action_name__ | query | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
+| :white_check_mark: | __ids__ | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
+| :white_check_mark: | __tags__ | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
 
 #### Usage
 This operation only supports the Uber class providing __body__ payloads directly. For the Hosts Service Class, you specify the necessary parameters as required keywords.
@@ -253,7 +253,10 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.update_device_tags(action_name="string", ids="string", tags="string")
+response = falcon.update_device_tags(action_name="string",
+                                     ids="string or [list of strings]",
+                                     tags="string or [list of strings]"
+                                     )
 print(response)
 
 ```
@@ -267,7 +270,10 @@ falcon = Hosts(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-response = falcon.UpdateDeviceTags(action_name="string", ids="string", tags="string")
+response = falcon.UpdateDeviceTags(action_name="string",
+                                   ids="string or [list of strings]",
+                                   tags="string or [list of strings]"
+                                   )
 print(response)
 
 ```
