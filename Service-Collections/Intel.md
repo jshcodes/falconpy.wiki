@@ -2,25 +2,25 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Intel service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[QueryIntelActorEntities](#queryintelactorentities)__</td></tr><tr><td>PEP8</td><td>[query_actor_entities](#queryintelactorentities)</td></tr></table> | Get info about actors that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[QueryIntelIndicatorEntities](#queryintelindicatorentities)__</td></tr><tr><td>PEP8</td><td>[query_indicator_entities](#queryintelindicatorentities)</td></tr></table> | Get info about indicators that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[QueryIntelReportEntities](#queryintelreportentities)__</td></tr><tr><td>PEP8</td><td>[query_report_entities](#queryintelreportentities)</td></tr></table> | Get info about reports that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[GetIntelActorEntities](#getintelactorentities)__</td></tr><tr><td>PEP8</td><td>[get_actor_entities](#getintelactorentities)</td></tr></table> | Retrieve specific actors using their actor IDs. |
-| <table><tr><td colspan='2'>__[GetIntelIndicatorEntities](#getintelindicatorentities)__</td></tr><tr><td>PEP8</td><td>[get_indicator_entities](#getintelindicatorentities)</td></tr></table> | Retrieve specific indicators using their indicator IDs. |
-| <table><tr><td colspan='2'>__[GetIntelReportPDF](#getintelreportpdf)__</td></tr><tr><td>PEP8</td><td>[get_report_pdf](#getintelreportpdf)</td></tr></table> | Return a Report PDF attachment |
-| <table><tr><td colspan='2'>__[GetIntelReportEntities](#getintelreportentities)__</td></tr><tr><td>PEP8</td><td>[get_report_entities](#getintelreportentities)</td></tr></table> | Retrieve specific reports using their report IDs. |
-| <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
-| <table><tr><td colspan='2'>__[GetLatestIntelRuleFile](#getlatestintelrulefile)__</td></tr><tr><td>PEP8</td><td>[get_latest_rule_file](#getlatestintelrulefile)</td></tr></table> | Download the latest rule set. |
-| <table><tr><td colspan='2'>__[GetIntelRuleEntities](#getintelruleentities)__</td></tr><tr><td>PEP8</td><td>[get_rule_entities](#getintelruleentities)</td></tr></table> | Retrieve details for rule sets for the specified ids. |
-| <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
+| <table><tr><td colspan='2'>__[QueryIntelActorEntities](#queryintelactorentities)__</td></tr><tr><td>PEP 8</td><td>[query_actor_entities](#queryintelactorentities)</td></tr></table> | Get info about actors that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryIntelIndicatorEntities](#queryintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_entities](#queryintelindicatorentities)</td></tr></table> | Get info about indicators that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryIntelReportEntities](#queryintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[query_report_entities](#queryintelreportentities)</td></tr></table> | Get info about reports that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[GetIntelActorEntities](#getintelactorentities)__</td></tr><tr><td>PEP 8</td><td>[get_actor_entities](#getintelactorentities)</td></tr></table> | Retrieve specific actors using their actor IDs. |
+| <table><tr><td colspan='2'>__[GetIntelIndicatorEntities](#getintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[get_indicator_entities](#getintelindicatorentities)</td></tr></table> | Retrieve specific indicators using their indicator IDs. |
+| <table><tr><td colspan='2'>__[GetIntelReportPDF](#getintelreportpdf)__</td></tr><tr><td>PEP 8</td><td>[get_report_pdf](#getintelreportpdf)</td></tr></table> | Return a Report PDF attachment |
+| <table><tr><td colspan='2'>__[GetIntelReportEntities](#getintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[get_report_entities](#getintelreportentities)</td></tr></table> | Retrieve specific reports using their report IDs. |
+| <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
+| <table><tr><td colspan='2'>__[GetLatestIntelRuleFile](#getlatestintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_latest_rule_file](#getlatestintelrulefile)</td></tr></table> | Download the latest rule set. |
+| <table><tr><td colspan='2'>__[GetIntelRuleEntities](#getintelruleentities)__</td></tr><tr><td>PEP 8</td><td>[get_rule_entities](#getintelruleentities)</td></tr></table> | Retrieve details for rule sets for the specified ids. |
+| <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP 8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
 
 
 ### QueryIntelActorEntities

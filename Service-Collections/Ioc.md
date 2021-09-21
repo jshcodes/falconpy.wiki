@@ -2,21 +2,21 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the IOC service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
-| <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
-| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
-| <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
-| <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
-| <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
-| <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
-| <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
-| <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
+| <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
+| <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
+| <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
+| <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
+| <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
+| <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP 8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
+| <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP 8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
+| <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP 8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 
 ### indicator_combined_v1

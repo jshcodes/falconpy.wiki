@@ -7,9 +7,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[report_executions_download_get](#report_executions_download_get)__</td></tr><tr><td>PEP8</td><td>[get_download](#report_executions_download_get)</td></tr></table> | Get report entity download |
-| <table><tr><td colspan='2'>__[report_executions_get](#report_executions_get)__</td></tr><tr><td>PEP8</td><td>[get_reports](#report_executions_get)</td></tr></table> | Retrieve report details for the provided report IDs. |
-| <table><tr><td colspan='2'>__[report_executions_query](#report_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_reports](#report_executions_query)</td></tr></table> | Find all report execution IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[report_executions_download_get](#report_executions_download_get)__</td></tr><tr><td>PEP 8</td><td>[get_download](#report_executions_download_get)</td></tr></table> | Get report entity download |
+| <table><tr><td colspan='2'>__[report_executions_get](#report_executions_get)__</td></tr><tr><td>PEP 8</td><td>[get_reports](#report_executions_get)</td></tr></table> | Retrieve report details for the provided report IDs. |
+| <table><tr><td colspan='2'>__[report_executions_query](#report_executions_query)__</td></tr><tr><td>PEP 8</td><td>[query_reports](#report_executions_query)</td></tr></table> | Find all report execution IDs matching the query with filter |
 
 
 ### report_executions_download_get

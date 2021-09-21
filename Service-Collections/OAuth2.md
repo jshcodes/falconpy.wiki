@@ -2,13 +2,13 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the OAuth2 service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[oauth2RevokeToken](#oauth2revoketoken)__</td></tr><tr><td>PEP8</td><td>[revoke](#oauth2revoketoken)</td></tr></table> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
-| <table><tr><td colspan='2'>__[oauth2AccessToken](#oauth2accesstoken)__</td></tr><tr><td>PEP8</td><td>[token](#oauth2accesstoken)</td></tr></table> | Generate an OAuth2 access token |
+| <table><tr><td colspan='2'>__[oauth2RevokeToken](#oauth2revoketoken)__</td></tr><tr><td>PEP 8</td><td>[revoke](#oauth2revoketoken)</td></tr></table> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
+| <table><tr><td colspan='2'>__[oauth2AccessToken](#oauth2accesstoken)__</td></tr><tr><td>PEP 8</td><td>[token](#oauth2accesstoken)</td></tr></table> | Generate an OAuth2 access token |
 
 
 ### oauth2RevokeToken

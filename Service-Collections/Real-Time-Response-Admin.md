@@ -2,23 +2,23 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Real Time Response Admin service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[BatchAdminCmd](#batchadmincmd)__</td></tr><tr><td>PEP8</td><td>[batch_admin_command](#batchadmincmd)</td></tr></table> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
-| <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus)__</td></tr><tr><td>PEP8</td><td>[check_admin_command_status](#rtr_checkadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
-| <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtr_executeadmincommand)__</td></tr><tr><td>PEP8</td><td>[execute_admin_command](#rtr_executeadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
-| <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtr_getput_files)__</td></tr><tr><td>PEP8</td><td>[get_put_files](#rtr_getput_files)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
-| <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtr_createput_files)__</td></tr><tr><td>PEP8</td><td>[create_put_files](#rtr_createput_files)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
-| <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
-| <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
-| <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
-| <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtr_updatescripts)__</td></tr><tr><td>PEP8</td><td>[update_scripts](#rtr_updatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
-| <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtr_listput_files)__</td></tr><tr><td>PEP8</td><td>[list_put_files](#rtr_listput_files)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
-| <table><tr><td colspan='2'>__[RTR_ListScripts](#rtr_listscripts)__</td></tr><tr><td>PEP8</td><td>[list_scripts](#rtr_listscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+| <table><tr><td colspan='2'>__[BatchAdminCmd](#batchadmincmd)__</td></tr><tr><td>PEP 8</td><td>[batch_admin_command](#batchadmincmd)</td></tr></table> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
+| <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus)__</td></tr><tr><td>PEP 8</td><td>[check_admin_command_status](#rtr_checkadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtr_executeadmincommand)__</td></tr><tr><td>PEP 8</td><td>[execute_admin_command](#rtr_executeadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
+| <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtr_getput_files)__</td></tr><tr><td>PEP 8</td><td>[get_put_files](#rtr_getput_files)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtr_createput_files)__</td></tr><tr><td>PEP 8</td><td>[create_put_files](#rtr_createput_files)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP 8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
+| <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP 8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP 8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP 8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
+| <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtr_updatescripts)__</td></tr><tr><td>PEP 8</td><td>[update_scripts](#rtr_updatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
+| <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtr_listput_files)__</td></tr><tr><td>PEP 8</td><td>[list_put_files](#rtr_listput_files)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
+| <table><tr><td colspan='2'>__[RTR_ListScripts](#rtr_listscripts)__</td></tr><tr><td>PEP 8</td><td>[list_scripts](#rtr_listscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 
 
 ### BatchAdminCmd

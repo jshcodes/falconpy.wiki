@@ -7,8 +7,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getAssessmentV1](#getassessmentv1)__</td></tr><tr><td>PEP8</td><td>[get_assessment](#getassessmentv1)</td></tr></table> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
-| <table><tr><td colspan='2'>__[getComplianceV1](#getcompliancev1)__</td></tr><tr><td>PEP8</td><td>[get_compliance](#getcompliancev1)</td></tr></table> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
+| <table><tr><td colspan='2'>__[getAssessmentV1](#getassessmentv1)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getassessmentv1)</td></tr></table> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
+| <table><tr><td colspan='2'>__[getComplianceV1](#getcompliancev1)__</td></tr><tr><td>PEP 8</td><td>[get_compliance](#getcompliancev1)</td></tr></table> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
 
 
 ### getAssessmentV1

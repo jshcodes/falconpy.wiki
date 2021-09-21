@@ -7,11 +7,11 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetCombinedSensorInstallersByQuery](#getcombinedsensorinstallersbyquery)__</td></tr><tr><td>PEP8</td><td>[get_combined_sensor_installers_by_query](#getcombinedsensorinstallersbyquery)</td></tr></table> | Get sensor installer details by provided query |
-| <table><tr><td colspan='2'>__[DownloadSensorInstallerById](#downloadsensorinstallerbyid)__</td></tr><tr><td>PEP8</td><td>[download_sensor_installer](#downloadsensorinstallerbyid)</td></tr></table> | Download sensor installer by SHA256 ID |
-| <table><tr><td colspan='2'>__[GetSensorInstallersEntities](#getsensorinstallersentities)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installer_entities](#getsensorinstallersentities)</td></tr></table> | Get sensor installer details by provided SHA256 IDs |
-| <table><tr><td colspan='2'>__[GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installer_ccid](#getsensorinstallersccidbyquery)</td></tr></table> | Get CCID to use with sensor installers |
-| <table><tr><td colspan='2'>__[GetSensorInstallersByQuery](#getsensorinstallersbyquery)__</td></tr><tr><td>PEP8</td><td>[get_sensor_installers_by_query](#getsensorinstallersbyquery)</td></tr></table> | Get sensor installer IDs by provided query |
+| <table><tr><td colspan='2'>__[GetCombinedSensorInstallersByQuery](#getcombinedsensorinstallersbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_combined_sensor_installers_by_query](#getcombinedsensorinstallersbyquery)</td></tr></table> | Get sensor installer details by provided query |
+| <table><tr><td colspan='2'>__[DownloadSensorInstallerById](#downloadsensorinstallerbyid)__</td></tr><tr><td>PEP 8</td><td>[download_sensor_installer](#downloadsensorinstallerbyid)</td></tr></table> | Download sensor installer by SHA256 ID |
+| <table><tr><td colspan='2'>__[GetSensorInstallersEntities](#getsensorinstallersentities)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_installer_entities](#getsensorinstallersentities)</td></tr></table> | Get sensor installer details by provided SHA256 IDs |
+| <table><tr><td colspan='2'>__[GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_installer_ccid](#getsensorinstallersccidbyquery)</td></tr></table> | Get CCID to use with sensor installers |
+| <table><tr><td colspan='2'>__[GetSensorInstallersByQuery](#getsensorinstallersbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_installers_by_query](#getsensorinstallersbyquery)</td></tr></table> | Get sensor installer IDs by provided query |
 
 
 ### GetCombinedSensorInstallersByQuery

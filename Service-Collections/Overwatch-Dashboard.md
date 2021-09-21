@@ -2,16 +2,16 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Overwatch Dashboard service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_detections_global_counts](#aggregatesdetectionsglobalcounts)</td></tr></table> | Get the total number of detections pushed across all customers |
-| <table><tr><td colspan='2'>__[AggregatesEventsCollections](#aggregateseventscollections)__</td></tr><tr><td>PEP8</td><td>[aggregates_events_collections](#aggregateseventscollections)</td></tr></table> | Get OverWatch detection event collection info by providing an aggregate query |
-| <table><tr><td colspan='2'>__[AggregatesEvents](#aggregatesevents)__</td></tr><tr><td>PEP8</td><td>[aggregates_events](#aggregatesevents)</td></tr></table> | Get aggregate OverWatch detection event info by providing an aggregate query |
-| <table><tr><td colspan='2'>__[AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts)</td></tr></table> | Get the total number of incidents pushed across all customers |
-| <table><tr><td colspan='2'>__[AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts)__</td></tr><tr><td>PEP8</td><td>[aggregates_events_global_counts](#aggregatesoweventsglobalcounts)</td></tr></table> | Get the total number of OverWatch events across all customers |
+| <table><tr><td colspan='2'>__[AggregatesDetectionsGlobalCounts](#aggregatesdetectionsglobalcounts)__</td></tr><tr><td>PEP 8</td><td>[aggregates_detections_global_counts](#aggregatesdetectionsglobalcounts)</td></tr></table> | Get the total number of detections pushed across all customers |
+| <table><tr><td colspan='2'>__[AggregatesEventsCollections](#aggregateseventscollections)__</td></tr><tr><td>PEP 8</td><td>[aggregates_events_collections](#aggregateseventscollections)</td></tr></table> | Get OverWatch detection event collection info by providing an aggregate query |
+| <table><tr><td colspan='2'>__[AggregatesEvents](#aggregatesevents)__</td></tr><tr><td>PEP 8</td><td>[aggregates_events](#aggregatesevents)</td></tr></table> | Get aggregate OverWatch detection event info by providing an aggregate query |
+| <table><tr><td colspan='2'>__[AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts)__</td></tr><tr><td>PEP 8</td><td>[aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts)</td></tr></table> | Get the total number of incidents pushed across all customers |
+| <table><tr><td colspan='2'>__[AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts)__</td></tr><tr><td>PEP 8</td><td>[aggregates_events_global_counts](#aggregatesoweventsglobalcounts)</td></tr></table> | Get the total number of OverWatch events across all customers |
 
 
 ### AggregatesDetectionsGlobalCounts

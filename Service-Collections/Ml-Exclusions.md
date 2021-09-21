@@ -2,16 +2,16 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the ML Exclusions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getMLExclusionsV1](#getmlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getmlexclusionsv1)</td></tr></table> | Get a set of ML Exclusions by specifying their IDs |
-| <table><tr><td colspan='2'>__[createMLExclusionsV1](#createmlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createmlexclusionsv1)</td></tr></table> | Create the ML exclusions |
-| <table><tr><td colspan='2'>__[deleteMLExclusionsV1](#deletemlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deletemlexclusionsv1)</td></tr></table> | Delete the ML exclusions by id |
-| <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions |
-| <table><tr><td colspan='2'>__[queryMLExclusionsV1](#querymlexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#querymlexclusionsv1)</td></tr></table> | Search for ML exclusions. |
+| <table><tr><td colspan='2'>__[getMLExclusionsV1](#getmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#getmlexclusionsv1)</td></tr></table> | Get a set of ML Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createMLExclusionsV1](#createmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#createmlexclusionsv1)</td></tr></table> | Create the ML exclusions |
+| <table><tr><td colspan='2'>__[deleteMLExclusionsV1](#deletemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#deletemlexclusionsv1)</td></tr></table> | Delete the ML exclusions by id |
+| <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions |
+| <table><tr><td colspan='2'>__[queryMLExclusionsV1](#querymlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#querymlexclusionsv1)</td></tr></table> | Search for ML exclusions. |
 
 
 ### getMLExclusionsV1

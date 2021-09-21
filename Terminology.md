@@ -13,7 +13,7 @@ The following definitions are utilized for terms used throughout this repository
 | Endpoint | A URL target used to perform a specific API operation. |
 | Endpoint Module | The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_endpoint) within FalconPy that contains definitions for every endpoint within the CrowdStrike API. |
 | FalconDebug | A [helper-class](https://github.com/CrowdStrike/falconpy/blob/main/src/falconpy/debug.py) within FalconPy that facilitates payload and module debugging. |
-| FQL / FQL syntax | <strong>F</strong>alcon <strong>Q</strong>uery <strong>L</strong>anguage - The syntax used to provide filters and sort specifications to API requests. More information about FQL can be found [here](Falcon-Query-Language). |
+| FQL / FQL syntax | <strong>F</strong>alcon <strong>Q</strong>uery <strong>L</strong>anguage - The syntax used to provide filters and sort specifications to API requests.<BR/><BR/>More information about FQL can be found [here](Falcon-Query-Language). |
 | HTTP Method | HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)<BR/><BR/>The combination of Endpoint and HTTP Method define a specific API operation. |
 | IDP | Shorthand abbreviation for _Identity Protection_. |
 | IOA | Shorthand abbreviation for _Indicator of Attack_. |

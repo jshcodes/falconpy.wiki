@@ -2,16 +2,16 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sensor Visibility Exclusions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getSensorVisibilityExclusionsV1](#getsensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getsensorvisibilityexclusionsv1)</td></tr></table> | Get a set of Sensor Visibility Exclusions by specifying their IDs |
-| <table><tr><td colspan='2'>__[createSVExclusionsV1](#createsvexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createsvexclusionsv1)</td></tr></table> | Create the sensor visibility exclusions |
-| <table><tr><td colspan='2'>__[deleteSensorVisibilityExclusionsV1](#deletesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deletesensorvisibilityexclusionsv1)</td></tr></table> | Delete the sensor visibility exclusions by id |
-| <table><tr><td colspan='2'>__[updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updatesensorvisibilityexclusionsv1)</td></tr></table> | Update the sensor visibility exclusions |
-| <table><tr><td colspan='2'>__[querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#querysensorvisibilityexclusionsv1)</td></tr></table> | Search for sensor visibility exclusions. |
+| <table><tr><td colspan='2'>__[getSensorVisibilityExclusionsV1](#getsensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#getsensorvisibilityexclusionsv1)</td></tr></table> | Get a set of Sensor Visibility Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createSVExclusionsV1](#createsvexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#createsvexclusionsv1)</td></tr></table> | Create the sensor visibility exclusions |
+| <table><tr><td colspan='2'>__[deleteSensorVisibilityExclusionsV1](#deletesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#deletesensorvisibilityexclusionsv1)</td></tr></table> | Delete the sensor visibility exclusions by id |
+| <table><tr><td colspan='2'>__[updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatesensorvisibilityexclusionsv1)</td></tr></table> | Update the sensor visibility exclusions |
+| <table><tr><td colspan='2'>__[querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#querysensorvisibilityexclusionsv1)</td></tr></table> | Search for sensor visibility exclusions. |
 
 
 ### getSensorVisibilityExclusionsV1

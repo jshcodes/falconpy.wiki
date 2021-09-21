@@ -2,16 +2,16 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the IOA Exclusions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getIOAExclusionsV1](#getioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#getioaexclusionsv1)</td></tr></table> | Get a set of IOA Exclusions by specifying their IDs |
-| <table><tr><td colspan='2'>__[createIOAExclusionsV1](#createioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#createioaexclusionsv1)</td></tr></table> | Create the IOA exclusions |
-| <table><tr><td colspan='2'>__[deleteIOAExclusionsV1](#deleteioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#deleteioaexclusionsv1)</td></tr></table> | Delete the IOA exclusions by id |
-| <table><tr><td colspan='2'>__[updateIOAExclusionsV1](#updateioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#updateioaexclusionsv1)</td></tr></table> | Update the IOA exclusions |
-| <table><tr><td colspan='2'>__[queryIOAExclusionsV1](#queryioaexclusionsv1)__</td></tr><tr><td>PEP8</td><td>[query_exclusions](#queryioaexclusionsv1)</td></tr></table> | Search for IOA exclusions. |
+| <table><tr><td colspan='2'>__[getIOAExclusionsV1](#getioaexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#getioaexclusionsv1)</td></tr></table> | Get a set of IOA Exclusions by specifying their IDs |
+| <table><tr><td colspan='2'>__[createIOAExclusionsV1](#createioaexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#createioaexclusionsv1)</td></tr></table> | Create the IOA exclusions |
+| <table><tr><td colspan='2'>__[deleteIOAExclusionsV1](#deleteioaexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#deleteioaexclusionsv1)</td></tr></table> | Delete the IOA exclusions by id |
+| <table><tr><td colspan='2'>__[updateIOAExclusionsV1](#updateioaexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updateioaexclusionsv1)</td></tr></table> | Update the IOA exclusions |
+| <table><tr><td colspan='2'>__[queryIOAExclusionsV1](#queryioaexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#queryioaexclusionsv1)</td></tr></table> | Search for IOA exclusions. |
 
 
 ### getIOAExclusionsV1
