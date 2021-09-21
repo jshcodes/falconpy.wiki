@@ -6,13 +6,14 @@ The following definitions are utilized for terms used throughout this repository
 
 | Term | Definition |
 | :--- | :--- |
-| Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_
+| Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with `action` parameters potentially found in body and parameter [payloads](Payload-Handling). |
 | Base URL | The base address used for API requests.<BR/><BR/>_**Example**: https://api.crowdstrike.com_ |
 | Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
 | Class | In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small> |
 | Endpoint | A URL target used to perform a specific API operation. |
 | Endpoint Module | The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_endpoint) within FalconPy that contains definitions for every endpoint within the CrowdStrike API. |
 | FalconDebug | A [helper-class](https://github.com/CrowdStrike/falconpy/blob/main/src/falconpy/debug.py) within FalconPy that facilitates payload and module debugging. |
+| FQL / FQL syntax | <strong>F</strong>alcon <strong>Q</strong>uery <strong>L</strong>anguage - The syntax used to provide filters and sort specifications to API requests. More information about FQL can be found [here](Falcon-Query-Language). |
 | HTTP Method | HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)<BR/><BR/>The combination of Endpoint and HTTP Method define a specific API operation. |
 | IDP | Shorthand abbreviation for _Identity Protection_. |
 | IOA | Shorthand abbreviation for _Indicator of Attack_. |
@@ -23,10 +24,12 @@ The following definitions are utilized for terms used throughout this repository
 | ML | Shorthand abbreviation for _Machine Learning_. |
 | Operation | Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. <BR/><BR/>More detail regarding Operations can be found [here](Operations#Operations). |
 | Operation ID | Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. <BR/><BR/>More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).|
+| Operation ID syntax | FalconPy-specific term for using Operation IDs as the method names within Service Classes for calls that interact with the CrowdStrike API. |
 | Package | Generic reference to the installation bundle for the FalconPy library. |
 | Package Index | Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/), the Python Package Index. |
 | Payload | In computing and telecommunications, the payload is the part of transmitted data that is the actual intended message. Headers and metadata are sent only to enable payload delivery. <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Payload_(computing)))_</small> <BR/><BR/>More detail regarding payload types and how they are handled can be found [here](Payload-Handling).|
-| PEP8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
+| PEP 8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP 8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
+| PEP 257 | <u>_Python Enhancement Proposal **#257**_</u><BR/>A commonly referenced Python enhancement proposal that governs the semantics and conventions associated with Python docstrings used within this library. <BR/><BR/>More details about PEP 257 can be found [here](https://www.python.org/dev/peps/pep-0257/). |
 | PR | Shorthand abbreviation for _Pull Request_. |
 | Release | A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/). |
 | RTR | Shorthand abbreviation for _Real Time Response_. |
