@@ -26,7 +26,7 @@ No parameters
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_container import FalconContainer
+from falconpy import FalconContainer
 
 falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -40,7 +40,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_container import FalconContainer
+from falconpy import FalconContainer
 
 falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -54,7 +54,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"

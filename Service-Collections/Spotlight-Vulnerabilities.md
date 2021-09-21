@@ -31,7 +31,7 @@ Get details on remediation by providing one or more IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -47,7 +47,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -63,7 +63,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -95,7 +95,7 @@ Get details on vulnerabilities by providing one or more IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -111,7 +111,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -127,7 +127,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -162,7 +162,7 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -180,7 +180,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.spotlight_vulnerabilities import SensorVulnerabilities
+from falconpy import SpotlightVulnerabilities
 
 falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -198,7 +198,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"

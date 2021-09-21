@@ -32,7 +32,7 @@ Get report entity download
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -49,7 +49,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -66,7 +66,7 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -100,7 +100,7 @@ Retrieve report details for the provided report IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -116,7 +116,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -132,7 +132,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -169,7 +169,7 @@ Find all report execution IDs matching the query with filter
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -188,7 +188,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.report_executions import ReportExecutions
+from falconpy import ReportExecutions
 
 falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -207,7 +207,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
