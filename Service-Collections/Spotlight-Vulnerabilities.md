@@ -34,8 +34,8 @@ Get details on remediation by providing one or more IDs
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -50,8 +50,8 @@ print(response)
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -98,8 +98,8 @@ Get details on vulnerabilities by providing one or more IDs
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -114,8 +114,8 @@ print(response)
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -165,8 +165,8 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 response = falcon.query_vulnerabilities(after="string",
                                         limit=integer,
@@ -183,8 +183,8 @@ print(response)
 from falconpy import SpotlightVulnerabilities
 
 falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
-                               )
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
 
 response = falcon.queryVulnerabilities(after="string",
                                        limit=integer,
