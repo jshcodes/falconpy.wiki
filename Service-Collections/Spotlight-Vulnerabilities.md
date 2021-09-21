@@ -33,7 +33,7 @@ Get details on remediation by providing one or more IDs
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
@@ -49,7 +49,7 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
@@ -97,7 +97,7 @@ Get details on vulnerabilities by providing one or more IDs
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
@@ -113,7 +113,7 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
@@ -164,7 +164,7 @@ Search for Vulnerabilities in your environment by providing an FQL filter and pa
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
@@ -182,7 +182,7 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SensorVulnerabilities(client_id="API_CLIENT_ID_HERE",
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
