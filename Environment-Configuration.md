@@ -62,7 +62,7 @@ from falconpy.detects import Detects
 falcon = Detects(client_id="CLIENT_ID_HERE",
                  client_secret="CLIENT_SECRET_HERE",
                  proxy={"http": "http://myproxy:8888",
-                        "https": "http://myotherproxy:8080"
+                        "https": "https://myotherproxy:8080"
                         }
                  )
 
@@ -78,7 +78,7 @@ from falconpy.api_complete import APIHarness
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
                     proxy={"http": "http://myproxy:8888",
-                           "https": "http://myotherproxy:8080"
+                           "https": "https://myotherproxy:8080"
                            }
                     )
 
