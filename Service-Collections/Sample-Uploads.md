@@ -38,11 +38,11 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.get_sample(password_protected=boolean, ids=id_list)
+response = falcon.get_sample(password_protected=boolean, ids=file_sha)
 open(save_file, 'wb').write(response)
 ```
 
@@ -55,11 +55,11 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.GetSampleV3(password_protected=boolean, ids=id_list)
+response = falcon.GetSampleV3(password_protected=boolean, ids=file_sha)
 open(save_file, 'wb').write(response)
 ```
 
@@ -76,11 +76,11 @@ PARAMS = {
     "password_protected": boolean
 }
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.command("GetSampleV3", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetSampleV3", parameters=PARAMS, ids=file_sha)
 open(save_file, 'wb').write(response)
 ```
 
@@ -198,9 +198,9 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
-response = falcon.delete_sample(ids=id_list)
+response = falcon.delete_sample(ids=file_sha)
 print(response)
 
 ```
@@ -214,9 +214,9 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
-response = falcon.DeleteSampleV3(ids=id_list)
+response = falcon.DeleteSampleV3(ids=file_sha)
 print(response)
 
 ```
@@ -230,10 +230,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
-response = falcon.command("DeleteSampleV3", ids=id_list)
+response = falcon.command("DeleteSampleV3", ids=file_sha)
 print(response)
 
 ```
-
