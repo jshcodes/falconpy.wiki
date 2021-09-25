@@ -38,16 +38,16 @@ Get info about actors that match provided FQL filters.
 | | __offset__ | query | _integer_ | Set the starting row number to return actors from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of actors to return. The value must be between 1 and 5000. |
 | | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
+| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
+| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -67,7 +67,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -87,7 +87,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -125,7 +125,7 @@ Get info about indicators that match provided FQL filters.
 | | __offset__ | query | _integer_ | Set the starting row number to return indicators from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of indicators to return. The number must be between 1 and 50000 |
 | | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: published_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  _marker, actors, deleted, domain_types, id, indicator, ip_address_types, kill_chains, labels, labels.created_on, labels.last_valid_on, labels.name, last_updated, malicious_confidence, malware_families, published_date, reports, targets, threat_types, type, vulnerabilities. |
+| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
 | | __include_deleted__ | query | _boolean_ | If true, include both published and deleted indicators in the response. Defaults to false. |
 
@@ -134,7 +134,7 @@ Get info about indicators that match provided FQL filters.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -154,7 +154,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -174,7 +174,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -209,16 +209,16 @@ Get info about reports that match provided FQL filters.
 | | __offset__ | query | _integer_ | Set the starting row number to return reports from. Defaults to 0. |
 | | __limit__ | query | _integer_ | Set the number of reports to return. The value must be between 1 and 5000. |
 | | __sort__ | query | _string_ | Order fields in ascending or descending order. Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
+| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
 | | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
+| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.<BR/><BR/>Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -238,7 +238,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -258,7 +258,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -294,14 +294,14 @@ Retrieve specific actors using their actor IDs.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the actors you want to retrieve. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
+| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -317,7 +317,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -333,7 +333,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -366,24 +366,24 @@ Retrieve specific indicators using their indicator IDs.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+|  | __body__ | body | _string_ | Full JSON payload passing the `ids` parameter as a list. |
+|  | __ids__ | query | array (_string_) | The IDs of the indicators you want to retrieve. |
 
 #### Usage
+You must use either the `body` or the `ids` keywords in order to use this method.
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_indicator_entities(body=BODY)
+response = falcon.get_indicator_entities(ids=id_list)
 print(response)
 
 ```
@@ -391,17 +391,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetIntelIndicatorEntities(body=BODY)
+response = falcon.GetIntelIndicatorEntities(ids=id_list)
 print(response)
 
 ```
@@ -409,14 +407,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list
 }
 
 response = falcon.command("GetIntelIndicatorEntities", body=BODY)
@@ -436,14 +436,15 @@ Return a Report PDF attachment
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | The ID of the report you want to download as a PDF. |
+| :white_check_mark: | __id__ | query | _string_ | The ID of the report you want to download as a PDF. <BR/> __Service Class usage only__ |
 
 #### Usage
+The `id` parameter must be passed to the Uber class as part of the parameters dictionary.
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -458,7 +459,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -473,7 +474,7 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -502,14 +503,14 @@ Retrieve specific reports using their report IDs.
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
 | :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the reports you want to retrieve. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.  Ex: slug __full__.  Defaults to __basic__. |
+| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -525,7 +526,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -541,7 +542,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -573,54 +574,45 @@ Download earlier rule sets.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __Accept__ | header | _string_ | Choose the format you want the rule set in. |
 | :white_check_mark: | __id__ | query | _integer_ | The ID of the rule set. |
-| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are zip and gzip. Defaults to zip. |
+| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.get_rule_file(id=integer, format="string", headers=HEADERS)
+response = falcon.get_rule_file(id=integer, format="string")
 open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.GetIntelRuleFile(id=integer, format="string", headers=HEADERS)
+response = falcon.GetIntelRuleFile(id=integer, format="string")
 open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -631,13 +623,9 @@ PARAMS = {
     "format": "string"
 }
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.command("GetIntelRuleFile", parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetIntelRuleFile", parameters=PARAMS)
 open(save_file, 'wb').write(response)
 ```
 
@@ -653,54 +641,45 @@ Download the latest rule set.
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| | __Accept__ | header | _string_ | Choose the format you want the rule set in. |
-| :white_check_mark: | __type__ | query | _string_ | The rule news report type. Accepted values:  snort-suricata-master  snort-suricata-update  snort-suricata-changelog  yara-master  yara-update  yara-changelog  common-event-format  netwitness |
-| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are zip and gzip. Defaults to zip. |
+| :white_check_mark: | __type__ | query | _string_ | The rule news report type.<BR/><BR/>Accepted values:<ul><li>snort-suricata-master</li><li>snort-suricata-update</li><li>snort-suricata-changelog</li><li>yara-master</li><li>yara-update</li><li>yara-changelog</li><li>common-event-format</li><li>netwitness</li></ul> |
+| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.get_latest_rule_file(type="string", format="string", headers=HEADERS)
+response = falcon.get_latest_rule_file(type="string", format="string")
 open(save_file, 'wb').write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
                )
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.GetLatestIntelRuleFile(type="string", format="string", headers=HEADERS)
+response = falcon.GetLatestIntelRuleFile(type="string", format="string")
 open(save_file, 'wb').write(response)
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -711,13 +690,9 @@ PARAMS = {
     "format": "string"
 }
 
-HEADERS = {
-    "Accept": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS)
 open(save_file, 'wb').write(response)
 ```
 
@@ -740,7 +715,7 @@ Retrieve details for rule sets for the specified ids.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -756,7 +731,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -772,7 +747,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -808,7 +783,7 @@ Get actor IDs that match provided FQL filters.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -827,7 +802,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -846,7 +821,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -889,7 +864,7 @@ Get indicators IDs that match provided FQL filters.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -909,7 +884,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -929,7 +904,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -972,7 +947,7 @@ Get report IDs that match provided FQL filters.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -991,7 +966,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -1010,7 +985,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -1057,7 +1032,7 @@ Search for rule IDs that match provided filter criteria.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -1081,7 +1056,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
 falcon = Intel(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE"
@@ -1105,7 +1080,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"

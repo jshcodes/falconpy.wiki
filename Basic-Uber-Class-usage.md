@@ -18,7 +18,7 @@ your token or your token_expiration before doing so, the results will be __False
 Direct Authentication allows you to pass your credentials to the class as keywords when you create it.
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 auth = APIHarness(client_id="CLIENT_ID_HERE",
                   client_secret="CLIENT_SECRET_HERE"
@@ -37,7 +37,7 @@ falcon.deauthenticate()
 Credential Authentication allows you to pass your credentials as a dictionary to the class when you create it.
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(creds={
             "client_id": "CLIENT_ID_HERE",
@@ -56,7 +56,7 @@ falcon.deauthenticate()
 ### Additional constants
 Authorization status and the token are still available as constants.
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE"
                     )
