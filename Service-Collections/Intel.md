@@ -436,7 +436,9 @@ Return a Report PDF attachment
 #### Parameters
 | Required | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | The ID of the report you want to download as a PDF. <BR/> __Service Class usage only__ |
+| | __body__ | body | _string_ | Full JSON payload passing the `id` parameter as a list. |
+| | __id__ | body | _string_ | The ID of the report you want to download as a PDF. <BR/> __Service Class usage only__ |
+
 
 #### Usage
 The `id` parameter must be passed to the Uber class as part of the parameters dictionary.
