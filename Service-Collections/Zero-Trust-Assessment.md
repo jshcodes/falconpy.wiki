@@ -21,10 +21,10 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | One or more agent IDs, which you can find in the data.zta file, or the Falcon console. |
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"> ![Required](https://img.shields.io/badge/-Required-red) <img width="20">| <img width="20"> ![Required](https://img.shields.io/badge/-Required-red) <img width="20"> | query | _string_ or _list of strings_ | One or more agent IDs, which you can find in the data.zta file, or the Falcon console. |
 
 #### Usage
 
@@ -86,8 +86,9 @@ Get the Zero Trust Assessment compliance report for one customer ID (CID).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword arguments
+No keywords or arguments accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
