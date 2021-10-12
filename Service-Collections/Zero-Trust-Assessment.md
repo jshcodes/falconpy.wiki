@@ -31,7 +31,7 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.zero_trust_assessment import ZeroTrustAssessment
+from falconpy import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
                              client_secret="API_CLIENT_SECRET_HERE"
@@ -47,7 +47,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.zero_trust_assessment import ZeroTrustAssessment
+from falconpy import ZeroTrustAssessment
 
 falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
                              client_secret="API_CLIENT_SECRET_HERE"
