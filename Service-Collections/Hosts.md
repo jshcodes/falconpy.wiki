@@ -402,11 +402,10 @@ Retrieve history of IP and MAC addresses of devices.
 - Produces: _application/json_
 
 #### Keyword Arguments
-![Supported](https://img.shields.io/badge/-Supported-green) ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) ![Required](https://img.shields.io/badge/-Required-red)
-| Availability | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![Uber Class Required](https://img.shields.io/badge/-Uber-red) | __body__ | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
+| Name | Service | Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Required](https://img.shields.io/badge/-Required-red) | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 #### Usage
 In order to use this method, either a __body__ payload or the __ids__ keyword must be provided.
@@ -475,14 +474,14 @@ Retrieve hidden hosts that match the provided filter criteria.
 - Produces: _application/json_
 
 #### Keyword Arguments
-![Supported](https://img.shields.io/badge/-Supported-green) ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) ![Required](https://img.shields.io/badge/-Required-red)
-| Availability | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![Uber Class Support](https://img.shields.io/badge/-Uber-green) | __parameters__ | query | _string_ | Full parameters payload in JSON format. |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __sort__ | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
+| Name | Service | Uber  | Type  | Datatype | Description |
+| :---- | :---: | :----: | :---- | :-------- | :---------- |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _integer_ | The offset to start retrieving records from |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Full parameters payload in JSON format. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _integer_ | The maximum records to return. [1-5000] |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The filter expression that should be used to limit the results |
+
 
 #### Usage
 
