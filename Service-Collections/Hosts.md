@@ -405,7 +405,7 @@ Retrieve history of IP and MAC addresses of devices.
 ![Supported](https://img.shields.io/badge/-Supported-green) ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) ![Required](https://img.shields.io/badge/-Required-red)
 | Availability | Name  | Type  | Datatype | Description |
 | :---: | :---- | :---- | :-------- | :---------- |
-| <div style="white-space: nowrap;">![Service Class Support](https://img.shields.io/badge/-Service-green) ![Uber Class Required](https://img.shields.io/badge/-Uber-red) </div> | __body__ | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| ![Service Class Support](https://img.shields.io/badge/-Service-green) ![Uber Class Required](https://img.shields.io/badge/-Uber-red) | __body__ | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
 | ![Service Class Support](https://img.shields.io/badge/-Service-green) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __ids__ | body | _string_ or _list_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 #### Usage
@@ -555,13 +555,12 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 - Produces: _application/json_
 
 #### Keyword Arguments
-![Supported](https://img.shields.io/badge/-Supported-green) ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) ![Required](https://img.shields.io/badge/-Required-red)
-|  | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| ![No Service Class Support](https://img.shields.io/badge/-Service-inactive) ![Uber Class Required](https://img.shields.io/badge/-Uber-red) | __body__ | body | _string_ | Full body payload containing all parameters in JSON format. |
-| ![Service Class Required](https://img.shields.io/badge/-Service-red) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __action_name__ | body | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
-| ![Service Class Required](https://img.shields.io/badge/-Service-red) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __ids__ | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
-| ![Service Class Required](https://img.shields.io/badge/-Service-red) ![No Uber Class Support](https://img.shields.io/badge/-Uber-inactive) | __tags__ | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---: | :---: | :---- | :---- | :-------- | :---------- |
+| __body__ | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | ![Required](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload containing all parameters in JSON format. |
+| __action_name__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
+| __ids__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
+| __tags__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
 
 #### Usage
 This operation only supports the Uber class providing __body__ payloads directly. When using the Hosts Service Class, you specify the necessary parameters for this operation as required keywords.
