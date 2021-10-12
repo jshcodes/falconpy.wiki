@@ -556,11 +556,11 @@ Append or remove one or more Falcon Grouping Tags on one or more hosts.
 
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
-| :---: | :---: | :---- | :---- | :-------- | :---------- |
-| __body__ | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | ![Required](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload containing all parameters in JSON format. |
-| __action_name__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
-| __ids__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
-| __tags__ | ![Supported](https://img.shields.io/badge/-Supported-green) | ![Unsupported](https://img.shields.io/badge/-Unsupported-inactive) | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Unsupported](https://img.shields.io/badge/-No-inactive) | ![Required](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload containing all parameters in JSON format. |
+| __action_name__ | ![Supported](https://img.shields.io/badge/-Yes-green) | ![Unsupported](https://img.shields.io/badge/-No-inactive) | body | _string_ | The action to perform. (`add` or `remove`).<BR/>_Service class only_ |
+| __ids__ | ![Supported](https://img.shields.io/badge/-Yes-green) | ![Unsupported](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | The AID of the host(s) to update.<BR/>_Service class only_ |
+| __tags__ | ![Supported](https://img.shields.io/badge/-Yes-green) | ![Unsupported](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | The tags to adjust on the host.<BR/>_Service class only_ |
 
 #### Usage
 This operation only supports the Uber class providing __body__ payloads directly. When using the Hosts Service Class, you specify the necessary parameters for this operation as required keywords.
