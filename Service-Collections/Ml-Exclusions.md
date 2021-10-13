@@ -2,15 +2,15 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the ML Exclusions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.1-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getMLExclusionsV1](#getmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#getmlexclusionsv1)</td></tr></table> | Get a set of ML Exclusions by specifying their IDs |
-| <table><tr><td colspan='2'>__[createMLExclusionsV1](#createmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#createmlexclusionsv1)</td></tr></table> | Create the ML exclusions |
-| <table><tr><td colspan='2'>__[deleteMLExclusionsV1](#deletemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#deletemlexclusionsv1)</td></tr></table> | Delete the ML exclusions by id |
-| <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions |
+| <table><tr><td colspan='2'>__[getMLExclusionsV1](#getmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#getmlexclusionsv1)</td></tr></table> | Get a set of ML Exclusions by specifying their IDs. |
+| <table><tr><td colspan='2'>__[createMLExclusionsV1](#createmlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#createmlexclusionsv1)</td></tr></table> | Create the ML exclusions. |
+| <table><tr><td colspan='2'>__[deleteMLExclusionsV1](#deletemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#deletemlexclusionsv1)</td></tr></table> | Delete the ML exclusions by ID. |
+| <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions. |
 | <table><tr><td colspan='2'>__[queryMLExclusionsV1](#querymlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#querymlexclusionsv1)</td></tr></table> | Search for ML exclusions. |
 
 
@@ -23,17 +23,18 @@ Get a set of ML Exclusions by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to retrieve |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the exclusions to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -49,7 +50,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -65,7 +66,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -87,65 +88,77 @@ Create the ML exclusions
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | String comment describing why the exclusions was created. |
+| __excluded_from__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) explicitly excluded from the exclusion. |
+| __groups__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) impacted by the exclusion. |
+| __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Value to match for the exclusion. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+exclude_list = 'EX1,EX2,EX3'  # Can also pass a list here: ['EX1', 'EX2', 'EX3']
 
-response = falcon.create_exclusions(body=BODY)
+response = falcon.create_exclusions(comment="string",
+                                    groups=group_list,
+                                    excluded_from=exclude_list,
+                                    value="string"
+                                    )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+exclude_list = 'EX1,EX2,EX3'  # Can also pass a list here: ['EX1', 'EX2', 'EX3']
 
-response = falcon.createMLExclusionsV1(body=BODY)
+response = falcon.createMLExclusionsV1(comment="string",
+                                       groups=group_list,
+                                       excluded_from=exclude_list,
+                                       value="string"
+                                       )
 print(response)
-
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
+group_list = ['ID1', 'ID2', 'ID3']
+exclude_list = ['EX1', 'EX2', 'EX3']
 
 BODY = {
-    "Body Payload": "See body description above"
+    "comment": "string",
+    "excluded_from": exclude_list,
+    "groups": group_list,
+    "value": "string"
 }
 
 response = falcon.command("createMLExclusionsV1", body=BODY)
 print(response)
-
 ```
 
 ### deleteMLExclusionsV1
@@ -157,18 +170,19 @@ Delete the ML exclusions by id
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to delete |
-| | __comment__ | query | _string_ | Explains why this exclusions was deleted |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Explains why this exclusion was deleted. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the exclusions to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -184,7 +198,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -200,7 +214,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -226,65 +240,75 @@ Update the ML exclusions
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | String comment describing why the exclusions was created. |
+| __groups__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) impacted by the exclusion. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | The ID of the exclusion to update. |
+| __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Value to match for the exclusion. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.update_exclusions(body=BODY)
+response = falcon.update_exclusions(comment="string",
+                                    groups=group_list,
+                                    value="string",
+                                    id="string"
+                                    )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.updateMLExclusionsV1(body=BODY)
+response = falcon.updateMLExclusionsV1(comment="string",
+                                       groups=group_list,
+                                       value="string",
+                                       id="string"
+                                       )
 print(response)
-
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+group_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "comment": "string",
+    "groups": group_list,
+    "id": "string",
+    "value": "string"
 }
 
 response = falcon.command("updateMLExclusionsV1", body=BODY)
 print(response)
-
 ```
 
 ### queryMLExclusionsV1
@@ -296,20 +320,21 @@ Search for ML exclusions.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The sort expression that should be used to sort the results. |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Falcon-Query-Language).<BR><BR/>Available filters:<ul><li>applied_globally</li><li>created_by</li><li>created_on</li><li>last_modified</li><li>modified_by</li><li>value</li></ul> |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-500] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by.<BR/>[FQL syntax](Falcon-Query-Language). (e.g. last_behavior\|asc)<BR/><BR/>Available sort fields:<ul><li>applied_globally</li><li>created_by</li><li>created_on</li><li>last_modified</li><li>modified_by</li><li>value</li></ul> |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -321,13 +346,12 @@ response = falcon.query_exclusions(filter="string",
                                    sort="string"
                                    )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.ml_exclusions import MLExclusions
+from falconpy import MLExclusions
 
 falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -339,13 +363,12 @@ response = falcon.queryMLExclusionsV1(filter="string",
                                       sort="string"
                                       )
 print(response)
-
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -360,6 +383,5 @@ PARAMS = {
 
 response = falcon.command("queryMLExclusionsV1", parameters=PARAMS)
 print(response)
-
 ```
 
