@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sensor Update Policy service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.1-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -26,7 +26,9 @@
 
 
 ### revealUninstallToken
-Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id'
+Reveals an uninstall token for a specific device or the bulk maintenace token.
+
+To retrieve the bulk maintenance token pass the value __MAINTENANCE__ as the value for `device_id`.
 
 #### PEP8 method name
 *reveal_uninstall_token*
@@ -34,27 +36,27 @@ Reveals an uninstall token for a specific device. To retrieve the bulk maintenan
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __audit_message__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Message to list in the audit log for this action. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full body payload in JSON format. |
+| __device_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device ID to retrieve the uninstall token for.<BR/><BR/>Pass the value `MAINTENANCE` here to retrieve the bulk maintenance token. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.reveal_uninstall_token(body=BODY)
+response = falcon.reveal_uninstall_token(audit_message="string",
+                                         device_id="string"
+                                         )
 print(response)
 
 ```
@@ -62,17 +64,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.revealUninstallToken(body=BODY)
+response = falcon.revealUninstallToken(audit_message="string",
+                                       device_id="string"
+                                       )
 print(response)
 
 ```
@@ -80,14 +80,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "audit_message": "string",
+    "device_id": "string"
 }
 
 response = falcon.command("revealUninstallToken", body=BODY)
@@ -104,17 +105,18 @@ Retrieve available builds for use with Sensor Update Policies
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __platform__ | query | _string_ | The platform to return builds for |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The platform to return builds for.<BR/><BR/>Allowed values:<ul><li>linux</li><li>mac</li><li>windows</li></ul> |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -128,7 +130,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -142,7 +144,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -166,21 +168,22 @@ Search for members of a Sensor Update Policy in your environment by providing an
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Sensor Update Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The ID of the Sensor Update Policy to search for members of. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -199,7 +202,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -218,7 +221,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -246,20 +249,21 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -277,7 +281,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -295,7 +299,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -322,20 +326,21 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -353,7 +358,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -371,7 +376,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -398,28 +403,36 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/> <img width="20"> | query | _string_ | Specify one of these actions:<BR/><ul><li>add-host-group</li><li>disable</li><li>enable</li><li>remove-host-group</li></ul> |
+| __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Action specific parameter options.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"name": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"value": "string"<BR/>} |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The ID of the Sensor Update Policy you want to impact. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
+act_params = {
+    "name": "string",
+    "value": "string"
 }
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.perform_policies_action(action_name="string", body=BODY)
+response = falcon.perform_policies_action(action_name="string",
+                                          action_parameters=act_params,
+                                          ids=id_list
+                                          )
 print(response)
 
 ```
@@ -427,17 +440,22 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.performSensorUpdatePoliciesAction(action_name="string", body=BODY)
+response = falcon.performSensorUpdatePoliciesAction(action_name="string",
+                                                    action_parameters=act_params,
+                                                    ids=id_list
+                                                    )
 print(response)
 
 ```
@@ -445,21 +463,37 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
+
+id_list = ['ID1', 'ID2', 'ID3']
 
 PARAMS = {
     "action_name": "string"
 }
 
 BODY = {
-    "Body Payload": "See body description above"
+    "action_parameters": [
+        {
+            "name": "string",
+            "value": "string"
+        }
+    ],
+    "ids": id_list
 }
 
 response = falcon.command("performSensorUpdatePoliciesAction", parameters=PARAMS, body=BODY)
+print(response)
+
+# Can also use the following syntax
+response = falcon.command("performSensorUpdatePoliciesAction",
+                          action_name="string",
+                          parameters=PARAMS,
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -473,27 +507,27 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The ID of the Sensor Update Policy you want to impact. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Operating System platform name. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.set_policies_precedence(body=BODY)
+response = falcon.set_policies_precedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -501,17 +535,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.setSensorUpdatePoliciesPrecedence(body=BODY)
+response = falcon.setSensorUpdatePoliciesPrecedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -519,14 +551,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list,
+    "platform_name": "Windows"
 }
 
 response = falcon.command("setSensorUpdatePoliciesPrecedence", body=BODY)
@@ -543,17 +578,18 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to return |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the Sensor Update Policy to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -569,7 +605,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -585,7 +621,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -607,27 +643,32 @@ Create Sensor Update Policies by specifying details about the policy to create
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _string_ | Full body payload in JSON format. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Sensor update policy description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the Sensor Update policy. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the OS platform the Sensor Update policy applies to. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_policies(body=BODY)
+response = falcon.create_policies(build="string",
+                                  description="string",
+                                  name="string",
+                                  platform_name="string"
+                                  )
 print(response)
 
 ```
@@ -635,17 +676,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.createSensorUpdatePolicies(body=BODY)
+response = falcon.createSensorUpdatePolicies(build="string",
+                                             description="string",
+                                             name="string",
+                                             platform_name="string"
+                                             )
 print(response)
 
 ```
@@ -653,14 +694,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "description": "string",
+            "name": "string",
+            "platform_name": "string",
+            "settings": {
+                    "build": "string"
+            }
+        }
+    ]
 }
 
 response = falcon.command("createSensorUpdatePolicies", body=BODY)
@@ -677,17 +727,18 @@ Delete a set of Sensor Update Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to delete |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the Sensor Update policies to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -703,7 +754,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -719,7 +770,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -741,27 +792,32 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Build this Sensor update policy applies to. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Sensor update policy description. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | ID the Sensor Update policy to update. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Name of the Sensor Update policy. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_policies(body=BODY)
+response = falcon.update_policies(build="string",
+                                  description="string",
+                                  name="string",
+                                  id="string"
+                                  )
 print(response)
 
 ```
@@ -769,7 +825,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -779,7 +835,11 @@ BODY = {
     "Body Payload": "See body description above"
 }
 
-response = falcon.updateSensorUpdatePolicies(body=BODY)
+response = falcon.updateSensorUpdatePolicies(build="string",
+                                             description="string",
+                                             name="string",
+                                             id="string"
+                                             )
 print(response)
 
 ```
@@ -787,14 +847,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "description": "string",
+            "id": "string",
+            "name": "string",
+            "settings": {
+                    "build": "string"
+            }
+        }
+    ]
 }
 
 response = falcon.command("updateSensorUpdatePolicies", body=BODY)
@@ -811,17 +880,18 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Sensor Update Policies to return |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the Sensor Update policies to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -837,7 +907,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -853,7 +923,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -875,27 +945,34 @@ Create Sensor Update Policies by specifying details about the policy to create w
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _string_ | Full body payload in JSON format. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Sensor update policy description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the Sensor Update policy. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the OS platform the Sensor Update policy applies to. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
+| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_policies_v2(body=BODY)
+response = falcon.create_policies_v2(build="string",
+                                     description="string",
+                                     name="string",
+                                     platform_name="string",
+                                     uninstall_protection="ENABLED"
+                                     )
 print(response)
 
 ```
@@ -903,17 +980,18 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.createSensorUpdatePoliciesV2(body=BODY)
+response = falcon.createSensorUpdatePoliciesV2(build="string",
+                                               description="string",
+                                               name="string",
+                                               platform_name="string",
+                                               uninstall_protection="ENABLED"
+                                               )
 print(response)
 
 ```
@@ -921,14 +999,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "description": "string",
+            "name": "string",
+            "platform_name": "Windows",
+            "settings": {
+                    "build": "string",
+                    "uninstall_protection": "ENABLED"
+            }
+        }
+    ]
 }
 
 response = falcon.command("createSensorUpdatePoliciesV2", body=BODY)
@@ -945,27 +1033,34 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _string_ | Full body payload in JSON format. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Sensor update policy description. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the Sensor Update policy to update. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the Sensor Update policy. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
+| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_policies_v2(body=BODY)
+response = falcon.update_policies_v2(build="string",
+                                     description="string",
+                                     name="string",
+                                     platform_name="string",
+                                     uninstall_protection="ENABLED"
+                                     )
 print(response)
 
 ```
@@ -973,17 +1068,18 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.updateSensorUpdatePoliciesV2(body=BODY)
+response = falcon.updateSensorUpdatePoliciesV2(build="string",
+                                               description="string",
+                                               name="string",
+                                               platform_name="string",
+                                               uninstall_protection="ENABLED"
+                                               )
 print(response)
 
 ```
@@ -991,14 +1087,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "description": "string",
+            "id": "string",
+            "name": "string",
+            "settings": {
+                    "build": "string",
+                    "uninstall_protection": "ENABLED"
+            }
+        }
+    ]
 }
 
 response = falcon.command("updateSensorUpdatePoliciesV2", body=BODY)
@@ -1015,21 +1121,22 @@ Search for members of a Sensor Update Policy in your environment by providing an
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Sensor Update Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The ID of the Sensor Update Policy to search for members of. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1048,7 +1155,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1067,7 +1174,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -1095,20 +1202,21 @@ Search for Sensor Update Policies in your environment by providing an FQL filter
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1126,7 +1234,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_update_policy import SensorUpdatePolicy
+from falconpy import SensorUpdatePolicy
 
 falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
@@ -1144,7 +1252,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
