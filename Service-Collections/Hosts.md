@@ -157,6 +157,10 @@ BODY = {
 response = falcon.command("PerformActionV2", parameters=PARAMS, body=BODY)
 print(response)
 
+# Could also be accomplished using the following syntax
+response = falcon.command("PerformActionV2", action_name="string", body=BODY)
+print(response)
+
 ```
 
 ### QueryDevicesByFilter
