@@ -24,8 +24,8 @@ Get details on remediation by providing one or more IDs
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ or _list of strings_ | One or more remediation IDs. |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full parameters payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more remediation IDs. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full parameters payload in JSON format. |
 
 #### Usage
 
@@ -89,8 +89,8 @@ Get details on vulnerabilities by providing one or more IDs
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ or _list of strings_ | One or more vulnerability IDs (max: 400). Find vulnerability IDs with [queryVulnerabilities](#queryvulnerabilities). |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full parameters payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more vulnerability IDs (max: 400). Find vulnerability IDs with [queryVulnerabilities](#queryvulnerabilities). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full parameters payload in JSON format. |
 
 #### Usage
 
