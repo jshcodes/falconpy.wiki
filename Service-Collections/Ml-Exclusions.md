@@ -108,8 +108,8 @@ falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-exclude_list = 'EX1,EX2,EX3'  # Can also pass a list here: ['EX1', 'EX2', 'EX3']
+group_list = ['ID1', 'ID2', 'ID3']
+exclude_list = ['EX1', 'EX2', 'EX3']
 
 response = falcon.create_exclusions(comment="string",
                                     groups=group_list,
@@ -128,8 +128,8 @@ falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-exclude_list = 'EX1,EX2,EX3'  # Can also pass a list here: ['EX1', 'EX2', 'EX3']
+group_list = ['ID1', 'ID2', 'ID3']
+exclude_list = ['EX1', 'EX2', 'EX3']
 
 response = falcon.createMLExclusionsV1(comment="string",
                                        groups=group_list,
@@ -260,7 +260,7 @@ falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+group_list = ['ID1', 'ID2', 'ID3']
 
 response = falcon.update_exclusions(comment="string",
                                     groups=group_list,
@@ -279,7 +279,7 @@ falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+group_list = ['ID1', 'ID2', 'ID3']
 
 response = falcon.updateMLExclusionsV1(comment="string",
                                        groups=group_list,
