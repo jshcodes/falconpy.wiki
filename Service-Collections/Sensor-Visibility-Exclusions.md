@@ -23,17 +23,18 @@ Get a set of Sensor Visibility Exclusions by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to retrieve |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the exclusions to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -49,7 +50,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -65,7 +66,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -87,27 +88,30 @@ Create the sensor visibility exclusions
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | String comment describing why the exclusions was created. |
+| __groups__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) impacted by the exclusion. |
+| __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Value to match for the exclusion. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
                                     )
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_exclusions(body=BODY)
+response = falcon.create_exclusions(comment="string",
+                                    groups=group_list,
+                                    value="string"
+                                    )
 print(response)
 
 ```
@@ -115,17 +119,18 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
                                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.createSVExclusionsV1(body=BODY)
+response = falcon.createSVExclusionsV1(comment="string",
+                                       groups=group_list,
+                                       value="string"
+                                       )
 print(response)
 
 ```
@@ -133,14 +138,20 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+group_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "comment": "string",
+    "groups": [
+        "string"
+    ],
+    "value": "string"
 }
 
 response = falcon.command("createSVExclusionsV1", body=BODY)
@@ -157,18 +168,19 @@ Delete the sensor visibility exclusions by id
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The ids of the exclusions to delete |
-| | __comment__ | query | _string_ | Explains why this exclusions was deleted |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Explains why this exclusion was deleted. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The IDs of the exclusions to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -184,7 +196,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -200,7 +212,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -226,65 +238,75 @@ Update the sensor visibility exclusions
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | String comment describing why the exclusions was created. |
+| __groups__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) impacted by the exclusion. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | The ID of the exclusion to update. |
+| __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Value to match for the exclusion. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
                                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.update_exclusions(body=BODY)
+response = falcon.update_exclusions(comment="string",
+                                    groups=group_list,
+                                    value="string",
+                                    id="string"
+                                    )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
                                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+group_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.updateSensorVisibilityExclusionsV1(body=BODY)
+response = falcon.updateSensorVisibilityExclusionsV1(comment="string",
+                                                     groups=group_list,
+                                                     value="string",
+                                                     id="string"
+                                                     )
 print(response)
-
 ```
 
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+group_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "comment": "string",
+    "groups": group_list,
+    "id": "string",
+    "value": "string"
 }
 
 response = falcon.command("updateSensorVisibilityExclusionsV1", body=BODY)
 print(response)
-
 ```
 
 ### querySensorVisibilityExclusionsV1
@@ -296,20 +318,20 @@ Search for sensor visibility exclusions.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The sort expression that should be used to sort the results. |
-
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-500] |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The property to sort by. FQL syntax (e.g. last_behavior\|asc).<BR/><BR/>Available sort fields:<ul><li>applied_globally</li><li>created_by</li><li>created_on</li><li>last_modified</li><li>modified_by</li><li>value</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Falcon-Query-Language).<BR><BR/>Available filters:<ul><li>applied_globally</li><li>created_by</li><li>created_on</li><li>last_modified</li><li>modified_by</li><li>value</li></ul> |
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -327,7 +349,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -345,7 +367,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
