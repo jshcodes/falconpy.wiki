@@ -335,15 +335,26 @@ Search for detection IDs that match a given query
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Sort detections using these options:<ul><li>`first_behavior`: Timestamp of the first behavior associated with this detection</li><li>`last_behavior`: Timestamp of the last behavior associated with this detection</li><li>`max_severity`: Highest severity of the behaviors associated with this detection</li><li>`max_confidence`: Highest confidence of the behaviors associated with this detection</li><li>`adversary_id`: ID of the adversary associated with this detection, if any</li><li>`devices.hostname`: Hostname of the host where this detection was detected</li></ul>Sort either `asc` (ascending) or `desc` (descending).<BR/><BR/>For example: `last_behavior\|asc` |
 
 ##### Available FQL Filters
-The following table details acceptable values for the `filter` keyword described above.
+The following tables detail acceptable values for the `filter` keyword described above.
+Filter options are broken out into four categories:
++ General
++ Behavioral
++ Devices
++ Miscellaneous
 
-| General | | | | |
+###### General
+
+| | | | | |
 | :---- | :---- | :---- | :---- | :---- |
 | adversary_ids | date_updated | last_behavior | max_severity_displayname | status | 
 | assigned_to_name | detection_id | max_confidence | seconds_to_resolved | |
 | cid | first_behavior | max_severity | seconds_to_triaged |  |
 
-| Behavioral | behaviors.filter - _Ex: behaviors.ioc_type_ |  |
+###### Behavioral - behaviors.filter
+
+_Example: behaviors.ioc_type_
+
+| | |  |
 | :---- | :---- | :---- |
 | alleged_filetype | md5 | sha256 |
 | behavior_id | objective | tactic |
@@ -356,7 +367,11 @@ The following table details acceptable values for the `filter` keyword described
 | ioc_type | scenario |  |
 | ioc_value | severity | |
 
-| Devices | device.filter - _Ex: device.platform_name_ |  |
+###### Devices - device.filter
+
+_Example: device.platform_name_
+
+| | | |
 | :---- | :---- | :---- |
 | agent_load_flags | first_seen | platform_name |
 | agent_local_time | hostname | product_type |
@@ -371,7 +386,9 @@ The following table details acceptable values for the `filter` keyword described
 | device_id | ou |  |
 | external_ip | platform_id |  |
 
-| Miscellaneous | | |
+###### Miscellaneous
+
+| | | |
 | :---- | :---- | :---- |
 | hostinfo.domain | quarantined_files.id | 	quarantined_files.sha256 |
 | hostinfo.active_directory_dn_display | quarantined_files.paths | quarantined_files.state |
