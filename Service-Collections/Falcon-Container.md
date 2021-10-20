@@ -19,8 +19,9 @@ Gets the registry credentials
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
