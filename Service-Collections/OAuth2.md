@@ -21,27 +21,24 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __token__ | formData | _string_ | The OAuth2 access token you want to revoke.  Include your API client ID and secret in basic auth format (`Authorization: basic <encoded API client ID and secret>`) in your request header. |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | formData | _string_ | Full data payload in JSON format containing the OAuth2 access token you want to revoke. |
+| __token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | The OAuth2 access token you want to revoke. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.oauth2 import OAuth2
+from falconpy import OAuth2
 
 falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
                 client_secret="API_CLIENT_SECRET_HERE"
                 )
 
-PAYLOAD = {
-    "token": "string"
-}
-
-response = falcon.revoke(data=PAYLOAD)
+response = falcon.revoke(token="string")
 print(response)
 
 ```
@@ -49,17 +46,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.oauth2 import OAuth2
+from falconpy import OAuth2
 
 falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
                 client_secret="API_CLIENT_SECRET_HERE"
                 )
 
-PAYLOAD = {
-    "token": "string"
-}
-
-response = falcon.oauth2RevokeToken(data=PAYLOAD)
+response = falcon.oauth2RevokeToken(token="string")
 print(response)
 
 ```
@@ -67,7 +60,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -92,59 +85,52 @@ Generate an OAuth2 access token
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __client_id__ | formData | _string_ | The API client ID to authenticate your API requests. For information on generating API clients, see [API documentation inside Falcon](https://falcon.crowdstrike.com/support/documentation/1/crowdstrike-api-introduction-for-developers). |
-| :white_check_mark: | __client_secret__ | formData | _string_ | The API client secret to authenticate your API requests. For information on generating API clients, see [API documentation inside Falcon](https://falcon.crowdstrike.com/support/documentation/1/crowdstrike-api-introduction-for-developers). |
-| | __member_cid__ | formData | _string_ | For MSSP Master CIDs, optionally lock the token to act on behalf of this member CID |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | formData | _string_ | Full data payload in JSON format containing your API credentials. CID scoping can also be provided here. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
+> This example will generate a token using the credentials
+provided when creating an instance of the Service Class.
 
 ```python
-from falconpy.oauth2 import OAuth2
+from falconpy import OAuth2
 
 falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
                 client_secret="API_CLIENT_SECRET_HERE"
                 )
 
-PAYLOAD = {
-    "client_id": "string",
-    "client_secret": "string",
-    "member_cid": "string"
-}
-
-response = falcon.token(data=PAYLOAD)
+response = falcon.token()
 print(response)
 
 ```
 
 ##### Service class example (Operation ID syntax)
+> This example will generate a token using the credentials
+provided when creating an instance of the Service Class.
 
 ```python
-from falconpy.oauth2 import OAuth2
+from falconpy import OAuth2
 
 falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
                 client_secret="API_CLIENT_SECRET_HERE"
                 )
 
-PAYLOAD = {
-    "client_id": "string",
-    "client_secret": "string",
-    "member_cid": "string"
-}
-
-response = falcon.oauth2AccessToken(data=PAYLOAD)
+response = falcon.oauth2AccessToken()
 print(response)
 
 ```
 
 ##### Uber class example
+> This example demonstrates generating a token that is potentially
+different than the token generated when you create an instance
+of the Uber class.
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
