@@ -363,7 +363,7 @@ The following table details acceptable values for the `filter` keyword described
 | agent_version | last_seen | product_type |
 | bios_manufacturer | local_ip | product_type_desc |
 | bios_version | mac_address | release_group |
-| cid | machine_domain | reduce_functionality_mode |
+| cid | machine_domain | reduced_functionality_mode |
 | config_id_base | major_version | serial_number |
 | config_id_build | minor_version | site_name  |
 | config_id_platform | modified_timestamp | status |
