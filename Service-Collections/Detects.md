@@ -345,31 +345,31 @@ The following table details acceptable values for the `filter` keyword described
 
 | Behavioral | behaviors.filter - _Ex: behaviors.ioc_type_ |  |
 | :---- | :---- | :---- |
-| alleged_filetype | md5 | severity |
-| behavior_id | objective | sha256 |
-| cmdline | parent_details.parent_cmdline | tactic |
-| confidence | parent_details.parent_md5 | technique |
-| contral_graph_id | parent_details.parent_process_id | timestamp |
-| device_id | parent_details.parent_process_graph_id | triggering_process_id |
-| filename | parent_details.parent_sha256 | triggering_process_graph_id |
-| ioc_source | pattern_disposition | user_id |
-| ioc_type | scenario | user_name |
-| ioc_value | | |
+| alleged_filetype | md5 | sha256 |
+| behavior_id | objective | tactic |
+| cmdline | parent_details.parent_cmdline | technique |
+| confidence | parent_details.parent_md5 | timestamp |
+| contral_graph_id | parent_details.parent_process_id | triggering_process_id |
+| device_id | parent_details.parent_process_graph_id | triggering_process_graph_id |
+| filename | parent_details.parent_sha256 | user_id |
+| ioc_source | pattern_disposition | user_name |
+| ioc_type | scenario |  |
+| ioc_value | severity | |
 
 | Devices | device.filter - _Ex: device.platform_name_ |  |
 | :---- | :---- | :---- |
-| agent_load_flags | first_seen | platform_id |
-| agent_local_time | hostname | platform_name |
-| agent_version | last_seen | product_type |
-| bios_manufacturer | local_ip | product_type_desc |
-| bios_version | mac_address | release_group |
-| cid | machine_domain | reduced_functionality_mode |
-| config_id_base | major_version | serial_number |
-| config_id_build | minor_version | site_name  |
-| config_id_platform | modified_timestamp | status |
-| cpu_signature | os_version | system_product_name |
-| device_id | ou | system_manufacturer |
-| external_ip |  |  |
+| agent_load_flags | first_seen | platform_name |
+| agent_local_time | hostname | product_type |
+| agent_version | last_seen | product_type_desc |
+| bios_manufacturer | local_ip | release_group |
+| bios_version | mac_address | reduced_functionality_mode |
+| cid | machine_domain | serial_number |
+| config_id_base | major_version | site_name |
+| config_id_build | minor_version | status |
+| config_id_platform | modified_timestamp | system_product_name |
+| cpu_signature | os_version | system_manufacturer |
+| device_id | ou |  |
+| external_ip | platform_id |  |
 
 | Miscellaneous | | |
 | :---- | :---- | :---- |
