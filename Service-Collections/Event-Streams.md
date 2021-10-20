@@ -12,7 +12,7 @@
 
 
 ### refreshActiveStreamSession
-Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response.
+Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAuth2](#listavailablestreamsoauth2) response.
 
 #### PEP8 method name
 *refresh_active_stream*
@@ -21,19 +21,20 @@ Refresh an active event stream. Use the URL shown in a GET /sensors/entities/dat
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __action_name__ | query | _string_ | Action name. Allowed value is refresh_active_stream_session. |
-| :white_check_mark: | __appId__ | query | _string_ | Label that identifies your connection. Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
-| :white_check_mark: | __partition__ | path | _integer_ | Partition to request data for. |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name of the action to perform. The only allowed value is `refresh_active_stream_session`. Defaults to this value if not present. |
+| __appId__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
+| __partition__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="135"> | path | _integer_ | Partition to request data for. If you are using the Service Class, this will default to `0` when not specified. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.event_streams import EventStreams
+from falconpy import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -41,7 +42,10 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.refresh_active_stream(action_name="string", appId="string", partition=PARTITION)
+response = falcon.refresh_active_stream(action_name="string",
+                                        appId="string",
+                                        partition=PARTITION
+                                        )
 print(response)
 
 ```
@@ -49,7 +53,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.event_streams import EventStreams
+from falconpy import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -57,7 +61,10 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.refreshActiveStreamSession(action_name="string", appId="string", partition=PARTITION)
+response = falcon.refreshActiveStreamSession(action_name="string",
+                                             appId="string",
+                                             partition=PARTITION
+                                             )
 print(response)
 
 ```
@@ -65,20 +72,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "action_name": "string",
-    "appId": "string"
+PARAMS = {              # You can also pass action_name here
+    "appId": "string"   # instead of using the keyword argument
 }
 
 PARTITION = 0   #Refresh the partition we are working with
 
-response = falcon.command("refreshActiveStreamSession", parameters=PARAMS, partition=PARTITION)
+response = falcon.command("refreshActiveStreamSession",
+                          parameters=PARAMS,
+                          partition=PARTITION,
+                          action_name="string"
+                          )
 print(response)
 
 ```
@@ -93,18 +103,19 @@ Discover all event streams in your environment
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __appId__ | query | _string_ | Label that identifies your connection. Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
-| | __format__ | query | _string_ | Format for streaming events. Valid values: json, flatjson |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __appId__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
+| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Format for streaming events.<BR/><BR/>Valid values: `json`, `flatjson` |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="85"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.event_streams import EventStreams
+from falconpy import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -118,7 +129,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.event_streams import EventStreams
+from falconpy import EventStreams
 
 falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
@@ -132,7 +143,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
