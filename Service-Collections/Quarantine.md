@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Quarantine service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.1-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -25,17 +25,18 @@ Returns count of potentially affected quarantined files for each action.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __filter__ | query | _string_ | FQL specifying filter parameters. |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to filter results. [FQL syntax](Falcon-Query-Language). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -49,7 +50,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -63,7 +64,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -88,27 +89,63 @@ Get quarantine file aggregates as specified via json in request body.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.get_aggregate_files(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.get_aggregate_files(date_ranges=date_ranges,
+                                      field="string",
+                                      filter="string",
+                                      interval="string",
+                                      min_doc_count=integer,
+                                      missing="string",
+                                      name="string",
+                                      q="string",
+                                      ranges=ranges,
+                                      size=integer,
+                                      sort="string",
+                                      time_zone="string",
+                                      type="string"
+                                      )
 print(response)
 
 ```
@@ -116,17 +153,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.GetAggregateFiles(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.GetAggregateFiles(date_ranges=date_ranges,
+                                    field="string",
+                                    filter="string",
+                                    interval="string",
+                                    min_doc_count=integer,
+                                    missing="string",
+                                    name="string",
+                                    q="string",
+                                    ranges=ranges,
+                                    size=integer,
+                                    sort="string",
+                                    time_zone="string",
+                                    type="string"
+                                    )
 print(response)
 
 ```
@@ -134,14 +194,39 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "time_zone": "string",
+    "type": "string"
 }
 
 response = falcon.command("GetAggregateFiles", body=BODY)
@@ -159,27 +244,26 @@ Get quarantine file metadata for specified ids.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | List of Quarantine IDs to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_quarantine_files(body=BODY)
+response = falcon.get_quarantine_files(ids=id_list)
 print(response)
 
 ```
@@ -187,17 +271,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetQuarantineFiles(body=BODY)
+response = falcon.GetQuarantineFiles(ids=id_list)
 print(response)
 
 ```
@@ -205,14 +287,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list
 }
 
 response = falcon.command("GetQuarantineFiles", body=BODY)
@@ -230,27 +314,31 @@ Apply action by quarantine file ids
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Action to perform against the quarantined file.<BR/><BR/>Allowed values:<ul><li>delete</li><li>release</li><li>unrelease</li></ul> |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Comment to list along with action taken. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ or _list of strings_ | List of Quarantine IDs to update. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.update_quarantined_detects_by_id(body=BODY)
+response = falcon.update_quarantined_detects_by_id(action="string",
+                                                   comment="string",
+                                                   ids=id_list
+                                                   )
 print(response)
 
 ```
@@ -258,17 +346,18 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.UpdateQuarantinedDetectsByIds(body=BODY)
+response = falcon.UpdateQuarantinedDetectsByIds(action="string",
+                                                comment="string",
+                                                ids=id_list
+                                                )
 print(response)
 
 ```
@@ -276,14 +365,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "action": "string",
+    "comment": "string",
+    "ids": id_list
 }
 
 response = falcon.command("UpdateQuarantinedDetectsByIds", body=BODY)
@@ -300,21 +393,22 @@ Get quarantine file ids that match the provided filter criteria.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
-| | __limit__ | query | _integer_ | Number of ids to return. |
-| | __sort__ | query | _string_ | Possible order by fields: hostname, username, date_updated, date_created, paths.path, state, paths.state. Ex: 'date_created|asc'. |
-| | __filter__ | query | _string_ | FQL query specifying the filter parameters. Special value '*' means to not filter on anything. Filter term criteria: status, adversary_id, device.device_id, device.country, device.hostname, behaviors.behavior_id, behaviors.ioc_type, behaviors.ioc_value, behaviors.username, behaviors.tree_root_hash. Filter range criteria:, max_severity, max_confidence, first_behavior, last_behavior. |
-| | __q__ | query | _string_ | Match phrase_prefix query criteria; included fields: _all (all filter string fields), sha256, state, paths.path, paths.state, hostname, username, date_updated, date_created. |
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) specifying the filter parameters.<BR/><BR/>Special value `*` means to not filter on anything.<BR/><BR/>Filter term criteria:<ul><li>status</li><li>adversary_id</li><li>device.device_id</li><li>device.country</li><li>device.hostname</li><li>behaviors.behavior_id</li><li>behaviors.ioc_type</li><li>behaviors.ioc_value</li><li>behaviors.username</li><li>behaviors.tree_root_hash</li></ul>Filter range criteria:<ul><li>max_severity</li><li>max_confidence</li><li>first_behavior</li><li>last_behavior</li></ul> |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | Maximum number of IDs to return. Max: 5000. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Match phrase_prefix query criteria, included fields:<ul><li>_all (all filter string fields)</li><li>sha256</li><li>state</li><li>paths.path</li><li>paths.state</li><li>hostname</li><li>username</li><li>date_updated</li><li>date_created</li></ul> |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Possible order by fields:<ul><li>hostname</li><li>username</li><li>date_updated</li><li>date_created</li><li>paths.path</li><li>state</li><li>paths.state</li></ul>Example: `date_created\|asc`.<BR/><BR/>Sort order: `asc` or `desc`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -333,7 +427,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -352,7 +446,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -381,27 +475,31 @@ Apply quarantine file actions by query.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Action to perform against the quarantined file.<BR/><BR/>Allowed values:<ul><li>delete</li><li>release</li><li>unrelease</li></ul> |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Comment to list along with action taken. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ or _list of strings_ | Filter string to use to match to quarantine records. [FQL syntax](Falcon-Query-Language) |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Match phrase_prefix query criteria, included fields:<ul><li>_all (all filter string fields)</li><li>sha256</li><li>state</li><li>paths.path</li><li>paths.state</li><li>hostname</li><li>username</li><li>date_updated</li><li>date_created</li></ul> |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_quarantined_detects_by_query(body=BODY)
+response = falcon.update_quarantined_detects_by_query(action="string",
+                                                      comment="string",
+                                                      filter="string",
+                                                      q="string"
+                                                      )
 print(response)
 
 ```
@@ -409,17 +507,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.quarantine import Quarantine
+from falconpy import Quarantine
 
 falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.UpdateQfByQuery(body=BODY)
+response = falcon.UpdateQfByQuery(action="string",
+                                  comment="string",
+                                  filter="string",
+                                  q="string"
+                                  )
 print(response)
 
 ```
@@ -427,14 +525,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "action": "string",
+    "comment": "string",
+    "filter": "string",
+    "q": "string"
 }
 
 response = falcon.command("UpdateQfByQuery", body=BODY)
