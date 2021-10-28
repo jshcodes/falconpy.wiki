@@ -12,6 +12,7 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | [`proxy`](#Proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
 | [`ssl_verify`](#SSL-Verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
 | [`timeout`](#Timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
+| [`user_agent`](#User-Agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`.
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
@@ -179,6 +180,44 @@ from falconpy.api_complete import APIHarness
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
                     timeout=(3.05,26.95)
+                    )
+
+result = falcon.command("QueryAWSAccounts")
+print(result)
+```
+
+### User-Agent
+A custom string may be specified for the User-Agent HTTP request header, allowing
+developers to properly identify their integrations as per CrowdStrike documented
+best practice.
+
+#### Service Class example
+Specifying a global timeout for the entire operation.
+
+```python
+# Times out after thirty seconds for the entire operation
+from falconpy import CloudConnectAWS
+
+falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                         client_secret="CLIENT_SECRET_HERE",
+                         user_agent="company-productname/1.0"
+                         )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.query_aws_accounts()
+print(result)
+```
+
+#### Uber Class example
+Specifying a global timeout for the entire operation.
+
+```python
+# Times out after thirty seconds for the entire operation
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    user_agent="company-productname/1.0"
                     )
 
 result = falcon.command("QueryAWSAccounts")
