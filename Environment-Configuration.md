@@ -34,7 +34,7 @@ You may specify your base URL by using the address or the short name. Short name
 #### Service Class examples
 Specifying EU1 using the full Base URL.
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE",
@@ -47,7 +47,7 @@ print(response)
 
 Specifying US2 using the short name.
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id="API_CLIENT_ID_HERE",
                client_secret="API_CLIENT_SECRET_HERE",
@@ -62,7 +62,7 @@ print(response)
 #### Uber Class examples
 Specifying EU1 using the full Base URL.
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
@@ -79,7 +79,7 @@ print(result)
 
 Specifying US2 using the short name.
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
@@ -99,7 +99,7 @@ For scenarios where you wish to route API request traffic through a proxy, or li
 
 #### Service Class example
 ```python
-from falconpy.detects import Detects
+from falconpy import Detects
 
 falcon = Detects(client_id="CLIENT_ID_HERE",
                  client_secret="CLIENT_SECRET_HERE",
@@ -115,7 +115,7 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
@@ -135,7 +135,7 @@ For environments where SSL verification cannot be performed at the application l
 
 #### Service Class example
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
 falcon = Hosts(client_id="CLIENT_ID_HERE",
                client_secret="CLIENT_SECRET_HERE",
@@ -149,7 +149,7 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
@@ -168,7 +168,7 @@ Specifying a global timeout for the entire operation.
 
 ```python
 # Times out after thirty seconds for the entire operation
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                          client_secret="CLIENT_SECRET_HERE",
@@ -184,7 +184,7 @@ Specifying individual timeouts for connect and read operations.
 
 ```python
 # Times out after 3 seconds for connect and 27 seconds for read
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                    client_secret="CLIENT_SECRET_HERE",
@@ -201,7 +201,7 @@ Specifying a global timeout for the entire operation.
 
 ```python
 # Times out after thirty seconds for the entire operation
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
@@ -216,7 +216,7 @@ Specifying individual timeouts for connect and read operations.
 
 ```python
 # Times out after 3 seconds for connect and 27 seconds for read
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
