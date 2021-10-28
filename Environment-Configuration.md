@@ -228,7 +228,7 @@ print(result)
 ```
 
 ### User-Agent
-A custom string may be specified for the User-Agent HTTP request header, using the `user_agent` keyword.
+Using the `user_agent` keyword, a custom string may be specified for the User-Agent HTTP request header.
 This allows developers to properly identify their integrations as per CrowdStrike documented best practice.
 
 #### Service Class example
