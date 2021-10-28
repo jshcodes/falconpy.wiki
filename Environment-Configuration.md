@@ -19,10 +19,20 @@ Simple examples of these keywords being used to configure an environment.
 
 ### Base URL
 The base_url keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
+You may specify your base URL by using the address or the short name. Short names are __not__ case-sensitive.
+> When not provided, the `base_url` keyword defaults to __https://api.crowdstrike.com__ (US1) when creating an instance of any class.
 
-> When not specified, the base_url keyword defaults to __https://api.crowdstrike.com__ (US-1) when creating an instance of any class.
+| Short name | Base URL |
+| :--- | :--- |
+| US1 | https://api.crowdstrike.com |
+| US2 | https://api.us-2.crowdstrike.com |
+| EU1 | https://api.eu-1.crowdstrike.com |
+| USGOV1 | https://api.laggar.gcw.crowdstrike.com |
 
-#### Service Class example
+> You may provide your base URL with or without the `https://` protocol specification.
+
+#### Service Class examples
+Specifying EU1 using the full Base URL.
 ```python
 from falconpy.recon import Recon
 
@@ -35,7 +45,22 @@ response = falcon.query_rules(limit=100, q="search-string")
 print(response)
 ```
 
-#### Uber Class example
+Specifying US2 using the short name.
+```python
+from falconpy.recon import Recon
+
+falcon = Recon(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE",
+               base_url="us2"
+               )
+
+response = falcon.query_rules(limit=100, q="search-string")
+print(response)
+```
+
+
+#### Uber Class examples
+Specifying EU1 using the full Base URL.
 ```python
 from falconpy.api_complete import APIHarness
 
@@ -52,6 +77,22 @@ result = falcon.command("QueryRulesV1", parameters=PARAMS)
 print(result)
 ```
 
+Specifying US2 using the short name.
+```python
+from falconpy.api_complete import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    base_url="us2"
+                    )
+PARAMS = {
+    "limit": 100,
+    "q": "search-string"
+}
+
+result = falcon.command("QueryRulesV1", parameters=PARAMS)
+print(result)
+```
 
 ### Proxy
 For scenarios where you wish to route API request traffic through a proxy, or list of proxies, the _proxy_ keyword may be utilized.
