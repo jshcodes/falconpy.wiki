@@ -2,6 +2,8 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Payload Handling
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
 + [Body](#Body-payloads)
 + [Query string](#Query-string-payloads)
@@ -19,7 +21,7 @@ Body payloads are specified using the `body` keyword.
 
 #### Example
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -40,7 +42,7 @@ Query string payloads can be specified individually as keywords (Parameter Abstr
 
 #### Example
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -58,7 +60,7 @@ The Parameter Abstraction feature was released in [version 0.5.4](../releases/ta
 
 #### Example
 ```python
-from falconpy.sensor_visibility_exclusions import SensorVisibilityExclusions
+from falconpy import SensorVisibilityExclusions
 
 falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
                                     client_secret="API_CLIENT_SECRET_HERE"
@@ -75,7 +77,7 @@ print(response)
 #### Example
 ```python
 # Uber class example
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -95,7 +97,7 @@ Form data payloads can be specified using the `data` keyword.
 
 #### Example
 ```python
-from falconpy.real_time_response_admin import RealTimeResponseAdmin
+from falconpy import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -124,7 +126,7 @@ Raw file data payloads can be specified using the `file_data` keyword.
 
 #### Example
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
 falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -150,7 +152,7 @@ File array payloads can be specified using the `files` keyword.
 
 #### Example
 ```python
-from falconpy.real_time_response_admin import RealTimeResponseAdmin
+from falconpy import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -181,7 +183,7 @@ Custom headers can be used with any endpoint and any HTTP method. Most operation
 
 #### Example
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"

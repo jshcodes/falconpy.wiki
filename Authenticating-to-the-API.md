@@ -2,6 +2,8 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Authenticating to the API
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
 > These examples only focus on authentication. Review [Environment Configuration](Environment-Configuration) for details regarding other keywords that can be specified during object creation to customize functionality for your environment.
