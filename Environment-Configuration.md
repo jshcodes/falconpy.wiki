@@ -232,8 +232,6 @@ Using the `user_agent` keyword, a custom string may be specified for the User-Ag
 This allows developers to properly identify their integrations as per CrowdStrike documented best practice.
 
 #### Service Class example
-Specifying a global timeout for the entire operation.
-
 ```python
 # Times out after thirty seconds for the entire operation
 from falconpy import CloudConnectAWS
@@ -249,8 +247,6 @@ print(result)
 ```
 
 #### Uber Class example
-Specifying a global timeout for the entire operation.
-
 ```python
 # Times out after thirty seconds for the entire operation
 from falconpy import APIHarness
