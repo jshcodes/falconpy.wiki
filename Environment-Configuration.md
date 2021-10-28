@@ -18,7 +18,7 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 Simple examples of these keywords being used to configure an environment.
 
 ### Base URL
-The base_url keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
+The `base_url` keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
 You may specify your base URL by using the address or the short name. Short names are __not__ case-sensitive.
 > When not provided, the `base_url` keyword defaults to __https://api.crowdstrike.com__ (US1) when creating an instance of any class.
 
@@ -95,7 +95,7 @@ print(result)
 ```
 
 ### Proxy
-For scenarios where you wish to route API request traffic through a proxy, or list of proxies, the _proxy_ keyword may be utilized.
+For scenarios where you wish to route API request traffic through a proxy, or list of proxies, the `proxy` keyword may be utilized.
 
 #### Service Class example
 ```python
@@ -129,7 +129,7 @@ print(result)
 ```
 
 ### SSL Verify
-For environments where SSL verification cannot be performed at the application layer, you may disable SSL verification when creating your instance of the class.
+For environments where SSL verification cannot be performed at the application layer, you may disable SSL verification when creating your instance of the class using the `ssl_verify` keyword.
 
 > When not specifically disabled, SSL Verification defaults to __True__ when creating an instance of any class.
 
@@ -161,7 +161,7 @@ print(result)
 ```
 
 ### Timeout
-Timeouts can be specified for connect and read, or the entire operation.
+The `timeout` keyword can be used to specify timeouts for connect and read, or the entire operation.
 
 #### Service Class examples
 Specifying a global timeout for the entire operation.
@@ -228,9 +228,8 @@ print(result)
 ```
 
 ### User-Agent
-A custom string may be specified for the User-Agent HTTP request header, allowing
-developers to properly identify their integrations as per CrowdStrike documented
-best practice.
+A custom string may be specified for the User-Agent HTTP request header, using the `user_agent` keyword.
+This allows developers to properly identify their integrations as per CrowdStrike documented best practice.
 
 #### Service Class example
 Specifying a global timeout for the entire operation.
