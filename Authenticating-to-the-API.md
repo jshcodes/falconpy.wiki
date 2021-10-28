@@ -20,7 +20,7 @@ As of [version 0.6.2](../releases/tag/v0.6.2), `Direct Authentication` is the st
 + Your token and your authentication status will not be valid / True until the first request is made.
 ### Service Class Example (Hosts)
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
 falcon = Hosts(client_id="CLIENT_ID_HERE",
                client_secret="CLIENT_SECRET_HERE"
@@ -32,7 +32,7 @@ response = falcon.query_devices_by_filter()
 
 ### Uber Class Example (Hosts)
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE"
@@ -49,7 +49,7 @@ print(response)
 
 ### Service Class Example (Cloud Connect AWS)
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
      'client_id': falcon_client_id,
@@ -63,7 +63,7 @@ print(response)
 
 ### Uber Class Example (Cloud Connect AWS)
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(creds={
       'client_id': falcon_client_id,
@@ -82,9 +82,9 @@ print(response)
 ### Example (Cloud Connect AWS and Detects)
 ```python
 
-from falconpy.oauth2  import OAuth2
-from falconpy.cloud_connect_aws import CloudConnectAWS
-from falconpy.detects import Detects
+from falconpy import OAuth2
+from falconpy import CloudConnectAWS
+from falconpy import Detects
 
 # You may also use Credential Authentication to
 # create the instance of the authentication object
@@ -112,8 +112,8 @@ This method authenticates by providing the token directly to the Service Class a
 
 ### Example (FalconX Sandbox)
 ```python
-from falconpy.oauth2 import OAuth2
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import OAuth2
+from falconpy import FalconXSandbox
 
 # You may also use Credential Authentication to
 # create the instance of the authentication object
