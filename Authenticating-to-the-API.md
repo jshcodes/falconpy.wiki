@@ -78,7 +78,7 @@ print(response)
 ```
 
 ## Object Authentication
-`Object Authentication` allows you to authenticate to the API, and then pass the returned authentication object to other Service Classes, allowing developers to easily authenticate to multiple API service collection with the same token.
+`Object Authentication` allows you to authenticate to the API, and then pass the returned authentication object to other Service Classes, allowing developers to easily authenticate to multiple API service collections with the same token.
 + Object Authentication is only supported in __Service Classes__.
 
 ### Example (Cloud Connect AWS and Detects)
