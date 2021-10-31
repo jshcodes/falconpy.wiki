@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Real Time Response service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -39,27 +39,64 @@ Get aggregates on session data.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Supported aggregations:  - `term` - `date_range`  Supported aggregation members:  **`date_ranges`** If peforming a date range query specify the **`from`** and **`to`** date ranges.  These can be in common date formats like `2019-07-18` or `now` **`field`** Term you want to aggregate on.  If doing a `date_range` query, this is the date field you want to apply the date ranges to **`filter`** Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). **`name`** Name of the aggregation **`size`** Size limit to apply to the queries. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_sessions(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_sessions(date_ranges=date_ranges,
+                                     field="string",
+                                     filter="string",
+                                     interval="string",
+                                     min_doc_count=integer,
+                                     missing="string",
+                                     name="string",
+                                     q="string",
+                                     ranges=ranges,
+                                     size=integer,
+                                     sort="string",
+                                     time_zone="string",
+                                     type="string"
+                                     )
+
 print(response)
 
 ```
@@ -67,17 +104,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.RTR_AggregateSessions(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.RTR_AggregateSessions(date_ranges=date_ranges,
+                                        field="string",
+                                        filter="string",
+                                        interval="string",
+                                        min_doc_count=integer,
+                                        missing="string",
+                                        name="string",
+                                        q="string",
+                                        ranges=ranges,
+                                        size=integer,
+                                        sort="string",
+                                        time_zone="string",
+                                        type="string"
+                                        )
 print(response)
 
 ```
@@ -85,14 +145,39 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "time_zone": "string",
+    "type": "string"
 }
 
 response = falcon.command("RTR_AggregateSessions", body=BODY)
@@ -109,29 +194,83 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `cp` - `encrypt` - `env` - `eventlog` - `filehash` - `get` - `getsid` - `help` - `history` - `ipconfig` - `kill` - `ls` - `map` - `memdump` - `mkdir` - `mount` - `mv` - `netstat` - `ps` - `reg query` - `reg set` - `reg delete` - `reg load` - `reg unload` - `restart` - `rm` - `runscript` - `shutdown` - `unmap` - `update history` - `update install` - `update list` - `update query` - `xmemdump` - `zip`  **`base_command`** Active-Responder command type we are going to execute, for example: `get` or `cp`.  Refer to the RTR documentation for the full list of commands. **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`command_string`** Full command string for the command. For example  `get some_file.txt` **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Batch ID to execute the command against. Received from `batch_init_session`. |
+| __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `get some_file.txt`. |
+| __optional_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of the subset of hosts we want to impact by this command. Allows for filtering of hosts from execution within the same batch. |
+| __persist_all__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+##### Available base commands
+| Command <img width="100"> | Description <img width="600"> | Operating System <img width="150"> |
+| :--- | :--- | :--: |
+| `cat`         | View file contents  | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cp`          | Copy a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `encrypt`     | Encrypt a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li><li>export</li><li>backup</li></ul>`eventlog backup` is the recommended solution as opposed to `eventlog export`, as this method is faster and follows industry-standard file format. | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `get`         | Retrieve a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `kill`        | Kill a running process | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `map`         | Map a UNC (SMB) path to a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `memdump`     | Dump memory of a running process | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `mkdir`       | Create a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `mount`       | Mount a file system (MacOS, Linux) or list available drives (Windows) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `mv`          | Move a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li><li>`set` - Set a registry key or value</li><li>`delete` - Delete a registry key or value</li><li>`load` - Load a registry hive</li><li>`unload` - Unload a registry hive</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `restart`     | Restart the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `rm`          | Remove a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `run`         | Run an executable | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `runscript`   | Run a script | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `shutdown`    | Shutdown the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-orange) |
+| `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `update`      | Install patches through Windows Update.<BR/><BR/>Subcommands:<ul><li>`history` - Check update history for this host</li><li>`install` - Installs a patch by specifying the KB ID. 'Optional' KBs are not available.</li><li>`list` - show all available updates for this host</li><li>`query` - Show metadata about a specific KB</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `xmemdump`        | Dump complete memory (kernel) for the system | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `zip`             | Create a zip archive | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.batch_active_responder_command(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.batch_active_responder_command(base_command="string",
+                                                 batch_id="string",
+                                                 command_string="string",
+                                                 optional_hosts=target_hosts,
+                                                 persist_all=boolean,
+                                                 timeout=integer,
+                                                 timeout_duration="string"
+                                                 )
 print(response)
 
 ```
@@ -139,17 +278,22 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.BatchActiveResponderCmd(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.BatchActiveResponderCmd(base_command="string",
+                                          batch_id="string",
+                                          command_string="string",
+                                          optional_hosts=target_hosts,
+                                          persist_all=boolean,
+                                          timeout=integer,
+                                          timeout_duration="string"
+                                          )
 print(response)
 
 ```
@@ -157,22 +301,27 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "base_command": "string",
+    "batch_id": "string",
+    "command_string": "string",
+    "optional_hosts": target_hosts,
+    "persist_all": boolean
 }
 
-response = falcon.command("BatchActiveResponderCmd", parameters=PARAMS, body=BODY)
+response = falcon.command("BatchActiveResponderCmd",
+                          timeout=integer,
+                          timeout_duration="string",
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -186,29 +335,65 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `env` - `eventlog` - `filehash` - `getsid` - `help` - `history` - `ipconfig` - `ls` - `mount` - `netstat` - `ps` - `reg query`  **`base_command`** read-only command type we are going to execute, for example: `ls` or `cd`.  Refer to the RTR documentation for the full list of commands. **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`command_string`** Full command string for the command. For example  `cd C:some_directory` **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Batch ID to execute the command against. Received from `batch_init_session`. |
+| __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `cat some_file.txt`. |
+| __optional_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of the subset of hosts we want to impact by this command. Allows for filtering of hosts from execution within the same batch. |
+| __persist_all__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+##### Available base commands (Read only)
+| Command <img width="100"> | Description <img width="600"> | Operating System <img width="150"> |
+| :--- | :--- | :--: |
+| `cat`         | View file contents  | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `map`         | Map a UNC (SMB) path to a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `mount`       | Mount a file system (MacOS, Linux) or list available drives (Windows) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `users`       | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.batch_command(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.batch_command(base_command="string",
+                                batch_id="string",
+                                command_string="string",
+                                optional_hosts=target_hosts,
+                                persist_all=boolean,
+                                timeout=integer,
+                                timeout_duration="string"
+                                )
 print(response)
 
 ```
@@ -216,17 +401,22 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.BatchCmd(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.BatchCmd(base_command="string",
+                           batch_id="string",
+                           command_string="string",
+                           optional_hosts=target_hosts,
+                           persist_all=boolean,
+                           timeout=integer,
+                           timeout_duration="string"
+                           )
 print(response)
 
 ```
@@ -234,22 +424,27 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "base_command": "string",
+    "batch_id": "string",
+    "command_string": "string",
+    "optional_hosts": target_hosts,
+    "persist_all": boolean
 }
 
-response = falcon.command("BatchCmd", parameters=PARAMS, body=BODY)
+response = falcon.command("BatchCmd",
+                          timeout=integer,
+                          timeout_duration="string",
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -263,19 +458,20 @@ Retrieves the status of the specified batch get command.  Will return successful
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __batch_get_cmd_req_id__ | query | _string_ | Batch Get Command Request ID received from `/real-time-response/combined/get-command/v1` |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __batch_get_cmd_req_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Batch Get Command Request ID (usually retrieved when making a call to [`BatchGetCmd`](#BatchGetCmd)). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -292,7 +488,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -309,25 +505,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string",
-    "batch_get_cmd_req_id": "string"
-}
-
-response = falcon.command("BatchGetCmdStatus", parameters=PARAMS)
+response = falcon.command("BatchGetCmdStatus",
+                          timeout=integer,
+                          timeout_duration="string",
+                          batch_get_cmd_req_id="string"
+                          )
 print(response)
 
 ```
 
 ### BatchGetCmd
-Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results.
+Batch executes a `get` command across hosts to retrieve files. After this call is made [`BatchGetCmdStatus`](#BatchGetCmdStatus) is used to query for the results.
 
 #### PEP8 method name
 *batch_get_command*
@@ -335,29 +529,36 @@ Batch executes `get` command across hosts to retrieve files. After this call is 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __body__ | body | _string_ | **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`file_path`** Full path to the file that is to be retrieved from each host in the batch. **`optional_hosts`** List of a subset of hosts we want to run the command on.  If this list is supplied, only these hosts will receive the command. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Batch ID to execute the get command against. Received from `batch_init_session`. |
+| __file_path__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full path to the file that is to be retrieved from each host in the batch. |
+| __optional_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of the subset of hosts we want to impact by this command. Allows for filtering of hosts from execution within the same batch. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.batch_get_command(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.batch_get_command(batch_id="string",
+                                    full_path="string",
+                                    optional_hosts=target_hosts,
+                                    timeout=integer,
+                                    timeout_duration="string"
+                                    )
 print(response)
 
 ```
@@ -365,17 +566,20 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.BatchGetCmd(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.BatchGetCmd(batch_id="string",
+                              full_path="string",
+                              optional_hosts=target_hosts,
+                              timeout=integer,
+                              timeout_duration="string"
+                              )
 print(response)
 
 ```
@@ -383,22 +587,25 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "batch_id": "string",
+    "file_path": "string",
+    "optional_hosts": target_hosts
 }
 
-response = falcon.command("BatchGetCmd", parameters=PARAMS, body=BODY)
+response = falcon.command("BatchGetCmd",
+                          timeout=integer,
+                          timeout_duration="string",
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -412,29 +619,36 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __body__ | body | _string_ | **`host_ids`** List of host agent ID's to initialize a RTR session on **`existing_batch_id`** Optional batch ID. Use an existing batch ID if you want to initialize new hosts and add them to the existing batch |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __existing_batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Optional existing RTR batch ID. Use this to initialize new hosts and add them to the existing batch. |
+| __host_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of host agent IDs to initialize a RTR session on. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __queue_offline__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if the command should be queued for execution when the host returns to service. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.batch_init_sessions(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.batch_init_sessions(existing_batch_id="string",
+                                      host_ids=target_hosts,
+                                      queue_offline=boolean,
+                                      timeout=integer,
+                                      timeout_duration="string"
+                                      )
 print(response)
 
 ```
@@ -442,17 +656,20 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.BatchInitSessions(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.BatchInitSessions(existing_batch_id="string",
+                                    host_ids=target_hosts,
+                                    queue_offline=boolean,
+                                    timeout=integer,
+                                    timeout_duration="string"
+                                    )
 print(response)
 
 ```
@@ -460,22 +677,25 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string"
-}
+target_hosts = ["ID1", "ID2", "ID3"]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "existing_batch_id": "string",
+    "host_ids": target_hosts,
+    "queue_offline": boolean
 }
 
-response = falcon.command("BatchInitSessions", parameters=PARAMS, body=BODY)
+response = falcon.command("BatchInitSessions",
+                          timeout=integer,
+                          timeout_duration="string"
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -489,29 +709,34 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __timeout__ | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
-| | __timeout_duration__ | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
-| :white_check_mark: | __body__ | body | _string_ | **`batch_id`** Batch ID to execute the command on.  Received from `/real-time-response/combined/init-sessions/v1`. **`hosts_to_remove`** Hosts to remove from the batch session.  Heartbeats will no longer happen on these hosts and the sessions will expire. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Existing RTR batch ID to refresh. |
+| __host_to_remove__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of host agent IDs to remove from the batch. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __timeout__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Timeout for how long to wait for the request in seconds, default timeout is 30 seconds. Maximum is 10 minutes. |
+| __timeout_duration__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Timeout duration for for how long to wait for the request in duration syntax. Example, `10s`. Valid units: `ns, us, ms, s, m, h`. Maximum is 10 minutes. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+remove_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.batch_refresh_sessions(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.batch_refresh_sessions(batch_id="string",
+                                         hosts_to_remove=remove_hosts,
+                                         timeout=integer,
+                                         timeout_duration="string"
+                                         )
 print(response)
 
 ```
@@ -519,17 +744,19 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+remove_hosts = ["ID1", "ID2", "ID3"]
 
-response = falcon.BatchRefreshSessions(timeout=integer, timeout_duration="string", body=BODY)
+response = falcon.BatchRefreshSessions(batch_id="string",
+                                       hosts_to_remove=remove_hosts,
+                                       timeout=integer,
+                                       timeout_duration="string"
+                                       )
 print(response)
 
 ```
@@ -537,22 +764,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "timeout": integer,
-    "timeout_duration": "string"
-}
+remove_hosts = ["ID1", "ID2", "ID3"]
 
 BODY = {
-    "Body Payload": "See body description above"
+    "batch_id": "string",
+    "hosts_to_remove": remove_hosts
 }
 
-response = falcon.command("BatchRefreshSessions", parameters=PARAMS, body=BODY)
+response = falcon.command("BatchRefreshSessions",
+                          timeout=integer,
+                          timeout_duration="string",
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -566,18 +795,19 @@ Get status of an executed active-responder command on a single host.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
-| :white_check_mark: | __sequence_id__ | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __cloud_request_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Request ID of the executed command to query. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sequence_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -591,7 +821,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -605,18 +835,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cloud_request_id": "string",
-    "sequence_id": integer
-}
-
-response = falcon.command("RTR_CheckActiveResponderCommandStatus", parameters=PARAMS)
+response = falcon.command("RTR_CheckActiveResponderCommandStatus",
+                          cloud_request_id="string",
+                          sequence_id=integer
+                          )
 print(response)
 
 ```
@@ -630,27 +858,76 @@ Execute an active responder command on a single host.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `cp` - `encrypt` - `env` - `eventlog` - `filehash` - `get` - `getsid` - `help` - `history` - `ipconfig` - `kill` - `ls` - `map` - `memdump` - `mkdir` - `mount` - `mv` - `netstat` - `ps` - `reg query` - `reg set` - `reg delete` - `reg load` - `reg unload` - `restart` - `rm` - `runscript` - `shutdown` - `unmap` - `update history` - `update install` - `update list` - `update query` - `xmemdump` - `zip`  Required values.  The rest of the fields are unused. **`base_command`** Active-Responder command type we are going to execute, for example: `get` or `cp`.  Refer to the RTR documentation for the full list of commands. **`command_string`** Full command string for the command. For example  `get some_file.txt` **`session_id`** RTR session ID to run the command on |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `get some_file.txt`. |
+| __persist__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. **Unused** |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Session ID. |
+
+##### Available base commands
+| Command <img width="100"> | Description <img width="600"> | Operating System <img width="150"> |
+| :--- | :--- | :--: |
+| `cat`         | View file contents  | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cp`          | Copy a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `encrypt`     | Encrypt a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li><li>export</li><li>backup</li></ul>`eventlog backup` is the recommended solution as opposed to `eventlog export`, as this method is faster and follows industry-standard file format. | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `get`         | Retrieve a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `kill`        | Kill a running process | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `map`         | Map a UNC (SMB) path to a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `memdump`     | Dump memory of a running process | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `mkdir`       | Create a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `mount`       | Mount a file system (MacOS, Linux) or list available drives (Windows) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `mv`          | Move a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li><li>`set` - Set a registry key or value</li><li>`delete` - Delete a registry key or value</li><li>`load` - Load a registry hive</li><li>`unload` - Unload a registry hive</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `restart`     | Restart the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `rm`          | Remove a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `run`         | Run an executable | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `runscript`   | Run a script | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `shutdown`    | Shutdown the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-orange) |
+| `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `update`      | Install patches through Windows Update.<BR/><BR/>Subcommands:<ul><li>`history` - Check update history for this host</li><li>`install` - Installs a patch by specifying the KB ID. 'Optional' KBs are not available.</li><li>`list` - show all available updates for this host</li><li>`query` - Show metadata about a specific KB</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `xmemdump`        | Dump complete memory (kernel) for the system | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `zip`             | Create a zip archive | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.execute_active_responder_command(body=BODY)
+response = falcon.execute_active_responder_command(base_command="string",
+                                                   command_string="string",
+                                                   persist=boolean,
+                                                   session_id="string",
+                                                   timeout=integer,
+                                                   timeout_duraction="string"
+                                                   )
 print(response)
 
 ```
@@ -658,17 +935,19 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.RTR_ExecuteActiveResponderCommand(body=BODY)
+response = falcon.RTR_ExecuteActiveResponderCommand(base_command="string",
+                                                    command_string="string",
+                                                    persist=boolean,
+                                                    session_id="string",
+                                                    timeout=integer,
+                                                    timeout_duraction="string"
+                                                    )
 print(response)
 
 ```
@@ -676,17 +955,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "base_command": "string",
+    "command_string": "string",
+    "persist": boolean,
+    "session_id": "string"
 }
 
-response = falcon.command("RTR_ExecuteActiveResponderCommand", body=BODY)
+response = falcon.command("RTR_ExecuteActiveResponderCommand",
+                          timeout=integer,
+                          timeout_duration="string",
+                          body=BODY
+                          )
 print(response)
 
 ```
@@ -700,18 +986,19 @@ Get status of an executed command on a single host.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
-| :white_check_mark: | __sequence_id__ | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __cloud_request_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Request ID of the executed command to query. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sequence_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Sequence ID that we want to retrieve. Command responses are chunked across sequences. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -725,7 +1012,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -739,18 +1026,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cloud_request_id": "string",
-    "sequence_id": integer
-}
-
-response = falcon.command("RTR_CheckCommandStatus", parameters=PARAMS)
+response = falcon.command("RTR_CheckCommandStatus",
+                          cloud_request_id="string",
+                          sequence_id=integer
+                          )
 print(response)
 
 ```
@@ -764,27 +1049,57 @@ Execute a command on a single host.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Use this endpoint to run these [real time response commands](https://falcon.crowdstrike.com/support/documentation/11/getting-started-guide#rtr_commands): - `cat` - `cd` - `clear` - `env` - `eventlog` - `filehash` - `getsid` - `help` - `history` - `ipconfig` - `ls` - `mount` - `netstat` - `ps` - `reg query`  Required values.  The rest of the fields are unused. **`base_command`** read-only command type we are going to execute, for example: `ls` or `cd`.  Refer to the RTR documentation for the full list of commands. **`command_string`** Full command string for the command. For example  `cd C:some_directory` **`session_id`** RTR session ID to run the command on |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Read-only base command to perform. For example: `ls` or `ps`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `cat some_file.txt`. |
+| __persist__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Session ID to execute the command against. |
+
+
+##### Available base commands (Read only)
+| Command <img width="100"> | Description <img width="600"> | Operating System <img width="150"> |
+| :--- | :--- | :--: |
+| `cat`         | View file contents  | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-cyan) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `map`         | Map a UNC (SMB) path to a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `mount`       | Mount a file system (MacOS, Linux) or list available drives (Windows) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
+| `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-cyan) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
+| `users`       | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange) ![MacOS](https://img.shields.io/badge/-MacOS-purple) |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.execute_command(body=BODY)
+response = falcon.execute_command(base_command="string",
+                                  command_string="string",
+                                  persist=boolean,
+                                  session_id="string",
+                                  )
 print(response)
 
 ```
@@ -792,17 +1107,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.RTR_ExecuteCommand(body=BODY)
+response = falcon.RTR_ExecuteCommand(base_command="string",
+                                     command_string="string",
+                                     persist=boolean,
+                                     session_id="string",
+                                     )
 print(response)
 
 ```
@@ -810,14 +1125,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "base_command": "string",
+  "command_string": "string",
+  "persist": true,
+  "session_id": "string"
 }
 
 response = falcon.command("RTR_ExecuteCommand", body=BODY)
@@ -834,19 +1152,20 @@ Get RTR extracted file contents for specified session and sha256.
 #### Content-Type
 - Produces: _application/x-7z-compressed_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
-| :white_check_mark: | __sha256__ | query | _string_ | Extracted SHA256 (e.g. 'efa256a96af3b556cd3fc9d8b1cf587d72807d7805ced441e8149fc279db422b') |
-| | __filename__ | query | _string_ | Filename to use for the archive name and the file within the archive. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __filename__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filename to use for the archive name and the file within the archive. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
+| __sha256__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Extracted SHA256. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -864,7 +1183,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -882,21 +1201,20 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "session_id": "string",
-    "sha256": "string",
-    "filename": "string"
-}
-
 save_file = "some_file.7z"
 
-response = falcon.command("RTR_GetExtractedFileContents", parameters=PARAMS)
+response = falcon.command("RTR_GetExtractedFileContents",
+                          session_id="string",
+                          sha256="string",
+                          filename="string"
+                          )
+
 open(save_file, 'wb').write(response)
 ```
 
@@ -909,17 +1227,19 @@ Get a list of files for the specified RTR session.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -933,7 +1253,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -947,17 +1267,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "session_id": "string"
-}
-
-response = falcon.command("RTR_ListFiles", parameters=PARAMS)
+response = falcon.command("RTR_ListFiles", session_id="string")
 print(response)
 
 ```
@@ -971,26 +1287,25 @@ Delete a RTR session file.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | RTR Session file id |
-| :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session file ID (SHA256). |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.delete_file(session_id="string", ids=id_list)
+response = falcon.delete_file(session_id="string", ids="string")
 print(response)
 
 ```
@@ -998,15 +1313,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.RTR_DeleteFile(session_id="string", ids=id_list)
+response = falcon.RTR_DeleteFile(session_id="string", ids="string")
 print(response)
 
 ```
@@ -1014,19 +1327,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "session_id": "string"
-}
-
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.command("RTR_DeleteFile", parameters=PARAMS, ids=id_list)
+response = falcon.command("RTR_DeleteFile", session_id="string", ids="string")
 print(response)
 
 ```
@@ -1040,27 +1347,26 @@ Get queued session metadata by session ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | **`ids`** List of RTR sessions to retrieve.  RTR will only return the sessions that were created by the calling user |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of RTR sessions to retrieve. Will only return sessions created by the calling user. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
 
-response = falcon.list_queued_sessions(body=BODY)
+response = falcon.list_queued_sessions(ids=id_list)
 print(response)
 
 ```
@@ -1068,17 +1374,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
 
-response = falcon.RTR_ListQueuedSessions(body=BODY)
+response = falcon.RTR_ListQueuedSessions(ids=id_list)
 print(response)
 
 ```
@@ -1086,14 +1390,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1','ID2','ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "ids": id_list
 }
 
 response = falcon.command("RTR_ListQueuedSessions", body=BODY)
@@ -1110,18 +1416,19 @@ Delete a queued session command
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
-| :white_check_mark: | __cloud_request_id__ | query | _string_ | Cloud Request ID of the executed command to query |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __cloud_request_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Request ID of the executed command to query. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1135,7 +1442,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1149,18 +1456,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "session_id": "string",
-    "cloud_request_id": "string"
-}
-
-response = falcon.command("RTR_DeleteQueuedSession", parameters=PARAMS)
+response = falcon.command("RTR_DeleteQueuedSession", session_id="string", cloud_request_id="string")
 print(response)
 
 ```
@@ -1174,27 +1476,29 @@ Refresh a session timeout on a single host.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | **`device_id`** The host agent ID to refresh the RTR session on.  RTR will retrieve an existing session for the calling user on this host |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="120"> | body | _string_ | Full body payload in JSON format. |
+| __device_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The host agent ID to refresh the RTR session on. RTR will retrieve an existing session for the calling user on this host. |
+| __origin__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Origin of the request. |
+| __queue_offline__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this should be queued to pulse after the host returns to service. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.pulse_session(body=BODY)
+response = falcon.pulse_session(device_id="string",
+                                origin="string",
+                                queue_offline=boolean
+                                )
 print(response)
 
 ```
@@ -1202,17 +1506,16 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.RTR_PulseSession(body=BODY)
+response = falcon.RTR_PulseSession(device_id="string",
+                                   origin="string",
+                                   queue_offline=boolean
+                                   )
 print(response)
 
 ```
@@ -1220,14 +1523,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "device_id": "string",
+  "origin": "string",
+  "queue_offline": boolean
 }
 
 response = falcon.command("RTR_PulseSession", body=BODY)
@@ -1244,27 +1549,26 @@ Get session metadata by session id.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | **`ids`** List of RTR sessions to retrieve.  RTR will only return the sessions that were created by the calling user |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of RTR sessions to retrieve. Will only return sessions created by the calling user. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
 
-response = falcon.list_sessions(body=BODY)
+response = falcon.list_sessions(ids=id_list)
 print(response)
 
 ```
@@ -1272,17 +1576,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
 
-response = falcon.RTR_ListSessions(body=BODY)
+response = falcon.RTR_ListSessions(ids=id_list)
 print(response)
 
 ```
@@ -1290,14 +1592,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1','ID2','ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "ids": id_list
 }
 
 response = falcon.command("RTR_ListSessions", body=BODY)
@@ -1314,27 +1618,29 @@ Initialize a new session with the RTR cloud.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | **`device_id`** The host agent ID to initialize the RTR session on.  RTR will retrieve an existing session for the calling user on this host |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="120"> | body | _string_ | Full body payload in JSON format. |
+| __device_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The host agent ID to refresh the RTR session on. RTR will retrieve an existing session for the calling user on this host. |
+| __origin__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Origin of the request. |
+| __queue_offline__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this should be queued to pulse after the host returns to service. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.init_session(body=BODY)
+response = falcon.init_session(device_id="string",
+                               origin="string",
+                               queue_offline=boolean
+                               )
 print(response)
 
 ```
@@ -1342,17 +1648,16 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.RTR_InitSession(body=BODY)
+response = falcon.RTR_InitSession(device_id="string",
+                                  origin="string",
+                                  queue_offline=boolean
+                                  )
 print(response)
 
 ```
@@ -1360,14 +1665,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "device_id": "string",
+  "origin": "string",
+  "queue_offline": boolean
 }
 
 response = falcon.command("RTR_InitSession", body=BODY)
@@ -1384,17 +1691,18 @@ Delete a session.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __session_id__ | query | _string_ | RTR Session id |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1408,7 +1716,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1422,17 +1730,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "session_id": "string"
-}
-
-response = falcon.command("RTR_DeleteSession", parameters=PARAMS)
+response = falcon.command("RTR_DeleteSession", session_id="string")
 print(response)
 
 ```
@@ -1446,20 +1750,21 @@ Get a list of session_ids.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
-| | __limit__ | query | _integer_ | Number of ids to return. |
-| | __sort__ | query | _string_ | Sort by spec. Ex: 'date_created|asc'. |
-| | __filter__ | query | _string_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). “user_id” can accept a special value ‘@me’ which will restrict results to records with current user’s ID. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results.<BR/><BR/>`user_id` can accept a special value ‘@me’ which will restrict results to records with current user’s ID. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. Max: 5000. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1477,7 +1782,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.real_time_response import RealTimeResponse
+from falconpy import RealTimeResponse
 
 falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1495,20 +1800,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": "string",
-    "limit": integer,
-    "sort": "string",
-    "filter": "string"
-}
-
-response = falcon.command("RTR_ListAllSessions", parameters=PARAMS)
+response = falcon.command("RTR_ListAllSessions",
+                          offset="string",
+                          limit=integer,
+                          sort="string",
+                          filter="string"
+                          )
 print(response)
 
 ```
