@@ -7,20 +7,20 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[queryCombinedFirewallPolicyMembers](#querycombinedfirewallpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedfirewallpolicymembers)</td></tr></table> | Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryCombinedFirewallPolicies](#querycombinedfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedfirewallpolicies)</td></tr></table> | Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedFirewallPolicyMembers](#querycombinedfirewallpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedfirewallpolicymembers)</td></tr></table> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedFirewallPolicies](#querycombinedfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedfirewallpolicies)</td></tr></table> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria |
 | <table><tr><td colspan='2'>__[performFirewallPoliciesAction](#performfirewallpoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_policies_action](#performfirewallpoliciesaction)</td></tr></table> | Perform the specified action on the Firewall Policies specified in the request |
 | <table><tr><td colspan='2'>__[setFirewallPoliciesPrecedence](#setfirewallpoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_policies_precedence](#setfirewallpoliciesprecedence)</td></tr></table> | Sets the precedence of Firewall Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <table><tr><td colspan='2'>__[getFirewallPolicies](#getfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getfirewallpolicies)</td></tr></table> | Retrieve a set of Firewall Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[createFirewallPolicies](#createfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#createfirewallpolicies)</td></tr></table> | Create Firewall Policies by specifying details about the policy to create |
 | <table><tr><td colspan='2'>__[deleteFirewallPolicies](#deletefirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletefirewallpolicies)</td></tr></table> | Delete a set of Firewall Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[updateFirewallPolicies](#updatefirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatefirewallpolicies)</td></tr></table> | Update Firewall Policies by specifying the ID of the policy and details to update |
-| <table><tr><td colspan='2'>__[queryFirewallPolicyMembers](#queryfirewallpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryfirewallpolicymembers)</td></tr></table> | Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryFirewallPolicies](#queryfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryfirewallpolicies)</td></tr></table> | Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryFirewallPolicyMembers](#queryfirewallpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryfirewallpolicymembers)</td></tr></table> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryFirewallPolicies](#queryfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryfirewallpolicies)</td></tr></table> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 
 
 ### queryCombinedFirewallPolicyMembers
-Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
+Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policy_members*
@@ -99,7 +99,7 @@ print(response)
 ```
 
 ### queryCombinedFirewallPolicies
-Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria
+Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policies*
@@ -635,7 +635,7 @@ print(response)
 ```
 
 ### queryFirewallPolicyMembers
-Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
+Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policy_members*
@@ -714,7 +714,7 @@ print(response)
 ```
 
 ### queryFirewallPolicies
-Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria
+Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policies*

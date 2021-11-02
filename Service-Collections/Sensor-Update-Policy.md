@@ -9,9 +9,9 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[revealUninstallToken](#revealuninstalltoken)__</td></tr><tr><td>PEP 8</td><td>[reveal_uninstall_token](#revealuninstalltoken)</td></tr></table> | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
 | <table><tr><td colspan='2'>__[queryCombinedSensorUpdateBuilds](#querycombinedsensorupdatebuilds)__</td></tr><tr><td>PEP 8</td><td>[query_combined_builds](#querycombinedsensorupdatebuilds)</td></tr></table> | Retrieve available builds for use with Sensor Update Policies |
-| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedsensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedsensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies_v2](#querycombinedsensorupdatepoliciesv2)</td></tr></table> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedsensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedsensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies_v2](#querycombinedsensorupdatepoliciesv2)</td></tr></table> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
 | <table><tr><td colspan='2'>__[performSensorUpdatePoliciesAction](#performsensorupdatepoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_policies_action](#performsensorupdatepoliciesaction)</td></tr></table> | Perform the specified action on the Sensor Update Policies specified in the request |
 | <table><tr><td colspan='2'>__[setSensorUpdatePoliciesPrecedence](#setsensorupdatepoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_policies_precedence](#setsensorupdatepoliciesprecedence)</td></tr></table> | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <table><tr><td colspan='2'>__[getSensorUpdatePolicies](#getsensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getsensorupdatepolicies)</td></tr></table> | Retrieve a set of Sensor Update Policies by specifying their IDs |
@@ -21,8 +21,8 @@
 | <table><tr><td colspan='2'>__[getSensorUpdatePoliciesV2](#getsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[get_policies_v2](#getsensorupdatepoliciesv2)</td></tr></table> | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
 | <table><tr><td colspan='2'>__[createSensorUpdatePoliciesV2](#createsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[create_policies_v2](#createsensorupdatepoliciesv2)</td></tr></table> | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
 | <table><tr><td colspan='2'>__[updateSensorUpdatePoliciesV2](#updatesensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[update_policies_v2](#updatesensorupdatepoliciesv2)</td></tr></table> | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
-| <table><tr><td colspan='2'>__[querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querysensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <table><tr><td colspan='2'>__[querySensorUpdatePolicies](#querysensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querysensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querysensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[querySensorUpdatePolicies](#querysensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querysensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
 
 
 ### revealUninstallToken
@@ -156,7 +156,7 @@ print(response)
 ```
 
 ### queryCombinedSensorUpdatePolicyMembers
-Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
+Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policy_members*
@@ -235,7 +235,7 @@ print(response)
 ```
 
 ### queryCombinedSensorUpdatePolicies
-Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
+Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policies*
@@ -310,7 +310,7 @@ print(response)
 ```
 
 ### queryCombinedSensorUpdatePoliciesV2
-Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
+Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policies_v2*
@@ -1099,7 +1099,7 @@ print(response)
 ```
 
 ### querySensorUpdatePolicyMembers
-Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
+Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policy_members*
@@ -1178,7 +1178,7 @@ print(response)
 ```
 
 ### querySensorUpdatePolicies
-Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
+Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policies*

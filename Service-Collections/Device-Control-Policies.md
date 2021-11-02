@@ -7,20 +7,20 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicyMembers](#querycombineddevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombineddevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicies](#querycombineddevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombineddevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicyMembers](#querycombineddevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombineddevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicies](#querycombineddevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombineddevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
 | <table><tr><td colspan='2'>__[performDeviceControlPoliciesAction](#performdevicecontrolpoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_action](#performdevicecontrolpoliciesaction)</td></tr></table> | Perform the specified action on the Device Control Policies specified in the request |
 | <table><tr><td colspan='2'>__[setDeviceControlPoliciesPrecedence](#setdevicecontrolpoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_precedence](#setdevicecontrolpoliciesprecedence)</td></tr></table> | Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <table><tr><td colspan='2'>__[getDeviceControlPolicies](#getdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getdevicecontrolpolicies)</td></tr></table> | Retrieve a set of Device Control Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[createDeviceControlPolicies](#createdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#createdevicecontrolpolicies)</td></tr></table> | Create Device Control Policies by specifying details about the policy to create |
 | <table><tr><td colspan='2'>__[deleteDeviceControlPolicies](#deletedevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletedevicecontrolpolicies)</td></tr></table> | Delete a set of Device Control Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[updateDeviceControlPolicies](#updatedevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatedevicecontrolpolicies)</td></tr></table> | Update Device Control Policies by specifying the ID of the policy and details to update |
-| <table><tr><td colspan='2'>__[queryDeviceControlPolicyMembers](#querydevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querydevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryDeviceControlPolicies](#querydevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querydevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryDeviceControlPolicyMembers](#querydevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querydevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryDeviceControlPolicies](#querydevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querydevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
 
 
 ### queryCombinedDeviceControlPolicyMembers
-Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
+Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policy_members*
@@ -99,7 +99,7 @@ print(response)
 ```
 
 ### queryCombinedDeviceControlPolicies
-Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria
+Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policies*
@@ -749,7 +749,7 @@ print(response)
 ```
 
 ### queryDeviceControlPolicyMembers
-Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
+Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policy_members*
@@ -828,7 +828,7 @@ print(response)
 ```
 
 ### queryDeviceControlPolicies
-Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria
+Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policies*

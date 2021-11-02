@@ -13,8 +13,8 @@
 | <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP 8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
 | <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP 8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
 | <table><tr><td colspan='2'>__[tokens_update](#tokens_update)__</td></tr><tr><td>PEP 8</td><td>[tokens_update](#tokens_update)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP 8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing an FQL filter and paging details. |
-| <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP 8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing an FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP 8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing a FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP 8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing a FQL filter and paging details. |
 
 
 ### audit_events_read
@@ -331,7 +331,7 @@ print(response)
 ```
 
 ### audit_events_query
-Search for audit events by providing an FQL filter and paging details.
+Search for audit events by providing a FQL filter and paging details.
 
 #### PEP8 method name
 *audit_events_query*
@@ -389,7 +389,7 @@ print(response)
 ```
 
 ### tokens_query
-Search for tokens by providing an FQL filter and paging details.
+Search for tokens by providing a FQL filter and paging details.
 
 #### PEP8 method name
 *tokens_query*

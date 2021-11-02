@@ -11,8 +11,8 @@
 | <table><tr><td colspan='2'>__[GetBehaviors](#getbehaviors)__</td></tr><tr><td>PEP 8</td><td>[get_behaviors](#getbehaviors)</td></tr></table> | Get details on behaviors by providing behavior IDs. |
 | <table><tr><td colspan='2'>__[PerformIncidentAction](#performincidentaction)__</td></tr><tr><td>PEP 8</td><td>[perform_incident_action](#performincidentaction)</td></tr></table> | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description. |
 | <table><tr><td colspan='2'>__[GetIncidents](#getincidents)__</td></tr><tr><td>PEP 8</td><td>[get_incidents](#getincidents)</td></tr></table> | Get details on incidents by providing incident IDs. |
-| <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP 8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing an FQL filter, sorting, and paging details. |
-| <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP 8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing an FQL filter, sorting, and paging details. |
+| <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP 8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing a FQL filter, sorting, and paging details. |
+| <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP 8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing a FQL filter, sorting, and paging details. |
 
 
 ### CrowdScore
@@ -322,7 +322,7 @@ print(response)
 ```
 
 ### QueryBehaviors
-Search for behaviors by providing an FQL filter, sorting, and paging details
+Search for behaviors by providing a FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_behaviors*
@@ -398,7 +398,7 @@ print(response)
 ```
 
 ### QueryIncidents
-Search for incidents by providing an FQL filter, sorting, and paging details
+Search for incidents by providing a FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_incidents*

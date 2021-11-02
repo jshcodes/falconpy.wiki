@@ -7,20 +7,20 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicyMembers](#querycombinedrtresponsepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicies](#querycombinedrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicyMembers](#querycombinedrtresponsepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryCombinedRTResponsePolicies](#querycombinedrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing a FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
 | <table><tr><td colspan='2'>__[performRTResponsePoliciesAction](#performrtresponsepoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_policies_action](#performrtresponsepoliciesaction)</td></tr></table> | Perform the specified action on the Response Policies specified in the request |
 | <table><tr><td colspan='2'>__[setRTResponsePoliciesPrecedence](#setrtresponsepoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_policies_precedence](#setrtresponsepoliciesprecedence)</td></tr></table> | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <table><tr><td colspan='2'>__[getRTResponsePolicies](#getrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getrtresponsepolicies)</td></tr></table> | Retrieve a set of Response Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[createRTResponsePolicies](#creatertresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#creatertresponsepolicies)</td></tr></table> | Create Response Policies by specifying details about the policy to create |
 | <table><tr><td colspan='2'>__[deleteRTResponsePolicies](#deletertresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletertresponsepolicies)</td></tr></table> | Delete a set of Response Policies by specifying their IDs |
 | <table><tr><td colspan='2'>__[updateRTResponsePolicies](#updatertresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatertresponsepolicies)</td></tr></table> | Update Response Policies by specifying the ID of the policy and details to update |
-| <table><tr><td colspan='2'>__[queryRTResponsePolicyMembers](#queryrtresponsepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <table><tr><td colspan='2'>__[queryRTResponsePolicies](#queryrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
+| <table><tr><td colspan='2'>__[queryRTResponsePolicyMembers](#queryrtresponsepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[queryRTResponsePolicies](#queryrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 
 
 ### queryCombinedRTResponsePolicyMembers
-Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria
+Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policy_members*
@@ -99,7 +99,7 @@ print(response)
 ```
 
 ### queryCombinedRTResponsePolicies
-Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria
+Search for Response Policies in your environment by providing a FQL filter and paging details. Returns a set of Response Policies which match the filter criteria
 
 #### PEP8 method name
 *query_combined_policies*
@@ -676,7 +676,7 @@ print(response)
 ```
 
 ### queryRTResponsePolicyMembers
-Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
+Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
 #### PEP8 method name
 *query_policy_members*
@@ -755,7 +755,7 @@ print(response)
 ```
 
 ### queryRTResponsePolicies
-Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria.
+Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria.
 
 #### PEP8 method name
 *query_policies*

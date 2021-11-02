@@ -13,8 +13,8 @@
 | <table><tr><td colspan='2'>__[DeleteReport](#deletereport)__</td></tr><tr><td>PEP 8</td><td>[delete_report](#deletereport)</td></tr></table> | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
 | <table><tr><td colspan='2'>__[GetSubmissions](#getsubmissions)__</td></tr><tr><td>PEP 8</td><td>[get_submissions](#getsubmissions)</td></tr></table> | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
 | <table><tr><td colspan='2'>__[Submit](#submit)__</td></tr><tr><td>PEP 8</td><td>[submit](#submit)</td></tr></table> | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
-| <table><tr><td colspan='2'>__[QueryReports](#queryreports)__</td></tr><tr><td>PEP 8</td><td>[query_reports](#queryreports)</td></tr></table> | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
-| <table><tr><td colspan='2'>__[QuerySubmissions](#querysubmissions)__</td></tr><tr><td>PEP 8</td><td>[query_submissions](#querysubmissions)</td></tr></table> | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
+| <table><tr><td colspan='2'>__[QueryReports](#queryreports)__</td></tr><tr><td>PEP 8</td><td>[query_reports](#queryreports)</td></tr></table> | Find sandbox reports by providing a FQL filter and paging details. Returns a set of report IDs that match your criteria. |
+| <table><tr><td colspan='2'>__[QuerySubmissions](#querysubmissions)__</td></tr><tr><td>PEP 8</td><td>[query_submissions](#querysubmissions)</td></tr></table> | Find submission IDs for uploaded files by providing a FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
 | <table><tr><td colspan='2'>__[GetSampleV2](#getsamplev2)__</td></tr><tr><td>PEP 8</td><td>[get_sample](#getsamplev2)</td></tr></table> | Retrieves the file associated with the given ID (SHA256) |
 | <table><tr><td colspan='2'>__[UploadSampleV2](#uploadsamplev2)__</td></tr><tr><td>PEP 8</td><td>[upload_sample](#uploadsamplev2)</td></tr></table> | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <table><tr><td colspan='2'>__[DeleteSampleV2](#deletesamplev2)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev2)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection |
@@ -468,7 +468,7 @@ print(response)
 ```
 
 ### QueryReports
-Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria.
+Find sandbox reports by providing a FQL filter and paging details. Returns a set of report IDs that match your criteria.
 
 #### PEP8 method name
 *query_reports*
@@ -543,7 +543,7 @@ print(response)
 ```
 
 ### QuerySubmissions
-Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria.
+Find submission IDs for uploaded files by providing a FQL filter and paging details. Returns a set of submission IDs that match your criteria.
 
 #### PEP8 method name
 *query_submissions*
