@@ -96,7 +96,7 @@ Get a short summary version of a sandbox report.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a summary report. Find a summary report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a summary report. Find a summary report ID from the response when submitting a malware sample or search with [`query_reports`](#queryreports). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -161,7 +161,7 @@ Get a full sandbox report.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#queryreports). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -226,7 +226,7 @@ Delete report based on the report ID. Operation can be checked for success by po
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#queryreports). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -291,7 +291,7 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with [`query_submissions`](#query_submissions). |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with [`query_submissions`](#querysubmissions). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
