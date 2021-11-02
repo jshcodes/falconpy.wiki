@@ -28,21 +28,22 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Firewall Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The ID of the Firewall Policy to search for members of. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -61,7 +62,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -80,21 +81,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string",
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryCombinedFirewallPolicyMembers", parameters=PARAMS)
+response = falcon.command("queryCombinedFirewallPolicyMembers",
+                          id="string",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -108,20 +107,21 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -139,7 +139,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -157,20 +157,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryCombinedFirewallPolicies", parameters=PARAMS)
+response = falcon.command("queryCombinedFirewallPolicies",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -184,28 +182,37 @@ Perform the specified action on the Firewall Policies specified in the request
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The action to perform. Allowed values:<ul><li>add-host-group</li><li>add-rule-group</li><li>disable</li><li>enable</li><li>remove-host-group</li><li>remove-rule-group</li></ul> |
+| __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of name / value pairs in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Response Policy ID(s) to perform actions against. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="80"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.perform_policies_action(action_name="string", body=BODY)
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.perform_policies_action(action_name="string",
+                                          action_parameters=act_params,
+                                          ids=id_list
+                                          )
 print(response)
 
 ```
@@ -213,17 +220,23 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.performFirewallPoliciesAction(action_name="string", body=BODY)
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.performFirewallPoliciesAction(action_name="string",
+                                                action_parameters=act_params,
+                                                ids=id_list
+                                                )
 print(response)
 
 ```
@@ -231,18 +244,26 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 PARAMS = {
-    "action_name": "string"
+    "action_name": "string"     # Can also pass this using the keyword 'action_name'
 }
 
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
+
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "action_parameters": act_params,
+    "ids": id_list
 }
 
 response = falcon.command("performFirewallPoliciesAction", parameters=PARAMS, body=BODY)
@@ -259,27 +280,27 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Firewall Policy ID(s) to adjust precedence. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | OS platform name. (Linux, Mac, Windows) |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.set_policies_precedence(body=BODY)
+response = falcon.set_policies_precedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -287,17 +308,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.setFirewallPoliciesPrecedence(body=BODY)
+response = falcon.setFirewallPoliciesPrecedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -305,14 +324,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list,
+    "platform_name": "string"
 }
 
 response = falcon.command("setFirewallPoliciesPrecedence", body=BODY)
@@ -329,17 +351,18 @@ Retrieve a set of Firewall Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Firewall Policies to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the Firewall Policies to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -355,7 +378,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -371,7 +394,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -393,28 +416,31 @@ Create Firewall Policies by specifying details about the policy to create
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
-| | __clone_id__ | query | _string_ | The policy ID to be cloned from |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy description. |
+| __clone_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy ID to clone. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy name. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy platform. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_policies(clone_id="string", body=BODY)
+response = falcon.create_policies(clone_id="string",
+                                  description="string",
+                                  name="string",
+                                  platform_name="string"
+                                  )
 print(response)
 
 ```
@@ -422,17 +448,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.createFirewallPolicies(clone_id="string", body=BODY)
+response = falcon.createFirewallPolicies(clone_id="string",
+                                         description="string",
+                                         name="string",
+                                         platform_name="string"
+                                         )
 print(response)
 
 ```
@@ -440,21 +466,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "clone_id": "string"
-}
-
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "clone_id": "string",
+            "description": "string",
+            "name": "string",
+            "platform_name": "Windows",
+        }
+    ]
 }
 
-response = falcon.command("createFirewallPolicies", parameters=PARAMS, body=BODY)
+response = falcon.command("createFirewallPolicies", body=BODY)
 print(response)
 
 ```
@@ -468,17 +497,18 @@ Delete a set of Firewall Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Firewall Policies to delete |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the Firewall Policies to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -494,7 +524,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -510,7 +540,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -532,27 +562,31 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy description. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy ID to update. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy name. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Firewall Policy platform. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_policies(body=BODY)
+response = falcon.update_policies(description="string",
+                                  id="string",
+                                  name="string",
+                                  platform_name="string"
+                                  )
 print(response)
 
 ```
@@ -560,17 +594,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.updateFirewallPolicies(body=BODY)
+response = falcon.updateFirewallPolicies(description="string",
+                                         id="string",
+                                         name="string",
+                                         platform_name="string"
+                                         )
 print(response)
 
 ```
@@ -578,14 +612,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "id": "string",
+            "description": "string",
+            "name": "string",
+            "platform_name": "Windows"
+        }
+    ]
 }
 
 response = falcon.command("updateFirewallPolicies", body=BODY)
@@ -602,21 +643,22 @@ Search for members of a Firewall Policy in your environment by providing an FQL 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Firewall Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The ID of the Firewall Policy to search for members of. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -635,7 +677,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -654,21 +696,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string",
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryFirewallPolicyMembers", parameters=PARAMS)
+response = falcon.command("queryFirewallPolicyMembers",
+                          id="string",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -682,20 +722,21 @@ Search for Firewall Policies in your environment by providing an FQL filter and 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -713,7 +754,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.firewall_policies import FirewallPolicies
+from falconpy import FirewallPolicies
 
 falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -731,20 +772,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryFirewallPolicies", parameters=PARAMS)
+response = falcon.command("queryFirewallPolicies",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```

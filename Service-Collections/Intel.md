@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Intel service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -32,15 +32,16 @@ Get info about actors that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return actors from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of actors to return. The value must be between 1 and 5000. |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -93,19 +94,14 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "fields": [
-       "string",
-       "string"
-    ]
-}
-
-response = falcon.command("QueryIntelActorEntities", parameters=PARAMS)
+response = falcon.command("QueryIntelActorEntities", 
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          fields=["string", "string"]
+                          )
 print(response)
 
 ```
@@ -119,15 +115,17 @@ Get info about indicators that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return indicators from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of indicators to return. The number must be between 1 and 50000 |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: published_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __include_deleted__ | query | _boolean_ | If true, include both published and deleted indicators in the response. Defaults to false. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
+| __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -180,16 +178,14 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "include_deleted": boolean
-}
-
-response = falcon.command("QueryIntelIndicatorEntities", parameters=PARAMS)
+response = falcon.command("QueryIntelIndicatorEntities",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          include_deleted=boolean
+                          )
 print(response)
 
 ```
@@ -203,15 +199,18 @@ Get info about reports that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return reports from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of reports to return. The value must be between 1 and 5000. |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order. Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters.<BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__.<BR/><BR/>Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
+| __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
@@ -264,19 +263,14 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "fields": [
-       "string",
-       "string"
-    ]
-}
-
-response = falcon.command("QueryIntelReportEntities", parameters=PARAMS)
+response = falcon.command("QueryIntelReportEntities",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          fields=["string", "string"]
+                          )
 print(response)
 
 ```
@@ -290,11 +284,12 @@ Retrieve specific actors using their actor IDs.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the actors you want to retrieve. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Actor IDs to retrieve. |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -339,16 +334,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "fields": [
-       "string",
-       "string"
-    ]
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetIntelActorEntities", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetIntelActorEntities", fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -363,11 +351,12 @@ Retrieve specific indicators using their indicator IDs.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-|  | __body__ | body | _string_ | Full JSON payload passing the `ids` parameter as a list. |
-|  | __ids__ | query | array (_string_) | The IDs of the indicators you want to retrieve. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Indicator IDs to retrieve. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+
 
 #### Usage
 You must use either the `body` or the `ids` keywords in order to use this method.
@@ -416,7 +405,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 id_list = ['ID1', 'ID2', 'ID3']
 
 BODY = {
-    "ids": id_list
+  "ids": id_list
 }
 
 response = falcon.command("GetIntelIndicatorEntities", body=BODY)
@@ -433,12 +422,11 @@ Return a Report PDF attachment
 #### Content-Type
 - Produces: _application/octet-stream_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __body__ | body | _string_ | Full JSON payload passing the `id` parameter as a list. |
-| | __id__ | body | _string_ | The ID of the report you want to download as a PDF. <BR/> __Service Class usage only__ |
-
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Report ID to download as a PDF. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 The `id` parameter must be passed to the Uber class as part of the parameters dictionary.
@@ -482,13 +470,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string"
-}
-
 save_file = "some_file.ext"
 
-response = falcon.command("GetIntelReportPDF", parameters=PARAMS)
+response = falcon.command("GetIntelReportPDF", id="string")
 open(save_file, 'wb').write(response)
 ```
 
@@ -501,11 +485,12 @@ Retrieve specific reports using their report IDs.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the reports you want to retrieve. |
-| | __fields__ | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  __<collection>__. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Report IDs to retrieve. |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/> Defaults to \_\_basic__. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -550,16 +535,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "fields": [
-       "string",
-       "string"
-    ]
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetIntelReportEntities", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetIntelReportEntities", fields=["string", "string"], ids=id_list)
 print(response)
 
 ```
@@ -573,11 +551,12 @@ Download earlier rule sets.
 #### Content-Type
 - Produces: _application/zip_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _integer_ | The ID of the rule set. |
-| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Rule set ID to retrieve. |
+| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Choose the format you want the ruleset in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -620,14 +599,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": integer,
-    "format": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.command("GetIntelRuleFile", parameters=PARAMS)
+response = falcon.command("GetIntelRuleFile", format="string", id=integer)
 open(save_file, 'wb').write(response)
 ```
 
@@ -640,11 +614,12 @@ Download the latest rule set.
 #### Content-Type
 - Produces: _application/zip_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __type__ | query | _string_ | The rule news report type.<BR/><BR/>Accepted values:<ul><li>snort-suricata-master</li><li>snort-suricata-update</li><li>snort-suricata-changelog</li><li>yara-master</li><li>yara-update</li><li>yara-changelog</li><li>common-event-format</li><li>netwitness</li></ul> |
-| | __format__ | query | _string_ | Choose the format you want the rule set in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The rule news report type.<BR/><BR/>Accepted values:<ul><li>snort-suricata-master</li><li>snort-suricata-update</li><li>snort-suricata-changelog</li><li>yara-master</li><li>yara-update</li><li>yara-changelog</li><li>common-event-format</li><li>netwitness</li></ul> |
+| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Choose the format you want the rule set in. Valid formats are `zip` and `gzip`. Defaults to _zip_. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -687,14 +662,9 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "type": "string",
-    "format": "string"
-}
-
 save_file = "some_file.zip"
 
-response = falcon.command("GetLatestIntelRuleFile", parameters=PARAMS)
+response = falcon.command("GetLatestIntelRuleFile", type="string", format="string")
 open(save_file, 'wb').write(response)
 ```
 
@@ -707,10 +677,11 @@ Retrieve details for rule sets for the specified ids.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The ids of rules to return. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Rule IDs to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -771,14 +742,15 @@ Get actor IDs that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return actors IDs from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of actor IDs to return. The value must be between 1 and 5000. |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -829,15 +801,13 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string"
-}
-
-response = falcon.command("QueryIntelActorIds", parameters=PARAMS)
+response = falcon.command("QueryIntelActorIds",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
 print(response)
 
 ```
@@ -851,15 +821,16 @@ Get indicators IDs that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return indicator IDs from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of indicator IDs to return. The number must be between 1 and 50000 |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: published_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  _marker, actors, deleted, domain_types, id, indicator, ip_address_types, kill_chains, labels, labels.created_on, labels.last_valid_on, labels.name, last_updated, malicious_confidence, malware_families, published_date, reports, targets, threat_types, type, vulnerabilities. |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
-| | __include_deleted__ | query | _boolean_ | If true, include both published and deleted indicators in the response. Defaults to false. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
+| __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -912,16 +883,14 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "include_deleted": boolean
-}
-
-response = falcon.command("QueryIntelIndicatorIds", parameters=PARAMS)
+response = falcon.command("QueryIntelIndicatorIds",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          include_deleted=boolean
+                          )
 print(response)
 
 ```
@@ -935,14 +904,16 @@ Get report IDs that match provided FQL filters.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return report IDs from. Defaults to 0. |
-| | __limit__ | query | _integer_ | Set the number of report IDs to return. The value must be between 1 and 5000. |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: created_date|asc. |
-| | __filter__ | query | _string_ | Filter your query by specifying FQL filter parameters. Filter parameters include:  actors, actors.id, actors.name, actors.slug, actors.url, created_date, description, id, last_modified_date, motivations, motivations.id, motivations.slug, motivations.value, name, name.raw, short_description, slug, sub_type, sub_type.id, sub_type.name, sub_type.slug, tags, tags.id, tags.slug, tags.value, target_countries, target_countries.id, target_countries.slug, target_countries.value, target_industries, target_industries.id, target_industries.slug, target_industries.value, type, type.id, type.name, type.slug, url. |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr></table> |
+| __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -993,15 +964,13 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string"
-}
-
-response = falcon.command("QueryIntelReportIds", parameters=PARAMS)
+response = falcon.command("QueryIntelReportIds",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
 print(response)
 
 ```
@@ -1015,19 +984,20 @@ Search for rule IDs that match provided filter criteria.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _integer_ | Set the starting row number to return reports from. Defaults to 0. |
-| | __limit__ | query | _integer_ | The number of rule IDs to return. Defaults to 10. |
-| | __sort__ | query | _string_ | Order fields in ascending or descending order.  Ex: created_date|asc. |
-| | __name__ | query | array (_string_) | Search by rule title. |
-| :white_check_mark: | __type__ | query | _string_ | The rule news report type. Accepted values:  snort-suricata-master  snort-suricata-update  snort-suricata-changelog  yara-master  yara-update  yara-changelog  common-event-format  netwitness |
-| | __description__ | query | array (_string_) | Substring match on description field. |
-| | __tags__ | query | array (_string_) | Search for rule tags. |
-| | __min_created_date__ | query | _integer_ | Filter results to those created on or after a certain date. |
-| | __max_created_date__ | query | _string_ | Filter results to those created on or before a certain date. |
-| | __q__ | query | _string_ | Perform a generic substring search across all fields. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Search by rule title. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Substring match on description field. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The rule news report type.<BR/><BR/>Accept values:<ul><li>snort-suricata-master</li><li>snort-suricata-update</li><li>snort-suricata-changelog</li><li>yara-master</li><li>yara-update</li><li>yara-changelog</li><li>common-event-format</li><li>netwitness</li></ul> |
+| __tags__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Search for rules by tag. |
+| __min_created_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter results to those created on or after a certain date. |
+| __max_created_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter results to those created on or before a certain date. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -1088,29 +1058,18 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "name": [
-       "string",
-       "string"
-    ],
-    "type": "string",
-    "description": [
-       "string",
-       "string"
-    ],
-    "tags": [
-       "string",
-       "string"
-    ],
-    "min_created_date": integer,
-    "max_created_date": "string",
-    "q": "string"
-}
-
-response = falcon.command("QueryIntelRuleIds", parameters=PARAMS)
+response = falcon.command("QueryIntelRuleIds",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          name=["string", "string"],
+                          type="string",
+                          description=["string", "string"],
+                          tags=["string", "string"],
+                          min_created_date=integer,
+                          max_created_date="string",
+                          q="string"
+                          )
 print(response)
 
 ```

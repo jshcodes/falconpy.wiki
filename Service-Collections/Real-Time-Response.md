@@ -11,7 +11,7 @@
 | <table><tr><td colspan='2'>__[BatchActiveResponderCmd](#batchactiverespondercmd)__</td></tr><tr><td>PEP 8</td><td>[batch_active_responder_command](#batchactiverespondercmd)</td></tr></table> | Batch executes a RTR active-responder command across the hosts mapped to the given batch ID. |
 | <table><tr><td colspan='2'>__[BatchCmd](#batchcmd)__</td></tr><tr><td>PEP 8</td><td>[batch_command](#batchcmd)</td></tr></table> | Batch executes a RTR read-only command across the hosts mapped to the given batch ID. |
 | <table><tr><td colspan='2'>__[BatchGetCmdStatus](#batchgetcmdstatus)__</td></tr><tr><td>PEP 8</td><td>[batch_get_command_status](#batchgetcmdstatus)</td></tr></table> | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
-| <table><tr><td colspan='2'>__[BatchGetCmd](#batchgetcmd)__</td></tr><tr><td>PEP 8</td><td>[batch_get_command](#batchgetcmd)</td></tr></table> | Batch executes `get` command across hosts to retrieve files. After this call is made `GET /real-time-response/combined/batch-get-command/v1` is used to query for the results. |
+| <table><tr><td colspan='2'>__[BatchGetCmd](#batchgetcmd)__</td></tr><tr><td>PEP 8</td><td>[batch_get_command](#batchgetcmd)</td></tr></table> | Batch executes `get` command across hosts to retrieve files. After this call is made [`BatchGetCmdStatus`](#batchgetcmdstatus)is used to query for the results. |
 | <table><tr><td colspan='2'>__[BatchInitSessions](#batchinitsessions)__</td></tr><tr><td>PEP 8</td><td>[batch_init_sessions](#batchinitsessions)</td></tr></table> | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
 | <table><tr><td colspan='2'>__[BatchRefreshSessions](#batchrefreshsessions)__</td></tr><tr><td>PEP 8</td><td>[batch_refresh_sessions](#batchrefreshsessions)</td></tr></table> | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
 | <table><tr><td colspan='2'>__[RTR_CheckActiveResponderCommandStatus](#rtr_checkactiverespondercommandstatus)__</td></tr><tr><td>PEP 8</td><td>[check_active_responder_command_status](#rtr_checkactiverespondercommandstatus)</td></tr></table> | Get status of an executed active-responder command on a single host. |
@@ -198,7 +198,7 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 | Name | Service | Uber | Type  | Datatype | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
-| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands) for a complete listing of available commands. |
 | __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Batch ID to execute the command against. Received from `batch_init_session`. |
 | __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `get some_file.txt`. |
 | __optional_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of the subset of hosts we want to impact by this command. Allows for filtering of hosts from execution within the same batch. |
@@ -339,7 +339,7 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 | Name | Service | Uber | Type  | Datatype | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
-| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands-read-only) for a complete listing of available commands. |
 | __batch_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Batch ID to execute the command against. Received from `batch_init_session`. |
 | __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `cat some_file.txt`. |
 | __optional_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of the subset of hosts we want to impact by this command. Allows for filtering of hosts from execution within the same batch. |
@@ -813,7 +813,9 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.check_active_responder_command_status(cloud_request_id="string", sequence_id=integer)
+response = falcon.check_active_responder_command_status(cloud_request_id="string",
+                                                        sequence_id=integer
+                                                        )
 print(response)
 
 ```
@@ -827,7 +829,9 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.RTR_CheckActiveResponderCommandStatus(cloud_request_id="string", sequence_id=integer)
+response = falcon.RTR_CheckActiveResponderCommandStatus(cloud_request_id="string",
+                                                        sequence_id=integer
+                                                        )
 print(response)
 
 ```
@@ -862,7 +866,7 @@ Execute an active responder command on a single host.
 | Name | Service | Uber | Type  | Datatype | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
-| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands-1) for a complete listing of available commands. |
 | __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `get some_file.txt`. |
 | __persist__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. **Unused** |
 | __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Session ID. |
@@ -1053,7 +1057,7 @@ Execute a command on a single host.
 | Name | Service | Uber | Type  | Datatype | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
-| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Read-only base command to perform. For example: `ls` or `ps`. Refer to this [list](#Available-base-commands) for a complete listing of available commands. |
+| __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Read-only base command to perform. For example: `ls` or `ps`. Refer to this [list](#available-base-commands-read-only-1) for a complete listing of available commands. |
 | __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `cat some_file.txt`. |
 | __persist__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. |
 | __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Session ID to execute the command against. |
@@ -1462,7 +1466,10 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command("RTR_DeleteQueuedSession", session_id="string", cloud_request_id="string")
+response = falcon.command("RTR_DeleteQueuedSession",
+                          session_id="string",
+                          cloud_request_id="string"
+                          )
 print(response)
 
 ```

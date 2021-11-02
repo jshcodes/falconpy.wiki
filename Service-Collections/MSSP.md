@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the MSSP (Flight Control) service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -43,17 +43,18 @@ Get link to child customer by child CID(s)
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | CID of a child customer |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID of a child customer. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -69,7 +70,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -85,7 +86,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -108,23 +109,26 @@ Get CID Group members by CID Group IDs.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cid_group_ids__ | query | array (_string_) | CID Group IDs to be searched on |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID Group IDs to search for members of. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.get_cid_group_members_by(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_cid_group_members_by(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -132,13 +136,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.getCIDGroupMembersBy(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getCIDGroupMembersBy(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -146,20 +152,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cid_group_ids": [
-       "string",
-       "string"
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getCIDGroupMembersBy", parameters=PARAMS)
+response = falcon.command("getCIDGroupMembersBy", cid_group_ids=id_list)
 print(response)
 
 ```
@@ -174,27 +175,27 @@ Add new CID Group member.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the CID group to update. |
+| __cids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | CID(s) to add to the CID group. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
-response = falcon.add_cid_group_members(body=BODY)
+response = falcon.add_cid_group_members(cid_group_id="string", cids=id_list)
 print(response)
 
 ```
@@ -202,17 +203,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
-response = falcon.addCIDGroupMembers(body=BODY)
+response = falcon.addCIDGroupMembers(cid_group_id="string", cids=id_list)
 print(response)
 
 ```
@@ -220,14 +219,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['CID1', 'CID2', 'CID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid_group_id": "string",
+      "cids": id_list
+    }
+  ]
 }
 
 response = falcon.command("addCIDGroupMembers", body=BODY)
@@ -245,27 +251,27 @@ Delete CID Group members entry.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the CID group to update. |
+| __cids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | CID(s) to remove to the CID group. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
-response = falcon.delete_cid_group_members(body=BODY)
+response = falcon.delete_cid_group_members(cid_group_id="string", cids=id_list)
 print(response)
 
 ```
@@ -273,15 +279,12 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
-
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.deleteCIDGroupMembers(body=BODY)
 print(response)
@@ -291,17 +294,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid_group_id": "string",
+      "cids": id_list
+    }
+  ]
 }
 
-response = falcon.command("deleteCIDGroupMembers", body=BODY)
+response = falcon.command("deleteCIDGroupMembers", cid_group_id="string", cids=id_list)
 print(response)
 
 ```
@@ -316,23 +326,26 @@ Get CID Group(s) by ID(s).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cid_group_ids__ | query | array (_string_) | CID Group IDs to be searched on |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID Group IDs to search for. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.get_cid_group_by_id(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_cid_group_by_id(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -340,13 +353,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.getCIDGroupById(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getCIDGroupById(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -354,20 +369,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cid_group_ids": [
-       "string",
-       "string"
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getCIDGroupById", parameters=PARAMS)
+response = falcon.command("getCIDGroupById", cid_group_ids=id_list)
 print(response)
 
 ```
@@ -382,27 +392,31 @@ Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the CID group. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent CID for the CID group. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID group description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID group name. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_cid_groups(body=BODY)
+response = falcon.create_cid_groups(cid_group_id="string",
+                                    cid="string",
+                                    description="string",
+                                    name="string"
+                                    )
 print(response)
 
 ```
@@ -410,17 +424,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.createCIDGroups(body=BODY)
+response = falcon.createCIDGroups(cid_group_id="string",
+                                  cid="string",
+                                  description="string",
+                                  name="string"
+                                  )
 print(response)
 
 ```
@@ -428,14 +442,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "cid": "string",
+            "cid_group_id": "string",
+            "description": "string",
+            "name": "string"
+        }
+    ]
 }
 
 response = falcon.command("createCIDGroups", body=BODY)
@@ -453,23 +474,26 @@ Delete CID Group(s) by ID(s).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cid_group_ids__ | query | array (_string_) | CID group ids to be deleted |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID Group IDs to be deleted. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.delete_cid_groups(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_cid_groups(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -477,13 +501,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.deleteCIDGroups(cid_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.deleteCIDGroups(cid_group_ids=id_list)
 print(response)
 
 ```
@@ -491,20 +517,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cid_group_ids": [
-       "string",
-       "string"
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("deleteCIDGroups", parameters=PARAMS)
+response = falcon.command("deleteCIDGroups", cid_group_ids=id_list)
 print(response)
 
 ```
@@ -519,27 +540,31 @@ Update existing CID Group(s). CID Group ID is expected for each CID Group defini
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the CID group. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent CID of the CID group. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID group description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID group name. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_cid_groups(body=BODY)
+response = falcon.update_cid_groups(cid_group_id="string",
+                                    cid="string",
+                                    description="string",
+                                    name="string"
+                                    )
 print(response)
 
 ```
@@ -547,17 +572,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.updateCIDGroups(body=BODY)
+response = falcon.updateCIDGroups(cid_group_id="string",
+                                  cid="string",
+                                  description="string",
+                                  name="string"
+                                  )
 print(response)
 
 ```
@@ -565,14 +590,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid": "string",
+      "cid_group_id": "string",
+      "description": "string",
+      "name": "string"
+    }
+  ]
 }
 
 response = falcon.command("updateCIDGroups", body=BODY)
@@ -590,17 +622,18 @@ Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | MSSP Role assignment is of the format <user_group_id>:<cid_group_id> |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Role IDs to retrieve. MSSP Role assignment is of the format <user_group_id>:<cid_group_id>. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -616,7 +649,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -632,7 +665,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -655,27 +688,33 @@ Assign new MSSP Role(s) between User Group and CID Group. It does not revoke exi
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID Group ID to associate. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group ID to associate. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | MSSP role ID. |
+| __role_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Additional role ID(s) to associate. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.add_role(body=BODY)
+response = falcon.add_role(cid_group_id="string",
+                           user_group_id="string",
+                           id="string",
+                           role_ids=id_list
+                           )
 print(response)
 
 ```
@@ -683,17 +722,19 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.addRole(body=BODY)
+response = falcon.addRole(cid_group_id="string",
+                          user_group_id="string",
+                          id="string",
+                          role_ids=id_list
+                          )
 print(response)
 
 ```
@@ -701,14 +742,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid_group_id": "string",
+      "id": "string",
+      "role_ids": id_list,
+      "user_group_id": "string"
+    }
+  ]
 }
 
 response = falcon.command("addRole", body=BODY)
@@ -726,27 +776,33 @@ Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID a
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID Group ID to deassociate. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group ID to deassociate. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | MSSP role ID. |
+| __role_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Additional role ID(s) to deassociate. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_roles(body=BODY)
+response = falcon.delete_roles(cid_group_id="string",
+                               user_group_id="string",
+                               id="string",
+                               role_ids=id_list
+                               )
 print(response)
 
 ```
@@ -754,17 +810,19 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.deletedRoles(body=BODY)
+response = falcon.deletedRoles(cid_group_id="string",
+                               user_group_id="string",
+                               id="string",
+                               role_ids=id_list
+                               )
 print(response)
 
 ```
@@ -772,14 +830,23 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid_group_id": "string",
+      "id": "string",
+      "role_ids": id_list,
+      "user_group_id": "string"
+    }
+  ]
 }
 
 response = falcon.command("deletedRoles", body=BODY)
@@ -797,23 +864,26 @@ Get User Group members by User Group ID(s).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __user_group_ids__ | query | _string_ | User Group IDs to search for |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __user_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User Group IDs to search for. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.get_user_group_members_by_id(user_group_ids="string")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_user_group_members_by_id(user_group_ids=id_list)
 print(response)
 
 ```
@@ -821,13 +891,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.getUserGroupMembersByID(user_group_ids="string")
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getUserGroupMembersByID(user_group_ids=id_list)
 print(response)
 
 ```
@@ -835,17 +907,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "user_group_ids": "string"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getUserGroupMembersByID", parameters=PARAMS)
+response = falcon.command("getUserGroupMembersByID", user_group_ids=id_list)
 print(response)
 
 ```
@@ -860,27 +930,27 @@ Add new User Group member. Maximum 500 members allowed per User Group.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group ID to update. |
+| __user_uuids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | User ID(s) to add to the group. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.add_user_group_members(body=BODY)
+response = falcon.add_user_group_members(user_group_id="string", user_uuids=id_list)
 print(response)
 
 ```
@@ -888,17 +958,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.addUserGroupMembers(body=BODY)
+response = falcon.addUserGroupMembers(user_group_id="string", user_uuids=id_list)
 print(response)
 
 ```
@@ -906,14 +974,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "user_group_id": "string",
+      "user_uuids": id_list
+    }
+  ]
 }
 
 response = falcon.command("addUserGroupMembers", body=BODY)
@@ -931,27 +1006,27 @@ Delete User Group members entry.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group ID to update. |
+| __user_uuids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | User ID(s) to remove to the group. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_user_group_members(body=BODY)
+response = falcon.delete_user_group_members(user_group_id="string", user_uuids=id_list)
 print(response)
 
 ```
@@ -959,17 +1034,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.deleteUserGroupMembers(body=BODY)
+response = falcon.deleteUserGroupMembers(user_group_id="string", user_uuids=id_list)
 print(response)
 
 ```
@@ -977,14 +1050,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "user_group_id": "string",
+      "user_uuids": id_list
+    }
+  ]
 }
 
 response = falcon.command("deleteUserGroupMembers", body=BODY)
@@ -1002,23 +1082,26 @@ Get User Group by ID(s).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __user_group_ids__ | query | array (_string_) | User Group IDs to search for |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __user_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User Group IDs to search for. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.get_user_groups_by_id(user_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_user_groups_by_id(user_group_ids=id_list)
 print(response)
 
 ```
@@ -1026,13 +1109,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.getUserGroupsByID(user_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getUserGroupsByID(user_group_ids=id_list)
 print(response)
 
 ```
@@ -1040,20 +1125,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "user_group_ids": [
-       "string",
-       "string"
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getUserGroupsByID", parameters=PARAMS)
+response = falcon.command("getUserGroupsByID", user_group_ids=id_list)
 print(response)
 
 ```
@@ -1068,27 +1148,31 @@ Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the User group. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID of the User group. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group name. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_user_groups(body=BODY)
+response = falcon.create_user_groups(user_group_id="string",
+                                     cid="string",
+                                     description="string",
+                                     name="string"
+                                     )
 print(response)
 
 ```
@@ -1096,17 +1180,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.createUserGroups(body=BODY)
+response = falcon.createUserGroups(user_group_id="string",
+                                   cid="string",
+                                   description="string",
+                                   name="string"
+                                   )
 print(response)
 
 ```
@@ -1114,14 +1198,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid": "string",
+      "description": "string",
+      "name": "string",
+      "user_group_id": "string"
+    }
+  ]
 }
 
 response = falcon.command("createUserGroups", body=BODY)
@@ -1139,23 +1230,26 @@ Delete User Group(s) by ID(s).
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __user_group_ids__ | query | array (_string_) | User Group IDs |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __user_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User Group IDs to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.delete_user_groups(user_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_user_groups(user_group_ids=id_list)
 print(response)
 
 ```
@@ -1163,13 +1257,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-response = falcon.deleteUserGroups(user_group_ids=["string", "string"])
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.deleteUserGroups(user_group_ids=id_list)
 print(response)
 
 ```
@@ -1177,20 +1273,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "user_group_ids": [
-       "string",
-       "string"
-    ]
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("deleteUserGroups", parameters=PARAMS)
+response = falcon.command("deleteUserGroups", user_group_ids=id_list)
 print(response)
 
 ```
@@ -1205,27 +1296,31 @@ Update existing User Group(s). User Group ID is expected for each User Group def
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __user_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the User group. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID of the User group. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User group name. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_user_groups(body=BODY)
+response = falcon.update_user_groups(user_group_id="string",
+                                     cid="string",
+                                     description="string",
+                                     name="string"
+                                     )
 print(response)
 
 ```
@@ -1233,17 +1328,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
                        )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.updateUserGroups(body=BODY)
+response = falcon.updateUserGroups(user_group_id="string",
+                                   cid="string",
+                                   description="string",
+                                   name="string"
+                                   )
 print(response)
 
 ```
@@ -1251,14 +1346,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "resources": [
+    {
+      "cid": "string",
+      "description": "string",
+      "name": "string",
+      "user_group_id": "string"
+    }
+  ]
 }
 
 response = falcon.command("updateUserGroups", body=BODY)
@@ -1276,19 +1378,20 @@ Query for customers linked as children
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return ids |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1305,7 +1408,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1322,19 +1425,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryChildren", parameters=PARAMS)
+response = falcon.command("queryChildren",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1349,20 +1450,21 @@ Query a CID Groups members by associated CID.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __cid__ | query | _string_ | CID to lookup associated CID group ID |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return id |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | CID to lookup associated CID group for. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1380,7 +1482,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1398,20 +1500,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cid": "string",
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryCIDGroupMembers", parameters=PARAMS)
+response = falcon.command("queryCIDGroupMembers",
+                          cid="string",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1426,20 +1526,21 @@ Query CID Groups.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __name__ | query | _string_ | Name to lookup groups for |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return ids |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Name to lookup groups for. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1457,7 +1558,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1475,20 +1576,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "name": "string",
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryCIDGroups", parameters=PARAMS)
+response = falcon.command("queryCIDGroups",
+                          name="string",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1503,22 +1602,23 @@ Query MSSP Role assignment. At least one of CID Group ID or User Group ID should
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __user_group_id__ | query | _string_ | User Group ID to fetch MSSP role for |
-| | __cid_group_id__ | query | _string_ | CID Group ID to fetch MSSP role for |
-| | __role_id__ | query | _string_ | Role ID to fetch MSSP role for |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return ids |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | User Group ID to fetch MSSP role for. |
+| __cid_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | CID Group ID to fetch MSSP role for. |
+| __role_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Role ID to fetch MSSP role for. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1538,7 +1638,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1558,22 +1658,20 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "user_group_id": "string",
-    "cid_group_id": "string",
-    "role_id": "string",
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryRoles", parameters=PARAMS)
+response = falcon.command("queryRoles",
+                          user_group_id="string",
+                          cid_group_id="string",
+                          role_id="string",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1588,20 +1686,21 @@ Query User Group member by User UUID.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __user_uuid__ | query | _string_ | User UUID to lookup associated user group ID |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return ids |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | User UUID to lookup associated User Group ID. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1619,7 +1718,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1637,20 +1736,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "user_uuid": "string",
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryUserGroupMembers", parameters=PARAMS)
+response = falcon.command("queryUserGroupMembers",
+                          user_uuid="string",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1665,20 +1762,21 @@ Query User Groups.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __name__ | query | _string_ | Name to lookup groups for |
-| | __sort__ | query | _string_ | The sort expression used to sort the results |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return ids |
-| | __limit__ | query | _integer_ | Number of ids to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Name to lookup groups for. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: 1000, Default: 10) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: last_modified_timestamp\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1696,7 +1794,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
 falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
                        client_secret="API_CLIENT_SECRET_HERE"
@@ -1714,20 +1812,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "name": "string",
-    "sort": "string",
-    "offset": integer,
-    "limit": integer
-}
-
-response = falcon.command("queryUserGroups", parameters=PARAMS)
+response = falcon.command("queryUserGroups",
+                          name="string",
+                          sort="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```

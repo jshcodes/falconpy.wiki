@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the CSPM Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -38,23 +38,24 @@ Returns information about the current status of an AWS account.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __scan_type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
-| | __ids__ | query | array (_string_) | AWS account IDs |
-| | __organization_ids__ | query | array (_string_) | AWS organization IDs |
-| | __status__ | query | _string_ | Account status to filter results by. |
-| | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __group_by__ | query | _string_ | Field to group by. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __group_by__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The field to group by. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS Account ID(s). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Default: __100__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting record position. |
+| __organization_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS Organization ID(s). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __scan_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Type of scan to perform, `dry` or `full`. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Account status to filter results by. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -62,8 +63,10 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
 response = falcon.get_aws_account(scan_type="string",
-                                  organization_ids=["string", "string"],
+                                  organization_ids=orgs,
                                   status="string",
                                   limit=integer,
                                   offset=integer,
@@ -77,7 +80,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -85,8 +88,10 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
 response = falcon.GetCSPMAwsAccount(scan_type="string",
-                                    organization_ids=["string", "string"],
+                                    organization_ids=orgs,
                                     status="string",
                                     limit=integer,
                                     offset=integer,
@@ -100,27 +105,25 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "scan-type": "string",
-    "organization-ids": [
-       "string",
-       "string"
-    ],
-    "status": "string",
-    "limit": integer,
-    "offset": integer,
-    "group_by": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMAwsAccount", parameters=PARAMS, ids=id_list)
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
+response = falcon.command("GetCSPMAwsAccount",
+                          scan_type="string",
+                          organization_ids=orgs,
+                          status="string",
+                          limit=integer,
+                          offset=integer,
+                          group_by="string",
+                          ids=id_list
+                          )
 print(response)
 
 ```
@@ -135,27 +138,30 @@ Creates a new account in our system for a customer and generates a script for th
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __cloudtrail_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Cloudtrail Region. |
+| __organization_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Organization ID. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_aws_account(body=BODY)
+response = falcon.create_aws_account(account_id="string",
+                                     cloudtrail_region="string",
+                                     organization_id="string"
+                                     )
 print(response)
 
 ```
@@ -163,17 +169,16 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.CreateCSPMAwsAccount(body=BODY)
+response = falcon.CreateCSPMAwsAccount(account_id="string",
+                                       cloudtrail_region="string",
+                                       organization_id="string"
+                                       )
 print(response)
 
 ```
@@ -181,14 +186,20 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "account_id": "string",
+            "cloudtrail_region": "string",
+            "organization_id": "string"
+        }
+    ]
 }
 
 response = falcon.command("CreateCSPMAwsAccount", body=BODY)
@@ -206,18 +217,19 @@ Deletes an existing AWS account or organization in our system.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __ids__ | query | array (_string_) | AWS account IDs to remove |
-| | __organization_ids__ | query | array (_string_) | AWS organization IDs to remove |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS account IDs to remove. |
+| __organization_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS organization ID(s) to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -225,7 +237,9 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.delete_aws_account(organization_ids=["string", "string"], ids=id_list)
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
+response = falcon.delete_aws_account(organization_ids=orgs, ids=id_list)
 print(response)
 
 ```
@@ -233,7 +247,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -241,7 +255,9 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.DeleteCSPMAwsAccount(organization_ids=["string", "string"], ids=id_list)
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
+response = falcon.DeleteCSPMAwsAccount(organization_ids=orgs, ids=id_list)
 print(response)
 
 ```
@@ -249,7 +265,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -264,7 +280,9 @@ PARAMS = {
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("DeleteCSPMAwsAccount", parameters=PARAMS, ids=id_list)
+orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
+
+response = falcon.command("DeleteCSPMAwsAccount", organization_ids=orgs, ids=id_list)
 print(response)
 
 ```
@@ -279,27 +297,25 @@ Patches a existing account in our system for a customer.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __cloudtrail_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Cloudtrail Region. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_aws_account(body=BODY)
+response = falcon.update_aws_account(account_id="string", cloudtrail_region="string")
 print(response)
 
 ```
@@ -307,17 +323,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.PatchCSPMAwsAccount(body=BODY)
+response = falcon.PatchCSPMAwsAccount(account_id="string", cloudtrail_region="string")
 print(response)
 
 ```
@@ -325,14 +337,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "account_id": "string",
+            "cloudtrail_region": "string"
+        }
+    ]
 }
 
 response = falcon.command("PatchCSPMAwsAccount", body=BODY)
@@ -350,14 +367,15 @@ Return a URL for customer to visit in their cloud environment to grant us access
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments are accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -371,7 +389,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -385,7 +403,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -405,14 +423,15 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments are accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -426,7 +445,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -440,7 +459,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -461,21 +480,22 @@ Return information about Azure account registration
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __ids__ | query | array (_string_) | SubscriptionIDs of accounts to select for this status operation. If this is empty then all accounts are returned. |
-| | __scan_type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
-| | __status__ | query | _string_ | Account status to filter results by. |
-| | __limit__ | query | _integer_ | The maximum records to return. Defaults to 100. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Subscription ID(s). When empty, all accounts are returned. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Default: __100__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting record position. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __scan_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Type of scan to perform, `dry` or `full`. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Account status to filter results by. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -496,7 +516,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -517,22 +537,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "scan-type": "string",
-    "status": "string",
-    "limit": integer,
-    "offset": integer
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMAzureAccount",
+                          scan_type="string",
+                          status="string",
+                          limit=integer,
+                          offset=integer,
+                          ids=id_list
+                          )
 print(response)
 
 ```
@@ -547,27 +566,25 @@ Creates a new account in our system for a customer and generates a script for th
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Subscription ID. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure tenant ID. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_azure_account(body=BODY)
+response = falcon.create_azure_account(subscription_id="string", tenant_id="string")
 print(response)
 
 ```
@@ -575,17 +592,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.CreateCSPMAzureAccount(body=BODY)
+response = falcon.CreateCSPMAzureAccount(subscription_id="string", tenant_id="string")
 print(response)
 
 ```
@@ -593,14 +606,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "tenant_id": "string",
+            "subscription_id": "string"
+        }
+    ]
 }
 
 response = falcon.command("CreateCSPMAzureAccount", body=BODY)
@@ -618,17 +636,18 @@ Deletes an Azure subscription from the system.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | Azure subscription IDs to remove |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure subscription IDs to remove. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -644,7 +663,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -660,7 +679,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -683,19 +702,20 @@ Update an Azure service account in our system by with the user-created client_id
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | ClientID to use for the Service Principal associated with the customer's Azure account |
-| | __tenant_id__ | query | _string_ | Tenant ID to update client ID for. Required if multiple tenants are registered. |
-| :white_check_mark: | __body__ | body | _string_ | This is a placeholder only. Please ignore this field. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure Client ID to use for the Service Principal associated with the Azure account. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure tenant ID to update the Client ID for. Required if multiple tenants are registered. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -713,7 +733,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -731,7 +751,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -760,24 +780,28 @@ Update an Azure default subscription_id in our system for given tenant_id
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __tenant_id__ | query | _string_ | Tenant ID to update client ID for. Required if multiple tenants are registered. |
-| :white_check_mark: | __subscription_id__ | query | _string_ | Default Subscription ID to patch for all subscriptions belonged to a tenant. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure subscription ID to use as a default for all subscriptions within the tenant. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure tenant ID to update the Client ID for. Required if multiple tenants are registered. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.update_azure_tenant_default_subscription_id(tenant_id="string", subscription_id="string")
+response = falcon.update_azure_tenant_default_subscription_id(tenant_id="string",
+                                                              subscription_id="string"
+                                                              )
 print(response)
 
 ```
@@ -785,13 +809,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant_id="string", subscription_id="string")
+response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant_id="string",
+                                                             subscription_id="string"
+                                                             )
 print(response)
 
 ```
@@ -799,18 +825,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "tenant-id": "string",
-    "subscription_id": "string"
-}
-
-response = falcon.command("UpdateCSPMAzureTenantDefaultSubscriptionID", parameters=PARAMS)
+response = falcon.command("UpdateCSPMAzureTenantDefaultSubscriptionID",
+                          tenant_id="string",
+                          subscription_id="string"
+                          )
 print(response)
 
 ```
@@ -824,17 +848,18 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __tenant_id__ | query | _string_ | Tenant ID to generate script for. Defaults to most recently registered tenant. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure tenant ID. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -848,7 +873,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -862,17 +887,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "tenant-id": "string"
-}
-
-response = falcon.command("GetCSPMAzureUserScriptsAttachment", parameters=PARAMS)
+response = falcon.command("GetCSPMAzureUserScriptsAttachment", tenant_id="string")
 print(response)
 
 ```
@@ -887,30 +908,33 @@ For CSPM IOA events, gets list of IOA events.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __policy_id__ | query | _string_ | Policy ID |
-| :white_check_mark: | __cloud_provider__ | query | _string_ | Cloud Provider (e.g.: aws|azure|gcp) |
-| | __account_id__ | query | _string_ | Cloud account ID (e.g.: AWS accountID, Azure subscriptionID) |
-| | __aws_account_id__ | query | _string_ | AWS accountID |
-| | __azure_subscription_id__ | query | _string_ | Azure subscription ID |
-| | __azure_tenant_id__ | query | _string_ | Azure tenant ID |
-| | __user_ids__ | query | array (_string_) | user IDs |
-| | __state__ | query | _string_ | state |
-| | __offset__ | query | _integer_ | Starting index of overall result set from which to return events. |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud account ID (e.g.: AWS AccountID, Azure SubscriptionID). |
+| __aws_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | AWS Account ID. |
+| __azure_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Subscription ID. |
+| __azure_tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __cloud_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider (azure, aws, gcp). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __500__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting record position. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | IOA Policy ID. |
+| __state__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by account state. |
+| __user_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User ID(s). |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_ioa_events(policy_id="string",
                                  cloud_provider="string",
@@ -918,7 +942,7 @@ response = falcon.get_ioa_events(policy_id="string",
                                  aws_account_id="string",
                                  azure_subscription_id="string",
                                  azure_tenant_id="string",
-                                 user_ids=["string", "string"],
+                                 user_ids=id_list,
                                  state="string",
                                  offset=integer,
                                  limit=integer
@@ -930,11 +954,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetIOAEvents(policy_id="string",
                                cloud_provider="string",
@@ -942,7 +968,7 @@ response = falcon.GetIOAEvents(policy_id="string",
                                aws_account_id="string",
                                azure_subscription_id="string",
                                azure_tenant_id="string",
-                               user_ids=["string", "string"],
+                               user_ids=id_list,
                                state="string",
                                offset=integer,
                                limit=integer
@@ -954,29 +980,26 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "policy_id": "string",
-    "cloud_provider": "string",
-    "account_id": "string",
-    "aws_account_id": "string",
-    "azure_subscription_id": "string",
-    "azure_tenant_id": "string",
-    "user_ids": [
-       "string",
-       "string"
-    ],
-    "state": "string",
-    "offset": integer,
-    "limit": integer
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetIOAEvents", parameters=PARAMS)
+response = falcon.command("GetIOAEvents",
+                          policy_id="string",
+                          cloud_provider="string",
+                          account_id="string",
+                          aws_account_id="string",
+                          azure_subscription_id="string",
+                          azure_tenant_id="string",
+                          user_ids=id_list,
+                          state="string",
+                          offset=integer,
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -991,23 +1014,24 @@ For CSPM IOA users, gets list of IOA users.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __policy_id__ | query | _string_ | Policy ID |
-| | __state__ | query | _string_ | state |
-| :white_check_mark: | __cloud_provider__ | query | _string_ | Cloud Provider (e.g.: aws|azure|gcp) |
-| | __account_id__ | query | _string_ | Cloud account ID (e.g.: AWS accountID, Azure subscriptionID) |
-| | __aws_account_id__ | query | _string_ | AWS accountID |
-| | __azure_subscription_id__ | query | _string_ | Azure subscription ID |
-| | __azure_tenant_id__ | query | _string_ | Azure tenant ID |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud account ID (e.g.: AWS AccountID, Azure SubscriptionID). |
+| __aws_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | AWS Account ID. |
+| __azure_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Subscription ID. |
+| __azure_tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __cloud_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider (azure, aws, gcp). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | IOA Policy ID. |
+| __state__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by account state. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1028,7 +1052,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1049,23 +1073,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "policy_id": "string",
-    "state": "string",
-    "cloud_provider": "string",
-    "account_id": "string",
-    "aws_account_id": "string",
-    "azure_subscription_id": "string",
-    "azure_tenant_id": "string"
-}
-
-response = falcon.command("GetIOAUsers", parameters=PARAMS)
+response = falcon.command("GetIOAUsers",
+                          policy_id="string",
+                          state="string",
+                          cloud_provider="string",
+                          account_id="string",
+                          aws_account_id="string",
+                          azure_subscription_id="string",
+                          azure_tenant_id="string"
+                          )
 print(response)
 
 ```
@@ -1080,17 +1102,18 @@ Given a policy ID, returns detailed policy information.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | Policy ID |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Policy IDs to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1106,7 +1129,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1122,7 +1145,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -1145,19 +1168,20 @@ Returns information about current policy settings.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __service__ | query | _string_ | Service type to filter policy settings by. |
-| | __policy_id__ | query | _string_ | Policy ID |
-| | __cloud_platform__ | query | _string_ | Cloud Platform (e.g.: aws|azure|gcp) |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cloud_platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider (azure, aws, gcp). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | IOA Policy ID. |
+| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Service type. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1174,7 +1198,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
@@ -1191,19 +1215,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "service": "string",
-    "policy-id": "string",
-    "cloud-platform": "string"
-}
-
-response = falcon.command("GetCSPMPolicySettings", parameters=PARAMS)
+response = falcon.command("GetCSPMPolicySettings",
+                          service="string",
+                          policy_id="string",
+                          cloud_platform="string"
+                          )
 print(response)
 
 ```
@@ -1218,27 +1240,29 @@ Updates a policy setting - can be used to override policy severity or to disable
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this policy is enabled. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy ID to be updated. |
+| __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy severity value. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_policy_settings(body=BODY)
+response = falcon.update_policy_settings(enabled=boolean,
+                                         policy_id="string",
+                                         severity="string"
+                                         )
 print(response)
 
 ```
@@ -1246,17 +1270,16 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.UpdateCSPMPolicySettings(body=BODY)
+response = falcon.UpdateCSPMPolicySettings(enabled=boolean,
+                                           policy_id="string",
+                                           severity="string"
+                                           )
 print(response)
 
 ```
@@ -1264,14 +1287,20 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "enabled": boolean,
+            "policy_id": integer,
+            "severity": "string"
+        }
+    ]
 }
 
 response = falcon.command("UpdateCSPMPolicySettings", body=BODY)
@@ -1289,23 +1318,26 @@ Returns scan schedule configuration for one or more cloud platforms.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __cloud_platform__ | query | array (_string_) | Cloud Platform |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cloud_platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Cloud Platform. (`Azure`, `AWS`, `GCP`) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.get_scan_schedule(cloud_platform=["string", "string"])
+clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_scan_schedule(cloud_platform=clouds)
 print(response)
 
 ```
@@ -1313,13 +1345,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.GetCSPMScanSchedule(cloud_platform=["string", "string"])
+clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMScanSchedule(cloud_platform=clouds)
 print(response)
 
 ```
@@ -1327,20 +1361,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "cloud-platform": [
-       "string",
-       "string"
-    ]
-}
+clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMScanSchedule", parameters=PARAMS)
+response = falcon.command("GetCSPMScanSchedule", cloud_platform=clouds)
 print(response)
 
 ```
@@ -1355,27 +1384,29 @@ Updates scan schedule configuration for one or more cloud platforms.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __cloud_platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cloud platform (Azure, AWS, GCP). |
+| __next_scan_timestamp__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted string. |
+| __scan_schedule__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Scan schedule type. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_scan_schedule(body=BODY)
+response = falcon.update_scan_schedule(cloud_platform="string",
+                                       next_scan_timestampt="string",
+                                       scan_schedule="string"
+                                       )
 print(response)
 
 ```
@@ -1383,17 +1414,16 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.UpdateCSPMScanSchedule(body=BODY)
+response = falcon.UpdateCSPMScanSchedule(cloud_platform="string",
+                                         next_scan_timestampt="string",
+                                         scan_schedule="string"
+                                         )
 print(response)
 
 ```
@@ -1401,14 +1431,20 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "cloud_platform": "string",
+            "next_scan_timestamp": "2021-10-25T05:22:27.365Z",
+            "scan_schedule": "string"
+        }
+    ]
 }
 
 response = falcon.command("UpdateCSPMScanSchedule", body=BODY)

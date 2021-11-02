@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Detects service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -327,12 +327,12 @@ Search for detection IDs that match a given query
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Filter detections using a query in [Falcon Query Language](Falcon-Query-Language) (FQL) An asterisk wildcard `*` includes all results.<BR/><BR/>[Complete list of available FQL filters](#available-fql-filters).<br/><br/>More details regarding filters can be found in the [documentation inside the Falcon console](https://falcon.crowdstrike.com/support/documentation/2/query-api-reference#detections_fql). |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The maximum number of detections to return in this response (default: 9999; max: 9999). Use with the `offset` parameter to manage pagination of results. |
-| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _integer_ | The first detection to return, where `0` is the latest detection. Use with the `limit` parameter to manage pagination of results. |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Search all detection metadata for the provided string |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Sort detections using these options:<ul><li>`first_behavior`: Timestamp of the first behavior associated with this detection</li><li>`last_behavior`: Timestamp of the last behavior associated with this detection</li><li>`max_severity`: Highest severity of the behaviors associated with this detection</li><li>`max_confidence`: Highest confidence of the behaviors associated with this detection</li><li>`adversary_id`: ID of the adversary associated with this detection, if any</li><li>`devices.hostname`: Hostname of the host where this detection was detected</li></ul>Sort either `asc` (ascending) or `desc` (descending).<BR/><BR/>For example: `last_behavior\|asc` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter detections using a query in [Falcon Query Language](Falcon-Query-Language) (FQL) An asterisk wildcard `*` includes all results.<BR/><BR/>[Complete list of available FQL filters](#available-fql-filters).<br/><br/>More details regarding filters can be found in the [documentation inside the Falcon console](https://falcon.crowdstrike.com/support/documentation/2/query-api-reference#detections_fql). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of detections to return in this response (default: 9999; max: 9999). Use with the `offset` parameter to manage pagination of results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The first detection to return, where `0` is the latest detection. Use with the `limit` parameter to manage pagination of results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search all detection metadata for the provided string |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort detections using these options:<ul><li>`first_behavior`: Timestamp of the first behavior associated with this detection</li><li>`last_behavior`: Timestamp of the last behavior associated with this detection</li><li>`max_severity`: Highest severity of the behaviors associated with this detection</li><li>`max_confidence`: Highest confidence of the behaviors associated with this detection</li><li>`adversary_id`: ID of the adversary associated with this detection, if any</li><li>`devices.hostname`: Hostname of the host where this detection was detected</li></ul>Sort either `asc` (ascending) or `desc` (descending).<BR/><BR/>For example: `last_behavior\|asc` |
 
 ##### Available FQL Filters
 The following tables detail acceptable values for the `filter` keyword described above.
@@ -451,7 +451,13 @@ PARAMS = {
     "q": "string"
 }
 
-response = falcon.command("QueryDetects", parameters=PARAMS)
+response = falcon.command("QueryDetects",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
 print(response)
 
 ```

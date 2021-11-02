@@ -2,17 +2,17 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Incidents service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[CrowdScore](#crowdscore)__</td></tr><tr><td>PEP 8</td><td>[crowdscore](#crowdscore)</td></tr></table> | Query environment wide CrowdScore and return the entity data |
-| <table><tr><td colspan='2'>__[GetBehaviors](#getbehaviors)__</td></tr><tr><td>PEP 8</td><td>[get_behaviors](#getbehaviors)</td></tr></table> | Get details on behaviors by providing behavior IDs |
-| <table><tr><td colspan='2'>__[PerformIncidentAction](#performincidentaction)__</td></tr><tr><td>PEP 8</td><td>[perform_incident_action](#performincidentaction)</td></tr></table> | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description |
-| <table><tr><td colspan='2'>__[GetIncidents](#getincidents)__</td></tr><tr><td>PEP 8</td><td>[get_incidents](#getincidents)</td></tr></table> | Get details on incidents by providing incident IDs |
-| <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP 8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing an FQL filter, sorting, and paging details |
-| <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP 8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing an FQL filter, sorting, and paging details |
+| <table><tr><td colspan='2'>__[CrowdScore](#crowdscore)__</td></tr><tr><td>PEP 8</td><td>[crowdscore](#crowdscore)</td></tr></table> | Query environment wide CrowdScore and return the entity data. |
+| <table><tr><td colspan='2'>__[GetBehaviors](#getbehaviors)__</td></tr><tr><td>PEP 8</td><td>[get_behaviors](#getbehaviors)</td></tr></table> | Get details on behaviors by providing behavior IDs. |
+| <table><tr><td colspan='2'>__[PerformIncidentAction](#performincidentaction)__</td></tr><tr><td>PEP 8</td><td>[perform_incident_action](#performincidentaction)</td></tr></table> | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description. |
+| <table><tr><td colspan='2'>__[GetIncidents](#getincidents)__</td></tr><tr><td>PEP 8</td><td>[get_incidents](#getincidents)</td></tr></table> | Get details on incidents by providing incident IDs. |
+| <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP 8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing an FQL filter, sorting, and paging details. |
+| <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP 8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing an FQL filter, sorting, and paging details. |
 
 
 ### CrowdScore
@@ -25,20 +25,21 @@ Query environment wide CrowdScore and return the entity data
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-2500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __2500__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -56,7 +57,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -74,20 +75,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": "string",
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("CrowdScore", parameters=PARAMS)
+response = falcon.command("CrowdScore",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -102,27 +101,26 @@ Get details on behaviors by providing behavior IDs
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Behavior ID(s) to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_behaviors(body=BODY)
+response = falcon.get_behaviors(ids=id_list)
 print(response)
 
 ```
@@ -130,17 +128,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetBehaviors(body=BODY)
+response = falcon.GetBehaviors(ids=id_list)
 print(response)
 
 ```
@@ -148,14 +144,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list
 }
 
 response = falcon.command("GetBehaviors", body=BODY)
@@ -173,27 +171,34 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Action specific parameters. Not required. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Incident ID(s) to perform the action against. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.perform_incident_action(body=BODY)
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.perform_incident_action(action_parameters=act_params,
+                                          ids=id_list
+                                          )
 print(response)
 
 ```
@@ -201,17 +206,22 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.PerformIncidentAction(body=BODY)
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.PerformIncidentAction(action_parameters=act_params,
+                                        ids=id_list
+                                        )
 print(response)
 
 ```
@@ -219,14 +229,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
+
+id_list = ['ID1', 'ID2', 'ID3']
 
 BODY = {
-    "Body Payload": "See body description above"
+    "action_parameters": act_params,
+    "ids": id_list
 }
 
 response = falcon.command("PerformIncidentAction", body=BODY)
@@ -244,27 +261,26 @@ Get details on incidents by providing incident IDs
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Incident ID(s) to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_incidents(body=BODY)
+response = falcon.get_incidents(ids=id_list)
 print(response)
 
 ```
@@ -272,17 +288,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetIncidents(body=BODY)
+response = falcon.GetIncidents(ids=id_list)
 print(response)
 
 ```
@@ -290,14 +304,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list
 }
 
 response = falcon.command("GetIncidents", body=BODY)
@@ -315,20 +331,21 @@ Search for behaviors by providing an FQL filter, sorting, and paging details
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __500__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -346,7 +363,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -364,20 +381,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": "string",
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("QueryBehaviors", parameters=PARAMS)
+response = falcon.command("QueryBehaviors",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -392,20 +407,21 @@ Search for incidents by providing an FQL filter, sorting, and paging details
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __500__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -423,7 +439,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.incidents import Incidents
+from falconpy import Incidents
 
 falcon = Incidents(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -441,20 +457,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "filter": "string",
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("QueryIncidents", parameters=PARAMS)
+response = falcon.command("QueryIncidents",
+                          sort="string",
+                          filter="string",
+                          offset="string",
+                          limit=integer
+                          )
 print(response)
 
 ```

@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the MalQuery service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -27,14 +27,15 @@ Get information about search and download quotas in your environment
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords are arguments are accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -48,7 +49,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -62,7 +63,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -83,27 +84,36 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Fuzzy search parameters. See model for more details. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __filter_meta__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | [FQL Syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Maximum number of matches to return. |
+| __patterns__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of patterns to match in JSON format.<BR/><BR/>Example:<BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"type": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"value": "string"<BR/>} |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
 
-response = falcon.fuzzy_search(body=BODY)
+filter_m = ["string", "string"]
+
+response = falcon.fuzzy_search(filter_meta=filter_m,
+                               limit=integer,
+                               patterns=pattern
+                               )
 print(response)
 
 ```
@@ -111,17 +121,23 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
 
-response = falcon.PostMalQueryFuzzySearchV1(body=BODY)
+filter_m = ["string", "string"]
+
+response = falcon.PostMalQueryFuzzySearchV1(filter_meta=filter_m,
+                                            limit=integer,
+                                            patterns=pattern
+                                            )
 print(response)
 
 ```
@@ -129,14 +145,25 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
+
+filter_m = ["string", "string"]
+
 BODY = {
-    "Body Payload": "See body description above"
+  "options": {
+    "filter_meta": filter_m,
+    "limit": 0
+  },
+  "patterns": pattern
 }
 
 response = falcon.command("PostMalQueryFuzzySearchV1", body=BODY)
@@ -153,17 +180,18 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 #### Content-Type
 - Produces: _application/octet-stream_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The file SHA256. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File(s) SHA256 ID. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -180,7 +208,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -197,7 +225,7 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -220,17 +248,18 @@ Retrieve indexed files metadata by their hash
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The file SHA256. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File(s) SHA256 ID. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -246,7 +275,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -262,7 +291,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -284,17 +313,18 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | Identifier of a MalQuery request |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Identifier(s) of the MalQuery request. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -310,7 +340,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -326,7 +356,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -348,17 +378,18 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 #### Content-Type
 - Produces: _application/zip_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | Multidownload job id |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Multi-download job ID(s). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -375,7 +406,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
@@ -392,7 +423,7 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -416,27 +447,26 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Download request. See model for more details. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
+| __samples__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of MalQuery sample ID(s) to be downloaded. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.samples_multidownload(body=BODY)
+response = falcon.samples_multidownload(samples=id_list)
 print(response)
 
 ```
@@ -444,17 +474,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.PostMalQueryEntitiesSamplesMultidownloadV1(body=BODY)
+response = falcon.PostMalQueryEntitiesSamplesMultidownloadV1(samples=id_list)
 print(response)
 
 ```
@@ -462,14 +490,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "samples": id_list
 }
 
 response = falcon.command("PostMalQueryEntitiesSamplesMultidownloadV1", body=BODY)
@@ -487,27 +517,47 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Exact search parameters. See model for more details. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="100"> | body | _string_ | Full body payload in JSON format. |
+| __filter_filetypes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | File types to filter on. |
+| __filter_meta__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | File metadata to filter on. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Maximum number of matches to return. |
+| __min_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string representing the earliest date from which to return results. |
+| __max_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string representing the latest date from which to return results. |
+| __min_size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Minimum file size for returned results. |
+| __max_size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Maximum file size for returned results. |
+| __patterns__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of patterns to match in JSON format.<BR/><BR/>Example:<BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"type": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"value": "string"<BR/>} |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
 
-response = falcon.exact_search(body=BODY)
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
+
+response = falcon.exact_search(filter_filetypes=filter_types,
+                               filter_meta=filter_metas,
+                               limit=integer,
+                               min_date="string",
+                               max_date="string",
+                               min_size="string",
+                               max_size="string",
+                               patterns=pattern
+                               )
 print(response)
 
 ```
@@ -515,17 +565,29 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
 
-response = falcon.PostMalQueryExactSearchV1(body=BODY)
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
+
+response = falcon.PostMalQueryExactSearchV1(filter_filetypes=filter_types,
+                                            filter_meta=filter_metas,
+                                            limit=integer,
+                                            min_date="string",
+                                            max_date="string",
+                                            min_size="string",
+                                            max_size="string",
+                                            patterns=pattern
+                                            )
 print(response)
 
 ```
@@ -533,14 +595,31 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
+
+pattern = [{
+    "type": "string",
+    "value": "string"
+}]
+
 BODY = {
-    "Body Payload": "See body description above"
+  "options": {
+    "filter_filetypes": filter_types,
+    "filter_meta": filter_metas,
+    "limit": 0,
+    "max_date": "string",
+    "max_size": "string",
+    "min_date": "string",
+    "min_size": "string"
+  },
+  "patterns": pattern
 }
 
 response = falcon.command("PostMalQueryExactSearchV1", body=BODY)
@@ -558,27 +637,42 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Hunt parameters. See model for more details. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="100"> | body | _string_ | Full body payload in JSON format. |
+| __filter_filetypes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | File types to filter on. |
+| __filter_meta__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | File metadata to filter on. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Maximum number of matches to return. |
+| __min_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string representing the earliest date from which to return results. |
+| __max_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string representing the latest date from which to return results. |
+| __min_size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Minimum file size for returned results. |
+| __max_size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Maximum file size for returned results. |
+| __yara_rule__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Yara rule to use for matching. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
 
-response = falcon.hunt(body=BODY)
+response = falcon.hunt(filter_filetypes=filter_types,
+                       filter_meta=filter_metas,
+                       limit=integer,
+                       min_date="string",
+                       max_date="string",
+                       min_size="string",
+                       max_size="string",
+                       yara_rule="string"
+                       )
 print(response)
 
 ```
@@ -586,17 +680,24 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.malquery import MalQuery
+from falconpy import MalQuery
 
 falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
 
-response = falcon.PostMalQueryHuntV1(body=BODY)
+response = falcon.PostMalQueryHuntV1(filter_filetypes=filter_types,
+                                     filter_meta=filter_metas,
+                                     limit=integer,
+                                     min_date="string",
+                                     max_date="string",
+                                     min_size="string",
+                                     max_size="string",
+                                     yara_rule="string"
+                                     )
 print(response)
 
 ```
@@ -604,14 +705,26 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+filter_types = ["string", "string"]
+filter_metas = ["string", "string"]
+
 BODY = {
-    "Body Payload": "See body description above"
+  "options": {
+    "filter_filetypes": filter_types,
+    "filter_meta": filter_metas,
+    "limit": 0,
+    "max_date": "string",
+    "max_size": "string",
+    "min_date": "string",
+    "min_size": "string"
+  },
+  "yara_rule": "string"
 }
 
 response = falcon.command("PostMalQueryHuntV1", body=BODY)

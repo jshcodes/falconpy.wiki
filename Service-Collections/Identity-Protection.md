@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Identity Protection service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -20,27 +20,26 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __Authorization__ | header | _string_ | Authorization Header |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full BODY payload in JSON format. |
+| __query__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | JSON-similar formatted query to perform. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.identity_protection import IdentityProtection
+from falconpy import IdentityProtection
 
 falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-HEADERS = {
-    "Authorization": "string"
-}
+idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
 
-response = falcon.graphql(headers=HEADERS)
+response = falcon.graphql(query=idp_query)
 print(response)
 
 ```
@@ -48,17 +47,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.identity_protection import IdentityProtection
+from falconpy import IdentityProtection
 
 falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-HEADERS = {
-    "Authorization": "string"
-}
+idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
 
-response = falcon.api_preempt_proxy_post_graphql(headers=HEADERS)
+response = falcon.api_preempt_proxy_post_graphql(query=idp_query)
 print(response)
 
 ```
@@ -66,17 +63,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
-
-HEADERS = {
-    "Authorization": "string"
+BODY = {
+    "query": "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
 }
 
-response = falcon.command("api_preempt_proxy_post_graphql", headers=HEADERS)
+response = falcon.command("api_preempt_proxy_post_graphql", body=BODY)
 print(response)
 
 ```

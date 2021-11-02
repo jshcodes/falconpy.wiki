@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Falcon Complete Dashboard service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -33,27 +33,63 @@ Retrieve aggregate allowlist ticket values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_allow_list(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_allow_list(date_ranges=date_ranges,
+                                       field="string",
+                                       filter="string",
+                                       interval="string",
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=ranges,
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -61,17 +97,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateAllowList(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateAllowList(date_ranges=date_ranges,
+                                     field="string",
+                                     filter="string",
+                                     interval="string",
+                                     min_doc_count=integer,
+                                     missing="string",
+                                     name="string",
+                                     q="string",
+                                     ranges=ranges,
+                                     size=integer,
+                                     sort="string",
+                                     time_zone="string",
+                                     type="string"
+                                     )
 print(response)
 
 ```
@@ -79,15 +138,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateAllowList", body=BODY)
 print(response)
@@ -104,27 +192,63 @@ Retrieve aggregate blocklist ticket values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_block_list(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_block_list(date_ranges=date_ranges,
+                                       field="string",
+                                       filter="string",
+                                       interval="string",
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=ranges,
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -132,17 +256,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateBlockList(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateBlockList(date_ranges=date_ranges,
+                                     field="string",
+                                     filter="string",
+                                     interval="string",
+                                     min_doc_count=integer,
+                                     missing="string",
+                                     name="string",
+                                     q="string",
+                                     ranges=ranges,
+                                     size=integer,
+                                     sort="string",
+                                     time_zone="string",
+                                     type="string"
+                                     )
 print(response)
 
 ```
@@ -150,15 +297,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateBlockList", body=BODY)
 print(response)
@@ -175,27 +351,63 @@ Retrieve aggregate detection values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_detections(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_detections(date_ranges=date_ranges,
+                                       field="string",
+                                       filter="string",
+                                       interval="string",
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=ranges,
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -203,17 +415,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateDetections(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateDetections(date_ranges=date_ranges,
+                                      field="string",
+                                      filter="string",
+                                      interval="string",
+                                      min_doc_count=integer,
+                                      missing="string",
+                                      name="string",
+                                      q="string",
+                                      ranges=ranges,
+                                      size=integer,
+                                      sort="string",
+                                      time_zone="string",
+                                      type="string"
+                                      )
 print(response)
 
 ```
@@ -221,15 +456,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateDetections", body=BODY)
 print(response)
@@ -246,27 +510,63 @@ Retrieve aggregate host/devices count based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_device_count_collection(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_device_count_collection(date_ranges=date_ranges,
+                                                    field="string",
+                                                    filter="string",
+                                                    interval="string",
+                                                    min_doc_count=integer,
+                                                    missing="string",
+                                                    name="string",
+                                                    q="string",
+                                                    ranges=ranges,
+                                                    size=integer,
+                                                    sort="string",
+                                                    time_zone="string",
+                                                    type="string"
+                                                    )
 print(response)
 
 ```
@@ -274,17 +574,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateDeviceCountCollection(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateDeviceCountCollection(date_ranges=date_ranges,
+                                                 field="string",
+                                                 filter="string",
+                                                 interval="string",
+                                                 min_doc_count=integer,
+                                                 missing="string",
+                                                 name="string",
+                                                 q="string",
+                                                 ranges=ranges,
+                                                 size=integer,
+                                                 sort="string",
+                                                 time_zone="string",
+                                                 type="string"
+                                                 )
 print(response)
 
 ```
@@ -292,15 +615,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateDeviceCountCollection", body=BODY)
 print(response)
@@ -317,27 +669,63 @@ Retrieve aggregate escalation ticket values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_escalations(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_escalations(date_ranges=date_ranges,
+                                        field="string",
+                                        filter="string",
+                                        interval="string",
+                                        min_doc_count=integer,
+                                        missing="string",
+                                        name="string",
+                                        q="string",
+                                        ranges=ranges,
+                                        size=integer,
+                                        sort="string",
+                                        time_zone="string",
+                                        type="string"
+                                        )
 print(response)
 
 ```
@@ -345,17 +733,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateEscalations(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateEscalations(date_ranges=date_ranges,
+                                       field="string",
+                                       filter="string",
+                                       interval="string",
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=ranges,
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -363,15 +774,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateEscalations", body=BODY)
 print(response)
@@ -388,27 +828,63 @@ Retrieve aggregate incident values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_fc_incidents(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_fc_incidents(date_ranges=date_ranges,
+                                         field="string",
+                                         filter="string",
+                                         interval="string",
+                                         min_doc_count=integer,
+                                         missing="string",
+                                         name="string",
+                                         q="string",
+                                         ranges=ranges,
+                                         size=integer,
+                                         sort="string",
+                                         time_zone="string",
+                                         type="string"
+                                         )
 print(response)
 
 ```
@@ -416,17 +892,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateFCIncidents(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateFCIncidents(date_ranges=date_ranges,
+                                       field="string",
+                                       filter="string",
+                                       interval="string",
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=ranges,
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -434,15 +933,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateFCIncidents", body=BODY)
 print(response)
@@ -459,27 +987,63 @@ Retrieve aggregate remediation ticket values based on the matched filter
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _string_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Minimum number of documents required to match. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.aggregate_remediations(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.aggregate_remediations(date_ranges=date_ranges,
+                                         field="string",
+                                         filter="string",
+                                         interval="string",
+                                         min_doc_count=integer,
+                                         missing="string",
+                                         name="string",
+                                         q="string",
+                                         ranges=ranges,
+                                         size=integer,
+                                         sort="string",
+                                         time_zone="string",
+                                         type="string"
+                                         )
 print(response)
 
 ```
@@ -487,17 +1051,40 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
                            )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
 
-response = falcon.AggregateRemediations(body=BODY)
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+response = falcon.AggregateRemediations(date_ranges=date_ranges,
+                                        field="string",
+                                        filter="string",
+                                        interval="string",
+                                        min_doc_count=integer,
+                                        missing="string",
+                                        name="string",
+                                        q="string",
+                                        ranges=ranges,
+                                        size=integer,
+                                        sort="string",
+                                        time_zone="string",
+                                        type="string"
+                                        )
 print(response)
 
 ```
@@ -505,15 +1092,44 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+date_ranges = [
+    {
+        "from": "2021-05-15T14:55:21.892315096Z",
+        "to": "2021-05-17T13:42:16.493180643Z"
+    }
+]
+
+ranges = [
+    {
+        "From": 1,
+        "To": 100
+    }
+]
+
+BODY = [{
+    "date_ranges": date_ranges,
+    "field": "string",
+    "filter": "string",
+    "interval": "string",
+    "min_doc_count": 0,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": ranges,
+    "size": 0,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ],
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("AggregateRemediations", body=BODY)
 print(response)
@@ -530,20 +1146,21 @@ Retrieve allowlist tickets that match the provided filter criteria with scrollin
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -561,7 +1178,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -579,20 +1196,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryAllowListFilter", parameters=PARAMS)
+response = falcon.command("QueryAllowListFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -607,20 +1222,21 @@ Retrieve block listtickets that match the provided filter criteria with scrollin
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -638,7 +1254,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -656,20 +1272,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryBlockListFilter", parameters=PARAMS)
+response = falcon.command("QueryBlockListFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -684,20 +1298,21 @@ Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolli
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -715,7 +1330,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -733,20 +1348,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryDetectionIdsByFilter", parameters=PARAMS)
+response = falcon.command("QueryDetectionIdsByFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -761,20 +1374,21 @@ Retrieve device count collection Ids that match the provided FQL filter, criteri
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -792,7 +1406,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -810,20 +1424,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("GetDeviceCountCollectionQueriesByFilter", parameters=PARAMS)
+response = falcon.command("GetDeviceCountCollectionQueriesByFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -838,20 +1450,21 @@ Retrieve escalation tickets that match the provided filter criteria with scrolli
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -869,7 +1482,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -887,20 +1500,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryEscalationsFilter", parameters=PARAMS)
+response = falcon.command("QueryEscalationsFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -915,20 +1526,21 @@ Retrieve incidents that match the provided filter criteria with scrolling enable
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -946,7 +1558,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -964,20 +1576,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryIncidentIdsByFilter", parameters=PARAMS)
+response = falcon.command("QueryIncidentIdsByFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```
@@ -992,20 +1602,21 @@ Retrieve remediation tickets that match the provided filter criteria with scroll
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500] |
-| | __sort__ | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either "asc" or "desc". |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return ids. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __500__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -1023,7 +1634,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falcon_complete_dashboard import CompleteDashboard
+from falconpy import CompleteDashboard
 
 falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
                            client_secret="API_CLIENT_SECRET_HERE"
@@ -1041,20 +1652,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "offset": "string"
-}
-
-response = falcon.command("QueryRemediationsFilter", parameters=PARAMS)
+response = falcon.command("QueryRemediationsFilter",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          offset="string"
+                          )
 print(response)
 
 ```

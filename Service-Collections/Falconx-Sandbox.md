@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Falconx Sandbox service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -27,29 +27,27 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 #### PEP8 method name
 *get_artifacts*
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | ID of an artifact, such as an IOC pack, PCAP file, or actor image. Find an artifact ID in a report or summary. |
-| | __name__ | query | _string_ | The name given to your downloaded file. |
-| | __Accept_Encoding__ | header | _string_ | Format used to compress your downloaded file. Currently, you must provide the value `gzip`, the only valid format. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __headers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | header | _string_ | Format used to compress your downloaded file. Currently, you must provide the value `gzip`, the only valid format, as the __Accept-Encoding__ header when using the Uber class. This keyword is not necessary when using the Service Class. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | ID of an artifact, such as an IOC pack, PCAP file, or actor image. Find an artifact ID in a report or summary. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name given to your downloaded file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-HEADERS = {
-    "Accept-Encoding": "string"
-}
-
-response = falcon.get_artifacts(id="string", name="string", headers=HEADERS)
+response = falcon.get_artifacts(id="string", name="string")
 print(response)
 
 ```
@@ -57,17 +55,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-HEADERS = {
-    "Accept-Encoding": "string"
-}
-
-response = falcon.GetArtifacts(id="string", name="string", headers=HEADERS)
+response = falcon.GetArtifacts(id="string", name="string")
 print(response)
 
 ```
@@ -75,22 +69,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string",
-    "name": "string"
-}
-
 HEADERS = {
-    "Accept-Encoding": "string"
+    "Accept-Encoding": "gzip"
 }
 
-response = falcon.command("GetArtifacts", parameters=PARAMS, headers=HEADERS)
+response = falcon.command("GetArtifacts", id="string", name="string", headers=HEADERS)
 print(response)
 
 ```
@@ -104,17 +93,18 @@ Get a short summary version of a sandbox report.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | ID of a summary. Find a summary ID from the response when submitting a malware sample or search with `/falconx/queries/reports/v1`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a summary report. Find a summary report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -130,7 +120,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -146,7 +136,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -168,17 +158,18 @@ Get a full sandbox report.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | ID of a report. Find a report ID from the response when submitting a malware sample or search with `/falconx/queries/reports/v1`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -194,7 +185,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -210,7 +201,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -232,17 +223,18 @@ Delete report based on the report ID. Operation can be checked for success by po
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | ID of a report. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a report. Find a report ID from the response when submitting a malware sample or search with [`query_reports`](#query_reports). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -258,7 +250,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -274,7 +266,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -296,17 +288,18 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with `/falconx/queries/submissions/v1`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with [`query_submissions`](#query_submissions). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -322,7 +315,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -338,7 +331,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -360,27 +353,51 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Submit either a URL or a sample SHA256 for sandbox analysis. The sample file must have been previously uploaded through `/samples/entities/samples/v2`. You must specify a JSON object that includes the `falconx.SubmissionParametersV1` key/value pairs shown below.  **`environment_id`**: Specifies the sandbox environment used for analysis. Values:  - `300`: Linux Ubuntu 16.04, 64-bit - `200`: Android (static analysis) - `160`: Windows 10, 64-bit - `110`: Windows 7, 64-bit - `100`: Windows 7, 32-bit  **`sha256`** ID of the sample, which is a SHA256 hash value. Find a sample ID from the response when uploading a malware sample or search with `/falconx/queries/submissions/v1`.The `url` parameter must be unset if `sha256` is used.  **`url`** A web page or file URL. It can be HTTP(S) or FTP. The `sha256` parameter must be unset if `url` is used.  **`action_script`** (optional): Runtime script for sandbox analysis. Values:  - `default` - `default_maxantievasion` - `default_randomfiles` - `default_randomtheme` - `default_openie`  **`command_line`** (optional): Command line script passed to the submitted file at runtime. Max length: 2048 characters  **`document_password`** (optional): Auto-filled for Adobe or Office files that prompt for a password. Max length: 32 characters  **`enable_tor`** (optional): If `true`, sandbox analysis routes network traffic via TOR. Default: `false`.  **`submit_name`** (optional): Name of the malware sample that's used for file type detection and analysis  **`system_date`** (optional): Set a custom date in the format `yyyy-MM-dd` for the sandbox environment  **`system_time`** (optional): Set a custom time in the format `HH:mm` for the sandbox environment. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_script__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Runtime script for sandbox analysis.<BR/><BR/>Accepted values:<ul><li>default</li><li>default_randomtheme</li><li>default_maxantievasion</li><li>default_openie</li><li>default_randomfiles |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
+| __command_line__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Command line script passed to the submitted file at runtime. Max length: __2048 characters__ |
+| __document_password__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Auto-filled for Adobe or Office files that prompt for a password. Max length: __32 characters__ |
+| __enable_tor__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Deprecated, please use network_settings instead. If true, sandbox analysis routes network traffic via TOR. |
+| __environment_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Specifies the sandbox environment used for analysis.<BR/><BR/>Accepted values:<ul><li>`300` - Linux Ubuntu 16.04, 64-bit</li><li>`200` - Android (static analysis)</li><li>`160` - Windows 10, 64-bit</li><li>`110` - Windows 7, 64-bit</li><li>`100` - Windows 7, 32-bit</li></ul> |
+| __network_settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Specifies the sandbox network_settings used for analysis.<BR/><BR/>Accepted values:<ul><li>`default` - Fully operating network</li><li>`tor` - Route network traffic via TOR</li><li>`simulated` - Simulate network traffic</li><li>`offline` - No network traffic</li></ul> |
+| __send_email_notification__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Boolean indicating if an email notification should be sent. |
+| __sha256__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the sample, which is a SHA256 hash value. Find a sample ID from the response when uploading a malware sample or search with `query_sample`.<BR/><BR/>The `url` keyword must be unset if this keyword is used. |
+| __submit_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the malware sample that's used for file type detection and analysis. |
+| __system_date__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Set a custom date in the format yyyy-MM-dd for the sandbox environment. |
+| __system_time__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Set a custom time in the format HH:mm for the sandbox environment. |
+| __url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | A web page or file URL. It can be HTTP(S) or FTP.<BR/><BR/>The `sha256` keyword must be unset if this keyword is used. |
+| __user_tags__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | User tags. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+tags = ['TAG1', 'TAG2', 'TAG3']
 
-response = falcon.submit(body=BODY)
+response = falcon.submit(action_script="string",
+                         command_line="string",
+                         document_password="string",
+                         enable_tor=boolean,
+                         environment_id=integer,
+                         network_settings="string",
+                         send_email_notifications=boolean,
+                         sha256="string",
+                         submit_name="string",
+                         submit_date="string",
+                         submit_time="string",
+                         url="string",
+                         user_tags=tags
+                         )
 print(response)
 
 ```
@@ -388,17 +405,28 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+tags = ['TAG1', 'TAG2', 'TAG3']
 
-response = falcon.Submit(body=BODY)
+response = falcon.Submit(action_script="string",
+                         command_line="string",
+                         document_password="string",
+                         enable_tor=boolean,
+                         environment_id=integer,
+                         network_settings="string",
+                         send_email_notifications=boolean,
+                         sha256="string",
+                         submit_name="string",
+                         submit_date="string",
+                         submit_time="string",
+                         url="string",
+                         user_tags=tags
+                         )
 print(response)
 
 ```
@@ -406,14 +434,32 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+tags = ['TAG1', 'TAG2', 'TAG3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "sandbox": [
+        {
+            "action_script": "string",
+            "command_line": "string",
+            "document_password": "string",
+            "enable_tor": boolean,
+            "environment_id": integer,
+            "network_settings": "string",
+            "sha256": "string",
+            "submit_name": "string",
+            "system_date": "string",
+            "system_time": "string",
+            "url": "string"
+        }
+    ],
+    "send_email_notification": boolean,
+    "user_tags": tags
 }
 
 response = falcon.command("Submit", body=BODY)
@@ -430,20 +476,21 @@ Find sandbox reports by providing an FQL filter and paging details. Returns a se
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | The offset to start retrieving reports from. |
-| | __limit__ | query | _integer_ | Maximum number of report IDs to return. Max: 5000. |
-| | __sort__ | query | _string_ | Sort order: `asc` or `desc`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __5000__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -461,7 +508,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -479,20 +526,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": "string",
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("QueryReports", parameters=PARAMS)
+response = falcon.command("QueryReports",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -506,20 +551,21 @@ Find submission IDs for uploaded files by providing an FQL filter and paging det
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | Optional filter and sort criteria in the form of an FQL query. For more information about FQL queries, see [our FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). |
-| | __offset__ | query | _string_ | The offset to start retrieving submissions from. |
-| | __limit__ | query | _integer_ | Maximum number of submission IDs to return. Max: 5000. |
-| | __sort__ | query | _string_ | Sort order: `asc` or `desc`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Optional filter and sort criteria in the form of an [FQL query](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. (Max: __5000__). |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort on, followed by a dot (.), followed by the sort direction, either `asc` or `desc`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -537,7 +583,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -555,20 +601,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": "string",
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("QuerySubmissions", parameters=PARAMS)
+response = falcon.command("QuerySubmissions",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -582,18 +626,19 @@ Retrieves the file associated with the given ID (SHA256)
 #### Content-Type
 - Produces: _application/octet-stream_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
-| | __password_protected__ | query | _boolean_ | Flag whether the sample should be zipped and password protected with pass='infected' |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The file SHA256. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __password_protected__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Flag whether the sample should be zipped and password protected with password of `infected`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -610,7 +655,7 @@ open(save_file, 'wb').write(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -627,21 +672,17 @@ open(save_file, 'wb').write(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "password_protected": boolean
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 save_file = "some_file.ext"
 
-response = falcon.command("GetSampleV2", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetSampleV2", password_protected=boolean, ids=id_list)
 open(save_file, 'wb').write(response)
 ```
 
@@ -655,20 +696,22 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 - Consumes: _multipart/form-data_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __sample__ | formData | _file_ | Content of the uploaded sample in binary format. For example, use `--data-binary @$FILE_PATH` when using cURL. Max file size: 256 MB.  Accepted file formats:  - Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc. - Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` - PDF - APK - Executable JAR - Windows script component: `.sct` - Windows shortcut: `.lnk` - Windows help: `.chm` - HTML application: `.hta` - Windows script file: `.wsf` - Javascript: `.js` - Visual Basic: `.vbs`,  `.vbe` - Shockwave Flash: `.swf` - Perl: `.pl` - Powershell: `.ps1`, `.psd1`, `.psm1` - Scalable vector graphics: `.svg` - Python: `.py` - Linux ELF executables - Email files: MIME RFC 822 `.eml`, Outlook `.msg`. |
-| :white_check_mark: | __file_name__ | formData | _string_ | Name of the file. |
-| | __comment__ | formData | _string_ | A descriptive comment to identify the file for other users. |
-| | __is_confidential__ | formData | _boolean_ | Defines visibility of this file in Falcon MalQuery, either via the API or the Falcon console.  - `true`: File is only shown to users within your customer account - `false`: File can be seen by other CrowdStrike customers   Default: `true`. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | formData | _string_ | A descriptive comment to identify the file for other users. |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="110"> | formData | _file_ | Content of the uploaded sample in binary format. Max file size: 256 MB.  Accepted file formats: <ul><li>Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc.</li><li> Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` </li><li> PDF </li><li> APK </li><li> Executable JAR </li><li> Windows script component: `.sct` </li><li> Windows shortcut: `.lnk` </li><li> Windows help: `.chm` </li><li> HTML application: `.hta` </li><li> Windows script file: `.wsf` </li><li> Javascript: `.js` </li><li> Visual Basic: `.vbs`,  `.vbe` </li><li> Shockwave Flash: `.swf` </li><li> Perl: `.pl` </li><li> Powershell: `.ps1`, `.psd1`, `.psm1` </li><li> Scalable vector graphics: `.svg` </li><li> Python: `.py` </li><li> Linux ELF executables </li><li> Email files: MIME RFC 822 `.eml`, Outlook `.msg`.</li></ul> |
+| __file_data__ <br/>or<br/> __sample__ <br/>or<br/> __upfile__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | Content of the uploaded sample in binary format. Max file size: 256 MB.  Accepted file formats: <ul><li>Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc.</li><li> Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` </li><li> PDF </li><li> APK </li><li> Executable JAR </li><li> Windows script component: `.sct` </li><li> Windows shortcut: `.lnk` </li><li> Windows help: `.chm` </li><li> HTML application: `.hta` </li><li> Windows script file: `.wsf` </li><li> Javascript: `.js` </li><li> Visual Basic: `.vbs`,  `.vbe` </li><li> Shockwave Flash: `.swf` </li><li> Perl: `.pl` </li><li> Powershell: `.ps1`, `.psd1`, `.psm1` </li><li> Scalable vector graphics: `.svg` </li><li> Python: `.py` </li><li> Linux ELF executables </li><li> Email files: MIME RFC 822 `.eml`, Outlook `.msg`.</li></ul> |
+| __file_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | formData | _string_ | Name to use for the file. Uses current file name if not specified. |
+| __is_confidential__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | formData | _boolean_ | Defines the visibility of this file in Falcon MalQuery, either via the  API or the Falcon console.<ul><li>`true` - File is only shown to users within your customer account.</li><li>`false` - File can be seen by other CrowdStrike customers.</li></ul>Defaults to `true`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | formData | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -677,7 +720,7 @@ falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
 FILENAME = 'test_file.ext'
 PAYLOAD = open(FILENAME, 'rb').read()
 
-response = falcon.upload_sample(file_data=PAYLOAD,
+response = falcon.upload_sample(sample=PAYLOAD,
                                 file_name="string",
                                 comment='string',
                                 is_confidential=boolean
@@ -689,7 +732,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -710,16 +753,11 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
-
-PARAMS = {
-    "comment": "string",
-    "is_confidential": boolean
-}
 
 FILENAME = 'test_file.ext'
 PAYLOAD = open(FILENAME, 'rb').read()
@@ -727,7 +765,8 @@ PAYLOAD = open(FILENAME, 'rb').read()
 response = falcon.command("UploadSampleV2",
                           data=PAYLOAD,
                           file_name="string",
-                          parameters=PARAMS,
+                          comment="string",
+                          is_confidential=boolean,
                           content_type="application/octet-stream"
                           )
 print(response)
@@ -743,17 +782,18 @@ Removes a sample, including file, meta and submissions from the collection
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | _string_ | The file SHA256. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The file SHA256. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -769,7 +809,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
@@ -785,7 +825,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -808,27 +848,27 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | Pass a list of sha256s to check if the exist. It will be returned the list of existing hashes. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="100"> | body | _string_ | Full body payload in JSON format. |
+| __sha256s__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Pass a list of sha256s to check if the exist. You will be returned the list of existing hashes. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'SHA1,SHA2,SHA3'  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
 
-response = falcon.query_sample(body=BODY)
+response = falcon.query_sample(sha256s=id_list)
 print(response)
 
 ```
@@ -836,17 +876,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.falconx_sandbox import FalconXSandbox
+from falconpy import FalconXSandbox
 
 falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'SHA1,SHA2,SHA3'  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
 
-response = falcon.QuerySampleV1(body=BODY)
+response = falcon.QuerySampleV1(sha256s=id_list)
 print(response)
 
 ```
@@ -854,14 +892,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "sha256s": [
+        "string"
+    ]
 }
 
 response = falcon.command("QuerySampleV1", body=BODY)

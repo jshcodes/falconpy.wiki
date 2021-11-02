@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Custom IOA service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -37,17 +37,18 @@ Get pattern severities by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -63,7 +64,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -79,7 +80,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -101,17 +102,18 @@ Get platforms by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -127,7 +129,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -143,7 +145,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -165,17 +167,18 @@ Get rule groups by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -191,7 +194,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -207,7 +210,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -230,27 +233,31 @@ Create a rule group for a platform with a name and an optional description. Retu
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule group description. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Comment to associate with this rule group. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule group name. |
+| __platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule group platform. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_rule_group(body=BODY)
+response = falcon.create_rule_group(description="string",
+                                    comment="string",
+                                    name="string",
+                                    platform="string"
+                                    )
 print(response)
 
 ```
@@ -258,17 +265,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_rule_groupMixin0(body=BODY)
+response = falcon.create_rule_groupMixin0(description="string",
+                                          comment="string",
+                                          name="string",
+                                          platform="string"
+                                          )
 print(response)
 
 ```
@@ -276,14 +283,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "comment": "string",
+  "description": "string",
+  "name": "string",
+  "platform": "string"
 }
 
 response = falcon.command("create_rule_groupMixin0", body=BODY)
@@ -300,18 +310,19 @@ Delete rule groups by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __comment__ | query | _string_ | Explains why the entity is being deleted |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this operation. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -327,7 +338,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -343,19 +354,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "comment": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("delete_rule_groupsMixin0", parameters=PARAMS, ids=id_list)
+response = falcon.command("delete_rule_groupsMixin0", comment="string", ids=id_list)
 print(response)
 
 ```
@@ -370,27 +377,35 @@ Update a rule group. The following properties can be modified: name, description
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule group description. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Comment to associate with this rule group. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this rule group is enabled. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the rule group to be updated. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule group name. |
+| __rulegroup_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rule group version to update. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_rule_group(body=BODY)
+response = falcon.update_rule_group(comment="string",
+                                    description="string",
+                                    enabled=boolean,
+                                    id="string",
+                                    name="string",
+                                    rulegroup_version=integer
+                                    )
 print(response)
 
 ```
@@ -398,17 +413,19 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_rule_groupMixin0(body=BODY)
+response = falcon.update_rule_groupMixin0(comment="string",
+                                          description="string",
+                                          enabled=boolean,
+                                          id="string",
+                                          name="string",
+                                          rulegroup_version=integer
+                                          )
 print(response)
 
 ```
@@ -416,15 +433,21 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "comment": "string",
+  "description": "string",
+  "enabled": boolean,
+  "id": "string",
+  "name": "string",
+  "rulegroup_version": integer
 }
+
 
 response = falcon.command("update_rule_groupMixin0", body=BODY)
 print(response)
@@ -440,17 +463,18 @@ Get rule types by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -466,7 +490,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -482,7 +506,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -505,27 +529,26 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ | The "ids" field contains a list of the rules to retrieve. |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Rule ID(s) to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_rules_get(body=BODY)
+response = falcon.get_rules_get(ids=id_list)
 print(response)
 
 ```
@@ -533,17 +556,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_rules_get(body=BODY)
+response = falcon.get_rules_get(ids=id_list)
 print(response)
 
 ```
@@ -551,14 +572,16 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+  "ids": id_list
 }
 
 response = falcon.command("get_rules_get", body=BODY)
@@ -575,17 +598,18 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -601,7 +625,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -617,7 +641,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -640,27 +664,53 @@ Create a rule within a rule group. Returns the rule.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule description. |
+| __diposition_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Disposition ID of the rule. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Comment to associate with this rule. |
+| __field_values__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary representing the rule field values. |
+| __pattern_severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Severity. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule name. |
+| __rulegroup_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the Rule group to associate this rule to. |
+| __ruletype_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Rule Type ID for this rule. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
+field_val = {
+    "final_value": "string",
+    "label": "string",
+    "name": "string",
+    "type": "string",
+    "value": "string",
+    "values": [
+        {
+            "label": "string",
+            "value": "string"
+        }
+    ]
 }
 
-response = falcon.create_rule(body=BODY)
+response = falcon.create_rule(comment="string",
+                              description="string",
+                              disposition_id=integer,
+                              field_values=field_val,
+                              pattern_severity="string",
+                              name="string",
+                              rulegroup_id="string",
+                              ruletype_id="string"
+                              )
 print(response)
 
 ```
@@ -668,17 +718,35 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
+field_val = {
+    "final_value": "string",
+    "label": "string",
+    "name": "string",
+    "type": "string",
+    "value": "string",
+    "values": [
+        {
+            "label": "string",
+            "value": "string"
+        }
+    ]
 }
 
-response = falcon.create_rule(body=BODY)
+response = falcon.create_rule(comment="string",
+                              description="string",
+                              disposition_id=integer,
+                              field_values=field_val,
+                              pattern_severity="string",
+                              name="string",
+                              rulegroup_id="string",
+                              ruletype_id="string"
+                              )
 print(response)
 
 ```
@@ -686,14 +754,35 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+  "comment": "string",
+  "description": "string",
+  "disposition_id": integer,
+  "field_values": [
+    {
+      "final_value": "string",
+      "label": "string",
+      "name": "string",
+      "type": "string",
+      "value": "string",
+      "values": [
+        {
+          "label": "string",
+          "value": "string"
+        }
+      ]
+    }
+  ],
+  "name": "string",
+  "pattern_severity": "string",
+  "rulegroup_id": "string",
+  "ruletype_id": "string"
 }
 
 response = falcon.command("create_rule", body=BODY)
@@ -710,19 +799,20 @@ Delete rules from a rule group by ID.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __rule_group_id__ | query | _string_ | The parent rule group |
-| | __comment__ | query | _string_ | Explains why the entity is being deleted |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the entities |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this operation. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the entities to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __rule_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The parent rule group ID. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -738,7 +828,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -754,20 +844,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "rule_group_id": "string",
-    "comment": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("delete_rules", parameters=PARAMS, ids=id_list)
+response = falcon.command("delete_rules",
+                          comment="string",
+                          ids=id_list,
+                          rule_group_id="string"
+                          )
 print(response)
 
 ```
@@ -782,27 +871,56 @@ Update rules within a rule group. Return the updated rules.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Comment to associate with this rule. |
+| __rule_updates__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary representing the rule updates to perfrom. |
+| __rulegroup_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the Rule group to associate this rule to. |
+| __rulegroup_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rule group version. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
+rule_update = {
+    "description": "string",
+    "disposition_id": integer,
+    "enabled": boolean,
+    "field_values": [
+        {
+            "final_value": "string",
+            "label": "string",
+            "name": "string",
+            "type": "string",
+            "value": "string",
+            "values": [
+                {
+                    "label": "string",
+                    "value": "string"
+                }
+            ]
+        }
+    ],
+    "instance_id": "string",
+    "name": "string",
+    "pattern_severity": "string",
+    "rulegroup_version": integer
 }
 
-response = falcon.update_rules(body=BODY)
+response = falcon.update_rules(comment="string",
+                               rule_updates=rule_update,
+                               rulegroup_id="string",
+                               rulegroup_version=integer
+                               )
 print(response)
 
 ```
@@ -810,17 +928,42 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
+rule_update = {
+    "description": "string",
+    "disposition_id": integer,
+    "enabled": boolean,
+    "field_values": [
+        {
+            "final_value": "string",
+            "label": "string",
+            "name": "string",
+            "type": "string",
+            "value": "string",
+            "values": [
+                {
+                    "label": "string",
+                    "value": "string"
+                }
+            ]
+        }
+    ],
+    "instance_id": "string",
+    "name": "string",
+    "pattern_severity": "string",
+    "rulegroup_version": integer
 }
 
-response = falcon.update_rules(body=BODY)
+response = falcon.update_rules(comment="string",
+                               rule_updates=rule_update,
+                               rulegroup_id="string",
+                               rulegroup_version=integer
+                               )
 print(response)
 
 ```
@@ -828,14 +971,42 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "comment": "string",
+    "rule_updates": [
+        {
+            "description": "string",
+            "disposition_id": 0,
+            "enabled": true,
+            "field_values": [
+                {
+                    "final_value": "string",
+                    "label": "string",
+                    "name": "string",
+                    "type": "string",
+                    "value": "string",
+                    "values": [
+                        {
+                            "label": "string",
+                            "value": "string"
+                        }
+                    ]
+                }
+            ],
+            "instance_id": "string",
+            "name": "string",
+            "pattern_severity": "string",
+            "rulegroup_version": 0
+        }
+    ],
+    "rulegroup_id": "string",
+    "rulegroup_version": 0
 }
 
 response = falcon.command("update_rules", body=BODY)
@@ -853,27 +1024,36 @@ Validates field values and checks for matches if a test string is provided.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of dictionaries containing the fields to be validated. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+fields_to_validate = [{
+    "name": "string",
+    "test_data": "string",
+    "type": "string",
+    "values": [
+        {
+            "label": "string",
+            "value": "string"
+        }
+    ]
+}]
 
-response = falcon.validate(body=BODY)
+response = falcon.validate(fields=field_to_validate)
 print(response)
 
 ```
@@ -881,17 +1061,25 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+fields_to_validate = [{
+    "name": "string",
+    "test_data": "string",
+    "type": "string",
+    "values": [
+        {
+            "label": "string",
+            "value": "string"
+        }
+    ]
+}]
 
-response = falcon.validate(body=BODY)
+response = falcon.validate(fields=field_to_validate)
 print(response)
 
 ```
@@ -899,14 +1087,26 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "fields": [
+        {
+            "name": "string",
+            "test_data": "string",
+            "type": "string",
+            "values": [
+                {
+                    "label": "string",
+                    "value": "string"
+                }
+            ]
+        }
+    ]
 }
 
 response = falcon.command("validate", body=BODY)
@@ -923,24 +1123,25 @@ Get all pattern severity IDs.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.|
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_patterns(offset="string", limit=integer)
+response = falcon.query_patterns(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -948,13 +1149,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_patterns(offset="string", limit=integer)
+response = falcon.query_patterns(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -962,18 +1163,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_patterns", parameters=PARAMS)
+response = falcon.command("query_patterns", limit=integer, offset=integer)
 print(response)
 
 ```
@@ -987,24 +1183,25 @@ Get all platform IDs.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.|
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_platforms(offset="string", limit=integer)
+response = falcon.query_platforms(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1012,13 +1209,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_platformsMixin0(offset="string", limit=integer)
+response = falcon.query_platformsMixin0(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1026,18 +1223,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_platformsMixin0", parameters=PARAMS)
+response = falcon.command("query_platformsMixin0", offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1051,21 +1243,22 @@ Find all rule groups matching the query with optional filter.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __sort__ | query | _string_ | Possible order by fields: {created_by, created_on, modified_by, modified_on, enabled, name, description} |
-| | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: [enabled platform name description rules.action_label rules.name rules.description rules.pattern_severity rules.ruletype_name rules.enabled]. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
-| | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. <BR/><BR/>Available filters:<ul><li>enabled</li><li>platform</li><li>name</li><li>description</li><li>rules.action_label</li><li>rules.name</li><li>rules.description</li><li>rules.pattern_severity</li><li>rules.ruletype_name</li><li>rules.enabled</li></ul>Filter range criteria:<ul><li>created_on</li><li>modified_on</li></ul> You may use any common date format,<BR/>such as `2010-05-15T14:55:21.892315096Z` for date format fields. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Match query criteria which includes all the filter string fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_on.desc)<BR/><BR/>Available sort fields: <ul><li>created_by</li><li>created_on</li><li>modified_by</li><li>modified_on</li><li>enabled</li><li>name</li><li>description</li></ul> |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1084,7 +1277,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1103,21 +1296,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_rule_groups_full", parameters=PARAMS)
+response = falcon.command("query_rule_groups_full",
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          offset="string",
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1131,21 +1322,22 @@ Finds all rule group IDs matching the query with optional filter.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __sort__ | query | _string_ | Possible order by fields: {created_by, created_on, modified_by, modified_on, enabled, name, description} |
-| | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: [enabled platform name description rules.action_label rules.name rules.description rules.pattern_severity rules.ruletype_name rules.enabled]. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
-| | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. <BR/><BR/>Available filters:<ul><li>enabled</li><li>platform</li><li>name</li><li>description</li><li>rules.action_label</li><li>rules.name</li><li>rules.description</li><li>rules.pattern_severity</li><li>rules.ruletype_name</li><li>rules.enabled</li></ul>Filter range criteria:<ul><li>created_on</li><li>modified_on</li></ul> You may use any common date format,<BR/>such as `2010-05-15T14:55:21.892315096Z` for date format fields. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Match query criteria which includes all the filter string fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_on.desc)<BR/><BR/>Available sort fields: <ul><li>created_by</li><li>created_on</li><li>modified_by</li><li>modified_on</li><li>enabled</li><li>name</li><li>description</li></ul> |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1164,7 +1356,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1183,21 +1375,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_rule_groupsMixin0", parameters=PARAMS)
+response = falcon.command("query_rule_groupsMixin0",
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          offset="string",
+                          limit=integer
+                          )
 print(response)
 
 ```
@@ -1211,24 +1401,25 @@ Get all rule type IDs.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.|
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_types(offset="string", limit=integer)
+response = falcon.query_rule_types(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1236,13 +1427,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-response = falcon.query_rule_types(offset="string", limit=integer)
+response = falcon.query_rule_types(offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1250,18 +1441,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_rule_types", parameters=PARAMS)
+response = falcon.command("query_rule_types", offset=integer, limit=integer)
 print(response)
 
 ```
@@ -1275,21 +1461,22 @@ Finds all rule IDs matching the query with optional filter.
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __sort__ | query | _string_ | Possible order by fields: {rules.ruletype_name, rules.enabled, rules.created_by, rules.current_version.name, rules.current_version.modified_by, rules.created_on, rules.current_version.description, rules.current_version.pattern_severity, rules.current_version.action_label, rules.current_version.modified_on} |
-| | __filter__ | query | _string_ | FQL query specifying the filter parameters. Filter term criteria: [enabled platform name description rules.action_label rules.name rules.description rules.pattern_severity rules.ruletype_name rules.enabled]. Filter range criteria: created_on, modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'. |
-| | __q__ | query | _string_ | Match query criteria, which includes all the filter string fields |
-| | __offset__ | query | _string_ | Starting index of overall result set from which to return IDs |
-| | __limit__ | query | _integer_ | Number of IDs to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. <BR/><BR/>Available filters:<ul><li>enabled</li><li>platform</li><li>name</li><li>description</li><li>rules.action_label</li><li>rules.name</li><li>rules.description</li><li>rules.pattern_severity</li><li>rules.ruletype_name</li><li>rules.enabled</li></ul>Filter range criteria:<ul><li>created_on</li><li>modified_on</li></ul> You may use any common date format,<BR/>such as `2010-05-15T14:55:21.892315096Z` for date format fields. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Match query criteria which includes all the filter string fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: rules.created_on.desc)<BR/><BR/>Available sort fields: <ul><li>rules.ruletype_name</li><li>rules.enabled</li><li>rules.created_by</li><li>rules.current_version.name</li><li>rules.current_version.modified_by</li><li>rules.created_on</li><li>rules.current_version.description</li><li>rules.current_version.pattern_severity</li><li>rules.current_version.action_label</li><li>rules.current_version.modified_on</li></ul> |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1308,7 +1495,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.custom_ioa import CustomIOA
+from falconpy import CustomIOA
 
 falcon = CustomIOA(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
@@ -1327,21 +1514,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "offset": "string",
-    "limit": integer
-}
-
-response = falcon.command("query_rulesMixin0", parameters=PARAMS)
+response = falcon.command("query_rulesMixin0",
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          offset="string",
+                          limit=integer
+                          )
 print(response)
 
 ```

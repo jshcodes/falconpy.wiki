@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Cloud Connect AWS service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -28,20 +28,21 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __sort__ | query | _string_ | The property to sort by (e.g. alias.desc or state.asc) |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. alias.desc or state.asc). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -59,7 +60,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -77,20 +78,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "offset": integer,
-    "sort": "string",
-    "filter": "string"
-}
-
-response = falcon.command("QueryAWSAccounts", parameters=PARAMS)
+response = falcon.command("QueryAWSAccounts",
+                          limit=integer,
+                          offset=integer,
+                          sort="string",
+                          filter="string"
+                          )
 print(response)
 
 ```
@@ -105,14 +104,14 @@ Retrieve a set of Global Settings which are applicable to all provisioned AWS ac
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
+#### Keyword Arguments
 No parameters
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -126,7 +125,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -140,7 +139,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -161,17 +160,18 @@ Retrieve a set of AWS Accounts by specifying their IDs
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to retrieve details |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to retrieve details. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -187,7 +187,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -203,7 +203,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -226,28 +226,40 @@ Provision AWS Accounts by specifying details about the accounts to provision
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __mode__ | query | _string_ | Mode for provisioning. Allowed values are `manual` or `cloudformation`. Defaults to manual if not defined. |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="180"> | body | _string_ | Full BODY payload in JSON format. |
+| __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
+| __cloudtrail_bucket_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS region for Cloudtrail bucket. |
+| __external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Shared external ID to use for AWS cross-account role. |
+| __iam_role_arn__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ARN for the IAM role to use as the cross-account role. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS account ID to provision. |
+| __mode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Mode for provisioning. Allowed values are `manual` or `cloudformation`. Defaults to manual if not defined. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __rate_limit_req__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rate limit count. |
+| __rate_limit_time__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rate limit timestamp. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.provision_aws_accounts(mode="string", body=BODY)
+response = falcon.provision_aws_accounts(mode="string",
+                                         cloudtrail_bucket_owner_id="string",
+                                         cloudtrail_bucket_region="string",
+                                         external_id="string",
+                                         iam_role_arn="string",
+                                         id="string",
+                                         rate_limit_req=integer,
+                                         rate_limit_time=integer
+                                         )
 print(response)
 
 ```
@@ -255,17 +267,21 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.ProvisionAWSAccounts(mode="string", body=BODY)
+response = falcon.ProvisionAWSAccounts(mode="string",
+                                       cloudtrail_bucket_owner_id="string",
+                                       cloudtrail_bucket_region="string",
+                                       external_id="string",
+                                       iam_role_arn="string",
+                                       id="string",
+                                       rate_limit_req=integer,
+                                       rate_limit_time=integer
+                                       )
 print(response)
 
 ```
@@ -273,21 +289,27 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "mode": "string"
-}
-
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+            {
+                "cloudtrail_bucket_owner_id": "string",
+                "cloudtrail_bucket_region": "string",
+                "external_id": "string",
+                "iam_role_arn": "string",
+                "id": "string",
+                "rate_limit_reqs": integer,
+                "rate_limit_time": integer
+            }
+        ]
 }
 
-response = falcon.command("ProvisionAWSAccounts", parameters=PARAMS, body=BODY)
+response = falcon.command("ProvisionAWSAccounts", mode="string", body=BODY)
 print(response)
 
 ```
@@ -302,17 +324,18 @@ Delete a set of AWS Accounts by specifying their IDs
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to remove |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to remove |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -328,7 +351,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -344,7 +367,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -367,27 +390,37 @@ Update AWS Accounts by specifying the ID of the account and details to update
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full BODY payload in JSON format. |
+| __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
+| __cloudtrail_bucket_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS region for Cloudtrail bucket. |
+| __external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Shared external ID to use for AWS cross-account role. |
+| __iam_role_arn__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ARN for the IAM role to use as the cross-account role. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS account ID to provision. |
+| __rate_limit_req__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rate limit count. |
+| __rate_limit_time__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rate limit timestamp. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_aws_accounts(body=BODY)
+response = falcon.update_aws_accounts(cloudtrail_bucket_owner_id="string",
+                                      cloudtrail_bucket_region="string",
+                                      external_id="string",
+                                      iam_role_arn="string",
+                                      id="string",
+                                      rate_limit_req=integer,
+                                      rate_limit_time=integer
+                                      )
 print(response)
 
 ```
@@ -395,17 +428,20 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.UpdateAWSAccounts(body=BODY)
+response = falcon.UpdateAWSAccounts(cloudtrail_bucket_owner_id="string",
+                                    cloudtrail_bucket_region="string",
+                                    external_id="string",
+                                    iam_role_arn="string",
+                                    id="string",
+                                    rate_limit_req=integer,
+                                    rate_limit_time=integer
+                                    )
 print(response)
 
 ```
@@ -413,14 +449,24 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+            {
+                "cloudtrail_bucket_owner_id": "string",
+                "cloudtrail_bucket_region": "string",
+                "external_id": "string",
+                "iam_role_arn": "string",
+                "id": "string",
+                "rate_limit_reqs": integer,
+                "rate_limit_time": integer
+            }
+    ]
 }
 
 response = falcon.command("UpdateAWSAccounts", body=BODY)
@@ -438,27 +484,27 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full BODY payload in JSON format. |
+| __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
+| __static_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | New external ID to use for the AWS cross-account role. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_or_update_aws_settings(body=BODY)
+response = falcon.create_or_update_aws_settings(cloudtrail_bucket_owner_id="string"
+                                                static_external_id="string"
+                                                )
 print(response)
 
 ```
@@ -466,17 +512,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.CreateOrUpdateAWSSettings(body=BODY)
+response = falcon.CreateOrUpdateAWSSettings(cloudtrail_bucket_owner_id="string"
+                                            static_external_id="string"
+                                            )
 print(response)
 
 ```
@@ -484,14 +528,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "cloudtrail_bucket_owner_id": "string",
+            "static_external_id": "string"
+        }
+    ]
 }
 
 response = falcon.command("CreateOrUpdateAWSSettings", body=BODY)
@@ -509,17 +558,18 @@ Performs an Access Verification check on the specified AWS Account IDs
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | IDs of accounts to verify access on |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to verify access on. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -535,7 +585,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -551,7 +601,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -574,20 +624,21 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __sort__ | query | _string_ | The property to sort by (e.g. alias.desc or state.asc) |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. alias.desc or state.asc). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -605,7 +656,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.cloud_connect_aws import CloudConnectAWS
+from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -623,20 +674,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "limit": integer,
-    "offset": integer,
-    "sort": "string",
-    "filter": "string"
-}
-
-response = falcon.command("QueryAWSAccountsForIDs", parameters=PARAMS)
+response = falcon.command("QueryAWSAccountsForIDs",
+                          limit=integer,
+                          offset=integer,
+                          sort="string",
+                          filter="string"
+                          )
 print(response)
 
 ```

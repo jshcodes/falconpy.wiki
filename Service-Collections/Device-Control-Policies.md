@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Device Control Policies service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -28,21 +28,22 @@ Search for members of a Device Control Policy in your environment by providing a
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Device Control Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The ID of the Device Control Policy to search for members of. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -61,7 +62,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -80,21 +81,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string",
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryCombinedDeviceControlPolicyMembers", parameters=PARAMS)
+response = falcon.command("queryCombinedDeviceControlPolicyMembers",
+                          id="string",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -108,20 +107,21 @@ Search for Device Control Policies in your environment by providing an FQL filte
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -139,7 +139,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -157,20 +157,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryCombinedDeviceControlPolicies", parameters=PARAMS)
+response = falcon.command("queryCombinedDeviceControlPolicies",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -184,28 +182,37 @@ Perform the specified action on the Device Control Policies specified in the req
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __action_name__ | query | _string_ | The action to perform |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The action to perform. Allowed values:<ul><li>add-host-group</li><li>disable</li><li>enable</li><li>remove-host-group</li></ul> |
+| __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of name / value pairs in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Device Control Policy ID(s) to perform actions against. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="80"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.perform_action(action_name="string", body=BODY)
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.perform_action(action_name="string",
+                                 action_parameters=act_params,
+                                 ids=id_list
+                                 )
 print(response)
 
 ```
@@ -213,17 +220,23 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
 
-response = falcon.performDeviceControlPoliciesAction(action_name="string", body=BODY)
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.performDeviceControlPoliciesAction(action_name="string",
+                                                     action_parameters=act_params,
+                                                     ids=id_list
+                                                     )
 print(response)
 
 ```
@@ -231,18 +244,26 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+act_params = [{
+    "name": "string",
+    "value": "string"
+}]
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 PARAMS = {
-    "action_name": "string"
+    "action_name": "string"  # Can also provide this using the `action_name` keyword
 }
 
 BODY = {
-    "Body Payload": "See body description above"
+    "action_parameters": act_params,
+    "ids": id_list
 }
 
 response = falcon.command("performDeviceControlPoliciesAction", parameters=PARAMS, body=BODY)
@@ -259,27 +280,27 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Device Control Policy ID(s) to adjust precedence. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | OS platform name. (Linux, Mac, Windows) |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.set_precedence(body=BODY)
+response = falcon.set_precedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -287,17 +308,15 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.setDeviceControlPoliciesPrecedence(body=BODY)
+response = falcon.setDeviceControlPoliciesPrecedence(ids=id_list, platform_name="string")
 print(response)
 
 ```
@@ -305,14 +324,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
 BODY = {
-    "Body Payload": "See body description above"
+    "ids": id_list,
+    "platform_name": "string"
 }
 
 response = falcon.command("setDeviceControlPoliciesPrecedence", body=BODY)
@@ -329,17 +351,18 @@ Retrieve a set of Device Control Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Device Control Policies to return |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the Device Control Policies to return. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -355,7 +378,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -371,7 +394,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -393,27 +416,61 @@ Create Device Control Policies by specifying details about the policy to create
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy description. |
+| __clone_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy ID to clone. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy name. |
+| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy platform. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Device Control specific settings. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
+dc_settings = {
+    "classes": [
+    {
+        "action": "FULL_ACCESS",
+        "exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "combined_id": "string",
+            "id": "string",
+            "match_method": "string",
+            "product_id": "string",
+            "product_id_decimal": "string",
+            "product_name": "string",
+            "serial_number": "string",
+            "vendor_id": "string",
+            "vendor_id_decimal": "string",
+            "vendor_name": "string"
+        }
+        ],
+        "id": "string"
+    }
+    ],
+    "end_user_notification": "TRUE",
+    "enforcement_mode": "string",
+    "id": "string"
 }
 
-response = falcon.create_policies(body=BODY)
+response = falcon.create_policies(clone_id="string",
+                                  description="string",
+                                  name="string",
+                                  platform_name="string",
+                                  settings=dc_settings
+                                  )
 print(response)
 
 ```
@@ -421,17 +478,47 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
+dc_settings = {
+    "classes": [
+    {
+        "action": "FULL_ACCESS",
+        "exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "combined_id": "string",
+            "id": "string",
+            "match_method": "string",
+            "product_id": "string",
+            "product_id_decimal": "string",
+            "product_name": "string",
+            "serial_number": "string",
+            "vendor_id": "string",
+            "vendor_id_decimal": "string",
+            "vendor_name": "string"
+        }
+        ],
+        "id": "string"
+    }
+    ],
+    "end_user_notification": "TRUE",
+    "enforcement_mode": "string",
+    "id": "string"
 }
 
-response = falcon.createDeviceControlPolicies(body=BODY)
+
+response = falcon.createDeviceControlPolicies(clone_id="string",
+                                              description="string",
+                                              name="string",
+                                              platform_name="string",
+                                              settings=dc_settings
+                                              )
 print(response)
 
 ```
@@ -439,14 +526,48 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "clone_id": "string",
+            "description": "string",
+            "name": "string",
+            "platform_name": "Windows",
+            "settings": {
+                "classes": [
+                {
+                    "action": "FULL_ACCESS",
+                    "exceptions": [
+                    {
+                        "action": "string",
+                        "class": "string",
+                        "combined_id": "string",
+                        "id": "string",
+                        "match_method": "string",
+                        "product_id": "string",
+                        "product_id_decimal": "string",
+                        "product_name": "string",
+                        "serial_number": "string",
+                        "vendor_id": "string",
+                        "vendor_id_decimal": "string",
+                        "vendor_name": "string"
+                    }
+                    ],
+                    "id": "string"
+                }
+                ],
+                "end_user_notification": "TRUE",
+                "enforcement_mode": "string",
+                "id": "string"
+            }
+        }
+    ]
 }
 
 response = falcon.command("createDeviceControlPolicies", body=BODY)
@@ -463,17 +584,18 @@ Delete a set of Device Control Policies by specifying their IDs
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __ids__ | query | array (_string_) | The IDs of the Device Control Policies to delete |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID(s) of the Device Control Policies to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -489,7 +611,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -505,7 +627,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -527,27 +649,31 @@ Update Device Control Policies by specifying the ID of the policy and details to
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy description. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy ID to update. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control Policy name. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Device control specific policy settings. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.update_policies(body=BODY)
+response = falcon.update_policies(description="string",
+                                  id="string",
+                                  name="string",
+                                  platform_name="string"
+                                  )
 print(response)
 
 ```
@@ -555,17 +681,17 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
                                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.updateDeviceControlPolicies(body=BODY)
+response = falcon.updateDeviceControlPolicies(description="string",
+                                              id="string",
+                                              name="string",
+                                              platform_name="string"
+                                              )
 print(response)
 
 ```
@@ -573,14 +699,48 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "clone_id": "string",
+            "description": "string",
+            "name": "string",
+            "platform_name": "Windows",
+            "settings": {
+                "classes": [
+                {
+                    "action": "FULL_ACCESS",
+                    "exceptions": [
+                    {
+                        "action": "string",
+                        "class": "string",
+                        "combined_id": "string",
+                        "id": "string",
+                        "match_method": "string",
+                        "product_id": "string",
+                        "product_id_decimal": "string",
+                        "product_name": "string",
+                        "serial_number": "string",
+                        "vendor_id": "string",
+                        "vendor_id_decimal": "string",
+                        "vendor_name": "string"
+                    }
+                    ],
+                    "id": "string"
+                }
+                ],
+                "end_user_notification": "TRUE",
+                "enforcement_mode": "string",
+                "id": "string"
+            }
+        }
+    ]
 }
 
 response = falcon.command("updateDeviceControlPolicies", body=BODY)
@@ -597,21 +757,22 @@ Search for members of a Device Control Policy in your environment by providing a
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __id__ | query | _string_ | The ID of the Device Control Policy to search for members of |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The ID of the Device Control Policy to search for members of. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -630,7 +791,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -649,21 +810,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string",
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryDeviceControlPolicyMembers", parameters=PARAMS)
+response = falcon.command("queryDeviceControlPolicyMembers",
+                          id="string",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
@@ -677,20 +836,21 @@ Search for Device Control Policies in your environment by providing an FQL filte
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | The filter expression that should be used to limit the results |
-| | __offset__ | query | _integer_ | The offset to start retrieving records from |
-| | __limit__ | query | _integer_ | The maximum records to return. [1-5000] |
-| | __sort__ | query | _string_ | The property to sort by |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __5000__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -708,7 +868,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.device_control_policies import DeviceControlPolicies
+from falconpy import DeviceControlPolicies
 
 falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
                                client_secret="API_CLIENT_SECRET_HERE"
@@ -726,20 +886,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("queryDeviceControlPolicies", parameters=PARAMS)
+response = falcon.command("queryDeviceControlPolicies",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```

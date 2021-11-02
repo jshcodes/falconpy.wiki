@@ -2,10 +2,11 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Payload Handling
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
 + [Body](#Body-payloads)
+    - [Body Payload Abstraction](#Body-Payload-Abstraction)
 + [Query string](#Query-string-payloads)
     - [Parameter Abstraction](#Parameter-Abstraction)
 + [Form data](#Form-data-payloads)
@@ -35,6 +36,23 @@ response = falcon.init_session(body=BODY)
 print(response)
 ```
 
+### Body Payload Abstraction
+The Body Payload Abstraction feature was released for a limited number of Service Classes starting with [version 0.7.0](../releases/tag/v0.7.0), and was completed (e.g. available in all Service Classes) in [version 0.7.4](../releases/tag/v0.7.4). This feature allows developers to specify body payload parameters as keywords instead of crafting the necessary JSON dictionary to provide as the `body` keyword.
+
+#### Example
+```python
+from falconpy import RealTimeResponse
+
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.init_session(device_id="123a4bc567de890f123a4b56cde")
+print(response)
+```
+
+> Body Payload Abstraction functionality is __*only*__ available in Service Classes.
+
 ## Query string payloads
 Query string payloads are typically used for __GET__ or __DELETE__ operations, but this is not a hard restriction. Query string payloads are typically JSON formatted.
 
@@ -56,9 +74,12 @@ print(response)
 ```
 
 ### Parameter Abstraction
-The Parameter Abstraction feature was released in [version 0.5.4](../releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
+The Parameter Abstraction feature was released for Service Classes in [version 0.5.4](../releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
 
 #### Example
+
+Available starting in [`v0.5.4`](../releases/tag/v0.5.4).
+
 ```python
 from falconpy import SensorVisibilityExclusions
 
@@ -71,12 +92,25 @@ response = falcon.query_exclusions(limit=100)
 print(response)
 ```
 
+Available starting in [`v0.8.0`](../releases/tag/v0.8.0).
 
-> **NOTE!** The Uber Class does not currently support Parameter Abstraction. Query string payloads must be specified to the Uber Class using the `parameters` keyword.
+```python
+# Uber class example
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("querySensorVisibilityExclusionsV1", limit=100)
+print(response)
+```
+
+> **NOTE!** Prior to [version 0.8.0](../releases/tag/v0.8.0), the Uber Class did not support Parameter Abstraction. Developers using versions below _v0.8.0_ will need to provide query string payloads to the Uber Class using the `parameters` keyword.
 
 #### Example
 ```python
-# Uber class example
+# Uber class example for version prior to v0.8.0
 from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",

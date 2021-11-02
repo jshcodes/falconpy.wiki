@@ -61,6 +61,6 @@
 * __CrowdStrike SDKs__
     + [FalconPy](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - Go
-    + [psFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
+    + [PSFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
 
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/csfalcon.png)

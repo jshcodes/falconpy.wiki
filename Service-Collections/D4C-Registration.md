@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the D4C Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -28,18 +28,19 @@ Return information about Azure account registration
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __ids__ | query | array (_string_) | SubscriptionIDs of accounts to select for this status operation. If this is empty then all accounts are returned. |
-| | __scan_type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Subscription ID(s). When empty, all accounts are returned. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __scan_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Type of scan to perform, `dry` or `full`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -55,7 +56,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -71,19 +72,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "scan-type": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMAzureAccount", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMAzureAccount", scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -98,27 +95,26 @@ Creates a new account in our system for a customer and generates a script for th
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Subscription ID. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure tenant ID. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_azure_account(body=BODY)
+response = falcon.create_azure_account(subscription_id="string", tenant_id="string")
 print(response)
 
 ```
@@ -126,17 +122,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.CreateCSPMAzureAccount(body=BODY)
+response = falcon.CreateCSPMAzureAccount(subscription_id="string", tenant_id="string")
 print(response)
 
 ```
@@ -144,14 +136,19 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "subscription_id": "string",
+            "tenant_id": "string"
+        }
+    ]
 }
 
 response = falcon.command("CreateCSPMAzureAccount", body=BODY)
@@ -169,17 +166,18 @@ Update an Azure service account in our system by with the user-created client_id
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | ClientID to use for the Service Principal associated with the customer's Azure account |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Client ID to use for the Service Principal associated with the registered Azure account. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -193,7 +191,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -207,17 +205,13 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "id": "string"
-}
-
-response = falcon.command("UpdateCSPMAzureAccountClientID", parameters=PARAMS)
+response = falcon.command("UpdateCSPMAzureAccountClientID", id="string")
 print(response)
 
 ```
@@ -231,14 +225,15 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -252,7 +247,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -266,7 +261,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -287,14 +282,15 @@ Return a script for customer to run in their cloud environment to grant us acces
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -308,7 +304,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -322,7 +318,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -343,18 +339,19 @@ Returns information about the current status of an GCP account.
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| | __scan_type__ | query | _string_ | Type of scan, dry or full, to perform on selected accounts |
-| | __ids__ | query | array (_string_) | Parent IDs of accounts |
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Parent ID(s). When empty, all accounts are returned. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __scan_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Type of scan to perform, `dry` or `full`. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -370,7 +367,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -386,19 +383,15 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "scan-type": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMCGPAccount", parameters=PARAMS, ids=id_list)
+response = falcon.command("GetCSPMCGPAccount", scan_type="string", ids=id_list)
 print(response)
 
 ```
@@ -413,27 +406,25 @@ Creates a new account in our system for a customer and generates a new service a
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-| Required | Name  | Type  | Datatype | Description |
-| :---: | :---- | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Datatype | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __parent_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP Parent ID. |
+
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.create_gcp_account(body=BODY)
+response = falcon.create_gcp_account(parent_id="string")
 print(response)
 
 ```
@@ -441,17 +432,13 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
-response = falcon.CreateCSPMGCPAccount(body=BODY)
+response = falcon.CreateCSPMGCPAccount(parent_id="string")
 print(response)
 
 ```
@@ -459,14 +446,18 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
 BODY = {
-    "Body Payload": "See body description above"
+    "resources": [
+        {
+            "parent_id": "string"
+        }
+    ]
 }
 
 response = falcon.command("CreateCSPMGCPAccount", body=BODY)
@@ -483,14 +474,15 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### Content-Type
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments are accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -504,7 +496,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -518,7 +510,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
@@ -530,7 +522,7 @@ print(response)
 ```
 
 ### GetCSPMGCPUserScripts
-Return a script for customer to run in their cloud environment to grant us access to their GCP environment
+Return a script for customer to run in their cloud environment to grant us access to their GCP environment.
 
 #### PEP8 method name
 *get_gcp_user_scripts*
@@ -539,14 +531,15 @@ Return a script for customer to run in their cloud environment to grant us acces
 - Consumes: _application/json_
 - Produces: _application/json_
 
-#### Parameters
-No parameters
+#### Keyword Arguments
+No keywords or arguments are accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -560,7 +553,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
 falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
@@ -574,7 +567,7 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy.api_complete import APIHarness
+from falconpy import APIHarness
 
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"

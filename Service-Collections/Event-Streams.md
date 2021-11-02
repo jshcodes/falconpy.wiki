@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Event Streams service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -24,10 +24,10 @@ Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAut
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name of the action to perform. The only allowed value is `refresh_active_stream_session`. Defaults to this value if not present. |
-| __appId__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
-| __partition__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | path | _integer_ | Partition to request data for. If you are using the Service Class, this will default to `0` when not specified. |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name of the action to perform. The only allowed value is `refresh_active_stream_session`. Defaults to this value if not present when using the Service Class. |
+| __app_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). <BR/><BR/>Will also accept the keyword `appId` to specify this value. |
+| __partition__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | path | _integer_ | Partition to request data for. If you are using the Service Class, this will default to `0` when not specified. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -43,7 +43,7 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
 PARTITION = 0   #Refresh the partition we are working with
 
 response = falcon.refresh_active_stream(action_name="string",
-                                        appId="string",
+                                        app_id="string",
                                         partition=PARTITION
                                         )
 print(response)
@@ -62,7 +62,7 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
 PARTITION = 0   #Refresh the partition we are working with
 
 response = falcon.refreshActiveStreamSession(action_name="string",
-                                             appId="string",
+                                             app_id="string",
                                              partition=PARTITION
                                              )
 print(response)
@@ -78,14 +78,10 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {              # You can also pass action_name here
-    "appId": "string"   # instead of using the keyword argument
-}
-
 PARTITION = 0   #Refresh the partition we are working with
 
 response = falcon.command("refreshActiveStreamSession",
-                          parameters=PARAMS,
+                          app_id="string",
                           partition=PARTITION,
                           action_name="string"
                           )
@@ -106,9 +102,9 @@ Discover all event streams in your environment
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __appId__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). |
-| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Format for streaming events.<BR/><BR/>Valid values: `json`, `flatjson` |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="85"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __app_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). <BR/><BR/>Will also accept the keyword `appId` to specify this value. |
+| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Format for streaming events.<BR/><BR/>Valid values: `json`, `flatjson` |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-greenn)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -121,7 +117,7 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-response = falcon.list_available_streams(appId="string", format="string")
+response = falcon.list_available_streams(app_id="string", format="string")
 print(response)
 
 ```
@@ -135,7 +131,7 @@ falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
                       client_secret="API_CLIENT_SECRET_HERE"
                       )
 
-response = falcon.listAvailableStreamsOAuth2(appId="string", format="string")
+response = falcon.listAvailableStreamsOAuth2(app_id="string", format="string")
 print(response)
 
 ```
@@ -149,12 +145,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "appId": "string",
-    "format": "string"
-}
-
-response = falcon.command("listAvailableStreamsOAuth2", parameters=PARAMS)
+response = falcon.command("listAvailableStreamsOAuth2", app_id="string", format="string")
 print(response)
 
 ```
