@@ -2,6 +2,8 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # API Operations Overview
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
+
 Throughout this repository, we frequently make references to _Operations_ or _Operation IDs_. The usage of these terms is specific with regards to FalconPy and originates from the contents of the CrowdStrike API swagger, which the library is based on.
 
 ## Operation
@@ -15,26 +17,30 @@ All operations within all API service collections have a unique string identifie
 + Operation IDs are used to define the operation within this wiki, and to detail how it can be properly used.
 + Operation IDs can be used as methods within Service Classes. This is referred to as [_Operation ID Syntax_](#Operation-ID-Syntax).
 + Operation IDs are used to tell the Uber Class's `command` method which operation to perform. This can be provided as the first argument to the method, or as the keyword _action_.<BR/>
-    __Examples__
+    __Example:__
+    These two statements are functionally the same.
     ```python
-    from falconpy.api_complete import APIHarness
+    from falconpy import APIHarness
 
     falcon = APIHarness(client_id="CLIENT_ID_HERE",
                         client_secret="CLIENT_SECRET_HERE"
                         )
 
+    # This example passes the operation ID as an positional argument
     result = falcon.command("QueryDetects")
     ```
 
     ```python
-    from falconpy.api_complete import APIHarness
+    from falconpy import APIHarness
 
     falcon = APIHarness(client_id="CLIENT_ID_HERE",
                         client_secret="CLIENT_SECRET_HERE"
                         )
 
+    # This example passes the operation ID as a keyword argument
     result = falcon.command(action="QueryDetects")
     ```
+> This is the __only__ accepted positional argument when using the Uber class. Check individual service collection documentation for details regarding accepted arguments and keywords for each available method.
 
 ## Operation ID Syntax
 The FalconPy library, documentation and samples follow PEP8 syntax wherever possible, but depending on individual developer requirements, PEP8 syntax may not be necessary (or desired). An additional option within Service Classes, `Operation ID Syntax`, allows developers to use operation IDs to specify API operations similar to the Uber class. 
@@ -46,7 +52,7 @@ While the syntax differs slightly, there is no functional difference between PEP
 
 #### PEP8 Syntax
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
 falcon = Hosts(client_id="CLIENT_ID_HERE",
                client_secret="CLIENT_SECRET_HERE"
@@ -58,7 +64,7 @@ print(result)
 
 #### Operation ID Syntax
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
 falcon = Hosts(client_id="CLIENT_ID_HERE",
                client_secret="CLIENT_SECRET_HERE"
