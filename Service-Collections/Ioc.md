@@ -30,7 +30,7 @@ Get Combined for Indicators.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an `after` token. On subsequent requests, provide the `after` token from the previous response to continue from that place in the results. To access more than 10k indicators, use the `after` parameter instead of `offset`. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted filter that should be used to limit the results. |
@@ -114,7 +114,7 @@ Get Indicators by ids.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ids of the Indicators to retrieve. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -180,7 +180,7 @@ Create Indicators.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Default action for IOC. |
 | __applied_globally__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating this IOC is applied globally. |
@@ -332,7 +332,7 @@ Delete Indicators by ids or a filter.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted filter that should be used to delete indicators in bulk. If both `filter` and `ids` are provided, then `filter` takes precedence and `ids` is ignored. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ids of the Indicators to delete. If both `filter` and `ids` are provided, then `filter` takes precedence and `ids` is ignored. |
@@ -403,7 +403,7 @@ Update Indicators.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Default action for IOC. |
 | __applied_globally__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating this IOC is applied globally. |
@@ -571,7 +571,7 @@ Search for Indicators.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an `after` token. On subsequent requests, provide the `after` token from the previous response to continue from that place in the results. To access more than 10k indicators, use the `after` parameter instead of `offset`. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted filter that should be used to limit the results. |
@@ -651,7 +651,7 @@ Number of hosts in your customer account that have observed a given custom IOC
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -712,7 +712,7 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -788,7 +788,7 @@ Search for processes associated with a custom IOC
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -867,7 +867,7 @@ For the provided ProcessID retrieve the process details
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ProcessID for the running process you want to lookup. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |

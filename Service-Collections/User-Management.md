@@ -32,7 +32,7 @@ Get info about a role
 - Produces: _application/json_
     
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ or _list of strings_ | ID of a role. Find a role ID from [GetAvailableRoleIds](#getavailableroleids) or [GetUserRoleIds](#getuserroleids). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -98,7 +98,7 @@ Assign one or more roles to a user
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Role ID(s) of the role you want to assign. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -171,7 +171,7 @@ Revoke one or more roles from a user
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more role IDs to revoke. Find a role's ID using [GetAvailableRoleIds](#getavailableroleids). |
@@ -295,7 +295,7 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | ID of a user. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). |
@@ -355,7 +355,7 @@ Get info about a user
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a user. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). |
@@ -421,7 +421,7 @@ Create a new user. After creating a user, assign one or more roles with [GrantUs
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="350"> | body | _string_ | Attributes for this user. `uid` (required) is the user's email address, which is their username in Falcon.  Optional attributes:  <ul><li>`firstName`</li><li>`lastName`</li><li>`password`</li></ul>  As a best practice, we recommend omitting `password`. If single sign-on is enabled for your customer account, the `password` attribute is ignored. If single sign-on is not enabled, we send a user activation request to their email address when you create the user with no `password`. The user should use the activation email to set their own password. |
 | __first_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | First name of the user. (Can also use the keyword firstName.) |
@@ -497,7 +497,7 @@ Delete a user permanently
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | ID of a user. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). |
@@ -557,7 +557,7 @@ Modify an existing user's first or last name
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _string_ | Full body payload in JSON format. |
 | __first_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | First name of the user. (Can also use the keyword firstName.) |
@@ -742,7 +742,7 @@ Get a user's ID by providing a username (usually an email address)
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __uid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _string_ or _list of strings_ | List of User names to retrieve. |

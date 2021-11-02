@@ -22,7 +22,7 @@ Retrieve scheduled reports for the provided report IDs.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The scheduled_report id to get details about. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -88,7 +88,7 @@ Find all report IDs matching the query with filter
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL](Falcon-Query-Language) query specifying the filter parameters.<BR/><BR/>Filter term criteria:<ul><li>type</li><li>trigger_reference</li><li>recipients</li><li>user_uuid</li><li>cid</li><li>trigger_params.metadata</li></ul>Filter range criteria:<ul><li>created_on</li><li>modified_on; use any common date format, such as '2010-05-15T14:55:21.892315096Z'</li></ul> |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Number of ids to return. |

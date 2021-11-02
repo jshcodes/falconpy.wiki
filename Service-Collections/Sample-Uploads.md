@@ -22,7 +22,7 @@ Retrieves the file associated with the given ID (SHA256)
 - Produces: _application/octet-stream_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The file SHA256. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -92,7 +92,7 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | formData | _string_ | A descriptive comment to identify the file for other users. |
 | __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="110"> | formData | _file_ | Content of the uploaded sample in binary format. Max file size: 256 MB.  Accepted file formats: <ul><li>Portable executables: `.exe`, `.scr`, `.pif`, `.dll`, `.com`, `.cpl`, etc.</li><li> Office documents: `.doc`, `.docx`, `.ppt`, `.pps`, `.pptx`, `.ppsx`, `.xls`, `.xlsx`, `.rtf`, `.pub` </li><li> PDF </li><li> APK </li><li> Executable JAR </li><li> Windows script component: `.sct` </li><li> Windows shortcut: `.lnk` </li><li> Windows help: `.chm` </li><li> HTML application: `.hta` </li><li> Windows script file: `.wsf` </li><li> Javascript: `.js` </li><li> Visual Basic: `.vbs`,  `.vbe` </li><li> Shockwave Flash: `.swf` </li><li> Perl: `.pl` </li><li> Powershell: `.ps1`, `.psd1`, `.psm1` </li><li> Scalable vector graphics: `.svg` </li><li> Python: `.py` </li><li> Linux ELF executables </li><li> Email files: MIME RFC 822 `.eml`, Outlook `.msg`.</li></ul> |
@@ -179,7 +179,7 @@ Removes a sample, including file, meta and submissions from the collection
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The file SHA256 of the file to delete. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |

@@ -31,7 +31,7 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
 | __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands) for a complete listing of available commands. |
@@ -171,7 +171,7 @@ Get status of an executed RTR administrator command on a single host.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __cloud_request_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Request ID of the executed command to query. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -234,7 +234,7 @@ Execute a RTR administrator command on a single host.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _string_ | Full body payload in JSON format. |
 | __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands-1) for a complete listing of available commands. |
@@ -355,7 +355,7 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -422,7 +422,7 @@ Upload a new put-file to use for the RTR `put` command.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __comments_for_audit_log__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | A descriptive comment for the audit log. |
 | __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="110"> | formData | _file_ | Full formData payload in JSON format. |
@@ -504,7 +504,7 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -569,7 +569,7 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -635,7 +635,7 @@ Upload a new custom-script to use for the RTR `runscript` command.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __comments_for_audit_log__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | A descriptive comment for the audit log. |
 | __content__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | The text contents you want to use for the script. Takes place of a file upload. |
@@ -733,7 +733,7 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | File IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -799,7 +799,7 @@ Upload a new scripts to replace an existing one.
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __comments_for_audit_log__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | A descriptive comment for the audit log. |
 | __content__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | The text contents you want to use for the script. Takes place of a file upload. |
@@ -900,7 +900,7 @@ Get a list of put-file ID's that are available to the user for the `put` command
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results.<BR/><BR/>`user_id` can accept a special value ‘@me’ which will restrict results to records with current user’s ID. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
@@ -975,7 +975,7 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results.<BR/><BR/>`user_id` can accept a special value ‘@me’ which will restrict results to records with current user’s ID. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |

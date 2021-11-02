@@ -7,7 +7,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[QueryAWSAccounts](#queryawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts](#queryawsaccounts)</td></tr></table> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| <table><tr><td colspan='2'>__[QueryAWSAccounts](#queryawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts](#queryawsaccounts)</td></tr></table> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
 | <table><tr><td colspan='2'>__[GetAWSSettings](#getawssettings)__</td></tr><tr><td>PEP 8</td><td>[get_aws_settings](#getawssettings)</td></tr></table> | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
 | <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Retrieve a set of AWS Accounts by specifying their IDs |
 | <table><tr><td colspan='2'>__[ProvisionAWSAccounts](#provisionawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[provision_aws_accounts](#provisionawsaccounts)</td></tr></table> | Provision AWS Accounts by specifying details about the accounts to provision |
@@ -15,11 +15,11 @@
 | <table><tr><td colspan='2'>__[UpdateAWSAccounts](#updateawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[update_aws_accounts](#updateawsaccounts)</td></tr></table> | Update AWS Accounts by specifying the ID of the account and details to update |
 | <table><tr><td colspan='2'>__[CreateOrUpdateAWSSettings](#createorupdateawssettings)__</td></tr><tr><td>PEP 8</td><td>[create_or_update_aws_settings](#createorupdateawssettings)</td></tr></table> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <table><tr><td colspan='2'>__[VerifyAWSAccountAccess](#verifyawsaccountaccess)__</td></tr><tr><td>PEP 8</td><td>[verify_aws_account_access](#verifyawsaccountaccess)</td></tr></table> | Performs an Access Verification check on the specified AWS Account IDs |
-| <table><tr><td colspan='2'>__[QueryAWSAccountsForIDs](#queryawsaccountsforids)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts_for_ids](#queryawsaccountsforids)</td></tr></table> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+| <table><tr><td colspan='2'>__[QueryAWSAccountsForIDs](#queryawsaccountsforids)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts_for_ids](#queryawsaccountsforids)</td></tr></table> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 
 
 ### QueryAWSAccounts
-Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
+Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
 
 #### PEP8 method name
 *query_aws_accounts*
@@ -29,7 +29,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
@@ -162,7 +162,7 @@ Retrieve a set of AWS Accounts by specifying their IDs
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to retrieve details. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -228,7 +228,7 @@ Provision AWS Accounts by specifying details about the accounts to provision
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="180"> | body | _string_ | Full BODY payload in JSON format. |
 | __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
@@ -326,7 +326,7 @@ Delete a set of AWS Accounts by specifying their IDs
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to remove |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -392,7 +392,7 @@ Update AWS Accounts by specifying the ID of the account and details to update
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full BODY payload in JSON format. |
 | __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
@@ -486,7 +486,7 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _string_ | Full BODY payload in JSON format. |
 | __cloudtrail_bucket_owner_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS IAM IAD for Cloudtrail bucket owner. (ARN format) |
@@ -560,7 +560,7 @@ Performs an Access Verification check on the specified AWS Account IDs
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of accounts to verify access on. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
@@ -616,7 +616,7 @@ print(response)
 ```
 
 ### QueryAWSAccountsForIDs
-Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
+Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
 
 #### PEP8 method name
 *query_aws_accounts_for_ids*
@@ -626,7 +626,7 @@ Search for provisioned AWS Accounts by providing an FQL filter and paging detail
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-500]. Defaults to 100. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |

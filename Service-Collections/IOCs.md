@@ -31,7 +31,7 @@ Number of hosts in your customer account that have observed a given custom IOC
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -160,7 +160,7 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -253,7 +253,7 @@ Search for processes associated with a custom IOC
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The type of the indicator.<BR/><BR/>Valid types include:<ul><li>sha256: A hex-encoded sha256 hash string.<BR/>Length - min: 64, max: 64.</li><li>md5: A hex-encoded md5 hash string.<BR/>Length - min 32, max: 32.</li><li>domain: A domain name.<BR/>Length - min: 1, max: 200.</li><li>ipv4: An IPv4 address.<BR/>Must be a valid IP address.</li><li>ipv6: An IPv6 address.<BR/>Must be a valid IP address.</li></ul> |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The string representation of the indicator. |
@@ -332,7 +332,7 @@ For the provided ProcessID retrieve the process details
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service | Uber | Type  | Datatype | Description |
+| Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ProcessID for the running process you want to lookup. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |

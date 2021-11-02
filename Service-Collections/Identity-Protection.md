@@ -21,7 +21,7 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  | Uber | Type  | Datatype | Description |
+| Name | Service  | Uber | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full BODY payload in JSON format. |
 | __query__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | JSON-similar formatted query to perform. |

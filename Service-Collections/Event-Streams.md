@@ -22,7 +22,7 @@ Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAut
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name of the action to perform. The only allowed value is `refresh_active_stream_session`. Defaults to this value if not present when using the Service Class. |
 | __app_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). <BR/><BR/>Will also accept the keyword `appId` to specify this value. |
@@ -100,7 +100,7 @@ Discover all event streams in your environment
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Datatype | Description |
+| Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __app_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Label that identifies your connection.<BR/><BR/>Max: 32 alphanumeric characters (a-z, A-Z, 0-9). <BR/><BR/>Will also accept the keyword `appId` to specify this value. |
 | __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Format for streaming events.<BR/><BR/>Valid values: `json`, `flatjson` |
