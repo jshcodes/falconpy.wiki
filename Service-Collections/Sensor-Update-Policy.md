@@ -1242,14 +1242,12 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": integer,
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("querySensorUpdatePolicies", parameters=PARAMS)
+response = falcon.command("querySensorUpdatePolicies",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```

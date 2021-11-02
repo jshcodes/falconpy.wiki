@@ -228,13 +228,6 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string"
-}
-
 response = falcon.command("QueryDevicesByFilter",
                           offset=integer,
                           limit=integer,
@@ -311,13 +304,6 @@ from falconpy import APIHarness
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
-
-PARAMS = {
-    "offset": "string",
-    "limit": integer,
-    "sort": "string",
-    "filter": "string"
-}
 
 response = falcon.command("QueryDevicesByFilterScroll",
                           offset="string",
@@ -538,13 +524,6 @@ from falconpy import APIHarness
 falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
-
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string"
-}
 
 response = falcon.command("QueryHiddenDevices",
                           offset=integer,
