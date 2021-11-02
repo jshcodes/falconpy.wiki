@@ -368,14 +368,12 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "filter": "string",
-    "offset": "string",
-    "limit": integer,
-    "sort": "string"
-}
-
-response = falcon.command("QuerySubmissionsMixin0", parameters=PARAMS)
+response = falcon.command("QuerySubmissionsMixin0",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 
 ```
