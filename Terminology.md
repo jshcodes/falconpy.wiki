@@ -2,12 +2,15 @@
 ![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)
 
 # Glossary of Terms
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
+
 The following definitions are utilized for terms used throughout this repository.
 
 | Term | Definition |
 | :--- | :--- |
 | Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with `action` parameters potentially found in body and parameter [payloads](Payload-Handling). |
-| Base URL | The base address used for API requests.<BR/><BR/>_**Example**: https://api.crowdstrike.com_ |
+| Base URL | The base address used for API requests.<BR/><BR/>_**Examples**: US1 or https://api.crowdstrike.com_<BR/><BR/>FalconPy supports the following CrowdStrike Base URLs:<ul><li>US1 - https://api.crowdstrike.com</li><li>US2 - https://api.us-2.crowdstrike.com</li><li>EU1 - https://api.eu-1.crowdstrike.com</li><li>USGOV1 - https://api.laggar.gcw.crowdstrike.com</li></ul> |
+| Body Payload Abstraction | Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods. |
 | Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
 | Class | In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small> |
 | Endpoint | A URL target used to perform a specific API operation. |
@@ -27,6 +30,7 @@ The following definitions are utilized for terms used throughout this repository
 | Operation ID syntax | FalconPy-specific term for using Operation IDs as the method names within Service Classes for calls that interact with the CrowdStrike API. |
 | Package | Generic reference to the installation bundle for the FalconPy library. |
 | Package Index | Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/), the Python Package Index. |
+| Parameter Abstraction | Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods. |
 | Payload | In computing and telecommunications, the payload is the part of transmitted data that is the actual intended message. Headers and metadata are sent only to enable payload delivery. <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Payload_(computing)))_</small> <BR/><BR/>More detail regarding payload types and how they are handled can be found [here](Payload-Handling).|
 | PEP 8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP 8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
 | PEP 257 | <u>_Python Enhancement Proposal **#257**_</u><BR/>A commonly referenced Python enhancement proposal that governs the semantics and conventions associated with Python docstrings used within this library. <BR/><BR/>More details about PEP 257 can be found [here](https://www.python.org/dev/peps/pep-0257/). |
