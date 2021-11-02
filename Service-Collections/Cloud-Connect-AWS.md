@@ -105,7 +105,8 @@ Retrieve a set of Global Settings which are applicable to all provisioned AWS ac
 - Produces: _application/json_
 
 #### Keyword Arguments
-No parameters
+No keywords or arguments accepted.
+
 #### Usage
 
 ##### Service class example (PEP8 syntax)
