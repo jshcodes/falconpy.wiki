@@ -316,7 +316,7 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Datatype | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Identifier(s) of the MalQuery request. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Identifier of the MalQuery request. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -330,9 +330,7 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.get_request(ids=id_list)
+response = falcon.get_request(ids="string")
 print(response)
 
 ```
@@ -346,9 +344,7 @@ falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
                   client_secret="API_CLIENT_SECRET_HERE"
                   )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.GetMalQueryRequestV1(ids=id_list)
+response = falcon.GetMalQueryRequestV1(ids="string")
 print(response)
 
 ```
@@ -362,9 +358,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
-response = falcon.command("GetMalQueryRequestV1", ids=id_list)
+response = falcon.command("GetMalQueryRequestV1", ids="string")
 print(response)
 
 ```
