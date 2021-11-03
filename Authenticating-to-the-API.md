@@ -17,6 +17,7 @@ FalconPy is designed to make authentication and token management easy and suppor
 
 ## Direct Authentication
 As of [version 0.6.2](../releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
+
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
@@ -79,6 +80,7 @@ print(response)
 
 ## Object Authentication
 `Object Authentication` allows you to authenticate to the API, and then pass the returned authentication object to other Service Classes, allowing developers to easily authenticate to multiple API service collections with the same token.
+
 + Object Authentication is only supported in __Service Classes__.
 
 ### Example (Cloud Connect AWS and Detects)
@@ -107,6 +109,7 @@ print(falcon_detects.query_detects())
 ## Legacy Authentication
 Prior to [version 0.4.0](../releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
+
 + Legacy Authentication is only supported in __Service Classes__.
 + This method of authentication **does not** support automatic token refresh.
 + This method of authentication __cannot__ automatically authenticate your first request.
