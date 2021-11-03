@@ -10,6 +10,7 @@ removing duplicative code and allowing developers to focus on just the logic of 
 
 ## SDK Contents
 This SDK provides two distinct methods for interacting with the CrowdStrike Falcon OAuth2 API.
+
 + [Service classes](Basic-Service-Class-usage), representing a single service collection, with methods defined for every available operation within that specific service collection.
 + The [Uber class](Basic-Uber-Class-usage), which provides a single harness for interacting with the entire API, covering [every available operation](All-Operations) within every [service collection](Operations-by-Collection).
 
@@ -75,6 +76,7 @@ More details regarding installation can be found at [Installation, Upgrades and 
 The following two examples show interaction with the Cloud Connect AWS service collection using the service class and the uber class.
 For more detailed examples, please review the service collection wiki pages and the [Samples Collection](../tree/main/samples).
 If you still have questions, feel free to reach out to us on the [discussion board](../discussions).
+
 + [Basic Service Class usage](Basic-Service-Class-Usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
 - [Samples Collection](../tree/main/samples)
@@ -84,6 +86,7 @@ FalconPy supports multiple [configuration options](Environment-Configuration) to
 
 ## Advanced topics
 More advanced details regarding FalconPy usage and functionality can be found in the following pages.
+
 + [API Operations Overview](Operations)
 + [Authentication](Authenticating-to-the-API)
 + [Glossary of Terms](Terminology)
