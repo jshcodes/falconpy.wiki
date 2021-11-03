@@ -19,49 +19,49 @@ There are currently 43 service classes defined that provide an interface to indi
 
 | Service Collection | Purpose |
 | :--- | :--- |
-| [cloud_connect_aws](cloud-connect-aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
-| [cspm_registration](cspm-registration) | CrowdStrike Falcon Horizon API |
-| [custom_ioa](custom-ioa) | CrowdStrike Custom Indicators of Attack API |
-| [d4c_registration](d4c-registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
-| [detects](detects) | CrowdStrike Detections API |
-| [device_control_policies](device-control-policies) | CrowdStrike Device Control API |
-| [event_streams](event-streams) | CrowdStrike Event Streams API |
-| [falcon_complete_dashboard](falcon-complete-dashboard) | CrowdStrike Falcon Complete Dashboard API |
-| [falcon_container](falcon-container) | CrowdStrike Falcon Container API |
-| [falconx_sandbox](falconx-sandbox) | CrowdStrike Falcon Sandbox API |
-| [firewall_management](firewall-management) | CrowdStrike Firewall Management API |
-| [firewall_policies](firewall-policies) | CrowdStrike Firewall Policy Management API |
-| [host_group](host-group) | CrowdStrike Host Groups API |
-| [hosts](hosts) | CrowdStrike Hosts API |
-| [identity_protection](identity-protection) | CrowdStrike Identity Protection API |
-| [incidents](incidents) | CrowdStrike Incidents and Detection Monitoring API |
-| [installation_tokens](installation-tokens) | CrowdStrike Installation Token API |
-| [intel](intel) | CrowdStrike Threat Intel API |
-| [ioa_exclusions](ioa-exclusions) | CrowdStrike Indicators of Attack Exclusions API |
-| [ioc](ioc) | CrowdStrike Custom Indicators of Compromise API |
-| [iocs](iocs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Custom Indicators of Compromise API |
-| [kubernetes_protection](kubernetes-protection) | CrowdStrike Kubernetes Protection API |
-| [malquery](malquery) | CrowdStrike Malquery API |
-| [ml_exclusions](ml-exclusions) | CrowdStrike ML Exclusions API |
-| [mssp](mssp) | CrowdStrike Falcon Flight Control API |
-| [oauth2](oauth2) | CrowdStrike OAuth2 Token API |
-| [overwatch_dashboard](overwatch-dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
-| [prevention_policy](prevention-policy) | CrowdStrike Prevention Policy API |
-| [quarantine](quarantine) | CrowdStrike Quarantine API |
-| [quick_scan](quick-scan) | CrowdStrike Quick Scan API |
-| [real_time_response_admin](real-time-response-admin) | CrowdStrike Real Time Response (RTR) Administration API |
-| [real_time_response](real-time-response) | CrowdStrike Real Time Response (RTR) API |
-| [recon](recon) | CrowdStrike Recon API |
-| [report_executions](report-executions) | CrowdStrike Report Executions API |
-| [response_policies](response-policies) | CrowdStrike Real Time Response Policies API |
-| [sample_uploads](sample-uploads) | CrowdStrike Sample Uploads API |
-| [scheduled_reports](scheduled-reports) | CrowdStrike Scheduled Reports API |
-| [sensor_download](sensor-download) | CrowdStrike Sensor Download API |
-| [sensor_update_policy](sensor-update-policy) | CrowdStrike Sensor Policy Management API |
-| [sensor_visibility_exclusions](sensor-visibility-exclusions) | CrowdStrike Sensor Visibility Exclusions API |
-| [spotlight_vulnerabilities](spotlight-vulnerabilities) | CrowdStrike Spotlight API |
-| [user_management](user-management) | CrowdStrike User and Roles API |
-| [zero_trust_assessment](zero-trust-assessment) | CrowdStrike Zero Trust Assessment API |
+| [CloudConnectAWS](Cloud-Connect-Aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
+| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon API |
+| [CustomIOA](Custom-IOA) | CrowdStrike Custom Indicators of Attack API |
+| [D4CRegistration](D4C-Registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
+| [Detects](Detects) | CrowdStrike Detections API |
+| [DeviceControlPolicies](device-control-policies) | CrowdStrike Device Control API |
+| [EventStreams](Event-Streams) | CrowdStrike Event Streams API |
+| [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard API |
+| [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container API |
+| [FalconxSandbox](Falconx-Sandbox) | CrowdStrike Falcon Sandbox API |
+| [FirewallManagement](Firewall-Management) | CrowdStrike Firewall Management API |
+| [FirewallPolicies](Firewall-Policies) | CrowdStrike Firewall Policy Management API |
+| [HostGroup](Host-Group) | CrowdStrike Host Groups API |
+| [Hosts](Hosts) | CrowdStrike Hosts API |
+| [IdentityProtection](Identity-Protection) | CrowdStrike Identity Protection API |
+| [Incidents](Incidents) | CrowdStrike Incidents and Detection Monitoring API |
+| [InstallationTokens](Installation-Tokens) | CrowdStrike Installation Token API |
+| [Intel](Intel) | CrowdStrike Threat Intel API |
+| [IOAExclusions](IOA-Exclusions) | CrowdStrike Indicators of Attack Exclusions API |
+| [IOC](IOC) | CrowdStrike Custom Indicators of Compromise API |
+| [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Custom Indicators of Compromise API |
+| [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Kubernetes Protection API |
+| [MalQuery](MalQuery) | CrowdStrike Malquery API |
+| [MLExclusions](Ml-Exclusions) | CrowdStrike ML Exclusions API |
+| [MSSP](MSSP) | CrowdStrike Falcon Flight Control API |
+| [OAuth2](OAuth2) | CrowdStrike OAuth2 Token API |
+| [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
+| [PreventionPolicy](Prevention-Policy) | CrowdStrike Prevention Policy API |
+| [Quarantine](Quarantine) | CrowdStrike Quarantine API |
+| [QuickScan](Quick-Scan) | CrowdStrike Quick Scan API |
+| [RealTimeResponseAdmin](Real-Time-Response-Admin) | CrowdStrike Real Time Response (RTR) Administration API |
+| [RealTimeResponse](Real-Time-Response) | CrowdStrike Real Time Response (RTR) API |
+| [Recon](Recon) | CrowdStrike Recon API |
+| [ReportExecutions](Report-Executions) | CrowdStrike Report Executions API |
+| [ResponsePolicies](Response-Policies) | CrowdStrike Real Time Response Policies API |
+| [SampleUploads](Sample-Uploads) | CrowdStrike Sample Uploads API |
+| [ScheduledReports](Scheduled-Reports) | CrowdStrike Scheduled Reports API |
+| [SensorDownload](Sensor-Download) | CrowdStrike Sensor Download API |
+| [SensorUpdatePolicy](Sensor-Update-Policy) | CrowdStrike Sensor Policy Management API |
+| [SensorVisibilityExclusions](Sensor-Visibility-Exclusions) | CrowdStrike Sensor Visibility Exclusions API |
+| [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Spotlight API |
+| [UserManagement](User-Management) | CrowdStrike User and Roles API |
+| [ZeroTrustAssessment](Zero-Trust-Assessment) | CrowdStrike Zero Trust Assessment API |
 
 ## Installation
 ![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)
