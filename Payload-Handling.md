@@ -5,6 +5,7 @@
 ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
+
 + [Body](#Body-payloads)
     - [Body Payload Abstraction](#Body-Payload-Abstraction)
 + [Query string](#Query-string-payloads)
