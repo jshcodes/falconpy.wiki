@@ -41,6 +41,7 @@ As an example, `platform_name:'windows'` would filter on hosts where the attribu
 equal to _windows_.
 
 FQL supports the following operators, although not all may make sense to the query you are trying to perform.
+
 | Operator | Meaning |
 | :---: | :----- |
 | `!` | Not equal to |
