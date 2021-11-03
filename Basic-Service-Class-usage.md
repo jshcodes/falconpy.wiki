@@ -10,6 +10,7 @@
 To make use of a Service Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
 
 Service Classes support multiple methods of authentication depending on the needs of your solution.
+
 + [Direct Authentication](#direct-authentication)
 + [Credential Authentication](#credential-authentication)
 + [Object Authentcation](#object-authentication)
