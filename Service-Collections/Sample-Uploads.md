@@ -7,9 +7,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetSampleV3](#getsamplev3)__</td></tr><tr><td>PEP 8</td><td>[get_sample](#getsamplev3)</td></tr></table> | Retrieves the file associated with the given ID (SHA256) |
+| <table><tr><td colspan='2'>__[GetSampleV3](#getsamplev3)__</td></tr><tr><td>PEP 8</td><td>[get_sample](#getsamplev3)</td></tr></table> | Retrieves the file associated with the given ID (SHA256). |
 | <table><tr><td colspan='2'>__[UploadSampleV3](#uploadsamplev3)__</td></tr><tr><td>PEP 8</td><td>[upload_sample](#uploadsamplev3)</td></tr></table> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
-| <table><tr><td colspan='2'>__[DeleteSampleV3](#deletesamplev3)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev3)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection |
+| <table><tr><td colspan='2'>__[DeleteSampleV3](#deletesamplev3)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev3)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection. |
 
 
 ### GetSampleV3
