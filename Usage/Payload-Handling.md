@@ -6,15 +6,15 @@
 
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
 
-+ [Body](#Body-payloads)
-    - [Body Payload Abstraction](#Body-Payload-Abstraction)
-+ [Query string](#Query-string-payloads)
-    - [Parameter Abstraction](#Parameter-Abstraction)
-+ [Form data](#Form-data-payloads)
-+ [File data](#File-data-payloads)
-    - [Raw file data](#Raw-file-data)
-    - [File arrays](#File-arrays)
-* [Headers](#Customizing-headers)
++ [Body](#body-payloads)
+    - [Body Payload Abstraction](#body-payload-abstraction)
++ [Query string](#query-string-payloads)
+    - [Parameter Abstraction](#parameter-abstraction)
++ [Form data](#form-data-payloads)
++ [File data](#file-data-payloads)
+    - [Raw file data](#raw-file-data)
+    - [File arrays](#file-arrays)
+* [Headers](#customizing-headers)
 
 ## Body payloads
 Body payloads are typically used for __PATCH__, __POST__, __PUT__ and __UPDATE__ operations, but this is not a hard restriction. They are either JSON formatted or binary depending on the endpoint.
