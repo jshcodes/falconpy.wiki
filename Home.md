@@ -19,7 +19,7 @@ There are currently 43 service classes defined that provide an interface to indi
 
 | Service Collection | Purpose |
 | :--- | :--- |
-| [CloudConnectAWS](https://github.com/CrowdStrike/falconpy/wiki/Service-Collections/Cloud-Connect-Aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
+| [CloudConnectAWS](https://github.com/CrowdStrike/falconpy/wiki/service-collections/Cloud-Connect-Aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
 | [CSPMRegistration](Service-Collections/CSPM-Registration) | CrowdStrike Falcon Horizon API |
 | [CustomIOA](Service-Collections/Custom-IOA) | CrowdStrike Custom Indicators of Attack API |
 | [D4CRegistration](Service-Collections/D4C-Registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
