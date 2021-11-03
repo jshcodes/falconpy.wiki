@@ -10,11 +10,11 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 
 | Name | Data type | Description |
 | :--- | :--- | :--- |
-| [`base_url`](#Base-URL) | String | The CrowdStrike base address target for API operations performed using this class.<BR/><BR/>Defaults to **_https://api.crowdstrike.com_**. |
-| [`proxy`](#Proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
-| [`ssl_verify`](#SSL-Verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
-| [`timeout`](#Timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
-| [`user_agent`](#User-Agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`.
+| [`base_url`](#base-url) | String | The CrowdStrike base address target for API operations performed using this class.<BR/><BR/>Defaults to **_https://api.crowdstrike.com_**. |
+| [`proxy`](#proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
+| [`ssl_verify`](#ssl-verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
+| [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
+| [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`.
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
