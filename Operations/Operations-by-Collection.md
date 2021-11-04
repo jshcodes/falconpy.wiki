@@ -8,7 +8,7 @@
 | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Event Streams](#event-streams) |
 | [Falcon Container](#falcon-container) | [Hosts](#hosts) | [Host Group](#host-group) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
 | [FalconX Sandbox](#falconx-sandbox) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection) |
-| [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [Ioc](#ioc) |
+| [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOC](#ioc) |
 | [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) | [MSSP (Flight Control)](#mssp-flight-control) |
 | [OAuth2](#oauth2) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Response Policies](#response-policies) |
 | [Sensor Update Policies](#sensor-update-policies) | [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions) | [Quarantine](#quarantine) |
