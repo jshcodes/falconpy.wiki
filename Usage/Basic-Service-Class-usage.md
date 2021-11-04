@@ -2,9 +2,9 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using Service Classes
-+ [Import and Authentication](#Import-and-Authentication)
-+ [Performing a request](#Performing-a-request)
-+ [API responses](#API-responses)
++ [Import and Authentication](#import-and-authentication)
++ [Performing a request](#performing-a-request)
++ [API responses](#api-responses)
 
 ## Import and Authentication
 To make use of a Service Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.

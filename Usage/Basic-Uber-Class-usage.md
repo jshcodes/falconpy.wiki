@@ -3,9 +3,9 @@
 
 # Using the Uber Class
 
-+ [Import and Authentication](#Import-and-Authentication)
-+ [The command method](#The-command-method)
-+ [API responses](#API-responses)
++ [Import and Authentication](#import-and-authentication)
++ [The command method](#the-command-method)
++ [API responses](#api-responses)
 
 ## Import and Authentication
 To make use of the Uber Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
@@ -80,6 +80,7 @@ The Uber Class leverages a single method to make calls to the CrowdStrike API. T
 
 ### Allowed arguments and keywords
 The command method accepts only one argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations#Operation-Ids). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
+
 | Keyword | Description |
 | :--- | :--- |
 | `action` | Operation ID to perform. Can be omitted if passed as the first argument to the method. |
