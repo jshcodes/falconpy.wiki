@@ -4,6 +4,8 @@
 # Welcome to the FalconPy SDK Wiki 
 This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Software Development Kit.
 
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+
 ## What is the FalconPy SDK for?
 The FalconPy SDK contains a collection of Python classes that abstract CrowdStrike Falcon OAuth2 API interaction, 
 removing duplicative code and allowing developers to focus on just the logic of their solution requirements. 
