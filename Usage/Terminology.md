@@ -10,7 +10,7 @@ The following definitions are utilized for terms used throughout this repository
 | :--- | :--- |
 | Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with `action` parameters potentially found in body and parameter [payloads](Payload-Handling). |
 | Base URL | The base address used for API requests.<BR/><BR/>_**Examples**: US1 or https://api.crowdstrike.com_<BR/><BR/>FalconPy supports the following CrowdStrike Base URLs:<ul><li>US1 - api.crowdstrike.com</li><li>US2 - api.us-2.crowdstrike.com</li><li>EU1 - api.eu-1.crowdstrike.com</li><li>USGOV1 - api.laggar.gcw.crowdstrike.com</li></ul> |
-| Body Payload Abstraction | Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about body payload abstraction can be found in the [Payload Handling](https://github.com/CrowdStrike/falconpy/wiki/Payload-Handling#Body-Payload-Abstraction) documentation. |
+| Body Payload Abstraction | Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about body payload abstraction can be found in the [Payload Handling](Payload-Handling#body-payload-abstraction) documentation. |
 | Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
 | Class | In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small> |
 | Endpoint | A URL target used to perform a specific API operation. |
@@ -22,7 +22,7 @@ The following definitions are utilized for terms used throughout this repository
 | IOA | Shorthand abbreviation for _Indicator of Attack_. |
 | IOC | Shorthand abbreviation for _Indicator of Compromise_. |
 | Instance | _**Context**: Instance of XYZ Service Class_<BR/><BR/>A single object, constructed or instantiated using a specific class definition. | 
-| Issue | A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](../discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](../issues/new/choose) you encounter. |
+| Issue | A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](https://github.com/CrowdStrike/falconpy/discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](https://github.com/CrowdStrike/falconpy/issues/new/choose) you encounter. |
 | Method | A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/><BR/>_**Examples**: query_detects, query_devices_by_filter_ |
 | ML | Shorthand abbreviation for _Machine Learning_. |
 | Operation | Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. <BR/><BR/>More detail regarding Operations can be found [here](Operations#Operations). |
@@ -30,7 +30,7 @@ The following definitions are utilized for terms used throughout this repository
 | Operation ID syntax | FalconPy-specific term for using Operation IDs as the method names within Service Classes for calls that interact with the CrowdStrike API. |
 | Package | Generic reference to the installation bundle for the FalconPy library. |
 | Package Index | Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/), the Python Package Index. |
-| Parameter Abstraction | Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about parameter abstraction can be found in the [Payload Handling](https://github.com/CrowdStrike/falconpy/wiki/Payload-Handling#Parameter-Abstraction) documentation. |
+| Parameter Abstraction | Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about parameter abstraction can be found in the [Payload Handling](Payload-Handling#parameter-abstraction) documentation. |
 | Payload | In computing and telecommunications, the payload is the part of transmitted data that is the actual intended message. Headers and metadata are sent only to enable payload delivery. <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Payload_(computing)))_</small> <BR/><BR/>More detail regarding payload types and how they are handled can be found [here](Payload-Handling).|
 | PEP 8 | <u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP 8 can be found [here](https://www.python.org/dev/peps/pep-0008/). |
 | PEP 257 | <u>_Python Enhancement Proposal **#257**_</u><BR/>A commonly referenced Python enhancement proposal that governs the semantics and conventions associated with Python docstrings used within this library. <BR/><BR/>More details about PEP 257 can be found [here](https://www.python.org/dev/peps/pep-0257/). |
@@ -46,4 +46,4 @@ The following definitions are utilized for terms used throughout this repository
 | ZTA | Shorthand abbreviation for _Zero Trust Assessment_. |
 
 ## Updates
-Is there a term referenced within this repository that you feel needs a definition?  Let us know by posting to our [discussion board](../discussions/categories/ideas)!
+Is there a term referenced within this repository that you feel needs a definition?  Let us know by posting to our [discussion board](https://github.com/CrowdStrike/falconpy/discussions/categories/ideas)!

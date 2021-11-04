@@ -16,7 +16,7 @@ FalconPy is designed to make authentication and token management easy and suppor
 > <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
 
 ## Direct Authentication
-As of [version 0.6.2](../releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
+As of [version 0.6.2](https://github.com/CrowdStrike/falconpy/releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
 
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
@@ -107,7 +107,7 @@ print(falcon_detects.query_detects())
 ```
 
 ## Legacy Authentication
-Prior to [version 0.4.0](../releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
+Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 
 + Legacy Authentication is only supported in __Service Classes__.
