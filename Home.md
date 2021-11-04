@@ -15,7 +15,7 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 + The [Uber class](Basic-Uber-Class-usage), which provides a single harness for interacting with the entire API, covering [every available operation](All-Operations) within every [service collection](Operations-by-Collection).
 
 ### Service Collections
-There are currently 43 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
+There are currently 44 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
 | Service Collection | Purpose |
 | :--- | :--- |
@@ -25,6 +25,7 @@ There are currently 43 service classes defined that provide an interface to indi
 | [D4CRegistration](D4C-Registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
 | [Detects](Detects) | CrowdStrike Detections API |
 | [DeviceControlPolicies](device-control-policies) | CrowdStrike Device Control API |
+| [Discover](Discover) | CrowdStrike Discover API |
 | [EventStreams](Event-Streams) | CrowdStrike Event Streams API |
 | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard API |
 | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container API |

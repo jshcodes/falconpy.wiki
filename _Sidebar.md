@@ -21,6 +21,7 @@
     + [D4C Registration](D4C-Registration)
     + [Detects](Detects)
     + [Device Control Policies](Device-Control-Policies)
+    + [Discover](Discover)
     + [Event Streams](Event-Streams)
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
