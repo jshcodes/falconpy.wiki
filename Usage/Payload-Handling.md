@@ -38,7 +38,7 @@ print(response)
 ```
 
 ### Body Payload Abstraction
-The Body Payload Abstraction feature was released for a limited number of Service Classes starting with [version 0.7.0](../releases/tag/v0.7.0), and was completed (e.g. available in all Service Classes) in [version 0.7.4](../releases/tag/v0.7.4). This feature allows developers to specify body payload parameters as keywords instead of crafting the necessary JSON dictionary to provide as the `body` keyword.
+The Body Payload Abstraction feature was released for a limited number of Service Classes starting with [version 0.7.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.7.0), and was completed (e.g. available in all Service Classes) in [version 0.7.4](https://github.com/CrowdStrike/falconpy/releases/tag/v0.7.4). This feature allows developers to specify body payload parameters as keywords instead of crafting the necessary JSON dictionary to provide as the `body` keyword.
 
 #### Example
 ```python
@@ -75,11 +75,11 @@ print(response)
 ```
 
 ### Parameter Abstraction
-The Parameter Abstraction feature was released for Service Classes in [version 0.5.4](../releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
+The Parameter Abstraction feature was released for Service Classes in [version 0.5.4](https://github.com/CrowdStrike/falconpy/releases/tag/v0.5.4). This functionality allows developers to specify query string parameters as keywords as opposed to crafting a JSON dictionary and then providing this newly created dictionary as the `parameters` keyword value.
 
 #### Example
 
-Available starting in [`v0.5.4`](../releases/tag/v0.5.4).
+Available starting in [`v0.5.4`](https://github.com/CrowdStrike/falconpy/releases/tag/v0.5.4).
 
 ```python
 from falconpy import SensorVisibilityExclusions

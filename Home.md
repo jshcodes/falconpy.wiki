@@ -77,8 +77,8 @@ More details regarding installation can be found at [Installation, Upgrades and 
 
 ## Basic usage
 The following two examples show interaction with the Cloud Connect AWS service collection using the service class and the uber class.
-For more detailed examples, please review the service collection wiki pages and the [Samples Collection](../tree/main/samples).
-If you still have questions, feel free to reach out to us on the [discussion board](../discussions).
+For more detailed examples, please review the service collection wiki pages and the [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples).
+If you still have questions, feel free to reach out to us on the [discussion board](https://github.com/CrowdStrike/falconpy/discussions).
 
 + [Basic Service Class usage](Basic-Service-Class-usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
@@ -90,7 +90,7 @@ FalconPy supports multiple [configuration options](Environment-Configuration) to
 ## Advanced topics
 More advanced details regarding FalconPy usage and functionality can be found in the following pages.
 
-+ [API Operations Overview](Operations/Operations.md)
++ [API Operations Overview](Operations-Overview)
 + [Authentication](Authenticating-to-the-API)
 + [Glossary of Terms](Terminology)
 + [Payload Handling](Payload-Handling)
