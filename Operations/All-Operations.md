@@ -8,9 +8,9 @@
 | Operation ID | Service Collection | Description |
 | :--- | :--- | :--- |
 | <a href='Quarantine#actionupdatecount' title='ActionUpdateCount'>ActionUpdateCount</a> | Quarantine | Returns count of potentially affected quarantined files for each action. |
-| <a href='MSSP-(Flight-Control)#addcidgroupmembers' title='addCIDGroupMembers'>addCIDGroupMembers</a> | MSSP (Flight Control) | Add new CID Group member. |
-| <a href='MSSP-(Flight-Control)#addrole' title='addRole'>addRole</a> | MSSP (Flight Control) | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
-| <a href='MSSP-(Flight-Control)#addusergroupmembers' title='addUserGroupMembers'>addUserGroupMembers</a> | MSSP (Flight Control) | Add new User Group member. Maximum 500 members allowed per User Group. |
+| <a href='MSSP#addcidgroupmembers' title='addCIDGroupMembers'>addCIDGroupMembers</a> | MSSP (Flight Control) | Add new CID Group member. |
+| <a href='MSSP#addrole' title='addRole'>addRole</a> | MSSP (Flight Control) | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
+| <a href='MSSP#addusergroupmembers' title='addUserGroupMembers'>addUserGroupMembers</a> | MSSP (Flight Control) | Add new User Group member. Maximum 500 members allowed per User Group. |
 | <a href='Firewall-Management#aggregate_events' title='aggregate_events'>aggregate_events</a> | Firewall Management | Aggregate events for customer |
 | <a href='Firewall-Management#aggregate_policy_rules' title='aggregate_policy_rules'>aggregate_policy_rules</a> | Firewall Management | Aggregate rules within a policy for customer |
 | <a href='Firewall-Management#aggregate_rule_groups' title='aggregate_rule_groups'>aggregate_rule_groups</a> | Firewall Management | Aggregate rule groups for customer |
@@ -44,7 +44,7 @@
 | <a href='Custom-IOA#create_rule_groupmixin0' title='create_rule_groupMixin0'>create_rule_groupMixin0</a> | Custom IOA | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
 | <a href='Recon#createactionsv1' title='CreateActionsV1'>CreateActionsV1</a> | Recon | Create actions for a monitoring rule. Accepts a list of actions that will be attached to the monitoring rule. |
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | Kubernetes Protection | Creates a new AWS account in our system for a customer and generates the installation script |
-| <a href='MSSP-(Flight-Control)#createcidgroups' title='createCIDGroups'>createCIDGroups</a> | MSSP (Flight Control) | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
+| <a href='MSSP#createcidgroups' title='createCIDGroups'>createCIDGroups</a> | MSSP (Flight Control) | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <a href='CSPM-Registration#createcspmawsaccount' title='CreateCSPMAwsAccount'>CreateCSPMAwsAccount</a> | CSPM Registration | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='D4C-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | D4C Registration | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <a href='CSPM-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | CSPM Registration | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
@@ -63,7 +63,7 @@
 | <a href='Sensor-Update-Policies#createsensorupdatepoliciesv2' title='createSensorUpdatePoliciesV2'>createSensorUpdatePoliciesV2</a> | Sensor Update Policies | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
 | <a href='Sensor-Visibility-Exclusions#createsvexclusionsv1' title='createSVExclusionsV1'>createSVExclusionsV1</a> | Sensor Visibility Exclusions | Create the sensor visibility exclusions |
 | <a href='User-Management#createuser' title='CreateUser'>CreateUser</a> | User Management | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
-| <a href='MSSP-(Flight-Control)#createusergroups' title='createUserGroups'>createUserGroups</a> | MSSP (Flight Control) | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
+| <a href='MSSP#createusergroups' title='createUserGroups'>createUserGroups</a> | MSSP (Flight Control) | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <a href='Incidents#crowdscore' title='CrowdScore'>CrowdScore</a> | Incidents | Query environment wide CrowdScore and return the entity data |
 | <a href='Installation-Tokens#customer_settings_read' title='customer_settings_read'>customer_settings_read</a> | Installation Tokens | Check current installation token settings. |
 | <a href='Firewall-Management#delete_rule_groups' title='delete_rule_groups'>delete_rule_groups</a> | Firewall Management | Delete rule group entities by ID |
@@ -72,12 +72,12 @@
 | <a href='Recon#deleteactionv1' title='DeleteActionV1'>DeleteActionV1</a> | Recon | Delete an action from a monitoring rule based on the action ID. |
 | <a href='Cloud-Connect-AWS#deleteawsaccounts' title='DeleteAWSAccounts'>DeleteAWSAccounts</a> | Cloud Connect AWS | Delete a set of AWS Accounts by specifying their IDs |
 | <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | Kubernetes Protection | Delete AWS accounts. |
-| <a href='MSSP-(Flight-Control)#deletecidgroupmembers' title='deleteCIDGroupMembers'>deleteCIDGroupMembers</a> | MSSP (Flight Control) | Delete CID Group members entry. |
-| <a href='MSSP-(Flight-Control)#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | MSSP (Flight Control) | Delete CID groups by ID. |
+| <a href='MSSP#deletecidgroupmembers' title='deleteCIDGroupMembers'>deleteCIDGroupMembers</a> | MSSP (Flight Control) | Delete CID Group members entry. |
+| <a href='MSSP#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | MSSP (Flight Control) | Delete CID groups by ID. |
 | <a href='CSPM-Registration#deletecspmawsaccount' title='DeleteCSPMAwsAccount'>DeleteCSPMAwsAccount</a> | CSPM Registration | Deletes an existing AWS account or organization in our system. |
 | <a href='CSPM-Registration#deletecspmazureaccount' title='DeleteCSPMAzureAccount'>DeleteCSPMAzureAccount</a> | CSPM Registration | Deletes an Azure subscription from the system. |
 | <a href='Device-Control-Policies#deletedevicecontrolpolicies' title='deleteDeviceControlPolicies'>deleteDeviceControlPolicies</a> | Device Control Policies | Delete a set of Device Control Policies by specifying their IDs |
-| <a href='MSSP-(Flight-Control)#deletedroles' title='deletedRoles'>deletedRoles</a> | MSSP (Flight Control) | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
+| <a href='MSSP#deletedroles' title='deletedRoles'>deletedRoles</a> | MSSP (Flight Control) | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
 | <a href='Firewall-Policies#deletefirewallpolicies' title='deleteFirewallPolicies'>deleteFirewallPolicies</a> | Firewall Policies | Delete a set of Firewall Policies by specifying their IDs |
 | <a href='Host-Group#deletehostgroups' title='deleteHostGroups'>deleteHostGroups</a> | Host Group | Delete a set of Host Groups by specifying their IDs |
 | <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | IOA Exclusions | Delete the IOA exclusions by id |
@@ -93,8 +93,8 @@
 | <a href='Sensor-Update-Policies#deletesensorupdatepolicies' title='deleteSensorUpdatePolicies'>deleteSensorUpdatePolicies</a> | Sensor Update Policies | Delete a set of Sensor Update Policies by specifying their IDs |
 | <a href='Sensor-Visibility-Exclusions#deletesensorvisibilityexclusionsv1' title='deleteSensorVisibilityExclusionsV1'>deleteSensorVisibilityExclusionsV1</a> | Sensor Visibility Exclusions | Delete the sensor visibility exclusions by id |
 | <a href='User-Management#deleteuser' title='DeleteUser'>DeleteUser</a> | User Management | Delete a user permanently |
-| <a href='MSSP-(Flight-Control)#deleteusergroupmembers' title='deleteUserGroupMembers'>deleteUserGroupMembers</a> | MSSP (Flight Control) | Delete User Group members entry. |
-| <a href='MSSP-(Flight-Control)#deleteusergroups' title='deleteUserGroups'>deleteUserGroups</a> | MSSP (Flight Control) | Delete user groups by ID. |
+| <a href='MSSP#deleteusergroupmembers' title='deleteUserGroupMembers'>deleteUserGroupMembers</a> | MSSP (Flight Control) | Delete User Group members entry. |
+| <a href='MSSP#deleteusergroups' title='deleteUserGroups'>deleteUserGroups</a> | MSSP (Flight Control) | Delete user groups by ID. |
 | <a href='IOC#devicescount' title='DevicesCount'>DevicesCount</a> | IOC | Number of hosts in your customer account that have observed a given custom IOC |
 | <a href='IOC#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | IOC | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='Sensor-Download#downloadsensorinstallerbyid' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | Sensor Download | Download sensor installer by SHA256 ID |
@@ -122,9 +122,9 @@
 | <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | Kubernetes Protection | Provides a list of AWS accounts. |
 | <a href='Cloud-Connect-AWS#getawssettings' title='GetAWSSettings'>GetAWSSettings</a> | Cloud Connect AWS | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Incidents#getbehaviors' title='GetBehaviors'>GetBehaviors</a> | Incidents | Get details on behaviors by providing behavior IDs |
-| <a href='MSSP-(Flight-Control)#getchildren' title='getChildren'>getChildren</a> | MSSP (Flight Control) | Get link to child customer by child CID(s) |
-| <a href='MSSP-(Flight-Control)#getcidgroupbyid' title='getCIDGroupById'>getCIDGroupById</a> | MSSP (Flight Control) | Get CID groups by ID. |
-| <a href='MSSP-(Flight-Control)#getcidgroupmembersby' title='getCIDGroupMembersBy'>getCIDGroupMembersBy</a> | MSSP (Flight Control) | Get CID group members by CID group ID. |
+| <a href='MSSP#getchildren' title='getChildren'>getChildren</a> | MSSP (Flight Control) | Get link to child customer by child CID(s) |
+| <a href='MSSP#getcidgroupbyid' title='getCIDGroupById'>getCIDGroupById</a> | MSSP (Flight Control) | Get CID groups by ID. |
+| <a href='MSSP#getcidgroupmembersby' title='getCIDGroupMembersBy'>getCIDGroupMembersBy</a> | MSSP (Flight Control) | Get CID group members by CID group ID. |
 | <a href='Kubernetes-Protection#getclusters' title='GetClusters'>GetClusters</a> | Kubernetes Protection | Provides the clusters acknowledged by the Kubernetes Protection service |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyquery' title='GetCombinedSensorInstallersByQuery'>GetCombinedSensorInstallersByQuery</a> | Sensor Download | Get sensor installer details by provided query |
 | <a href='Zero-Trust-Assessment#getcompliancev1' title='getComplianceV1'>getComplianceV1</a> | Zero Trust Assessment | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
@@ -178,7 +178,7 @@
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Spotlight Vulnerabilities | Get details on remediation by providing one or more IDs |
 | <a href='Falconx-Sandbox#getreports' title='GetReports'>GetReports</a> | Falconx Sandbox | Get a full sandbox report. |
 | <a href='User-Management#getroles' title='GetRoles'>GetRoles</a> | User Management | Get info about a role |
-| <a href='MSSP-(Flight-Control)#getrolesbyid' title='getRolesByID'>getRolesByID</a> | MSSP (Flight Control) | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
+| <a href='MSSP#getrolesbyid' title='getRolesByID'>getRolesByID</a> | MSSP (Flight Control) | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
 | <a href='Response-Policies#getrtresponsepolicies' title='getRTResponsePolicies'>getRTResponsePolicies</a> | Response Policies | Retrieve a set of Response Policies by specifying their IDs |
 | <a href='Recon#getrulesv1' title='GetRulesV1'>GetRulesV1</a> | Recon | Get monitoring rules rules by provided IDs. |
 | <a href='Falconx-Sandbox#getsamplev2' title='GetSampleV2'>GetSampleV2</a> | Falconx Sandbox | Retrieves the file associated with the given ID (SHA256) |
@@ -193,8 +193,8 @@
 | <a href='Sensor-Visibility-Exclusions#getsensorvisibilityexclusionsv1' title='getSensorVisibilityExclusionsV1'>getSensorVisibilityExclusionsV1</a> | Sensor Visibility Exclusions | Get a set of Sensor Visibility Exclusions by specifying their IDs |
 | <a href='Falconx-Sandbox#getsubmissions' title='GetSubmissions'>GetSubmissions</a> | Falconx Sandbox | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
 | <a href='Falconx-Sandbox#getsummaryreports' title='GetSummaryReports'>GetSummaryReports</a> | Falconx Sandbox | Get a short summary version of a sandbox report. |
-| <a href='MSSP-(Flight-Control)#getusergroupmembersbyid' title='getUserGroupMembersByID'>getUserGroupMembersByID</a> | MSSP (Flight Control) | Get user group members by user group ID. |
-| <a href='MSSP-(Flight-Control)#getusergroupsbyid' title='getUserGroupsByID'>getUserGroupsByID</a> | MSSP (Flight Control) | Get user groups by ID. |
+| <a href='MSSP#getusergroupmembersbyid' title='getUserGroupMembersByID'>getUserGroupMembersByID</a> | MSSP (Flight Control) | Get user group members by user group ID. |
+| <a href='MSSP#getusergroupsbyid' title='getUserGroupsByID'>getUserGroupsByID</a> | MSSP (Flight Control) | Get user groups by ID. |
 | <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | User Management | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Spotlight Vulnerabilities | Get details on vulnerabilities by providing one or more IDs |
 | <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | User Management | Assign one or more roles to a user |
@@ -242,9 +242,9 @@
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Cloud Connect AWS | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 | <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | Incidents | Search for behaviors by providing an FQL filter, sorting, and paging details |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Falcon Complete Dashboard | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
-| <a href='MSSP-(Flight-Control)#querychildren' title='queryChildren'>queryChildren</a> | MSSP (Flight Control) | Query for customers linked as children |
-| <a href='MSSP-(Flight-Control)#querycidgroupmembers' title='queryCIDGroupMembers'>queryCIDGroupMembers</a> | MSSP (Flight Control) | Query a CID groups members by associated CID. |
-| <a href='MSSP-(Flight-Control)#querycidgroups' title='queryCIDGroups'>queryCIDGroups</a> | MSSP (Flight Control) | Query CID Groups. |
+| <a href='MSSP#querychildren' title='queryChildren'>queryChildren</a> | MSSP (Flight Control) | Query for customers linked as children |
+| <a href='MSSP#querycidgroupmembers' title='queryCIDGroupMembers'>queryCIDGroupMembers</a> | MSSP (Flight Control) | Query a CID groups members by associated CID. |
+| <a href='MSSP#querycidgroups' title='queryCIDGroups'>queryCIDGroups</a> | MSSP (Flight Control) | Query CID Groups. |
 | <a href='Device-Control-Policies#querycombineddevicecontrolpolicies' title='queryCombinedDeviceControlPolicies'>queryCombinedDeviceControlPolicies</a> | Device Control Policies | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
 | <a href='Device-Control-Policies#querycombineddevicecontrolpolicymembers' title='queryCombinedDeviceControlPolicyMembers'>queryCombinedDeviceControlPolicyMembers</a> | Device Control Policies | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
 | <a href='Firewall-Policies#querycombinedfirewallpolicies' title='queryCombinedFirewallPolicies'>queryCombinedFirewallPolicies</a> | Firewall Policies | Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria |
@@ -291,7 +291,7 @@
 | <a href='Quarantine#queryquarantinefiles' title='QueryQuarantineFiles'>QueryQuarantineFiles</a> | Quarantine | Get quarantine file ids that match the provided filter criteria. |
 | <a href='Falcon-Complete-Dashboard#queryremediationsfilter' title='QueryRemediationsFilter'>QueryRemediationsFilter</a> | Falcon Complete Dashboard | Retrieve remediation tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falconx-Sandbox#queryreports' title='QueryReports'>QueryReports</a> | Falconx Sandbox | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
-| <a href='MSSP-(Flight-Control)#queryroles' title='queryRoles'>queryRoles</a> | MSSP (Flight Control) | Query links between user groups and CID groups. At least one of CID group ID or user group ID should also be provided. Role ID is optional. |
+| <a href='MSSP#queryroles' title='queryRoles'>queryRoles</a> | MSSP (Flight Control) | Query links between user groups and CID groups. At least one of CID group ID or user group ID should also be provided. Role ID is optional. |
 | <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Response Policies | Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 | <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Response Policies | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Recon#queryrulesv1' title='QueryRulesV1'>QueryRulesV1</a> | Recon | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
@@ -301,8 +301,8 @@
 | <a href='Sensor-Visibility-Exclusions#querysensorvisibilityexclusionsv1' title='querySensorVisibilityExclusionsV1'>querySensorVisibilityExclusionsV1</a> | Sensor Visibility Exclusions | Search for sensor visibility exclusions. |
 | <a href='Falconx-Sandbox#querysubmissions' title='QuerySubmissions'>QuerySubmissions</a> | Falconx Sandbox | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
 | <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Quick Scan | Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
-| <a href='MSSP-(Flight-Control)#queryusergroupmembers' title='queryUserGroupMembers'>queryUserGroupMembers</a> | MSSP (Flight Control) | Query User Group member by User UUID. |
-| <a href='MSSP-(Flight-Control)#queryusergroups' title='queryUserGroups'>queryUserGroups</a> | MSSP (Flight Control) | Query User Groups. |
+| <a href='MSSP#queryusergroupmembers' title='queryUserGroupMembers'>queryUserGroupMembers</a> | MSSP (Flight Control) | Query User Group member by User UUID. |
+| <a href='MSSP#queryusergroups' title='queryUserGroups'>queryUserGroups</a> | MSSP (Flight Control) | Query User Groups. |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Spotlight Vulnerabilities | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
 | <a href='Event-Streams#refreshactivestreamsession' title='refreshActiveStreamSession'>refreshActiveStreamSession</a> | Event Streams | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
 | <a href='Kubernetes-Protection#regenerateapikey' title='RegenerateAPIKey'>RegenerateAPIKey</a> | Kubernetes Protection | Regenerate API key for docker registry integrations |
@@ -365,7 +365,7 @@
 | <a href='Recon#updateactionv1' title='UpdateActionV1'>UpdateActionV1</a> | Recon | Update an action for a monitoring rule. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | Kubernetes Protection | Updates the AWS account per the query parameters provided |
 | <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | Cloud Connect AWS | Update AWS Accounts by specifying the ID of the account and details to update |
-| <a href='MSSP-(Flight-Control)#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | MSSP (Flight Control) | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
+| <a href='MSSP#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | MSSP (Flight Control) | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
 | <a href='D4C-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | D4C Registration | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | CSPM Registration | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | CSPM Registration | Update an Azure default subscription_id in our system for given tenant_id |
@@ -389,7 +389,7 @@
 | <a href='Sensor-Update-Policies#updatesensorupdatepoliciesv2' title='updateSensorUpdatePoliciesV2'>updateSensorUpdatePoliciesV2</a> | Sensor Update Policies | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
 | <a href='Sensor-Visibility-Exclusions#updatesensorvisibilityexclusionsv1' title='updateSensorVisibilityExclusionsV1'>updateSensorVisibilityExclusionsV1</a> | Sensor Visibility Exclusions | Update the sensor visibility exclusions |
 | <a href='User-Management#updateuser' title='UpdateUser'>UpdateUser</a> | User Management | Modify an existing user's first or last name |
-| <a href='MSSP-(Flight-Control)#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | MSSP (Flight Control) | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
+| <a href='MSSP#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | MSSP (Flight Control) | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | Falconx Sandbox | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | Sample Uploads | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <a href='Custom-IOA#validate' title='validate'>validate</a> | Custom IOA | Validates field values and checks for matches if a test string is provided. |
