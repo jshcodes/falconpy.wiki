@@ -17,52 +17,52 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 ### Service Collections
 There are currently 44 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
-| Service Collection | Purpose |
-| :--- | :--- |
-| [CloudConnectAWS](Cloud-Connect-Aws) | Falcon Discover for Cloud and Containers - Amazon Web Services |
-| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon API |
-| [CustomIOA](Custom-IOA) | CrowdStrike Custom Indicators of Attack API |
-| [D4CRegistration](D4C-Registration) | Falcon Discover for Cloud and Containers - Azure / GCP |
-| [Detects](Detects) | CrowdStrike Detections API |
-| [DeviceControlPolicies](device-control-policies) | CrowdStrike Device Control API |
-| [Discover](Discover) | CrowdStrike Discover API |
-| [EventStreams](Event-Streams) | CrowdStrike Event Streams API |
-| [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard API |
-| [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container API |
-| [FalconxSandbox](Falconx-Sandbox) | CrowdStrike Falcon Sandbox API |
-| [FirewallManagement](Firewall-Management) | CrowdStrike Firewall Management API |
-| [FirewallPolicies](Firewall-Policies) | CrowdStrike Firewall Policy Management API |
-| [HostGroup](Host-Group) | CrowdStrike Host Groups API |
-| [Hosts](Hosts) | CrowdStrike Hosts API |
-| [IdentityProtection](Identity-Protection) | CrowdStrike Identity Protection API |
-| [Incidents](Incidents) | CrowdStrike Incidents and Detection Monitoring API |
-| [InstallationTokens](Installation-Tokens) | CrowdStrike Installation Token API |
-| [Intel](Intel) | CrowdStrike Threat Intel API |
-| [IOAExclusions](IOA-Exclusions) | CrowdStrike Indicators of Attack Exclusions API |
-| [IOC](IOC) | CrowdStrike Custom Indicators of Compromise API |
-| [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Custom Indicators of Compromise API |
-| [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Kubernetes Protection API |
-| [MalQuery](MalQuery) | CrowdStrike Malquery API |
-| [MLExclusions](Ml-Exclusions) | CrowdStrike ML Exclusions API |
-| [MSSP](MSSP) | CrowdStrike Falcon Flight Control API |
-| [OAuth2](OAuth2) | CrowdStrike OAuth2 Token API |
-| [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard API |
-| [PreventionPolicy](Prevention-Policy) | CrowdStrike Prevention Policy API |
-| [Quarantine](Quarantine) | CrowdStrike Quarantine API |
-| [QuickScan](Quick-Scan) | CrowdStrike Quick Scan API |
-| [RealTimeResponseAdmin](Real-Time-Response-Admin) | CrowdStrike Real Time Response (RTR) Administration API |
-| [RealTimeResponse](Real-Time-Response) | CrowdStrike Real Time Response (RTR) API |
-| [Recon](Recon) | CrowdStrike Recon API |
-| [ReportExecutions](Report-Executions) | CrowdStrike Report Executions API |
-| [ResponsePolicies](Response-Policies) | CrowdStrike Real Time Response Policies API |
-| [SampleUploads](Sample-Uploads) | CrowdStrike Sample Uploads API |
-| [ScheduledReports](Scheduled-Reports) | CrowdStrike Scheduled Reports API |
-| [SensorDownload](Sensor-Download) | CrowdStrike Sensor Download API |
-| [SensorUpdatePolicy](Sensor-Update-Policy) | CrowdStrike Sensor Policy Management API |
-| [SensorVisibilityExclusions](Sensor-Visibility-Exclusions) | CrowdStrike Sensor Visibility Exclusions API |
-| [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Spotlight API |
-| [UserManagement](User-Management) | CrowdStrike User and Roles API |
-| [ZeroTrustAssessment](Zero-Trust-Assessment) | CrowdStrike Zero Trust Assessment API |
+| Service Collection | Service Class Name | Purpose |
+| :---- | :--- | :--- |
+| Cloud Connect AWS| [CloudConnectAWS](Cloud-Connect-Aws) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
+| CSPM Registration| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon |
+| Custom IOA | [CustomIOA](Custom-IOA) | CrowdStrike Falcon Custom Indicators of Attack |
+| D4C Registration | [D4CRegistration](D4C-Registration) | CrowdStrike Falcon Discover for Cloud and Containers (Azure / GCP) |
+| Detects | [Detects](Detects) | CrowdStrike Falcon Detections |
+| Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
+| Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
+| Event Streams | [EventStreams](Event-Streams) | CrowdStrike Falcon Event Streams |
+| Falcon Complete Dashboard | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Falcon Complete Dashboard |
+| Falcon Container | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Falcon Container |
+| Falcon X Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Falcon Sandbox |
+| Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
+| Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
+| Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
+| Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
+| Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
+| Incidents | [Incidents](Incidents) | CrowdStrike Falcon Incidents and Detection Monitoring |
+| Installation Tokens | [InstallationTokens](Installation-Tokens) | CrowdStrike Falcon Installation Token |
+| Intel | [Intel](Intel) | CrowdStrike Falcon Threat Intel |
+| IOA Exclusions | [IOAExclusions](IOA-Exclusions) | CrowdStrike Falcon Indicators of Attack Exclusions |
+| IOC | [IOC](IOC) | CrowdStrike Falcon Custom Indicators of Compromise v2 |
+| IOCs &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Custom Indicators of Compromise |
+| Kubernetes Protection | [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Falcon Kubernetes Protection |
+| MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
+| ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
+| Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Falcon Flight Control |
+| OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
+| Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Falcon Overwatch Dashboard |
+| Prevention Policy | [PreventionPolicy](Prevention-Policy) | CrowdStrike Falcon Prevention Policy |
+| Quarantine | [Quarantine](Quarantine) | CrowdStrike Falcon Quarantine |
+| Quick Scan | [QuickScan](Quick-Scan) | CrowdStrike Falcon Quick Scan |
+| Real Time Response Admin | [RealTimeResponseAdmin](Real-Time-Response-Admin) | CrowdStrike Falcon Real Time Response (RTR) Administration |
+| Real Time Response | [RealTimeResponse](Real-Time-Response) | CrowdStrike Falcon Real Time Response (RTR) |
+| Recon | [Recon](Recon) | CrowdStrike Falcon Recon |
+| Report Executions | [ReportExecutions](Report-Executions) | CrowdStrike Falcon Report Executions |
+| Response Policies | [ResponsePolicies](Response-Policies) | CrowdStrike Falcon Real Time Response Policies |
+| Sample Uploads | [SampleUploads](Sample-Uploads) | CrowdStrike Falcon Sample Uploads |
+| Scheduled Reports | [ScheduledReports](Scheduled-Reports) | CrowdStrike Falcon Scheduled Reports |
+| Sensor Download | [SensorDownload](Sensor-Download) | CrowdStrike Falcon Sensor Download |
+| Sensor Update Policy | [SensorUpdatePolicy](Sensor-Update-Policy) | CrowdStrike Falcon Sensor Policy Management |
+| Sensor Visibility Exclusions | [SensorVisibilityExclusions](Sensor-Visibility-Exclusions) | CrowdStrike Falcon Sensor Visibility Exclusions |
+| Spotlight Vulnerabilities | [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Falcon Spotlight |
+| User Management | [UserManagement](User-Management) | CrowdStrike Falcon User and Roles |
+| Zero Trust Assessment | [ZeroTrustAssessment](Zero-Trust-Assessment) | CrowdStrike Falcon Zero Trust Assessment |
 
 ## Installation
 ![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)
