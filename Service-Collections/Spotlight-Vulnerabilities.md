@@ -12,6 +12,87 @@
 | <table><tr><td colspan='2'>__[queryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
 
 
+### combinedQueryVulnerabilities
+Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria.
+
+#### PEP8 method name
+*query_vulnerabilities_combined*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an `after` token. On subsequent requests, provide the `after` token from the previous response to continue from that place in the results. To access more than 10k indicators, use the `after` parameter instead of `offset`. |
+| __facet__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Select various detail blocks to be returned for each vulnerability. <BR/><BR/>Support values:<ul><li>host_info</li><li>remediation</li><li>cve</li></ul>|
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted filter that should be used to limit the results. Wildcards `*` are unsupported. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __400__, Default: __100__) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted sort filter. <BR/><BR/>Common sort options include:<ul><li>`created_timestamp\|desc`</li><li>`closed_timestamp\|asc`</li></ul>|
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import SpotlightVulnerabilities
+
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
+
+response = falcon.query_vulnerabilities_combined(filter="string",
+                                                 facet="string",
+                                                 limit=integer,
+                                                 sort="string",
+                                                 after="string"
+                                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import SpotlightVulnerabilities
+
+falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
+                                  client_secret="API_CLIENT_SECRET_HERE"
+                                  )
+
+response = falcon.combinedQueryVulnerabilities(filter="string",
+                                               facet="string",
+                                               limit=integer,
+                                               sort="string",
+                                               after="string"
+                                               )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("combinedQueryVulnerabilities",
+                          filter="string",
+                          facet="string",
+                          limit=integer,
+                          sort="string",
+                          after="string"
+                          )
+print(response)
+
+```
+
+
 ### getRemediationsV2
 Get details on remediation by providing one or more IDs
 
