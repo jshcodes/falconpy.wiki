@@ -32,6 +32,7 @@ There are currently 44 service classes defined that provide an interface to indi
 | Falcon X Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Falcon Sandbox |
 | Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
 | Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
+| Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Falcon Flight Control |
 | Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
 | Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
 | Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
@@ -44,7 +45,6 @@ There are currently 44 service classes defined that provide an interface to indi
 | Kubernetes Protection | [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Falcon Kubernetes Protection |
 | MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
 | ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
-| Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Falcon Flight Control |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
 | Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Falcon Overwatch Dashboard |
 | Prevention Policy | [PreventionPolicy](Prevention-Policy) | CrowdStrike Falcon Prevention Policy |
