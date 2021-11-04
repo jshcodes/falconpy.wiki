@@ -26,12 +26,13 @@ auth = APIHarness(client_id="CLIENT_ID_HERE",
                   client_secret="CLIENT_SECRET_HERE"
                   )
 
-# This example demonstrates Parameter Abstraction within the Uber Class,
-# in our next example, we will pass the same argument using the parameters
-# dictionary.
+# This example also demonstrates Parameter Abstraction
+# within the Uber Class, in our next example, we will
+# pass the same argument using the parameters dictionary.
 account_list = falcon.command(action="QueryAWSAccounts", limit=100)
 
 print(account_list)
+
 # Only de-auth when you are done interacting with the API
 falcon.deauthenticate()
 ```
@@ -52,6 +53,7 @@ PARAMS = {"limit": 100}
 account_list = falcon.command(action="QueryAWSAccounts", parameters=PARAMS)
 
 print(account_list)
+
 # Only de-auth when you are done interacting with the API
 falcon.deauthenticate()
 ```
