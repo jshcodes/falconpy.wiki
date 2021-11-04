@@ -17,7 +17,7 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 ### Service Collections
 There are currently 44 service classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
-| Service Collection | Service Class Name | Purpose |
+| Service Collection | Service Class Name | Functional API Scope |
 | :---- | :--- | :--- |
 | Cloud Connect AWS| [CloudConnectAWS](Cloud-Connect-Aws) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | CSPM Registration| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon |
