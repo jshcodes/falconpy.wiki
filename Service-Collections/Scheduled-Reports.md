@@ -57,7 +57,7 @@ falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.launch(ids=id_list)
+response = falcon.scheduled_reports_launch(ids=id_list)
 print(response)
 
 ```

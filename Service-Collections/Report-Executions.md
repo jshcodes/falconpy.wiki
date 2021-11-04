@@ -128,7 +128,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.report_executions_get(ids=id_list)
+response = falcon.report_executions_retry(ids=id_list)
 print(response)
 
 ```
