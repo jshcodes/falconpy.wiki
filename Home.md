@@ -90,7 +90,7 @@ FalconPy supports multiple [configuration options](Environment-Configuration) to
 ## Advanced topics
 More advanced details regarding FalconPy usage and functionality can be found in the following pages.
 
-+ [API Operations Overview](Operations/Operations)
++ [API Operations Overview](Operations/Operations.md)
 + [Authentication](Authenticating-to-the-API)
 + [Glossary of Terms](Terminology)
 + [Payload Handling](Payload-Handling)
