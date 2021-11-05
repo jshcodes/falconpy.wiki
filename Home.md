@@ -39,7 +39,7 @@ There are currently 44 service classes defined that provide an interface to indi
 | Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
 | Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
 | Incidents | [Incidents](Incidents) | CrowdStrike Falcon Incidents and Detection Monitoring |
-| Installation Tokens | [InstallationTokens](Installation-Tokens) | CrowdStrike Falcon Installation Token |
+| Installation Tokens | [InstallationTokens](Installation-Tokens) | CrowdStrike Falcon Installation Tokens |
 | Intel | [Intel](Intel) | CrowdStrike Falcon Threat Intel |
 | IOA Exclusions | [IOAExclusions](IOA-Exclusions) | CrowdStrike Falcon Indicators of Attack Exclusions |
 | IOC | [IOC](IOC) | CrowdStrike Falcon Custom Indicators of Compromise v2 |
