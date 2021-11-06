@@ -196,7 +196,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | config_id_platform | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | cpu_signature | String | ![Yes](https://img.shields.io/badge/-Yes-green) | The CPU signature of the device.<BR/><BR/>Ex: _`GenuineIntel`_ |
 | external_ip | IP Address | ![Yes](https://img.shields.io/badge/-Yes-green) | External IP of the device, as seen by CrowdStrike.<BR/><BR/>Ex: _`192.0.2.100`_ |
-| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
+| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in UTC date format ("YYYY-MM-DDTHH:MM:SSZ").<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
 | hostname | String | ![No](https://img.shields.io/badge/-No-red) | The name of the machine. Supports prefix and suffix searching with *wildcard, so you can search for terms like abc* and *abc.<BR/><BR/>Ex: _`WinPC9251`_ |
 | last_login_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | User logon event timestamp, once a week. |
 | last_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s most recent connection to Falcon, in UTC date format ("YYYY-MM-DDTHH:MM:SSZ").<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
@@ -312,7 +312,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | config_id_platform | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | cpu_signature | String | ![Yes](https://img.shields.io/badge/-Yes-green) | The CPU signature of the device.<BR/><BR/>Ex: _`GenuineIntel`_ |
 | external_ip | IP Address | ![Yes](https://img.shields.io/badge/-Yes-green) | External IP of the device, as seen by CrowdStrike.<BR/><BR/>Ex: _`192.0.2.100`_ |
-| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
+| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in UTC date format ("YYYY-MM-DDTHH:MM:SSZ").<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
 | hostname | String | ![No](https://img.shields.io/badge/-No-red) | The name of the machine. Supports prefix and suffix searching with *wildcard, so you can search for terms like abc* and *abc.<BR/><BR/>Ex: _`WinPC9251`_ |
 | last_login_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | User logon event timestamp, once a week. |
 | last_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s most recent connection to Falcon, in UTC date format ("YYYY-MM-DDTHH:MM:SSZ").<BR/><BR/>Ex: _`2016-07-19T11:14:15Z`_ |
