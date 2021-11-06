@@ -7,14 +7,14 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combinedQueryVulnerabilities](#combinedqueryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities_combined](#combinedqueryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combinedQueryVulnerabilities](#combinedqueryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities_combined](#combinedqueryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria. |
 | <table><tr><td colspan='2'>__[getRemediationsV2](#getremediationsv2)__</td></tr><tr><td>PEP 8</td><td>[get_remediations_v2](#getremediationsv2)</td></tr></table> | Get details on remediation by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[getVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get details on vulnerabilities by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[queryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria. |
 
 
 ### combinedQueryVulnerabilities
-Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria.
+Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria.
 
 #### PEP8 method name
 *query_vulnerabilities_combined*

@@ -23,7 +23,7 @@
 ## Cloud Connect AWS
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
 | <a href='Cloud-Connect-AWS#getawssettings' title='GetAWSSettings'>GetAWSSettings</a> | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Cloud-Connect-AWS#getawsaccounts' title='GetAWSAccounts'>GetAWSAccounts</a> | Retrieve a set of AWS Accounts by specifying their IDs |
 | <a href='Cloud-Connect-AWS#provisionawsaccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | Provision AWS Accounts by specifying details about the accounts to provision |
@@ -31,7 +31,7 @@
 | <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | Update AWS Accounts by specifying the ID of the account and details to update |
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | Performs an Access Verification check on the specified AWS Account IDs |
-| <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Search for provisioned AWS Accounts by providing an FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+| <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 
 ## CSPM Registration
 | Operation ID | Description |
@@ -103,16 +103,16 @@
 ## Device Control Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Device-Control-Policies#querycombineddevicecontrolpolicymembers' title='queryCombinedDeviceControlPolicyMembers'>queryCombinedDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Device-Control-Policies#querycombineddevicecontrolpolicies' title='queryCombinedDeviceControlPolicies'>queryCombinedDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
+| <a href='Device-Control-Policies#querycombineddevicecontrolpolicymembers' title='queryCombinedDeviceControlPolicyMembers'>queryCombinedDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Device-Control-Policies#querycombineddevicecontrolpolicies' title='queryCombinedDeviceControlPolicies'>queryCombinedDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
 | <a href='Device-Control-Policies#performdevicecontrolpoliciesaction' title='performDeviceControlPoliciesAction'>performDeviceControlPoliciesAction</a> | Perform the specified action on the Device Control Policies specified in the request |
 | <a href='Device-Control-Policies#setdevicecontrolpoliciesprecedence' title='setDeviceControlPoliciesPrecedence'>setDeviceControlPoliciesPrecedence</a> | Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Device-Control-Policies#getdevicecontrolpolicies' title='getDeviceControlPolicies'>getDeviceControlPolicies</a> | Retrieve a set of Device Control Policies by specifying their IDs |
 | <a href='Device-Control-Policies#createdevicecontrolpolicies' title='createDeviceControlPolicies'>createDeviceControlPolicies</a> | Create Device Control Policies by specifying details about the policy to create |
 | <a href='Device-Control-Policies#deletedevicecontrolpolicies' title='deleteDeviceControlPolicies'>deleteDeviceControlPolicies</a> | Delete a set of Device Control Policies by specifying their IDs |
 | <a href='Device-Control-Policies#updatedevicecontrolpolicies' title='updateDeviceControlPolicies'>updateDeviceControlPolicies</a> | Update Device Control Policies by specifying the ID of the policy and details to update |
-| <a href='Device-Control-Policies#querydevicecontrolpolicymembers' title='queryDeviceControlPolicyMembers'>queryDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Device-Control-Policies#querydevicecontrolpolicies' title='queryDeviceControlPolicies'>queryDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing an FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
+| <a href='Device-Control-Policies#querydevicecontrolpolicymembers' title='queryDeviceControlPolicyMembers'>queryDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Device-Control-Policies#querydevicecontrolpolicies' title='queryDeviceControlPolicies'>queryDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
 
 ## Discover
 | Operation ID | Description |
@@ -146,15 +146,15 @@
 ## Host Group
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Host-Group#querycombinedgroupmembers' title='queryCombinedGroupMembers'>queryCombinedGroupMembers</a> | Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Host-Group#querycombinedhostgroups' title='queryCombinedHostGroups'>queryCombinedHostGroups</a> | Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Groups which match the filter criteria |
+| <a href='Host-Group#querycombinedgroupmembers' title='queryCombinedGroupMembers'>queryCombinedGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Host-Group#querycombinedhostgroups' title='queryCombinedHostGroups'>queryCombinedHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Groups which match the filter criteria |
 | <a href='Host-Group#performgroupaction' title='performGroupAction'>performGroupAction</a> | Perform the specified action on the Host Groups specified in the request |
 | <a href='Host-Group#gethostgroups' title='getHostGroups'>getHostGroups</a> | Retrieve a set of Host Groups by specifying their IDs |
 | <a href='Host-Group#createhostgroups' title='createHostGroups'>createHostGroups</a> | Create Host Groups by specifying details about the group to create |
 | <a href='Host-Group#deletehostgroups' title='deleteHostGroups'>deleteHostGroups</a> | Delete a set of Host Groups by specifying their IDs |
 | <a href='Host-Group#updatehostgroups' title='updateHostGroups'>updateHostGroups</a> | Update Host Groups by specifying the ID of the group and details to update |
-| <a href='Host-Group#querygroupmembers' title='queryGroupMembers'>queryGroupMembers</a> | Search for members of a Host Group in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Host-Group#queryhostgroups' title='queryHostGroups'>queryHostGroups</a> | Search for Host Groups in your environment by providing an FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
+| <a href='Host-Group#querygroupmembers' title='queryGroupMembers'>queryGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Host-Group#queryhostgroups' title='queryHostGroups'>queryHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
 
 ## Falcon Complete Dashboard
 | Operation ID | Description |
@@ -183,8 +183,8 @@
 | <a href='Falconx-Sandbox#deletereport' title='DeleteReport'>DeleteReport</a> | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
 | <a href='Falconx-Sandbox#getsubmissions' title='GetSubmissions'>GetSubmissions</a> | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
 | <a href='Falconx-Sandbox#submit' title='Submit'>Submit</a> | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
-| <a href='Falconx-Sandbox#queryreports' title='QueryReports'>QueryReports</a> | Find sandbox reports by providing an FQL filter and paging details. Returns a set of report IDs that match your criteria. |
-| <a href='Falconx-Sandbox#querysubmissions' title='QuerySubmissions'>QuerySubmissions</a> | Find submission IDs for uploaded files by providing an FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
+| <a href='Falconx-Sandbox#queryreports' title='QueryReports'>QueryReports</a> | Find sandbox reports by providing a FQL filter and paging details. Returns a set of report IDs that match your criteria. |
+| <a href='Falconx-Sandbox#querysubmissions' title='QuerySubmissions'>QuerySubmissions</a> | Find submission IDs for uploaded files by providing a FQL filter and paging details. Returns a set of submission IDs that match your criteria. |
 | <a href='Falconx-Sandbox#getsamplev2' title='GetSampleV2'>GetSampleV2</a> | Retrieves the file associated with the given ID (SHA256) |
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Falconx-Sandbox#deletesamplev2' title='DeleteSampleV2'>DeleteSampleV2</a> | Removes a sample, including file, meta and submissions from the collection |
@@ -217,16 +217,16 @@
 ## Firewall Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Firewall-Policies#querycombinedfirewallpolicymembers' title='queryCombinedFirewallPolicyMembers'>queryCombinedFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Firewall-Policies#querycombinedfirewallpolicies' title='queryCombinedFirewallPolicies'>queryCombinedFirewallPolicies</a> | Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria |
+| <a href='Firewall-Policies#querycombinedfirewallpolicymembers' title='queryCombinedFirewallPolicyMembers'>queryCombinedFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Firewall-Policies#querycombinedfirewallpolicies' title='queryCombinedFirewallPolicies'>queryCombinedFirewallPolicies</a> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria |
 | <a href='Firewall-Policies#performfirewallpoliciesaction' title='performFirewallPoliciesAction'>performFirewallPoliciesAction</a> | Perform the specified action on the Firewall Policies specified in the request |
 | <a href='Firewall-Policies#setfirewallpoliciesprecedence' title='setFirewallPoliciesPrecedence'>setFirewallPoliciesPrecedence</a> | Sets the precedence of Firewall Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Firewall-Policies#getfirewallpolicies' title='getFirewallPolicies'>getFirewallPolicies</a> | Retrieve a set of Firewall Policies by specifying their IDs |
 | <a href='Firewall-Policies#createfirewallpolicies' title='createFirewallPolicies'>createFirewallPolicies</a> | Create Firewall Policies by specifying details about the policy to create |
 | <a href='Firewall-Policies#deletefirewallpolicies' title='deleteFirewallPolicies'>deleteFirewallPolicies</a> | Delete a set of Firewall Policies by specifying their IDs |
 | <a href='Firewall-Policies#updatefirewallpolicies' title='updateFirewallPolicies'>updateFirewallPolicies</a> | Update Firewall Policies by specifying the ID of the policy and details to update |
-| <a href='Firewall-Policies#queryfirewallpolicymembers' title='queryFirewallPolicyMembers'>queryFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | Search for Firewall Policies in your environment by providing an FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
+| <a href='Firewall-Policies#queryfirewallpolicymembers' title='queryFirewallPolicyMembers'>queryFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 
 ## Identity Protection
 | Operation ID | Description |
@@ -240,8 +240,8 @@
 | <a href='Incidents#getbehaviors' title='GetBehaviors'>GetBehaviors</a> | Get details on behaviors by providing behavior IDs |
 | <a href='Incidents#performincidentaction' title='PerformIncidentAction'>PerformIncidentAction</a> | Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description |
 | <a href='Incidents#getincidents' title='GetIncidents'>GetIncidents</a> | Get details on incidents by providing incident IDs |
-| <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | Search for behaviors by providing an FQL filter, sorting, and paging details |
-| <a href='Incidents#queryincidents' title='QueryIncidents'>QueryIncidents</a> | Search for incidents by providing an FQL filter, sorting, and paging details |
+| <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | Search for behaviors by providing a FQL filter, sorting, and paging details |
+| <a href='Incidents#queryincidents' title='QueryIncidents'>QueryIncidents</a> | Search for incidents by providing a FQL filter, sorting, and paging details |
 
 ## Installation Tokens
 | Operation ID | Description |
@@ -252,8 +252,8 @@
 | <a href='Installation-Tokens#tokens_create' title='tokens_create'>tokens_create</a> | Creates a token. |
 | <a href='Installation-Tokens#tokens_delete' title='tokens_delete'>tokens_delete</a> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
 | <a href='Installation-Tokens#tokens_update' title='tokens_update'>tokens_update</a> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
-| <a href='Installation-Tokens#audit_events_query' title='audit_events_query'>audit_events_query</a> | Search for audit events by providing an FQL filter and paging details. |
-| <a href='Installation-Tokens#tokens_query' title='tokens_query'>tokens_query</a> | Search for tokens by providing an FQL filter and paging details. |
+| <a href='Installation-Tokens#audit_events_query' title='audit_events_query'>audit_events_query</a> | Search for audit events by providing a FQL filter and paging details. |
+| <a href='Installation-Tokens#tokens_query' title='tokens_query'>tokens_query</a> | Search for tokens by providing a FQL filter and paging details. |
 
 ## Intel
 | Operation ID | Description |
@@ -372,39 +372,39 @@
 ## Prevention Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Prevention-Policies#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Prevention-Policies#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
+| <a href='Prevention-Policies#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Prevention-Policies#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
 | <a href='Prevention-Policies#performpreventionpoliciesaction' title='performPreventionPoliciesAction'>performPreventionPoliciesAction</a> | Perform the specified action on the Prevention Policies specified in the request |
 | <a href='Prevention-Policies#setpreventionpoliciesprecedence' title='setPreventionPoliciesPrecedence'>setPreventionPoliciesPrecedence</a> | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Prevention-Policies#getpreventionpolicies' title='getPreventionPolicies'>getPreventionPolicies</a> | Retrieve a set of Prevention Policies by specifying their IDs |
 | <a href='Prevention-Policies#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Create Prevention Policies by specifying details about the policy to create |
 | <a href='Prevention-Policies#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | Delete a set of Prevention Policies by specifying their IDs |
 | <a href='Prevention-Policies#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
-| <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing an FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+| <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
 
 ## Response Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Response-Policies#querycombinedrtresponsepolicymembers' title='queryCombinedRTResponsePolicyMembers'>queryCombinedRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Response-Policies#querycombinedrtresponsepolicies' title='queryCombinedRTResponsePolicies'>queryCombinedRTResponsePolicies</a> | Search for Response Policies in your environment by providing an FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
+| <a href='Response-Policies#querycombinedrtresponsepolicymembers' title='queryCombinedRTResponsePolicyMembers'>queryCombinedRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Response-Policies#querycombinedrtresponsepolicies' title='queryCombinedRTResponsePolicies'>queryCombinedRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
 | <a href='Response-Policies#performrtresponsepoliciesaction' title='performRTResponsePoliciesAction'>performRTResponsePoliciesAction</a> | Perform the specified action on the Response Policies specified in the request |
 | <a href='Response-Policies#setrtresponsepoliciesprecedence' title='setRTResponsePoliciesPrecedence'>setRTResponsePoliciesPrecedence</a> | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Response-Policies#getrtresponsepolicies' title='getRTResponsePolicies'>getRTResponsePolicies</a> | Retrieve a set of Response Policies by specifying their IDs |
 | <a href='Response-Policies#creatertresponsepolicies' title='createRTResponsePolicies'>createRTResponsePolicies</a> | Create Response Policies by specifying details about the policy to create |
 | <a href='Response-Policies#deletertresponsepolicies' title='deleteRTResponsePolicies'>deleteRTResponsePolicies</a> | Delete a set of Response Policies by specifying their IDs |
 | <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | Update Response Policies by specifying the ID of the policy and details to update |
-| <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Search for Response Policies in your environment by providing an FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
+| <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 
 ## Sensor Update Policies
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Sensor-Update-Policies#revealuninstalltoken' title='revealUninstallToken'>revealUninstallToken</a> | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
 | <a href='Sensor-Update-Policies#querycombinedsensorupdatebuilds' title='queryCombinedSensorUpdateBuilds'>queryCombinedSensorUpdateBuilds</a> | Retrieve available builds for use with Sensor Update Policies |
-| <a href='Sensor-Update-Policies#querycombinedsensorupdatepolicymembers' title='queryCombinedSensorUpdatePolicyMembers'>queryCombinedSensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Sensor-Update-Policies#querycombinedsensorupdatepolicies' title='queryCombinedSensorUpdatePolicies'>queryCombinedSensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| <a href='Sensor-Update-Policies#querycombinedsensorupdatepoliciesv2' title='queryCombinedSensorUpdatePoliciesV2'>queryCombinedSensorUpdatePoliciesV2</a> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <a href='Sensor-Update-Policies#querycombinedsensorupdatepolicymembers' title='queryCombinedSensorUpdatePolicyMembers'>queryCombinedSensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Sensor-Update-Policies#querycombinedsensorupdatepolicies' title='queryCombinedSensorUpdatePolicies'>queryCombinedSensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <a href='Sensor-Update-Policies#querycombinedsensorupdatepoliciesv2' title='queryCombinedSensorUpdatePoliciesV2'>queryCombinedSensorUpdatePoliciesV2</a> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
 | <a href='Sensor-Update-Policies#performsensorupdatepoliciesaction' title='performSensorUpdatePoliciesAction'>performSensorUpdatePoliciesAction</a> | Perform the specified action on the Sensor Update Policies specified in the request |
 | <a href='Sensor-Update-Policies#setsensorupdatepoliciesprecedence' title='setSensorUpdatePoliciesPrecedence'>setSensorUpdatePoliciesPrecedence</a> | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Sensor-Update-Policies#getsensorupdatepolicies' title='getSensorUpdatePolicies'>getSensorUpdatePolicies</a> | Retrieve a set of Sensor Update Policies by specifying their IDs |
@@ -414,8 +414,8 @@
 | <a href='Sensor-Update-Policies#getsensorupdatepoliciesv2' title='getSensorUpdatePoliciesV2'>getSensorUpdatePoliciesV2</a> | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
 | <a href='Sensor-Update-Policies#createsensorupdatepoliciesv2' title='createSensorUpdatePoliciesV2'>createSensorUpdatePoliciesV2</a> | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
 | <a href='Sensor-Update-Policies#updatesensorupdatepoliciesv2' title='updateSensorUpdatePoliciesV2'>updateSensorUpdatePoliciesV2</a> | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
-| <a href='Sensor-Update-Policies#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Sensor-Update-Policies#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+| <a href='Sensor-Update-Policies#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Sensor-Update-Policies#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
 
 ## IOA Exclusions
 | Operation ID | Description |
@@ -460,7 +460,7 @@
 | <a href='Quick-Scan#getscansaggregates' title='GetScansAggregates'>GetScansAggregates</a> | Get scans aggregations as specified via json in request body. |
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#scansamples' title='ScanSamples'>ScanSamples</a> | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
-| <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Find IDs for submitted scans by providing an FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+| <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
 
 ## Real Time Response
 | Operation ID | Description |
@@ -561,10 +561,10 @@
 ## Spotlight Vulnerabilities
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Spotlight-Vulnerabilities#combinedqueryvulnerabilities' title='combinedQueryVulnerabilities'>combinedQueryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria |
+| <a href='Spotlight-Vulnerabilities#combinedqueryvulnerabilities' title='combinedQueryVulnerabilities'>combinedQueryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria |
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Get details on remediation by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
-| <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing an FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+| <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
 
 ## User Management
 | Operation ID | Description |
