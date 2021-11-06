@@ -12,7 +12,7 @@
     + [Using Service Classes](Basic-Service-Class-usage)
     + [Using the Uber Class](Basic-Uber-Class-usage)
 * __API Operations__
-    + [Overview](Operations)
+    + [Overview](Operations-Overview)
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
 * __Service Collections__
