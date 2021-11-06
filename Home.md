@@ -29,9 +29,9 @@ There are currently 44 service classes defined that provide an interface to indi
 | Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
 | Event Streams | [EventStreams](Event-Streams) | CrowdStrike Falcon Event Streams |
-| Falcon Complete Dashboard | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Falcon Complete Dashboard |
-| Falcon Container | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Falcon Container |
-| Falcon X Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Falcon Sandbox |
+| Falcon Complete Dashboard | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard |
+| Falcon Container | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container |
+| Falcon X Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Sandbox |
 | Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
 | Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
 | Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Flight Control |
@@ -48,7 +48,7 @@ There are currently 44 service classes defined that provide an interface to indi
 | MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
 | ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
-| Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Falcon Overwatch Dashboard |
+| Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard |
 | Prevention Policy | [PreventionPolicy](Prevention-Policy) | CrowdStrike Falcon Prevention Policy |
 | Quarantine | [Quarantine](Quarantine) | CrowdStrike Falcon Quarantine |
 | Quick Scan | [QuickScan](Quick-Scan) | CrowdStrike Falcon Quick Scan |
