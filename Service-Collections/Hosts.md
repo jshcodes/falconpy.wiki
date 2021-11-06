@@ -175,11 +175,50 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-5000] |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-5000] |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. Review the following table for a complete list of available filters. |
+
+##### Available filters
+For more detail regarding filters and their usage, please review the [Falcon Query Language](Falcon-Query-Language) documentation.
+
+| Name | Type | Operators | Description |
+| :--- | :--- | :--: | :--- |
+| device_id | String | ![No](https://img.shields.io/badge/-No-red) | The ID of the device.<BR/><BR/>Ex: _"061a51ec742c44624a176f079d742052"_  | 
+| agent_load_flags | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| agent_version | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| bios_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Bios manufacture name.<BR/><BR/>Ex: _"Phoenix Technologies LTD"_ |
+| bios_version | String | ![No](https://img.shields.io/badge/-No-red) | Bios version.<BR/><BR/>Ex: _"6.00"_ |
+| config_id_base | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| config_id_build | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| config_id_platform | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| cpu_signature | String | ![Yes](https://img.shields.io/badge/-Yes-green) | The CPU signature of the device.<BR/><BR/>Ex: _"GenuineIntel"_ |
+| external_ip | IP Address | ![Yes](https://img.shields.io/badge/-Yes-green) | External IP of the device, as seen by CrowdStrike.<BR/><BR/>Ex: _192.0.2.100_ |
+| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _"2016-07-19T11:14:15Z"_ |
+| hostname | String | ![No](https://img.shields.io/badge/-No-red) | The name of the machine. Supports prefix and suffix searching with *wildcard, so you can search for terms like abc* and *abc.<BR/><BR/>Ex: _WinPC9251_ |
+| last_login_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | User logon event timestamp, once a week. |
+| last_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s most recent connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _"2016-07-19T11:14:15Z"_ |
+| local_ip | IP Address | ![No](https://img.shields.io/badge/-No-red) | The device's local IP address. As a device management parameter, this is the IP address of this device at the last time it connected to the CrowdStrike Cloud.<BR/><BR/>Ex: _192.0.2.1_ |
+| local_ip.raw | IP Address with wildcards (*) | ![No](https://img.shields.io/badge/-No-red) | A portion of the device's local IP address, used only for searches that include wildcard characters. Using a wildcard requires specific syntax: when you specify an IP address with this parameter, prefix the IP address with an asterisk (*) and enclose the IP address in single quotes. <BR/><BR/>Search for a device with the IP address 192.0.2.100:<ul><li>local_ip.raw:*'192.0.2.*'</li><li>local_ip.raw:*'*.0.2.100'</li></ul> |
+| mac_address | String | ![No](https://img.shields.io/badge/-No-red) | The MAC address of the device<BR/><BR/>Ex: _2001:db8:ffff:ffff:ffff:ffff:ffff:ffff_ |
+| machine_domain | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory domain name. |
+| major_version | String | ![No](https://img.shields.io/badge/-No-red) | Major version of the Operating System |
+| minor_version | String | ![No](https://img.shields.io/badge/-No-red) | Minor version of the Operating System |
+| modified_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | The last time that the machine record was updated. Can include status like containment status changes or configuration group changes. |
+| os_version | String | ![No](https://img.shields.io/badge/-No-red) | Operating system version.<BR/><BR/>Ex: _"Windows 7"_ |
+| ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
+| platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>"Windows"</li><li>"Mac"</li><li>"Linux"</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>"Workstation"</li><li>"Server"</li><li>"Domain Controller"</li></ul> |
+| reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<BR/><BR/><ul><li>Yes</li><li>No</li><li>Unknown (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
+| release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
+| serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _"C42AFKEBM563"_ |
+| site_name | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory site name. |
+| status | String | ![No](https://img.shields.io/badge/-No-red) | Containment Status of the machine. "Normal" denotes good operations; other values might mean reduced functionality or support.<BR/><BR/>Possible values:<ul><li>"Normal"</li><li>"containment_pending"</li><li>"contained"</li><li>"lift_containment_pending"</li></ul> |
+| system_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Name of system manufacturer<BR/><BR/>Ex: _"VMware, Inc."_ |
+| system_product_name | String | ![No](https://img.shields.io/badge/-No-red) | Name of system product<BR/><BR/>Ex: _"VMware Virtual Platform"_ |
 
 #### Usage
 
@@ -256,7 +295,46 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The maximum records to return. [1-5000] |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | The filter expression that should be used to limit the results |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | The filter expression that should be used to limit the results. Review the following table for a complete list of available filters. |
+
+##### Available filters
+For more detail regarding filters and their usage, please review the [Falcon Query Language](Falcon-Query-Language) documentation.
+
+| Name | Type | Operators | Description |
+| :--- | :--- | :--: | :--- |
+| device_id | String | ![No](https://img.shields.io/badge/-No-red) | The ID of the device.<BR/><BR/>Ex: _"061a51ec742c44624a176f079d742052"_  | 
+| agent_load_flags | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| agent_version | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| bios_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Bios manufacture name.<BR/><BR/>Ex: _"Phoenix Technologies LTD"_ |
+| bios_version | String | ![No](https://img.shields.io/badge/-No-red) | Bios version.<BR/><BR/>Ex: _"6.00"_ |
+| config_id_base | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| config_id_build | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| config_id_platform | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| cpu_signature | String | ![Yes](https://img.shields.io/badge/-Yes-green) | The CPU signature of the device.<BR/><BR/>Ex: _"GenuineIntel"_ |
+| external_ip | IP Address | ![Yes](https://img.shields.io/badge/-Yes-green) | External IP of the device, as seen by CrowdStrike.<BR/><BR/>Ex: _192.0.2.100_ |
+| first_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s first connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _"2016-07-19T11:14:15Z"_ |
+| hostname | String | ![No](https://img.shields.io/badge/-No-red) | The name of the machine. Supports prefix and suffix searching with *wildcard, so you can search for terms like abc* and *abc.<BR/><BR/>Ex: _WinPC9251_ |
+| last_login_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | User logon event timestamp, once a week. |
+| last_seen | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | Timestamp of device’s most recent connection to Falcon, in "YYYY-MM-DDTHH:MM:SSZ" format.<BR/><BR/>Ex: _"2016-07-19T11:14:15Z"_ |
+| local_ip | IP Address | ![No](https://img.shields.io/badge/-No-red) | The device's local IP address. As a device management parameter, this is the IP address of this device at the last time it connected to the CrowdStrike Cloud.<BR/><BR/>Ex: _192.0.2.1_ |
+| local_ip.raw | IP Address with wildcards (*) | ![No](https://img.shields.io/badge/-No-red) | A portion of the device's local IP address, used only for searches that include wildcard characters. Using a wildcard requires specific syntax: when you specify an IP address with this parameter, prefix the IP address with an asterisk (*) and enclose the IP address in single quotes. <BR/><BR/>Search for a device with the IP address 192.0.2.100:<ul><li>local_ip.raw:*'192.0.2.*'</li><li>local_ip.raw:*'*.0.2.100'</li></ul> |
+| mac_address | String | ![No](https://img.shields.io/badge/-No-red) | The MAC address of the device<BR/><BR/>Ex: _2001:db8:ffff:ffff:ffff:ffff:ffff:ffff_ |
+| machine_domain | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory domain name. |
+| major_version | String | ![No](https://img.shields.io/badge/-No-red) | Major version of the Operating System |
+| minor_version | String | ![No](https://img.shields.io/badge/-No-red) | Minor version of the Operating System |
+| modified_timestamp | Timestamp | ![Yes](https://img.shields.io/badge/-Yes-green) | The last time that the machine record was updated. Can include status like containment status changes or configuration group changes. |
+| os_version | String | ![No](https://img.shields.io/badge/-No-red) | Operating system version.<BR/><BR/>Ex: _"Windows 7"_ |
+| ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
+| platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
+| platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>"Windows"</li><li>"Mac"</li><li>"Linux"</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>"Workstation"</li><li>"Server"</li><li>"Domain Controller"</li></ul> |
+| reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<BR/><BR/><ul><li>Yes</li><li>No</li><li>Unknown (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
+| release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
+| serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _"C42AFKEBM563"_ |
+| site_name | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory site name. |
+| status | String | ![No](https://img.shields.io/badge/-No-red) | Containment Status of the machine. "Normal" denotes good operations; other values might mean reduced functionality or support.<BR/><BR/>Possible values:<ul><li>"Normal"</li><li>"containment_pending"</li><li>"contained"</li><li>"lift_containment_pending"</li></ul> |
+| system_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Name of system manufacturer<BR/><BR/>Ex: _"VMware, Inc."_ |
+| system_product_name | String | ![No](https://img.shields.io/badge/-No-red) | Name of system product<BR/><BR/>Ex: _"VMware Virtual Platform"_ |
 
 #### Usage
 
@@ -471,11 +549,11 @@ Retrieve hidden hosts that match the provided filter criteria.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :----: | :---- | :-------- | :---------- |
-| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-5000] |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-5000] |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results |
 
 
 #### Usage
