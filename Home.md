@@ -94,6 +94,7 @@ More advanced details regarding FalconPy usage and functionality can be found in
 + [Authentication](Authenticating-to-the-API)
 + [Glossary of Terms](Terminology)
 + [Payload Handling](Payload-Handling)
++ [Response Handling](Response-Handling)
 
 ## CrowdStrike FalconPy is completely _free_
 ![PyPI - License](https://img.shields.io/pypi/l/crowdstrike-falconpy)
