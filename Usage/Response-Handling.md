@@ -40,7 +40,7 @@ open(save_file, 'wb').write(response)
 ```
 
 ### JSON responses
-The bulk of the responses from the CrowdStrike Falcon API are in JSON format. These response have a standardized structure across all API service collections.
+The bulk of the responses from the CrowdStrike Falcon API are in JSON format and have a standardized structure across all API service collections.
 
 ```json
 {
