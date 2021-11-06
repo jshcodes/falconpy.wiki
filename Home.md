@@ -34,7 +34,7 @@ There are currently 44 service classes defined that provide an interface to indi
 | Falcon X Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Falcon Sandbox |
 | Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
 | Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
-| Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Falcon Flight Control |
+| Flight Control | [MSSP](MSSP) | CrowdStrike Falcon Flight Control |
 | Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
 | Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
 | Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
