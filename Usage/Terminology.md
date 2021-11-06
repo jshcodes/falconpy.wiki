@@ -8,7 +8,7 @@ The following definitions are utilized for terms used throughout this repository
 
 | Term | Definition |
 | :--- | :--- |
-| Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with `action` parameters potentially found in body and parameter [payloads](Payload-Handling). |
+| Action | GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with the `action` keyword used in the Uber Class, or parameters potentially found in body and parameter [payloads](Payload-Handling). |
 | Base URL | The base address used for API requests.<BR/><BR/>_**Examples**: US1 or https://api.crowdstrike.com_<BR/><BR/>FalconPy supports the following CrowdStrike Base URLs:<ul><li>US1 - api.crowdstrike.com</li><li>US2 - api.us-2.crowdstrike.com</li><li>EU1 - api.eu-1.crowdstrike.com</li><li>USGOV1 - api.laggar.gcw.crowdstrike.com</li></ul> |
 | Body Payload Abstraction | Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about body payload abstraction can be found in the [Payload Handling](Payload-Handling#body-payload-abstraction) documentation. |
 | Bleeding Edge | A pre-release version of FalconPy available on the [test package index](https://test.pypi.org/project/crowdstrike-falconpy/). |
