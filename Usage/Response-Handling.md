@@ -5,9 +5,11 @@
 
 ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
 
-
 ## Response types
-The response received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
+The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
+
+- [Binary Responses](#binary-responses)
+- [JSON Responses](#json-responses)
 
 ### Binary responses
 Binary responses are files that have been requested by the operation performed, and can have varying formats. These return payloads are intended to be saved locally as part of your handling of the result.
@@ -24,11 +26,16 @@ falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
 # File unique identifier
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
-# Name of the file we are saving our result to.
-# The extension should be aligned to match the requested file format.
+# Name of the file we are saving our result to. The extension should
+# be aligned to match the requested file format. (This particular
+# API operation example returns the result in ZIP format.)
 save_file = "api_response.zip"
 
+# We use the 'password_protected' keyword to inform the API we want
+# the result bundled in a zip archive with a password applied.
 response = falcon.get_sample(password_protected=True, ids=file_sha)
+
+# We can then write the response we've received from the API to a file.
 open(save_file, 'wb').write(response)
 ```
 
@@ -36,7 +43,6 @@ open(save_file, 'wb').write(response)
 The bulk of the responses from the CrowdStrike Falcon API are in JSON format. These response have a standardized structure across all API service collections.
 
 ```json
-
 {
     "status_code": integer,
     "headers": {
@@ -63,14 +69,13 @@ The bulk of the responses from the CrowdStrike Falcon API are in JSON format. Th
         "resources": [
             Results will be returned here either as a list of strings,
             a list of integers, or a list of JSON dictionaries
-
         ]
     }
 }
 ```
 
 #### Key elements found within an API response
-API responses are broken in 3 main branches.
+API responses are segregated into 3 main branches.
 
 | Branch name | Description |
 | :--- | :--- |
