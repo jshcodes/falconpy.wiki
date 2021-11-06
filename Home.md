@@ -2,9 +2,11 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Welcome to the FalconPy Wiki 
-This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Software Development Kit.
 
 ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+
+This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Software Development Kit.
+
 
 ## What is the FalconPy SDK for?
 The FalconPy SDK contains a collection of Python classes that abstract CrowdStrike Falcon OAuth2 API interaction, 
