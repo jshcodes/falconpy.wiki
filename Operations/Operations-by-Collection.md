@@ -1,6 +1,10 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
+# All Operations by Service Collection
+
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
@@ -15,10 +19,6 @@
 | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) |
 | [Report Executions](#report-executions) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
 | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment) |
-
-# All Operations by Service Collection
-
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
 
 ## Cloud Connect AWS
 | Operation ID | Description |
