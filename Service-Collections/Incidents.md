@@ -410,11 +410,34 @@ Search for incidents by providing a FQL filter, sorting, and paging details
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results.<BR/><BR/>Review the following table for a complete list of available filters. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return.<BR/><BR/>(Max: __500__) |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: modified_timestamp.desc) |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+##### Available filters
+
+For more detail regarding filters and their usage, please review the [Falcon Query Language](Falcon-Query-Language) documentation.
+
+| Name | Description | Example |
+| :--- | :--- | :--- |
+| host_ids | The device IDs of all the hosts on which the incident occurred. | `9a07d39f8c9f430eb3e474d1a0c16ce9` |
+| lm_host_ids | If lateral movement has occurred, this field shows the remote device IDs of the hosts on which the lateral movement occurred. | `c4e9e4643999495da6958ea9f21ee597` |
+| lm_hosts_capped | Indicates that the list of lateral movement hosts has been truncated. The limit is 15 hosts. | `True` |
+| name | The name of the incident. Initially the name is assigned by CrowdScore, but it can be updated through the API. | `Incident on DESKTOP-27LTE3R at 2019-12-20T19:56:16Z` |
+| description | The description of the incident.  Initially the description is assigned by CrowdScore, but it can be updated through the API. | Objectives in this incident: `Keep Access`.<BR/>Techniques: `Masquerading`.<BR/>Involved hosts and end users: `DESKTOP-27LTE3R`, `DESKTOP-27LTE3R$`. |
+| users | The usernames of the accounts associated with the incident. | someuser |
+| tags | Tags associated with the incident.  CrowdScore will assign an initial set of tags, but tags can be added or removed through the API. | `Objective/Keep Access` |
+| fine_score | The incident score. Divide the integer by 10 to match the displayed score for the incident. | `56` |
+| start | The recorded time of the earliest behavior. | `2017-01-31T22:36:11Z` |
+| end | The recorded time of the latest behavior. | `2017-01-31T22:36:11Z` |
+| assigned_to_name | The name of the user the incident is assigned to. | |
+| state | The incident state: “open” or “closed” | `open` |
+| status | The incident status as a number:<ul><li>20: New</li><li>25: Reopened</li><li>30: In Progress</li><li>40: Closed</li></ul> | `20` |
+| modified_timestamp | The most recent time a user has updated the incident. | `2021-02-04T05:57:04Z` |
+
+
 
 #### Usage
 
