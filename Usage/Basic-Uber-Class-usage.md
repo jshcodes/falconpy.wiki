@@ -101,6 +101,21 @@ The command method accepts only one argument, which is assumed to be the `action
 | `partition` | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
 | `override` | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
 
+#### Parameter Abstraction
+As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) release, the Uber Class supports _Parameter Abstraction_. This functionality allows developers to specify query string parameter values using keywords as opposed to crafting a parameters dictionary and passing it to the command method using the `parameters` keyword.
+
+##### Example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_KEY_HERE",
+                    client_secret="API_SECRET_HERE"
+                    )
+
+result = falcon.command("QueryDevicesByFilter", limit=100, sort="hostname.asc")
+```
+
 
 ## API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
