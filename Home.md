@@ -78,9 +78,11 @@ There are currently 44 Service Classes defined that provide an interface to indi
 More details regarding installation can be found at [Installation, Upgrades and Removal](Installation-Upgrades-and-Removal).
 
 ## Basic usage
-The following two examples show interaction with the Cloud Connect AWS service collection using the service class and the uber class.
-For more detailed examples, please review the service collection wiki pages and the [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples).
-If you still have questions, feel free to reach out to us on the [discussion board](https://github.com/CrowdStrike/falconpy/discussions).
+While both solutions provide equivalent functionality, the usage patterns between Service Classes and the Uber Class differ slightly.
+Review the detail provided by the following links for examples of these syntactic differences.
+You can also find more detailed examples within the service collection wiki pages and the [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples).
+
+If you still have questions, please reach out to us on the [discussion board](https://github.com/CrowdStrike/falconpy/discussions).
 
 + [Basic Service Class usage](Basic-Service-Class-usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
