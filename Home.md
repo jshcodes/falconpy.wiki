@@ -86,7 +86,7 @@ If you still have questions, please reach out to us on the [discussion board](ht
 
 + [Basic Service Class usage](Basic-Service-Class-usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
-- [Samples Collection](../tree/main/samples)
+- [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples)
 
 ## Configuration
 FalconPy supports multiple [configuration options](Environment-Configuration) to customize functionality to meet your specific requirements.
