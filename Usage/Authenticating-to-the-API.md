@@ -50,9 +50,9 @@ print(response)
 from falconpy import Hosts
 
 falcon = Hosts(client_id="CLIENT_ID_HERE",
-              client_secret="CLIENT_SECRET_HERE",
-              member_cid="CHILD_CID_HERE"
-              )
+               client_secret="CLIENT_SECRET_HERE",
+               member_cid="CHILD_CID_HERE"
+               )
 
 # You can use PEP8 or Operation ID syntax for this call
 response = falcon.query_devices_by_filter()
