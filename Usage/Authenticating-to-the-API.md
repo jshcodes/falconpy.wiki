@@ -46,6 +46,8 @@ print(response)
 ```
 
 ### MSSP (Flight Control) Example
+Starting in [version 0.8.3](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.3), Direct Authentication supports the `member_cid` keyword for MSSP authentication.
+
 ```python
 from falconpy import Hosts
 
@@ -93,6 +95,8 @@ print(response)
 ```
 
 ### MSSP (Flight Control) Example
+MSSP authentication scenarios are also supported using Credential Authentication (v0.2.1+).
+
 ```python
 from falconpy import CloudConnectAWS
 
