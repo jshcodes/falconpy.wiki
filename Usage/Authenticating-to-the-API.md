@@ -45,7 +45,7 @@ response = falcon.command("QueryDevicesByFilter")
 print(response)
 ```
 
-### MSSP (Flight Control) Example
+### MSSP Example
 Starting in [version 0.8.3](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.3), Direct Authentication supports the `member_cid` keyword for MSSP authentication.
 
 ```python
@@ -94,7 +94,7 @@ response = falcon.command('QueryAWSAccounts')
 print(response)
 ```
 
-### MSSP (Flight Control) Example
+### MSSP Example
 MSSP authentication scenarios are also supported using Credential Authentication (v0.2.1+).
 
 ```python
