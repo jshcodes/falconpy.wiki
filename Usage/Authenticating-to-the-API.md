@@ -34,6 +34,7 @@ response = falcon.query_devices_by_filter()
 ```
 
 ### Uber Class Example (Hosts)
+
 ```python
 from falconpy import APIHarness
 
@@ -45,8 +46,10 @@ response = falcon.command("QueryDevicesByFilter")
 print(response)
 ```
 
-### MSSP Example
+### MSSP Examples (Hosts)
 Starting in [version 0.8.3](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.3), Direct Authentication supports the `member_cid` keyword for MSSP authentication.
+
+#### Service Class
 
 ```python
 from falconpy import Hosts
@@ -61,6 +64,20 @@ response = falcon.query_devices_by_filter()
 print(response)
 ```
 
+#### Uber Class
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    member_cid="CHILD_CID_HERE"
+                    )
+
+response = falcon.command("QueryDevicesByFilter")
+print(response)
+```
+
 ## Credential Authentication
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
@@ -71,8 +88,8 @@ print(response)
 from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
-     'client_id': "CLIENT_ID_HERE",
-     'client_secret': "CLIENT_SECRET_HERE"
+     "client_id": "CLIENT_ID_HERE",
+     "client_secret": "CLIENT_SECRET_HERE"
 })
 
 # You can use PEP8 or Operation ID syntax for this call
@@ -81,12 +98,13 @@ print(response)
 ```
 
 ### Uber Class Example (Cloud Connect AWS)
+
 ```python
 from falconpy import APIHarness
 
 falcon = APIHarness(creds={
-      'client_id': "CLIENT_ID_HERE",
-      'client_secret': "CLIENT_SECRET_HERE"
+      "client_id": "CLIENT_ID_HERE",
+      "client_secret": "CLIENT_SECRET_HERE"
    }
 )
 
@@ -94,20 +112,38 @@ response = falcon.command('QueryAWSAccounts')
 print(response)
 ```
 
-### MSSP Example
+### MSSP Examples  (Cloud Connect AWS)
 MSSP authentication scenarios are also supported using Credential Authentication (v0.2.1+).
+
+#### Service Class
 
 ```python
 from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
-     'client_id': "CLIENT_ID_HERE",
-     'client_secret': "CLIENT_SECRET_HERE",
-     'member_cid': "CHILD_CID_HERE"
+     "client_id": "CLIENT_ID_HERE",
+     "client_secret": "CLIENT_SECRET_HERE",
+     "member_cid": "CHILD_CID_HERE"
 })
 
 # You can use PEP8 or Operation ID syntax for this call
 response = falcon.query_aws_accounts()
+print(response)
+```
+
+#### Uber Class
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(creds={
+      "client_id": "CLIENT_ID_HERE",
+      "client_secret": "CLIENT_SECRET_HERE",
+      "member_cid": "CHILD_CID_HERE"
+   }
+)
+
+response = falcon.command('QueryAWSAccounts')
 print(response)
 ```
 
