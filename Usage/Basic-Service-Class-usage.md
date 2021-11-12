@@ -114,7 +114,7 @@ print(account_list)
 ## API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
-> Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
+> Review the Content-Type section within the operation details of the related service collection wiki page to identify operations that produce results that are binary and will require being saved to a file.
 
 ```json
 {
