@@ -94,7 +94,7 @@ except:
 ```
 
 ## Performing a request
-Once you have provided your API credentials (and any necessary [customization options](Environment-Configuration)) you are ready to interact with different API service collections. Each Service Class has a method defined for every [Operation](All-Operations) within the [API service collection](Operations-by-Collection). You may leverage either [PEP8](Terminology#PEP8) or [Operation ID](Operations-Overview#Operation-Ids) syntax to perform the operations. Depending on the requirements of the selected operation, different [payloads](Payload-Handling) will also need to be specified at the time of the request. More detail regarding the requirements of specific API operations and their payloads are provided in the wiki page for the related Service Class.
+Once you have provided your API credentials (and any necessary [customization options](Environment-Configuration)) you are ready to interact with different API service collections. Each Service Class has a method defined for every [Operation](All-Operations) within the [API service collection](Operations-by-Collection). You may leverage either [PEP8](Terminology#PEP8) or [Operation ID](Operations-Overview#Operation-Ids) syntax to perform the operations. Depending on the requirements of the selected operation, different [payloads](Payload-Handling) will also need to be specified at the time of the request. More detail regarding the requirements of specific API operations and their payloads are provided in the wiki page for the related API service collection.
 
 > This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike OAuth2 API regarding Amazon Web Service deployments.
 

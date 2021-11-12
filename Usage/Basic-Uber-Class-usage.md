@@ -84,7 +84,7 @@ The Uber Class supports [custom environment configuration](Environment-Configura
 The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Classes](Basic-Service-Class-usage) handle.
 
 ### Allowed arguments and keywords
-The command method accepts only one argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
+The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
 
 | Keyword | Description |
 | :--- | :--- |
@@ -120,7 +120,7 @@ result = falcon.command("QueryDevicesByFilter", limit=100, sort="hostname.asc")
 ## API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
-> Review the Content-Type section within the operation details of the Service Collection pages to identify operations that produce results that are binary and will require being saved to a file.
+> Review the Content-Type section within the operation details of the related service collection wiki page to identify operations that produce results that are binary and will require being saved to a file.
 
 ### Example
 ```json
