@@ -26,21 +26,39 @@ The following terms have specific definitions for usage within this repository.
 The following definitions are utilized for the terms listed above.
 
 ### Action 
-GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.<BR/><BR/>_**Example**: Package deployment, Unit testing_<BR/><BR/>Not to be confused with the `action` keyword used in the Uber Class, or keys potentially found in body and parameter [payloads](Payload-Handling).
+GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.github/workflows) that performs specific repository operations.
+
+_**Example**: Package deployment, Unit testing_
+
+Not to be confused with the `action` keyword used in the Uber Class, or keys potentially found in body and parameter [payloads](Payload-Handling).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Base URL 
-The base address used for API requests.<BR/><BR/>_**Examples**: US1 or https://api.crowdstrike.com_<BR/><BR/>FalconPy supports the following CrowdStrike Base URLs:<ul><li>US1 - api.crowdstrike.com</li><li>US2 - api.us-2.crowdstrike.com</li><li>EU1 - api.eu-1.crowdstrike.com</li><li>USGOV1 - api.laggar.gcw.crowdstrike.com</li></ul>
+The base address used for API requests.
+
+_**Examples**: US1 or https://api.crowdstrike.com_
+
+FalconPy supports the following CrowdStrike Base URLs:
+| Short name | Base URL |
+| :--- | :--- |
+| US1 | api.crowdstrike.com |
+| US2 | api.us-2.crowdstrike.com |
+| EU1 | api.eu-1.crowdstrike.com |
+| USGOV1 | api.laggar.gcw.crowdstrike.com |
+
+You may specify the short name or the base URL (with or without `https://`) when using the `base_url` keyword.
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Body Payload Abstraction 
-Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about body payload abstraction can be found in the [Payload Handling](Payload-Handling#body-payload-abstraction) documentation.
+Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.
+
+More detail about body payload abstraction can be found in the [Payload Handling](Payload-Handling#body-payload-abstraction) documentation.
 
 [Back to top](#glossary-of-terms)
 
@@ -54,7 +72,9 @@ A pre-release version of FalconPy available on the [test package index](https://
 ---
 
 ### Class 
-In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small>
+In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). 
+
+<small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small>
 
 [Back to top](#glossary-of-terms)
 
@@ -89,14 +109,18 @@ A [helper-class](https://github.com/CrowdStrike/falconpy/blob/main/src/falconpy/
 ---
 
 ### FQL / FQL syntax 
-<strong>F</strong>alcon <strong>Q</strong>uery <strong>L</strong>anguage - The syntax used to provide filters and sort specifications to API requests.<BR/><BR/>More information about FQL can be found [here](Falcon-Query-Language).
+**F**alcon **Q**uery **L**anguage - The syntax used to provide filters and sort specifications to API requests.
+
+More information about FQL can be found [here](Falcon-Query-Language).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### HTTP Method 
-HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)<BR/><BR/>The combination of Endpoint and HTTP Method define a specific API operation.
+HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)
+
+The combination of Endpoint and HTTP Method define a specific API operation.
 
 [Back to top](#glossary-of-terms)
 
@@ -124,21 +148,29 @@ Shorthand abbreviation for _Indicator of Compromise_.
 ---
 
 ### Instance 
-_**Context**: Instance of XYZ Service Class_<BR/><BR/>A single object, constructed or instantiated using a specific class definition.
+_**Context**: Instance of XYZ Service Class_
+
+A single object, constructed or instantiated using a specific class definition.
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Issue 
-A question, bug or enhancement request for the FalconPy library.<BR/><BR/>User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](https://github.com/CrowdStrike/falconpy/discussions/categories/q-a) of our discussion board.<BR/><BR/>We want to hear from you! Please let us know of any [issues](https://github.com/CrowdStrike/falconpy/issues/new/choose) you encounter.
+A question, bug or enhancement request for the FalconPy library.
+
+User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](https://github.com/CrowdStrike/falconpy/discussions/categories/q-a) of our discussion board.
+
+We want to hear from you! Please let us know of any [issues](https://github.com/CrowdStrike/falconpy/issues/new/choose) you encounter.
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Method 
-A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.<BR/><BR/>_**Examples**: query_detects, query_devices_by_filter_
+A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.
+
+_**Examples**: query_detects, query_devices_by_filter_
 
 [Back to top](#glossary-of-terms)
 
@@ -152,14 +184,18 @@ Shorthand abbreviation for _Machine Learning_.
 ---
 
 ### Operation 
-Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. <BR/><BR/>More detail regarding Operations can be found [here](Operations-Overview).
+Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. 
+
+More detail regarding Operations can be found [here](Operations-Overview).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Operation ID 
-Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. <BR/><BR/>More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).
+Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. 
+
+More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).
 
 [Back to top](#glossary-of-terms)
 
@@ -187,14 +223,20 @@ Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/),
 ---
 
 ### Parameter Abstraction 
-Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods.<BR/><BR/>More detail about parameter abstraction can be found in the [Payload Handling](Payload-Handling#parameter-abstraction) documentation.
+Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods.
+
+More detail about parameter abstraction can be found in the [Payload Handling](Payload-Handling#parameter-abstraction) documentation.
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Payload 
-In computing and telecommunications, the payload is the part of transmitted data that is the actual intended message. Headers and metadata are sent only to enable payload delivery. <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Payload_(computing)))_</small> <BR/><BR/>More detail regarding payload types and how they are handled can be found [here](Payload-Handling).
+In computing and telecommunications, the payload is the part of transmitted data that is the actual intended message. Headers and metadata are sent only to enable payload delivery. 
+
+<small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Payload_(computing)))_</small> 
+
+More detail regarding payload types and how they are handled can be found [here](Payload-Handling).
 
 [Back to top](#glossary-of-terms)
 
@@ -208,14 +250,18 @@ The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/
 ---
 
 ### PEP 8 
-<u>_Python Enhancement Proposal **#8**_</u><BR/>A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. <BR/><BR/>More details about PEP 8 can be found [here](https://www.python.org/dev/peps/pep-0008/).
+<u>_Python Enhancement Proposal **#8**_</u> - A commonly referenced Python enhancement proposal that is used as the programmatic style guide for code implemented within this library. 
+
+More details about PEP 8 can be found [here](https://www.python.org/dev/peps/pep-0008/).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### PEP 257 
-<u>_Python Enhancement Proposal **#257**_</u><BR/>A commonly referenced Python enhancement proposal that governs the semantics and conventions associated with Python docstrings used within this library. <BR/><BR/>More details about PEP 257 can be found [here](https://www.python.org/dev/peps/pep-0257/).
+<u>_Python Enhancement Proposal **#257**_</u> - A commonly referenced Python enhancement proposal that governs the semantics and conventions associated with Python docstrings used within this library. 
+
+More details about PEP 257 can be found [here](https://www.python.org/dev/peps/pep-0257/).
 
 [Back to top](#glossary-of-terms)
 
@@ -243,28 +289,36 @@ Shorthand abbreviation for _Real Time Response_.
 ---
 
 ### Service Class 
-A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. <BR/><BR/>More detail regarding basic Service Class usage can be found [here](Basic-Service-Class-usage).
+A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. 
+
+More detail regarding basic Service Class usage can be found [here](Basic-Service-Class-usage).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Service Collection 
-Collection of API endpoints that comprise a specific CrowdStrike offering.<BR/><BR/>_**Examples**: Detects, Hosts, Real Time Response_
+Collection of API endpoints that comprise a specific CrowdStrike offering.
+
+_**Examples**: Detects, Hosts, Real Time Response_
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Swagger 
-Swagger is a set of open-source tools built around the OpenAPI Specification that can help you design, build, document and consume REST APIs.<BR/><BR/> More detail regarding Swagger / OpenAPI Specification can be found [here](https://swagger.io/docs/specification/about/).
+Swagger is a set of open-source tools built around the OpenAPI Specification that can help you design, build, document and consume REST APIs.
+
+More detail regarding Swagger / OpenAPI Specification can be found [here](https://swagger.io/docs/specification/about/).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Uber Class 
-A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. <BR/><BR/>More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Class-usage).
+A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. 
+
+More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Class-usage).
 
 [Back to top](#glossary-of-terms)
 
