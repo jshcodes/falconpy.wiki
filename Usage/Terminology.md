@@ -6,7 +6,7 @@
 
 
 ## Table of contents
-The following terms have definitions defined for usage within this repository.
+The following terms have specific definitions for usage within this repository.
 
 | | | | |
 | :---: | :---: | :---: | :---: |
