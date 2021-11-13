@@ -46,7 +46,7 @@ FalconPy supports the following CrowdStrike Base URLs:
 | :--- | :--- |
 | US1 | api.crowdstrike.com |
 | US2 | api.us-2.crowdstrike.com |
-| EU1 | api.eu-1.crowdstrike.com |
+| EU1 | api.eu-1.crowdstrike.com | 
 | USGOV1 | api.laggar.gcw.crowdstrike.com |
 
 You may specify the short name or the base URL (with or without `https://`) when using the `base_url` keyword.
