@@ -9,17 +9,17 @@
 The following terms have specific definitions for usage within this repository.
 
 | | | | |
-| :---: | :---: | :---: | :---: |
-| [Action](#action) | [Base URL](#base-url) | [Body Payload Abstraction](#body-payload-abstraction) | [Bleeding Edge](#bleeding-edge) |
-| [Class](#class) | [Code Coverage](#code-coverage) | [Endpoint](#endpoint) | [Endpoint Module](#endpoint-module) | 
-| [FalconDebug](#falcondebug) | [FQL / FQL Syntax](#fql--fql-syntax) | [HTTP Method](#http-method) | [IDP](#idp) |
-| [IOA](#ioa) | [IOC](#ioc) | [Instance](#instance) | [Issue](#issue) | 
-| [Method](#method) | [ML](#ml) | [Operation](#operation) | [Operation ID](#operation-id) |
-| [Operation ID syntax](#operation-id-syntax) | [Package](#package) | [Package Index](#package-index) | [Parameter Abstraction](#parameter-abstraction) |
-| [Payload](#payload) | [Payload Module](#payload-module) | [PEP 8](#pep-8) | [PEP 257](#pep-257) | 
-| [PR](#pr) | [Release](#release) | [RTR](#rtr) | [Service Class](#service-class) |
-| [Service Collection](#service-collection) | [Swagger](#swagger) | [Uber Class](#uber-class) | [Unit test](#unit-test) |
-| [Unit testing / Unit test series](#unit-testing--unit-test-series) | [ZTA](#zta) | &nbsp; | &nbsp; |
+| :--- | :--- | :--- | :--- |
+| [Action](#action) |  [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [Release](#release) |
+| [Base URL](#base-url) |  [IDP](#idp) | [Package](#package) | [RTR](#rtr) |
+| [Body Payload Abstraction](#body-payload-abstraction) |  [IOA](#ioa) | [Package Index](#package-index) | [Service Class](#service-class) |
+| [Bleeding Edge](#bleeding-edge) |  [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Service Collection](#service-collection) |
+| [Class](#class) |  [Instance](#instance) | [Payload](#payload) | [Swagger](#swagger) |
+| [Code Coverage](#code-coverage) |  [Issue](#issue) | [Payload Module](#payload-module) | [Uber Class](#uber-class) |
+| [Endpoint](#endpoint) |  [Method](#method) | [PEP 8](#pep-8) | [Unit test](#unit-test) |
+| [Endpoint Module](#endpoint-module) |  [ML](#ml) | [PEP 257](#pep-257) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
+| [FalconDebug](#falcondebug) |  [Operation](#operation) | [PR](#pr) | [ZTA](#zta) |
+| [FQL / FQL Syntax](#fql--fql-syntax) |  [Operation ID](#operation-id) | &nbsp; | &nbsp; |
 
 
 ## Definitions
