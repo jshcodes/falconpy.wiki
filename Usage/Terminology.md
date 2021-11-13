@@ -11,15 +11,15 @@ The following terms have specific definitions for usage within this repository.
 | | | | |
 | :---: | :---: | :---: | :---: |
 | [Action](#action) | [Base URL](#base-url) | [Body Payload Abstraction](#body-payload-abstraction) | [Bleeding Edge](#bleeding-edge) |
-| [Class](#class) | [Endpoint](#endpoint) | [Endpoint Module](#endpoint-module) | [FalconDebug](#falcondebug) |
-| [FQL / FQL Syntax](#fql--fql-syntax) | [HTTP Method](#http-method) | [IDP](#idp) | [IOA](#ioa) |
-| [IOC](#ioc) | [Instance](#instance) | [Issue](#issue) | [Method](#method) |
-| [ML](#ml) | [Operation](#operation) | [Operation ID](#operation-id) | [Operation ID syntax](#operation-id-syntax) |
-| [Package](#package) | [Package Index](#package-index) | [Parameter Abstraction](#parameter-abstraction) | [Payload](#payload) |
-| [Payload Module](#payload-module) | [PEP 8](#pep-8) | [PEP 257](#pep-257) | [PR](#pr) |
-| [Release](#release) | [RTR](#rtr) | [Service Class](#service-class) | [Service Collection](#service-collection) |
-| [Swagger](#swagger) | [Uber Class](#uber-class) | [Unit test](#unit-test) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
-| [ZTA](#zta) | &nbsp; | &nbsp; | &nbsp; |
+| [Class](#class) | [Code Coverage](#code-coverage) | [Endpoint](#endpoint) | [Endpoint Module](#endpoint-module) | 
+| [FalconDebug](#falcondebug) | [FQL / FQL Syntax](#fql--fql-syntax) | [HTTP Method](#http-method) | [IDP](#idp) |
+| [IOA](#ioa) | [IOC](#ioc) | [Instance](#instance) | [Issue](#issue) | 
+| [Method](#method) | [ML](#ml) | [Operation](#operation) | [Operation ID](#operation-id) |
+| [Operation ID syntax](#operation-id-syntax) | [Package](#package) | [Package Index](#package-index) | [Parameter Abstraction](#parameter-abstraction) |
+| [Payload](#payload) | [Payload Module](#payload-module) | [PEP 8](#pep-8) | [PEP 257](#pep-257) | 
+| [PR](#pr) | [Release](#release) | [RTR](#rtr) | [Service Class](#service-class) |
+| [Service Collection](#service-collection) | [Swagger](#swagger) | [Uber Class](#uber-class) | [Unit test](#unit-test) |
+| [Unit testing / Unit test series](#unit-testing--unit-test-series) | [ZTA](#zta) | &nbsp; | &nbsp; |
 
 
 ## Definitions
@@ -47,6 +47,11 @@ A pre-release version of FalconPy available on the [test package index](https://
 
 ### Class 
 In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). <BR/><BR/><small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small>
+
+[Back to top](#glossary-of-terms)
+
+### Code Coverage
+The percentage of code which is covered by automated [unit testing](#unit-testing--unit-test-series).
 
 [Back to top](#glossary-of-terms)
 
@@ -196,12 +201,12 @@ A standalone FalconPy class that provides a singular harness to every operation 
 [Back to top](#glossary-of-terms)
 
 ### Unit test 
-A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm library functionality. One unit test may be compromised of multiple API operations.
+A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm programmatic logic executes as intended. One unit test may be compromised of multiple real or simulated API operations.
 
 [Back to top](#glossary-of-terms)
 
 ### Unit testing / Unit test series 
-A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository.
+A series of unit tests performed using the FalconPy library to confirm functionality. Typically performed after a push or merge to the repository, these can also be executed by developers locally. Unit testing is designed to test every available [code path](#code-coverage) within the FalconPy library, not necessarily every element of CrowdStrike API functionality.
 
 [Back to top](#glossary-of-terms)
 
