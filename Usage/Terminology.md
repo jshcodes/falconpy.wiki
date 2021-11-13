@@ -42,6 +42,7 @@ The base address used for API requests.
 _**Examples**: US1 or https://api.crowdstrike.com_
 
 FalconPy supports the following CrowdStrike Base URLs:
+
 | Short name | Base URL |
 | :--- | :--- |
 | US1 | api.crowdstrike.com |
