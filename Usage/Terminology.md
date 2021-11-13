@@ -17,7 +17,7 @@ The following definitions are utilized for terms used throughout this repository
 [Endpoint](#endpoint)
 [Endpoint Module](#endpoint-module)
 [FalconDebug](#falcondebug)
-[FQL / FQL Syntax](#fql-fql-syntax)
+[FQL / FQL Syntax](#fql--fql-syntax)
 [HTTP Method](#http-method)
 [IDP](#idp)
 [IOA](#ioa)
@@ -44,7 +44,7 @@ The following definitions are utilized for terms used throughout this repository
 [Swagger](#swagger)
 [Uber Class](#uber-class)
 [Unit test](#unit-test)
-[Unit testing / Unit test series](#unit-testing-unit-test-series)
+[Unit testing / Unit test series](#unit-testing--unit-test-series)
 [ZTA](#zta)
 
 
