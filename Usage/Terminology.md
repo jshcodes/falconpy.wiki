@@ -51,7 +51,7 @@ In object-oriented programming, a class is an extensible program-code-template f
 [Back to top](#glossary-of-terms)
 
 ### Code Coverage
-The percentage of code which is covered by automated [unit testing](#unit-testing--unit-test-series).
+The percentage of code which is covered by automated [unit testing](#unit-testing--unit-test-series). The FalconPy library maintains 100% code coverage for all released versions.
 
 [Back to top](#glossary-of-terms)
 
