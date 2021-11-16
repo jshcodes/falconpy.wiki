@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.7.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -87,12 +87,9 @@ falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
                     base_url="us2"
                     )
-PARAMS = {
-    "limit": 100,
-    "q": "search-string"
-}
 
-result = falcon.command("QueryRulesV1", parameters=PARAMS)
+# This example also demonstrates Parameter Abstraction within the Uber Class (v0.8.0+)
+result = falcon.command("QueryRulesV1", limit=100, q="search-string")
 print(result)
 ```
 
@@ -235,7 +232,6 @@ This allows developers to properly identify their integrations as per CrowdStrik
 
 #### Service Class example
 ```python
-# Times out after thirty seconds for the entire operation
 from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
@@ -250,7 +246,6 @@ print(result)
 
 #### Uber Class example
 ```python
-# Times out after thirty seconds for the entire operation
 from falconpy import APIHarness
 
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
