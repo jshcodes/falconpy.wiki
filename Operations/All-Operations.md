@@ -55,7 +55,7 @@
 | <a href='IOA-Exclusions#createioaexclusionsv1' title='createIOAExclusionsV1'>createIOAExclusionsV1</a> | IOA Exclusions | Create the IOA exclusions |
 | <a href='iocs#CreateIOC' title='CreateIOC'>CreateIOC</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used. |
 | <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | ML Exclusions | Create the ML exclusions |
-| <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | Cloud Connect AWS | Create or update Global Settings which are applicable to all provisioned AWS accounts |
+| <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Prevention-Policies#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Prevention Policies | Create Prevention Policies by specifying details about the policy to create |
 | <a href='Response-Policies#creatertresponsepolicies' title='createRTResponsePolicies'>createRTResponsePolicies</a> | Response Policies | Create Response Policies by specifying details about the policy to create |
 | <a href='Recon#createrulesv1' title='CreateRulesV1'>CreateRulesV1</a> | Recon | Create monitoring rules. |
@@ -70,7 +70,7 @@
 | <a href='Custom-IOA#delete_rule_groupsmixin0' title='delete_rule_groupsMixin0'>delete_rule_groupsMixin0</a> | Custom IOA | Delete rule groups by ID. |
 | <a href='Custom-IOA#delete_rules' title='delete_rules'>delete_rules</a> | Custom IOA | Delete rules from a rule group by ID. |
 | <a href='Recon#deleteactionv1' title='DeleteActionV1'>DeleteActionV1</a> | Recon | Delete an action from a monitoring rule based on the action ID. |
-| <a href='Cloud-Connect-AWS#deleteawsaccounts' title='DeleteAWSAccounts'>DeleteAWSAccounts</a> | Cloud Connect AWS | Delete a set of AWS Accounts by specifying their IDs |
+| <a href='Cloud-Connect-AWS#deleteawsaccounts' title='DeleteAWSAccounts'>DeleteAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Delete a set of AWS Accounts by specifying their IDs |
 | <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | Kubernetes Protection | Delete AWS accounts. |
 | <a href='MSSP#deletecidgroupmembers' title='deleteCIDGroupMembers'>deleteCIDGroupMembers</a> | MSSP (Flight Control) | Delete CID Group members entry. |
 | <a href='MSSP#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | MSSP (Flight Control) | Delete CID groups by ID. |
@@ -118,9 +118,9 @@
 | <a href='Falconx-Sandbox#getartifacts' title='GetArtifacts'>GetArtifacts</a> | Falconx Sandbox | Download IOC packs, PCAP files, and other analysis artifacts. |
 | <a href='Zero-Trust-Assessment#getassessmentv1' title='getAssessmentV1'>getAssessmentV1</a> | Zero Trust Assessment | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
 | <a href='User-Management#getavailableroleids' title='GetAvailableRoleIds'>GetAvailableRoleIds</a> | User Management | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| <a href='Cloud-Connect-AWS#getawsaccounts' title='GetAWSAccounts'>GetAWSAccounts</a> | Cloud Connect AWS | Retrieve a set of AWS Accounts by specifying their IDs |
+| <a href='Cloud-Connect-AWS#getawsaccounts' title='GetAWSAccounts'>GetAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Retrieve a set of AWS Accounts by specifying their IDs |
 | <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | Kubernetes Protection | Provides a list of AWS accounts. |
-| <a href='Cloud-Connect-AWS#getawssettings' title='GetAWSSettings'>GetAWSSettings</a> | Cloud Connect AWS | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
+| <a href='Cloud-Connect-AWS#getawssettings' title='GetAWSSettings'>GetAWSSettings</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Incidents#getbehaviors' title='GetBehaviors'>GetBehaviors</a> | Incidents | Get details on behaviors by providing behavior IDs |
 | <a href='MSSP#getchildren' title='getChildren'>getChildren</a> | MSSP (Flight Control) | Get link to child customer by child CID(s) |
 | <a href='MSSP#getcidgroupbyid' title='getCIDGroupById'>getCIDGroupById</a> | MSSP (Flight Control) | Get CID groups by ID. |
@@ -222,7 +222,7 @@
 | <a href='Malquery#postmalqueryhuntv1' title='PostMalQueryHuntV1'>PostMalQueryHuntV1</a> | Malquery | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
 | <a href='Recon#previewrulev1' title='PreviewRuleV1'>PreviewRuleV1</a> | Recon | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <a href='IOC#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | IOC | Search for processes associated with a custom IOC |
-| <a href='Cloud-Connect-AWS#provisionawsaccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | Cloud Connect AWS | Provision AWS Accounts by specifying details about the accounts to provision |
+| <a href='Cloud-Connect-AWS#provisionawsaccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Provision AWS Accounts by specifying details about the accounts to provision |
 | <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | Firewall Management | Find all event IDs matching the query with filter |
 | <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | Firewall Management | Get the firewall field specification IDs for the provided platform |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | Discover | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
@@ -238,8 +238,8 @@
 | <a href='Custom-IOA#query_rulesmixin0' title='query_rulesMixin0'>query_rulesMixin0</a> | Custom IOA | Finds all rule IDs matching the query with optional filter. |
 | <a href='Recon#queryactionsv1' title='QueryActionsV1'>QueryActionsV1</a> | Recon | Query actions based on provided criteria. Use the IDs from this response to get the action entities on GET /entities/actions/v1. |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | Falcon Complete Dashboard | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
-| <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | Cloud Connect AWS | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
-| <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Cloud Connect AWS | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+| <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 | <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | Incidents | Search for behaviors by providing a FQL filter, sorting, and paging details |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Falcon Complete Dashboard | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
 | <a href='MSSP#querychildren' title='queryChildren'>queryChildren</a> | MSSP (Flight Control) | Query for customers linked as children |
@@ -364,7 +364,7 @@
 | <a href='Custom-IOA#update_rules' title='update_rules'>update_rules</a> | Custom IOA | Update rules within a rule group. Return the updated rules. |
 | <a href='Recon#updateactionv1' title='UpdateActionV1'>UpdateActionV1</a> | Recon | Update an action for a monitoring rule. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | Kubernetes Protection | Updates the AWS account per the query parameters provided |
-| <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | Cloud Connect AWS | Update AWS Accounts by specifying the ID of the account and details to update |
+| <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Update AWS Accounts by specifying the ID of the account and details to update |
 | <a href='MSSP#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | MSSP (Flight Control) | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
 | <a href='D4C-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | D4C Registration | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | CSPM Registration | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
@@ -393,4 +393,4 @@
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | Falconx Sandbox | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | Sample Uploads | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <a href='Custom-IOA#validate' title='validate'>validate</a> | Custom IOA | Validates field values and checks for matches if a test string is provided. |
-| <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | Cloud Connect AWS | Performs an Access Verification check on the specified AWS Account IDs |
+| <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Performs an Access Verification check on the specified AWS Account IDs |
