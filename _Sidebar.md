@@ -17,7 +17,7 @@
     + [Operations by Collection](Operations-by-Collection)
 * __Service Collections__
     + [Cloud Connect AWS](Cloud-Connect-AWS)
-    + [CPSM Registration](CSPM-Registration)
+    + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
     + [D4C Registration](D4C-Registration)
     + [Detects](Detects)
