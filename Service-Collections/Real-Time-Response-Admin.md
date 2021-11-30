@@ -50,16 +50,16 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 | `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `cp`          | Copy a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `encrypt`     | Encrypt a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li><li>export</li><li>backup</li></ul>`eventlog backup` is the recommended solution as opposed to `eventlog export`, as this method is faster and follows industry-standard file format. | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `get`         | Retrieve a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `kill`        | Kill a running process | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
@@ -70,18 +70,18 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 | `mv`          | Move a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li><li>`set` - Set a registry key or value</li><li>`delete` - Delete a registry key or value</li><li>`load` - Load a registry hive</li><li>`unload` - Unload a registry hive</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `restart`     | Restart the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `rm`          | Remove a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `run`         | Run an executable | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `runscript`   | Run a script | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `shutdown`    | Shutdown the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) |
+| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) |
 | `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
-| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `update`      | Install patches through Windows Update.<BR/><BR/>Subcommands:<ul><li>`history` - Check update history for this host</li><li>`install` - Installs a patch by specifying the KB ID. 'Optional' KBs are not available.</li><li>`list` - show all available updates for this host</li><li>`query` - Show metadata about a specific KB</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
-| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `xmemdump`        | Dump complete memory (kernel) for the system | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `zip`             | Create a zip archive | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 
@@ -249,16 +249,16 @@ Execute a RTR administrator command on a single host.
 | `cd`          | Change directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `clear`       | Clear the screen | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `cp`          | Copy a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `csrutil`     | Get system integrity protection status | ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `encrypt`     | Encrypt a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `env`         | Display environment variables | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `eventlog`    | Inspect the event log.<BR/><BR/>Subcommands:<ul><li>list</li><li>view</li><li>export</li><li>backup</li></ul>`eventlog backup` is the recommended solution as opposed to `eventlog export`, as this method is faster and follows industry-standard file format. | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `filehash`    | Calculate a file hash (MD5 or SHA256) | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `get`         | Retrieve a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `getsid`      | Retrieve the current SID | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `help`        | Access help for a specific command or sub-command | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `history`     | Review command history for the current user | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `ifconfig`    | Review TCP configuration | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `ipconfig`    | Review TCP configuration | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `kill`        | Kill a running process | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `ls`          | List the contents of a directory | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
@@ -269,18 +269,18 @@ Execute a RTR administrator command on a single host.
 | `mv`          | Move a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `netstat`     | Retrieve network connection detail | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `ps`          | List running processes | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `put`         | Put a file onto a remote host | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `reg`         | Registry operations.<BR/><BR/>Subcommands:<ul><li>`query` - Query the registry</li><li>`set` - Set a registry key or value</li><li>`delete` - Delete a registry key or value</li><li>`load` - Load a registry hive</li><li>`unload` - Unload a registry hive</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `restart`     | Restart the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `rm`          | Remove a file | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `run`         | Run an executable | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `runscript`   | Run a script | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 | `shutdown`    | Shutdown the system | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
-| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) |
+| `tar`         | Compress a file or directory into a tar file | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) |
 | `unmap`       | Unmap a UNC (SMB) path from a drive letter | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
-| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `unmount`     | Unmount a file system | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `update`      | Install patches through Windows Update.<BR/><BR/>Subcommands:<ul><li>`history` - Check update history for this host</li><li>`install` - Installs a patch by specifying the KB ID. 'Optional' KBs are not available.</li><li>`list` - show all available updates for this host</li><li>`query` - Show metadata about a specific KB</li></ul> | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
-| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-orange?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-gray?logo=apple&labelColor=white&logoColor=silver) |
+| `users`           | Get details about local users | ![Linux](https://img.shields.io/badge/-Linux-gray?logo=linux&labelColor=white&logoColor=black) ![MacOS](https://img.shields.io/badge/-MacOS-darkgray?logo=apple&labelColor=white&logoColor=silver) |
 | `xmemdump`        | Dump complete memory (kernel) for the system | ![Windows](https://img.shields.io/badge/-Windows-blue?logo=windows&logoColor=blue&labelColor=white) |
 | `zip`             | Create a zip archive | ![All supported](https://img.shields.io/badge/-All%20supported-darkgreen) |
 
