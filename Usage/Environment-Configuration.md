@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.6-blue)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
