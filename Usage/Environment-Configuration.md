@@ -22,10 +22,10 @@ Simple examples of these keywords being used to configure an environment.
 ### Base URL
 The `base_url` keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
 You may specify your base URL by using the address or the short name. Short names are __not__ case-sensitive.
-> When not provided, the `base_url` keyword defaults to __https://api.crowdstrike.com__ (US1) when creating an instance of any class.
+> When not provided, the `base_url` keyword defaults to __https://api.crowdstrike.com__ (US1) when creating an instance of any class using [v0.8.5](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.5) or below.
 
 #### Cloud region auto-discovery
-Starting in [v0.8.6](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.3), developers using the `US1`, `US2` or `EU1` regions no
+Starting in [v0.8.6](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.6), developers using the `US1`, `US2` or `EU1` regions no
 longer need to specify their `base_url` as this value is auto-discovered as part of the authentication process. 
 
 > Please note: _`USGOV1` users will still need to provide this value_.
