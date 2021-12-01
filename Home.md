@@ -96,6 +96,7 @@ More advanced details regarding FalconPy usage and functionality can be found in
 
 + [API Operations Overview](Operations-Overview)
 + [Authentication](Authenticating-to-the-API)
++ [Falcon Query Language (FQL)](Falcon-Query-Language)
 + [Glossary of Terms](Terminology)
 + [Payload Handling](Payload-Handling)
 + [Response Handling](Response-Handling)
