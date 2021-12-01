@@ -1245,7 +1245,7 @@ Updates a policy setting - can be used to override policy severity or to disable
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
 | __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this policy is enabled. |
-| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy ID to be updated. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Policy ID to be updated. |
 | __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy severity value. |
 
 #### Usage
@@ -1260,7 +1260,7 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           )
 
 response = falcon.update_policy_settings(enabled=boolean,
-                                         policy_id="string",
+                                         policy_id=integer,
                                          severity="string"
                                          )
 print(response)
@@ -1277,7 +1277,7 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           )
 
 response = falcon.UpdateCSPMPolicySettings(enabled=boolean,
-                                           policy_id="string",
+                                           policy_id=integer,
                                            severity="string"
                                            )
 print(response)
