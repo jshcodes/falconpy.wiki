@@ -61,8 +61,8 @@
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __Documentation Support__
-    + [Report broken link](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=documentation&template=documentation.md&title=%5B+LINK+%5D)
-    + [Report documentation error](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=documentation&template=documentation.md&title=%5B+DOC+%5D)
+    + [Report broken link](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=documentation+%3Abook%3A&template=documentation.md&title=%5B+LINK+%5D+...)
+    + [Report documentation error](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=documentation+%3Abook%3A&template=documentation.md&title=%5B+DOC+%5D+...)
 * __CrowdStrike SDKs__
     + [FalconPy](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - Go
