@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the CSPM Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.0-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.8-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -1243,10 +1243,13 @@ Updates a policy setting - can be used to override policy severity or to disable
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cloud Account ID to impact. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
 | __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this policy is enabled. |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Policy ID to be updated. |
+| __regions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of regions where this policy is enforced. |
 | __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy severity value. |
+| __tag_excluded__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Tag exclusion flag. |
 
 #### Usage
 
@@ -1259,9 +1262,14 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.update_policy_settings(enabled=boolean,
+region_list = 'REG1,REG2,REG3'  # Can also pass a list here: ['REG1', 'REG2', 'REG3']
+
+response = falcon.update_policy_settings(account_id="string",
+                                         enabled=boolean,
                                          policy_id=integer,
-                                         severity="string"
+                                         regions=region_list
+                                         severity="string",
+                                         tag_excluded=boolean
                                          )
 print(response)
 
@@ -1276,9 +1284,14 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-response = falcon.UpdateCSPMPolicySettings(enabled=boolean,
+region_list = 'REG1,REG2,REG3'  # Can also pass a list here: ['REG1', 'REG2', 'REG3']
+
+response = falcon.UpdateCSPMPolicySettings(account_id="string",
+                                           enabled=boolean,
                                            policy_id=integer,
-                                           severity="string"
+                                           regions=region_list
+                                           severity="string",
+                                           tag_excluded=boolean
                                            )
 print(response)
 
@@ -1296,9 +1309,14 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 BODY = {
     "resources": [
         {
-            "enabled": boolean,
-            "policy_id": integer,
-            "severity": "string"
+        "account_id": "string",
+        "enabled": boolean,
+        "policy_id": integer,
+        "regions": [
+            "string"
+        ],
+        "severity": "string",
+        "tag_excluded": boolean
         }
     ]
 }
