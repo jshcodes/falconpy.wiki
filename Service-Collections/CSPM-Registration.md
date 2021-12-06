@@ -973,17 +973,17 @@ falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
                           )
 
 response = falcon.get_behavior_detections(account_id="string",
-                                 aws_account_id="string",
-                                 azure_subscription_id="string",
-                                 azure_tenant_id="string",
-                                 cloud_provider="string",
-                                 date_time_since="string",
-                                 limit=integer,
-                                 next_token="string",
-                                 service="string",
-                                 severity="string",
-                                 state="string"
-                                 )
+                                          aws_account_id="string",
+                                          azure_subscription_id="string",
+                                          azure_tenant_id="string",
+                                          cloud_provider="string",
+                                          date_time_since="string",
+                                          limit=integer,
+                                          next_token="string",
+                                          service="string",
+                                          severity="string",
+                                          state="string"
+                                          )
 print(response)
 
 ```
