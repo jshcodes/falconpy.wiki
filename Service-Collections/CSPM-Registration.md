@@ -924,10 +924,41 @@ Retrieve list of detected behaviors.
 | __date_time_since__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter to retrieve all events after specified date. RFC3339 format.<BR/>Example: `2006-01-01T12:00:01Z07:00`. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __500__) |
 | __next_token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | String to get next page of results, associated with the previous execution. Must include all filters from previous execution. |
-| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service.<BR/><BR/>Available services<BR/><table width="100%"><tr><td>ACM</td><td>Identity</td></tr><tr><td>ACR</td><td>KMS</td></tr><tr><td>Any</td><td>KeyVault</td></tr><tr><td>App Engine</td><td>Kinesis</td></tr><tr><td>BigQuery</td><td>Kubernetes</td></tr><tr><td>Cloud Load Balancing</td><td>Lambda</td></tr><tr><td>Cloud Logging</td><td>LoadBalancer</td></tr><tr><td>Cloud SQL</td><td>Monitor</td></tr><tr><td>Cloud Storage</td><td>NLB/ALB</td></tr><tr><td>CloudFormation</td><td>NetworkSecurityGroup</td></tr><tr><td>CloudTrail</td><td>PostgreSQL</td></tr><tr><td>CloudWatch Logs</td><td>RDS</td></tr><tr><td>Cloudfront</td><td>Redshift</td></tr><tr><td>Compute Engine</td><td>S3</td></tr><tr><td>Config</td><td>SES</td></tr><tr><td>Disk</td><td>SNS</td></tr><tr><td>DynamoDB</td><td>SQLDatabase</td></tr><tr><td>EBS</td><td>SQLServer</td></tr><tr><td>EC2</td><td>SQS</td></tr><tr><td>ECR</td><td>SSM</td></tr><tr><td>EFS</td><td>Serverless Application Repository</td></tr><tr><td>EKS</td><td>StorageAccount</td></tr><tr><td>ELB</td><td>Subscriptions</td></tr><tr><td>EMR</td><td>VPC</td></tr><tr><td>Elasticache</td><td>VirtualMachine</td></tr><tr><td>GuardDuty</td><td>VirtualNetwork</td></tr><tr><td>IAM</td><td>&nbsp;</td></tr></table> |
+| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service. A list of available services can be found [here](#available-services). |
 | __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by severity.<BR/>Example: `High`, `Medium` or `Informational`. |
 | __state__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by state.<BR/>Example: `open` or `closed`. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+##### Available Services
+| | |
+| :--- | :--- |
+| ACM | Identity |
+| ACR | KMS |
+| Any | KeyVault |
+| App Engine | Kinesis |
+| BigQuery | Kubernetes |
+| Cloud Load Balancing | Lambda |
+| Cloud Logging | LoadBalancer |
+| Cloud SQL | Monitor |
+| Cloud Storage | NLB/ALB |
+| CloudFormation | NetworkSecurityGroup |
+| CloudTrail | PostgreSQL |
+| CloudWatch Logs | RDS |
+| Cloudfront | Redshift |
+| Compute Engine | S3 |
+| Config | SES |
+| Disk | SNS |
+| DynamoDB | SQLDatabase |
+| EBS | SQLServer |
+| EC2 | SQS |
+| ECR | SSM |
+| EFS | Serverless Application Repository |
+| EKS | StorageAccount |
+| ELB | Subscriptions |
+| EMR | VPC |
+| Elasticache | VirtualMachine |
+| GuardDuty | VirtualNetwork |
+| IAM | &nbsp; |
 
 
 #### Usage
@@ -1029,10 +1060,41 @@ Retrieve list of detected behaviors.
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __500__) |
 | __next_token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | String to get next page of results, associated with the previous execution. Must include all filters from previous execution. |
 | __region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider Region.<BR/>Example: `us-east-1`. |
-| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service.<BR/><BR/>Available services<BR/><table width="100%"><tr><td>ACM</td><td>Identity</td></tr><tr><td>ACR</td><td>KMS</td></tr><tr><td>Any</td><td>KeyVault</td></tr><tr><td>App Engine</td><td>Kinesis</td></tr><tr><td>BigQuery</td><td>Kubernetes</td></tr><tr><td>Cloud Load Balancing</td><td>Lambda</td></tr><tr><td>Cloud Logging</td><td>LoadBalancer</td></tr><tr><td>Cloud SQL</td><td>Monitor</td></tr><tr><td>Cloud Storage</td><td>NLB/ALB</td></tr><tr><td>CloudFormation</td><td>NetworkSecurityGroup</td></tr><tr><td>CloudTrail</td><td>PostgreSQL</td></tr><tr><td>CloudWatch Logs</td><td>RDS</td></tr><tr><td>Cloudfront</td><td>Redshift</td></tr><tr><td>Compute Engine</td><td>S3</td></tr><tr><td>Config</td><td>SES</td></tr><tr><td>Disk</td><td>SNS</td></tr><tr><td>DynamoDB</td><td>SQLDatabase</td></tr><tr><td>EBS</td><td>SQLServer</td></tr><tr><td>EC2</td><td>SQS</td></tr><tr><td>ECR</td><td>SSM</td></tr><tr><td>EFS</td><td>Serverless Application Repository</td></tr><tr><td>EKS</td><td>StorageAccount</td></tr><tr><td>ELB</td><td>Subscriptions</td></tr><tr><td>EMR</td><td>VPC</td></tr><tr><td>Elasticache</td><td>VirtualMachine</td></tr><tr><td>GuardDuty</td><td>VirtualNetwork</td></tr><tr><td>IAM</td><td>&nbsp;</td></tr></table> |
+| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service. A list of available services can be found [here](#available-services-1). |
 | __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by severity.<BR/>Example: `High`, `Medium` or `Informational`. |
 | __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by status.<BR/>Example: `new`, `recurring` or `all`. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+##### Available Services
+| | |
+| :--- | :--- |
+| ACM | Identity |
+| ACR | KMS |
+| Any | KeyVault |
+| App Engine | Kinesis |
+| BigQuery | Kubernetes |
+| Cloud Load Balancing | Lambda |
+| Cloud Logging | LoadBalancer |
+| Cloud SQL | Monitor |
+| Cloud Storage | NLB/ALB |
+| CloudFormation | NetworkSecurityGroup |
+| CloudTrail | PostgreSQL |
+| CloudWatch Logs | RDS |
+| Cloudfront | Redshift |
+| Compute Engine | S3 |
+| Config | SES |
+| Disk | SNS |
+| DynamoDB | SQLDatabase |
+| EBS | SQLServer |
+| EC2 | SQS |
+| ECR | SSM |
+| EFS | Serverless Application Repository |
+| EKS | StorageAccount |
+| ELB | Subscriptions |
+| EMR | VPC |
+| Elasticache | VirtualMachine |
+| GuardDuty | VirtualNetwork |
+| IAM | &nbsp; |
 
 
 #### Usage
