@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the CSPM Registration service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.8-blue)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.9-blue)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -894,6 +894,219 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     )
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment", tenant_id="string")
+print(response)
+
+```
+
+
+
+
+### GetBehaviorDetections
+Retrieve list of detected behaviors.
+
+#### PEP8 method name
+*get_behavior_detections*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud account ID (e.g.: AWS AccountID, Azure SubscriptionID). |
+| __aws_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | AWS Account ID. |
+| __azure_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Subscription ID. |
+| __azure_tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __cloud_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider (azure, aws, gcp). |
+| __date_time_since__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter to retrieve all events after specified date. RFC3339 format.<BR/>Example: `2006-01-01T12:00:01Z07:00`. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __500__) |
+| __next_token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | String to get next page of results, associated with the previous execution. Must include all filters from previous execution. |
+| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service.<BR/><BR/>Available services<BR/><table width="100%"><tr><td>ACM</td><td>Identity</td></tr><tr><td>ACR</td><td>KMS</td></tr><tr><td>Any</td><td>KeyVault</td></tr><tr><td>App Engine</td><td>Kinesis</td></tr><tr><td>BigQuery</td><td>Kubernetes</td></tr><tr><td>Cloud Load Balancing</td><td>Lambda</td></tr><tr><td>Cloud Logging</td><td>LoadBalancer</td></tr><tr><td>Cloud SQL</td><td>Monitor</td></tr><tr><td>Cloud Storage</td><td>NLB/ALB</td></tr><tr><td>CloudFormation</td><td>NetworkSecurityGroup</td></tr><tr><td>CloudTrail</td><td>PostgreSQL</td></tr><tr><td>CloudWatch Logs</td><td>RDS</td></tr><tr><td>Cloudfront</td><td>Redshift</td></tr><tr><td>Compute Engine</td><td>S3</td></tr><tr><td>Config</td><td>SES</td></tr><tr><td>Disk</td><td>SNS</td></tr><tr><td>DynamoDB</td><td>SQLDatabase</td></tr><tr><td>EBS</td><td>SQLServer</td></tr><tr><td>EC2</td><td>SQS</td></tr><tr><td>ECR</td><td>SSM</td></tr><tr><td>EFS</td><td>Serverless Application Repository</td></tr><tr><td>EKS</td><td>StorageAccount</td></tr><tr><td>ELB</td><td>Subscriptions</td></tr><tr><td>EMR</td><td>VPC</td></tr><tr><td>Elasticache</td><td>VirtualMachine</td></tr><tr><td>GuardDuty</td><td>VirtualNetwork</td></tr><tr><td>IAM</td><td>&nbsp;</td></tr></table> |
+| __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by severity.<BR/>Example: `High`, `Medium` or `Informational`. |
+| __state__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by state.<BR/>Example: `open` or `closed`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.get_behavior_detections(account_id="string",
+                                 aws_account_id="string",
+                                 azure_subscription_id="string",
+                                 azure_tenant_id="string",
+                                 cloud_provider="string",
+                                 date_time_since="string",
+                                 limit=integer,
+                                 next_token="string",
+                                 service="string",
+                                 severity="string",
+                                 state="string"
+                                 )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.GetBehaviorDetections(account_id="string",
+                                        aws_account_id="string",
+                                        azure_subscription_id="string",
+                                        azure_tenant_id="string",
+                                        cloud_provider="string",
+                                        date_time_since="string",
+                                        limit=integer,
+                                        next_token="string",
+                                        service="string",
+                                        severity="string",
+                                        state="string"
+                                        )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("GetBehaviorDetections",
+                          account_id="string",
+                          aws_account_id="string",
+                          azure_subscription_id="string",
+                          azure_tenant_id="string",
+                          cloud_provider="string",
+                          date_time_since="string",
+                          limit=integer,
+                          next_token="string",
+                          service="string",
+                          severity="string",
+                          state="string"
+                          )
+print(response)
+
+```
+
+### GetConfigurationDetections
+Retrieve list of detected behaviors.
+
+#### PEP8 method name
+*get_configuration_detections*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud account ID (e.g.: AWS AccountID, Azure SubscriptionID). |
+| __aws_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | AWS Account ID. |
+| __azure_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Subscription ID. |
+| __azure_tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __cloud_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider (azure, aws, gcp). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Max: __500__) |
+| __next_token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | String to get next page of results, associated with the previous execution. Must include all filters from previous execution. |
+| __region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cloud Provider Region.<BR/>Example: `us-east-1`. |
+| __service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by Cloud Service.<BR/><BR/>Available services<BR/><table width="100%"><tr><td>ACM</td><td>Identity</td></tr><tr><td>ACR</td><td>KMS</td></tr><tr><td>Any</td><td>KeyVault</td></tr><tr><td>App Engine</td><td>Kinesis</td></tr><tr><td>BigQuery</td><td>Kubernetes</td></tr><tr><td>Cloud Load Balancing</td><td>Lambda</td></tr><tr><td>Cloud Logging</td><td>LoadBalancer</td></tr><tr><td>Cloud SQL</td><td>Monitor</td></tr><tr><td>Cloud Storage</td><td>NLB/ALB</td></tr><tr><td>CloudFormation</td><td>NetworkSecurityGroup</td></tr><tr><td>CloudTrail</td><td>PostgreSQL</td></tr><tr><td>CloudWatch Logs</td><td>RDS</td></tr><tr><td>Cloudfront</td><td>Redshift</td></tr><tr><td>Compute Engine</td><td>S3</td></tr><tr><td>Config</td><td>SES</td></tr><tr><td>Disk</td><td>SNS</td></tr><tr><td>DynamoDB</td><td>SQLDatabase</td></tr><tr><td>EBS</td><td>SQLServer</td></tr><tr><td>EC2</td><td>SQS</td></tr><tr><td>ECR</td><td>SSM</td></tr><tr><td>EFS</td><td>Serverless Application Repository</td></tr><tr><td>EKS</td><td>StorageAccount</td></tr><tr><td>ELB</td><td>Subscriptions</td></tr><tr><td>EMR</td><td>VPC</td></tr><tr><td>Elasticache</td><td>VirtualMachine</td></tr><tr><td>GuardDuty</td><td>VirtualNetwork</td></tr><tr><td>IAM</td><td>&nbsp;</td></tr></table> |
+| __severity__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by severity.<BR/>Example: `High`, `Medium` or `Informational`. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by status.<BR/>Example: `new`, `recurring` or `all`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.get_configuration_detections(account_id="string",
+                                               aws_account_id="string",
+                                               azure_subscription_id="string",
+                                               azure_tenant_id="string",
+                                               cloud_provider="string",
+                                               limit=integer,
+                                               next_token="string",
+                                               region="string,
+                                               service="string",
+                                               severity="string",
+                                               status="string"
+                                               )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.GetConfigurationDetections(account_id="string",
+                                             aws_account_id="string",
+                                             azure_subscription_id="string",
+                                             azure_tenant_id="string",
+                                             cloud_provider="string",
+                                             limit=integer,
+                                             next_token="string",
+                                             region="string",
+                                             service="string",
+                                             severity="string",
+                                             status="string"
+                                             )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("GetConfigurationDetections",
+                          account_id="string",
+                          aws_account_id="string",
+                          azure_subscription_id="string",
+                          azure_tenant_id="string",
+                          cloud_provider="string",
+                          limit=integer,
+                          next_token="string",
+                          region="string",
+                          service="string",
+                          severity="string",
+                          status="string"
+                          )
 print(response)
 
 ```
