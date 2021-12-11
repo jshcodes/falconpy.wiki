@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Glossary of Terms
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.3-blue?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.6-blue?logo=gitbook&logoColor=white)
 
 
 ## Table of contents
@@ -10,16 +10,16 @@ The following terms have specific definitions for usage within this repository.
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Action](#action) |  [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [RTR](#rtr) |
-| [Base URL](#base-url) |  [IDP](#idp) | [Package](#package) | [Service Class](#service-class) |
-| [Body Payload Abstraction](#body-payload-abstraction) |  [IOA](#ioa) | [Package Index](#package-index) | [Service Collection](#service-collection) |
-| [Bleeding Edge](#bleeding-edge) |  [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Swagger](#swagger) |
-| [Class](#class) |  [Instance](#instance) | [Payload](#payload) | [Uber Class](#uber-class) |
-| [Code Coverage](#code-coverage) |  [Issue](#issue) | [Payload Module](#payload-module) | [Unit test](#unit-test) |
-| [Endpoint](#endpoint) |  [Method](#method) | [PEP 8](#pep-8) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
-| [Endpoint Module](#endpoint-module) |  [ML](#ml) | [PEP 257](#pep-257) | [ZTA](#zta) |
-| [FalconDebug](#falcondebug) |  [Operation](#operation) | [PR](#pr) | &nbsp; |
-| [FQL / FQL Syntax](#fql--fql-syntax) |  [Operation ID](#operation-id) | [Release](#release) | &nbsp; |
+| [Action](#action) | [FQL / FQL Syntax](#fql--fql-syntax) | [Operation ID](#operation-id) | [Release](#release) |
+| [Base URL](#base-url) | [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [RTR](#rtr) |
+| [Body Payload Abstraction](#body-payload-abstraction) | [IDP](#idp) | [Package](#package) | [Service Class](#service-class) |
+| [Bleeding Edge](#bleeding-edge) | [IOA](#ioa) | [Package Index](#package-index) | [Service Collection](#service-collection) |
+| [Class](#class) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Swagger](#swagger) |
+| [Cloud Region Auto-discovery](#cloud-region-auto-discovery) | [Instance](#instance) | [Payload](#payload) | [Uber Class](#uber-class) |
+| [Code Coverage](#code-coverage) | [Issue](#issue) | [Payload Module](#payload-module) | [Unit test](#unit-test) |
+| [Endpoint](#endpoint) | [Method](#method) | [PEP 8](#pep-8) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
+| [Endpoint Module](#endpoint-module) | [ML](#ml) | [PEP 257](#pep-257) | [ZTA](#zta) |
+| [FalconDebug](#falcondebug) | [Operation](#operation) | [PR](#pr) | &nbsp; |
 
 
 ## Definitions
@@ -76,6 +76,23 @@ A pre-release version of FalconPy available on the [test package index](https://
 In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods). 
 
 <small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))_</small>
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Cloud Region Auto-discovery
+Starting in [version 0.8.6](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.6), developers using the `US1`, `US2` or `EU1` regions no
+longer need to specify their [`base_url`](#base-url) as this value is auto-discovered as part of the authentication process. 
+
+> Please note: _`USGOV1` users will still need to provide this value_.
+
+| Short name | Base URL | Auto discovery support? |
+| :--- | :--- | :--: |
+| US1 | https://api.crowdstrike.com | ![Yes](https://img.shields.io/badge/Yes-green?logo=cachet&logoColor=black&style=for-the-badge) |
+| US2 | https://api.us-2.crowdstrike.com | ![Yes](https://img.shields.io/badge/Yes-green?logo=cachet&logoColor=black&style=for-the-badge) |
+| EU1 | https://api.eu-1.crowdstrike.com | ![Yes](https://img.shields.io/badge/Yes-green?logo=cachet&logoColor=black&style=for-the-badge) |
+| USGOV1 | https://api.laggar.gcw.crowdstrike.com | ![No](https://img.shields.io/badge/No-red?logo=nutanix&logoColor=black&style=for-the-badge) |
 
 [Back to top](#glossary-of-terms)
 
