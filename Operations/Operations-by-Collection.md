@@ -3,6 +3,8 @@
 
 # All Operations by Service Collection
 
+![Total Service Collections](https://img.shields.io/badge/collections-45-yellowgreen?logo=falcon)
+![Total Operations](https://img.shields.io/badge/operations-395-yellowgreen?logo=falcon)
 ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
 
 # Table of Contents

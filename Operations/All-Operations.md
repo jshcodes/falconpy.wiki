@@ -3,6 +3,8 @@
 
 # Alphabetical list of all CrowdStrike OAuth2 API operations
 
+![Total Service Collections](https://img.shields.io/badge/collections-45-yellowgreen?logo=falcon)
+![Total Operations](https://img.shields.io/badge/operations-395-yellowgreen?logo=falcon)
 ![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
 
 | Operation ID | Service Collection | Description |
