@@ -12,6 +12,9 @@ This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Softwa
 The FalconPy SDK contains a collection of Python classes that abstract CrowdStrike Falcon OAuth2 API interaction, 
 removing duplicative code and allowing developers to focus on just the logic of their solution requirements. 
 
+![Available Classes](https://img.shields.io/badge/available%20classes-46-yellowgreen?logo=falcon)
+![Total Operations](https://img.shields.io/badge/operations-395-yellowgreen?logo=falcon)
+
 ## SDK Contents
 This SDK provides two distinct methods for interacting with the CrowdStrike Falcon OAuth2 API.
 
