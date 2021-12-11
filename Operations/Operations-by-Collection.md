@@ -3,7 +3,7 @@
 
 # All Operations by Service Collection
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
 
 # Table of Contents
 | | | | |
@@ -13,12 +13,13 @@
 | [Falcon Container](#falcon-container) | [Hosts](#hosts) | [Host Group](#host-group) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
 | [FalconX Sandbox](#falconx-sandbox) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection) |
 | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOC](#ioc) |
-| [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) | [MSSP (Flight Control)](#mssp-flight-control) |
-| [OAuth2](#oauth2) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Response Policies](#response-policies) |
-| [Sensor Update Policies](#sensor-update-policies) | [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions) | [Quarantine](#quarantine) |
-| [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) |
-| [Report Executions](#report-executions) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
-| [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment) |
+| [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) | [Message Center](Message-Center) |
+| [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [Response Policies](#response-policies) | [Sensor Update Policies](#sensor-update-policies) | [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions) |
+| [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
+| [Recon](#recon) | [Report Executions](#report-executions) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
+| [Sensor Download](#sensor-download) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [User Management](#user-management) |
+| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
 
 ## Cloud Connect AWS
 | Operation ID | Description |
@@ -48,6 +49,8 @@
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | Update an Azure default subscription_id in our system for given tenant_id |
 | <a href='CSPM-Registration#getcspmazureuserscriptsattachment' title='GetCSPMAzureUserScriptsAttachment'>GetCSPMAzureUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <a href='CSPM-Registration#getbehaviordetections' title='GetBehaviorDetections'>GetBehaviorDetections</a> | Get list of detected behaviors |
+| <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | Get list of active misconfigurations |
 | <a href='CSPM-Registration#getioaevents' title='GetIOAEvents'>GetIOAEvents</a> | For CSPM IOA events, gets list of IOA events. |
 | <a href='CSPM-Registration#getioausers' title='GetIOAUsers'>GetIOAUsers</a> | For CSPM IOA users, gets list of IOA users. |
 | <a href='CSPM-Registration#getcspmpolicy' title='GetCSPMPolicy'>GetCSPMPolicy</a> | Given a policy ID, returns detailed policy information. |
@@ -325,6 +328,20 @@
 | <a href='Malquery#postmalqueryentitiessamplesmultidownloadv1' title='PostMalQueryEntitiesSamplesMultidownloadV1'>PostMalQueryEntitiesSamplesMultidownloadV1</a> | Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip |
 | <a href='Malquery#postmalqueryexactsearchv1' title='PostMalQueryExactSearchV1'>PostMalQueryExactSearchV1</a> | Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint |
 | <a href='Malquery#postmalqueryhuntv1' title='PostMalQueryHuntV1'>PostMalQueryHuntV1</a> | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
+
+## Message Center
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Message-Center#aggregatecases' title='AggregateCases'>AggregateCases</a> | Retrieve aggregate case values based on the matched filter |
+| <a href='Message-Center#getcaseactivitybyids' title='GetCaseActivityByIds'>GetCaseActivityByIds</a> | Retrieve activities for given id's |
+| <a href='Message-Center#caseaddactivity' title='CaseAddActivity'>CaseAddActivity</a> | Add an activity to case. Only activities of type comment are allowed via API |
+| <a href='Message-Center#casedownloadattachment' title='CaseDownloadAttachment'>CaseDownloadAttachment</a> | retrieves an attachment for the case, given the attachment id |
+| <a href='Message-Center#caseaddattachment' title='CaseAddAttachment'>CaseAddAttachment</a> | Upload an attachment for the case. |
+| <a href='Message-Center#createcase' title='CreateCase'>CreateCase</a> | create a new case |
+| <a href='Message-Center#updatecase' title='UpdateCase'>UpdateCase</a> | update an existing case |
+| <a href='Message-Center#getcaseentitiesbyids' title='GetCaseEntitiesByIDs'>GetCaseEntitiesByIDs</a> | Retrieve message center cases |
+| <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | Retrieve activities id's for a case |
+| <a href='Message-Center#querycasesidsbyfilter' title='QueryCasesIdsByFilter'>QueryCasesIdsByFilter</a> | Retrieve case id's that match the provided filter criteria |
 
 ## MSSP (Flight Control)
 | Operation ID | Description |
