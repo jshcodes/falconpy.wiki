@@ -15,7 +15,7 @@
 | [Falcon Container](#falcon-container) | [Hosts](#hosts) | [Host Group](#host-group) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
 | [FalconX Sandbox](#falconx-sandbox) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection) |
 | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOC](#ioc) |
-| [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) | [Message Center](#message-center) |
+| [IOCs](#iocs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) | [Message Center](#message-center) |
 | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
 | [Response Policies](#response-policies) | [Sensor Update Policies](#sensor-update-policies) | [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions) |
 | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
