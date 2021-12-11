@@ -3,7 +3,7 @@
 
 # Alphabetical list of all CrowdStrike OAuth2 API operations
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
 
 | Operation ID | Service Collection | Description |
 | :--- | :--- | :--- |
@@ -11,12 +11,13 @@
 | <a href='MSSP#addcidgroupmembers' title='addCIDGroupMembers'>addCIDGroupMembers</a> | [MSSP (Flight Control)](MSSP) | Add new CID Group member. |
 | <a href='MSSP#addrole' title='addRole'>addRole</a> | [MSSP (Flight Control)](MSSP) | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
 | <a href='MSSP#addusergroupmembers' title='addUserGroupMembers'>addUserGroupMembers</a> | [MSSP (Flight Control)](MSSP) | Add new User Group member. Maximum 500 members allowed per User Group. |
-| <a href='Firewall-Management#aggregate_events' title='aggregate_events'>aggregate_events</a> | [FIrewall Management](Firewall-Management) | Aggregate events for customer |
-| <a href='Firewall-Management#aggregate_policy_rules' title='aggregate_policy_rules'>aggregate_policy_rules</a> | [FIrewall Management](Firewall-Management) | Aggregate rules within a policy for customer |
-| <a href='Firewall-Management#aggregate_rule_groups' title='aggregate_rule_groups'>aggregate_rule_groups</a> | [FIrewall Management](Firewall-Management) | Aggregate rule groups for customer |
-| <a href='Firewall-Management#aggregate_rules' title='aggregate_rules'>aggregate_rules</a> | [FIrewall Management](Firewall-Management) | Aggregate rules for customer |
+| <a href='Firewall-Management#aggregate_events' title='aggregate_events'>aggregate_events</a> | [Firewall Management](Firewall-Management) | Aggregate events for customer |
+| <a href='Firewall-Management#aggregate_policy_rules' title='aggregate_policy_rules'>aggregate_policy_rules</a> | [Firewall Management](Firewall-Management) | Aggregate rules within a policy for customer |
+| <a href='Firewall-Management#aggregate_rule_groups' title='aggregate_rule_groups'>aggregate_rule_groups</a> | [Firewall Management](Firewall-Management) | Aggregate rule groups for customer |
+| <a href='Firewall-Management#aggregate_rules' title='aggregate_rules'>aggregate_rules</a> | [Firewall Management](Firewall-Management) | Aggregate rules for customer |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate blocklist ticket values based on the matched filter |
+| <a href='Message-Center#aggregatecases' title='AggregateCases'>AggregateCases</a> | [Message Center](Message-Center) | Retrieve aggregate case values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatedetections' title='AggregateDetections'>AggregateDetections</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate detection values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatedevicecountcollection' title='AggregateDeviceCountCollection'>AggregateDeviceCountCollection</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate host/devices count based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateescalations' title='AggregateEscalations'>AggregateEscalations</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate escalation ticket values based on the matched filter |
@@ -38,12 +39,16 @@
 | <a href='Real-Time-Response#batchgetcmdstatus' title='BatchGetCmdStatus'>BatchGetCmdStatus</a> | [Real Time Response](Real-Time-Response) | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
 | <a href='Real-Time-Response#batchinitsessions' title='BatchInitSessions'>BatchInitSessions</a> | [Real Time Response](Real-Time-Response) | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
 | <a href='Real-Time-Response#batchrefreshsessions' title='BatchRefreshSessions'>BatchRefreshSessions</a> | [Real Time Response](Real-Time-Response) | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
+| <a href='Message-Center#caseaddactivity' title='CaseAddActivity'>CaseAddActivity</a> | [Message Center](Message-Center) | Add an activity to case. Only activities of type comment are allowed via API |
+| <a href='Message-Center#caseaddattachment' title='CaseAddAttachment'>CaseAddAttachment</a> | [Message Center](Message-Center) | Upload an attachment for the case. |
+| <a href='Message-Center#casedownloadattachment' title='CaseDownloadAttachment'>CaseDownloadAttachment</a> | [Message Center](Message-Center) | retrieves an attachment for the case, given the attachment id |
 | <a href='Spotlight-Vulnerabilities#combinedqueryvulnerabilities' title='combinedQueryVulnerabilities'>combinedQueryVulnerabilities</a> | [Spotlight Vulnerabilities](Spotlight-Vulnerabilities) | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria |
 | <a href='Custom-IOA#create_rule' title='create_rule'>create_rule</a> | [Custom IOA](Custom-IOA) | Create a rule within a rule group. Returns the rule. |
-| <a href='Firewall-Management#create_rule_group' title='create_rule_group'>create_rule_group</a> | [FIrewall Management](Firewall-Management) | Create new rule group on a platform for a customer with a name and description, and return the ID |
+| <a href='Firewall-Management#create_rule_group' title='create_rule_group'>create_rule_group</a> | [Firewall Management](Firewall-Management) | Create new rule group on a platform for a customer with a name and description, and return the ID |
 | <a href='Custom-IOA#create_rule_groupmixin0' title='create_rule_groupMixin0'>create_rule_groupMixin0</a> | [Custom IOA](Custom-IOA) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
 | <a href='Recon#createactionsv1' title='CreateActionsV1'>CreateActionsV1</a> | [Recon](Recon) | Create actions for a monitoring rule. Accepts a list of actions that will be attached to the monitoring rule. |
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | [Kubernetes Protection](Kubernetes-Protection) | Creates a new AWS account in our system for a customer and generates the installation script |
+| <a href='Message-Center#createcase' title='CreateCase'>CreateCase</a> | [Message Center](Message-Center) | create a new case |
 | <a href='MSSP#createcidgroups' title='createCIDGroups'>createCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <a href='CSPM-Registration#createcspmawsaccount' title='CreateCSPMAwsAccount'>CreateCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='D4C-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
@@ -66,7 +71,7 @@
 | <a href='MSSP#createusergroups' title='createUserGroups'>createUserGroups</a> | [MSSP (Flight Control)](MSSP) | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <a href='Incidents#crowdscore' title='CrowdScore'>CrowdScore</a> | [Incidents](Incidents) | Query environment wide CrowdScore and return the entity data |
 | <a href='Installation-Tokens#customer_settings_read' title='customer_settings_read'>customer_settings_read</a> | [Installation Tokens](Installation-Tokens) | Check current installation token settings. |
-| <a href='Firewall-Management#delete_rule_groups' title='delete_rule_groups'>delete_rule_groups</a> | [FIrewall Management](Firewall-Management) | Delete rule group entities by ID |
+| <a href='Firewall-Management#delete_rule_groups' title='delete_rule_groups'>delete_rule_groups</a> | [Firewall Management](Firewall-Management) | Delete rule group entities by ID |
 | <a href='Custom-IOA#delete_rule_groupsmixin0' title='delete_rule_groupsMixin0'>delete_rule_groupsMixin0</a> | [Custom IOA](Custom-IOA) | Delete rule groups by ID. |
 | <a href='Custom-IOA#delete_rules' title='delete_rules'>delete_rules</a> | [Custom IOA](Custom-IOA) | Delete rules from a rule group by ID. |
 | <a href='Recon#deleteactionv1' title='DeleteActionV1'>DeleteActionV1</a> | [Recon](Recon) | Delete an action from a monitoring rule based on the action ID. |
@@ -99,17 +104,17 @@
 | <a href='IOC#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | [IOC](IOC) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='Sensor-Download#downloadsensorinstallerbyid' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | [Sensor Download](Sensor-Download) | Download sensor installer by SHA256 ID |
 | <a href='IOC#entities_processes' title='entities_processes'>entities_processes</a> | [IOC](IOC) | For the provided ProcessID retrieve the process details |
-| <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | [FIrewall Management](Firewall-Management) | Get events entities by ID and optionally version |
-| <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [FIrewall Management](Firewall-Management) | Get the firewall field specifications by ID |
+| <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | [Firewall Management](Firewall-Management) | Get events entities by ID and optionally version |
+| <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specifications by ID |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | [Discover](Discover) | Get details on assets by providing one or more IDs. |
 | <a href='Custom-IOA#get_patterns' title='get_patterns'>get_patterns</a> | [Custom IOA](Custom-IOA) | Get pattern severities by ID. |
-| <a href='Firewall-Management#get_platforms' title='get_platforms'>get_platforms</a> | [FIrewall Management](Firewall-Management) | Get platforms by ID, e.g., windows or mac or droid |
+| <a href='Firewall-Management#get_platforms' title='get_platforms'>get_platforms</a> | [Firewall Management](Firewall-Management) | Get platforms by ID, e.g., windows or mac or droid |
 | <a href='Custom-IOA#get_platformsmixin0' title='get_platformsMixin0'>get_platformsMixin0</a> | [Custom IOA](Custom-IOA) | Get platforms by ID. |
-| <a href='Firewall-Management#get_policy_containers' title='get_policy_containers'>get_policy_containers</a> | [FIrewall Management](Firewall-Management) | Get policy container entities by policy ID |
-| <a href='Firewall-Management#get_rule_groups' title='get_rule_groups'>get_rule_groups</a> | [FIrewall Management](Firewall-Management) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
+| <a href='Firewall-Management#get_policy_containers' title='get_policy_containers'>get_policy_containers</a> | [Firewall Management](Firewall-Management) | Get policy container entities by policy ID |
+| <a href='Firewall-Management#get_rule_groups' title='get_rule_groups'>get_rule_groups</a> | [Firewall Management](Firewall-Management) | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
 | <a href='Custom-IOA#get_rule_groupsmixin0' title='get_rule_groupsMixin0'>get_rule_groupsMixin0</a> | [Custom IOA](Custom-IOA) | Get rule groups by ID. |
 | <a href='Custom-IOA#get_rule_types' title='get_rule_types'>get_rule_types</a> | [Custom IOA](Custom-IOA) | Get rule types by ID. |
-| <a href='Firewall-Management#get_rules' title='get_rules'>get_rules</a> | [FIrewall Management](Firewall-Management) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| <a href='Firewall-Management#get_rules' title='get_rules'>get_rules</a> | [Firewall Management](Firewall-Management) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
 | <a href='Custom-IOA#get_rules_get' title='get_rules_get'>get_rules_get</a> | [Custom IOA](Custom-IOA) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
 | <a href='Custom-IOA#get_rulesmixin0' title='get_rulesMixin0'>get_rulesMixin0</a> | [Custom IOA](Custom-IOA) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
 | <a href='Recon#getactionsv1' title='GetActionsV1'>GetActionsV1</a> | [Recon](Recon) | Get actions based on their IDs. IDs can be retrieved using the GET /queries/actions/v1 endpoint. |
@@ -121,13 +126,17 @@
 | <a href='Cloud-Connect-AWS#getawsaccounts' title='GetAWSAccounts'>GetAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Retrieve a set of AWS Accounts by specifying their IDs |
 | <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides a list of AWS accounts. |
 | <a href='Cloud-Connect-AWS#getawssettings' title='GetAWSSettings'>GetAWSSettings</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
+| <a href='CSPM-Registration#getbehaviordetections' title='GetBehaviorDetections'>GetBehaviorDetections</a> | [CSPM Registration](CSPM-Registration) | Get list of detected behaviors |
 | <a href='Incidents#getbehaviors' title='GetBehaviors'>GetBehaviors</a> | [Incidents](Incidents) | Get details on behaviors by providing behavior IDs |
+| <a href='Message-Center#getcaseactivitybyids' title='GetCaseActivityByIds'>GetCaseActivityByIds</a> | [Message Center](Message-Center) | Retrieve activities for given id's |
+| <a href='Message-Center#getcaseentitiesbyids' title='GetCaseEntitiesByIDs'>GetCaseEntitiesByIDs</a> | [Message Center](Message-Center) | Retrieve message center cases |
 | <a href='MSSP#getchildren' title='getChildren'>getChildren</a> | [MSSP (Flight Control)](MSSP) | Get link to child customer by child CID(s) |
 | <a href='MSSP#getcidgroupbyid' title='getCIDGroupById'>getCIDGroupById</a> | [MSSP (Flight Control)](MSSP) | Get CID groups by ID. |
 | <a href='MSSP#getcidgroupmembersby' title='getCIDGroupMembersBy'>getCIDGroupMembersBy</a> | [MSSP (Flight Control)](MSSP) | Get CID group members by CID group ID. |
 | <a href='Kubernetes-Protection#getclusters' title='GetClusters'>GetClusters</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the clusters acknowledged by the Kubernetes Protection service |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyquery' title='GetCombinedSensorInstallersByQuery'>GetCombinedSensorInstallersByQuery</a> | [Sensor Download](Sensor-Download) | Get sensor installer details by provided query |
 | <a href='Zero-Trust-Assessment#getcompliancev1' title='getComplianceV1'>getComplianceV1</a> | [Zero Trust Assessment](Zero-Trust-Assessment) | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
+| <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | [CSPM Registration](CSPM-Registration) | Get list of active misconfigurations |
 | <a href='Falcon-Container#getcredentials' title='GetCredentials'>GetCredentials</a> | [Falcon Container](Falcon-Container) | Gets the registry credentials |
 | <a href='CSPM-Registration#getcspmawsaccount' title='GetCSPMAwsAccount'>GetCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Returns information about the current status of an AWS account. |
 | <a href='CSPM-Registration#getcspmawsaccountscriptsattachment' title='GetCSPMAwsAccountScriptsAttachment'>GetCSPMAwsAccountScriptsAttachment</a> | [CSPM Registration](CSPM-Registration) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
@@ -223,25 +232,27 @@
 | <a href='Recon#previewrulev1' title='PreviewRuleV1'>PreviewRuleV1</a> | [Recon](Recon) | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <a href='IOC#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | [IOC](IOC) | Search for processes associated with a custom IOC |
 | <a href='Cloud-Connect-AWS#provisionawsaccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Provision AWS Accounts by specifying details about the accounts to provision |
-| <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | [FIrewall Management](Firewall-Management) | Find all event IDs matching the query with filter |
-| <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [FIrewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
+| <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | [Firewall Management](Firewall-Management) | Find all event IDs matching the query with filter |
+| <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | [Discover](Discover) | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Custom-IOA#query_patterns' title='query_patterns'>query_patterns</a> | [Custom IOA](Custom-IOA) | Get all pattern severity IDs. |
-| <a href='Firewall-Management#query_platforms' title='query_platforms'>query_platforms</a> | [FIrewall Management](Firewall-Management) | Get the list of platform names |
+| <a href='Firewall-Management#query_platforms' title='query_platforms'>query_platforms</a> | [Firewall Management](Firewall-Management) | Get the list of platform names |
 | <a href='Custom-IOA#query_platformsmixin0' title='query_platformsMixin0'>query_platformsMixin0</a> | [Custom IOA](Custom-IOA) | Get all platform IDs. |
-| <a href='Firewall-Management#query_policy_rules' title='query_policy_rules'>query_policy_rules</a> | [FIrewall Management](Firewall-Management) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
-| <a href='Firewall-Management#query_rule_groups' title='query_rule_groups'>query_rule_groups</a> | [FIrewall Management](Firewall-Management) | Find all rule group IDs matching the query with filter |
+| <a href='Firewall-Management#query_policy_rules' title='query_policy_rules'>query_policy_rules</a> | [Firewall Management](Firewall-Management) | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
+| <a href='Firewall-Management#query_rule_groups' title='query_rule_groups'>query_rule_groups</a> | [Firewall Management](Firewall-Management) | Find all rule group IDs matching the query with filter |
 | <a href='Custom-IOA#query_rule_groups_full' title='query_rule_groups_full'>query_rule_groups_full</a> | [Custom IOA](Custom-IOA) | Find all rule groups matching the query with optional filter. |
 | <a href='Custom-IOA#query_rule_groupsmixin0' title='query_rule_groupsMixin0'>query_rule_groupsMixin0</a> | [Custom IOA](Custom-IOA) | Finds all rule group IDs matching the query with optional filter. |
 | <a href='Custom-IOA#query_rule_types' title='query_rule_types'>query_rule_types</a> | [Custom IOA](Custom-IOA) | Get all rule type IDs. |
-| <a href='Firewall-Management#query_rules' title='query_rules'>query_rules</a> | [FIrewall Management](Firewall-Management) | Find all rule IDs matching the query with filter |
+| <a href='Firewall-Management#query_rules' title='query_rules'>query_rules</a> | [Firewall Management](Firewall-Management) | Find all rule IDs matching the query with filter |
 | <a href='Custom-IOA#query_rulesmixin0' title='query_rulesMixin0'>query_rulesMixin0</a> | [Custom IOA](Custom-IOA) | Finds all rule IDs matching the query with optional filter. |
 | <a href='Recon#queryactionsv1' title='QueryActionsV1'>QueryActionsV1</a> | [Recon](Recon) | Query actions based on provided criteria. Use the IDs from this response to get the action entities on GET /entities/actions/v1. |
+| <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | [Message Center](Message-Center) | Retrieve activities id's for a case |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 | <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | [Incidents](Incidents) | Search for behaviors by providing a FQL filter, sorting, and paging details |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
+| <a href='Message-Center#querycasesidsbyfilter' title='QueryCasesIdsByFilter'>QueryCasesIdsByFilter</a> | [Message Center](Message-Center) | Retrieve case id's that match the provided filter criteria |
 | <a href='MSSP#querychildren' title='queryChildren'>queryChildren</a> | [MSSP (Flight Control)](MSSP) | Query for customers linked as children |
 | <a href='MSSP#querycidgroupmembers' title='queryCIDGroupMembers'>queryCIDGroupMembers</a> | [MSSP (Flight Control)](MSSP) | Query a CID groups members by associated CID. |
 | <a href='MSSP#querycidgroups' title='queryCIDGroups'>queryCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Query CID Groups. |
@@ -358,13 +369,14 @@
 | <a href='Installation-Tokens#tokens_read' title='tokens_read'>tokens_read</a> | [Installation Tokens](Installation-Tokens) | Gets the details of one or more tokens by id. |
 | <a href='Installation-Tokens#tokens_update' title='tokens_update'>tokens_update</a> | [Installation Tokens](Installation-Tokens) | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
 | <a href='Kubernetes-Protection#triggerscan' title='TriggerScan'>TriggerScan</a> | [Kubernetes Protection](Kubernetes-Protection) | Triggers a dry run or a full scan of a customer's kubernetes footprint |
-| <a href='Firewall-Management#update_policy_container' title='update_policy_container'>update_policy_container</a> | [FIrewall Management](Firewall-Management) | Update an identified policy container |
-| <a href='Firewall-Management#update_rule_group' title='update_rule_group'>update_rule_group</a> | [FIrewall Management](Firewall-Management) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| <a href='Firewall-Management#update_policy_container' title='update_policy_container'>update_policy_container</a> | [Firewall Management](Firewall-Management) | Update an identified policy container |
+| <a href='Firewall-Management#update_rule_group' title='update_rule_group'>update_rule_group</a> | [Firewall Management](Firewall-Management) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <a href='Custom-IOA#update_rule_groupmixin0' title='update_rule_groupMixin0'>update_rule_groupMixin0</a> | [Custom IOA](Custom-IOA) | Update a rule group. The following properties can be modified: name, description, enabled. |
 | <a href='Custom-IOA#update_rules' title='update_rules'>update_rules</a> | [Custom IOA](Custom-IOA) | Update rules within a rule group. Return the updated rules. |
 | <a href='Recon#updateactionv1' title='UpdateActionV1'>UpdateActionV1</a> | [Recon](Recon) | Update an action for a monitoring rule. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | [Kubernetes Protection](Kubernetes-Protection) | Updates the AWS account per the query parameters provided |
 | <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Update AWS Accounts by specifying the ID of the account and details to update |
+| <a href='Message-Center#updatecase' title='UpdateCase'>UpdateCase</a> | [Message Center](Message-Center) | update an existing case |
 | <a href='MSSP#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
 | <a href='D4C-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | [D4C Registration](D4C-Registration) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | [CSPM Registration](CSPM-Registration) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
