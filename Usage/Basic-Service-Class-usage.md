@@ -3,7 +3,7 @@
 
 # Using Service Classes
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue?logo=gitbook&logoColor=white)
 
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)

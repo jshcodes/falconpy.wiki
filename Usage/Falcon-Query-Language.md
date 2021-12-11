@@ -3,7 +3,7 @@
 
 # Falcon Query Language (FQL)
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue?logo=gitbook&logoColor=white)
 
 Many of the CrowdStrike Falcon API endpoints support the use of Falcon Query Language (FQL) syntax to select and sort records or filter results.
 

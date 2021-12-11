@@ -6,7 +6,7 @@
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/crowdstrike-falconpy) 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/crowdstrike-falconpy)
 ![CI Tests](https://github.com/CrowdStrike/falconpy/workflows/Python%20package/badge.svg)
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue?logo=gitbook&logoColor=white)
 
 FalconPy leverages the Python Package Index for distribution, making installation and maintenance easy.
 

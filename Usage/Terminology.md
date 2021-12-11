@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Glossary of Terms
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.3-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.3-blue?logo=gitbook&logoColor=white)
 
 
 ## Table of contents

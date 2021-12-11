@@ -5,7 +5,7 @@
 
 ![Total Service Collections](https://img.shields.io/badge/collections-45-yellowgreen?logo=falcon)
 ![Total Operations](https://img.shields.io/badge/operations-395-yellowgreen?logo=falcon)
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue?logo=gitbook&logoColor=white)
 
 Throughout this repository, we frequently make references to _Operations_ or _Operation IDs_. The usage of these terms is specific with regards to FalconPy and originates from the contents of the CrowdStrike API swagger, which the library is based on.
 
