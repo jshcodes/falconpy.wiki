@@ -293,6 +293,7 @@
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
 
 ## IOCs
+This class has been deprecated and will ultimately be dropped. Developers should move all existing code over to use the updated [IOC](#ioc) Service Class.
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='IOCs#devicescount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
