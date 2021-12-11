@@ -3,7 +3,7 @@
 
 # Welcome to the FalconPy Wiki 
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue)
+![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue)
 
 This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Software Development Kit.
 
@@ -19,7 +19,7 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 + The [Uber Class](Basic-Uber-Class-usage), which provides a single harness for interacting with the entire API, covering [every available operation](All-Operations) within every [service collection](Operations-by-Collection).
 
 ### Service Collections
-There are currently 44 Service Classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
+There are currently 45 Service Classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
 | Service Collection | Service Class Name | Functional API Scope |
 | :---- | :--- | :--- |
@@ -48,6 +48,7 @@ There are currently 44 Service Classes defined that provide an interface to indi
 | IOCs &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Custom Indicators of Compromise |
 | Kubernetes Protection | [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Falcon Kubernetes Protection |
 | MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
+| Message Center | [MessageCenter](Message-Center) | CrowdStrike Message Center |
 | ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
 | Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard |

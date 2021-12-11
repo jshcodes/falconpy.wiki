@@ -40,6 +40,7 @@
     + [IOCs](IOCs) <small>_(deprecated)_</small>
     + [Kubernetes Protection](Kubernetes-Protection)
     + [MalQuery](MalQuery)
+    + [Message Center](Message-Center)
     + [ML Exclusions](ML-Exclusions)
     + [MSSP (Flight Control)](MSSP)
     + [OAuth2](OAuth2)
