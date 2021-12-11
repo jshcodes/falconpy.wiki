@@ -288,7 +288,7 @@
 | <a href='IOC#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | Update Indicators. |
 | <a href='IOC#indicator_search_v1' title='indicator_search_v1'>indicator_search_v1</a> | Search for Indicators. |
 | <a href='IOCs#devicescount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
-| <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use [GetDeviceDetails](#hosts) |
 | <a href='IOCs#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
 
@@ -301,7 +301,7 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='IOCs#createioc' title='CreateIOC'>CreateIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used. |
 | <a href='IOCs#deleteioc' title='DeleteIOC'>DeleteIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used. |
 | <a href='IOCs#updateioc' title='UpdateIOC'>UpdateIOC</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used. |
-| <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use [GetDeviceDetails](#hosts) |
 | <a href='IOCs#queryiocs' title='QueryIOCs'>QueryIOCs</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <a href='IOCs#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
