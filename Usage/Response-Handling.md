@@ -3,7 +3,7 @@
 
 # Consuming responses from the CrowdStrike API
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.1-blue?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.1-19F?logo=gitbook&logoColor=white)
 
 ## Response types
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
