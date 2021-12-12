@@ -3,7 +3,7 @@
 
 # Welcome to the FalconPy Wiki 
 
-![Documentation Version](https://img.shields.io/badge/Documentation_Version-0.8.10-blue?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 
 This wiki provides documentation for FalconPy, the CrowdStrike Falcon API Software Development Kit.
 
