@@ -459,7 +459,8 @@ PAYLOAD = open(FILENAME, 'rb').read()
 response = falcon.command("CaseAddAttachment",
                           data=PAYLOAD,
                           case_id="string",
-                          user_uuid="string"
+                          user_uuid="string",
+                          content_type="multipart/form-data"
                           )
 print(response)
 
