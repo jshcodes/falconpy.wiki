@@ -27,6 +27,7 @@
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
     + [FalconX Sandbox](FalconX-Sandbox)
+    + [FileVantage](FileVantage)
     + [Firewall Management](Firewall-Management)
     + [Firewall Policies](Firewall-Policies)
     + [Host Group](Host-Group)
