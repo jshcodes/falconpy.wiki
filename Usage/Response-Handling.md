@@ -36,8 +36,8 @@ save_file = "api_response.zip"
 response = falcon.get_sample(password_protected=True, ids=file_sha)
 
 # We can then write the response we've received from the API to a file.
-with open(save_file, 'wb') as save_file:
-    save_file.write(response)
+with open(save_file, 'wb') as save_to:
+    save_to.write(response)
 ```
 
 ### JSON responses
