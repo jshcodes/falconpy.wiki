@@ -510,11 +510,11 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-host_group_list = 'HG1,HG2,HG3'  # Can also pass a list here: ['HG1', 'HG2', 'HG3']
+host_group_list = ['HG1', 'HG2', 'HG3']
 
-platform_list = 'OS1,OS2,OS3'  # Can also pass a list here: ['OS1', 'OS2', 'OS3']
+platform_list = ['OS1', 'OS2', 'OS3']
 
-tag_list = 'TAG1,TAG2,TAG3'  # Can also pass a list here: ['TAG1', 'TAG2', 'TAG3']
+tag_list = ['TAG1', 'TAG2', 'TAG3']
 
 BODY = {
     "bulk_update": {
