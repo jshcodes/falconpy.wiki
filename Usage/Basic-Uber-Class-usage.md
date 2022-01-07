@@ -218,10 +218,10 @@ Upon creation, an instance of the Uber Class will contain the following attribut
 | `headers` | Dictionary | Empty | Dictionary containing the headers sent to the API. This dictionary is updated based upon the requirements of the requested operation. |
 | `proxy` | Dictionary | None | Dictionary of proxy servers to use for all requests made to the API. |
 | `timeout` | Float or Tuple of Floats | None | Amount of time before considering a connection as `Timed out`. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. |
-| `token` | String | None | String representation of the authentication token generated when instantiating this Service Class. |
+| `token` | String | None | String representation of the current authentication token. |
 | `token_expiration` | Integer | 0 | Integer representation of the remaining seconds before the current token expires. |
-| `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. For Service Classes, this value will be populated immediately after instantiation. |
-| `token_status` | Integer | None | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. This attribute is populated after creating an instance of any Service Class. |
+| `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. This value will be populated immediately after calling the `authenticate` method, or after making your first request. |
+| `token_status` | Integer | None | The returned status code when the token was generated. For successful authentication scenarios, this value will be `201`. This attribute is populated after calling the `authenticate` method or after your first usage of the `command` method. |
 | `token_time` | Time | None | Timestamp for when the token was generated. |
 | `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
 | `ssl_verify` | Boolean | True | Flag indicating if SSL verification should be used for all requests made to the API. |
