@@ -3,11 +3,12 @@
 
 # Using Service Classes
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.9.0-19F?logo=gitbook&logoColor=white)
 
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)
 + [API responses](#api-responses)
++ [Service Class Attributes](#service-class-attributes)
 
 ## Import and Authentication
 To make use of a Service Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
@@ -197,3 +198,27 @@ Most API response results will be in the form of a JSON formatted dictionary.
     }
 }
 ```
+
+## Service Class attributes
+Upon creation, an instance of any Service Class will contain the following attributes.
+
+| Attribute name | Data type | Default Value | Description |
+| :-- | :--- | :--- | :--- |
+| `auth_object` | OAuth2 Class | None | An instance of the OAuth2 authentication object. |
+| `base_url` | String | _https://api.crowdstrike.com_ | The URL to use for all requests performed. |
+| `headers` | Dictionary | Empty | Dictionary containing the headers sent to the API. This dictionary is updated based upon the requirements of the requested operation. |
+| `proxy` | Dictionary | None | Dictionary of proxy servers to use for all requests made to the API. |
+| `refreshable` | Boolean | False | Flag indicating if the token within this Service Class can support automatic refresh. |
+| `timeout` | Float or Tuple of Floats | None | Amount of time before considering a connection as `Timed out`. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. |
+| `token` | String | None | String representation of the authentication token generated when instantiating this Service Class. |
+| `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. For Service Classes, this value will be populated immediately after instantiation. |
+| `token_status` | Integer | None | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. This attribute is populated after creating an instance of any Service Class. |
+| `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
+| `ssl_verify` | Boolean | True | Flag indicating if SSL verification should be used for all requests made to the API. |
+| `validate_payloads` | Boolean | False | Flag indicating if payload contents sent to the API should be validated before being sent. |
+
+
+
+
+
+
