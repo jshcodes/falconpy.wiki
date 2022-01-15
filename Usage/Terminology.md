@@ -15,7 +15,7 @@ The following terms have specific definitions for usage within this repository.
 | [Body Payload Abstraction](#body-payload-abstraction) | [IDP](#idp) | [Package](#package) | [Service Class](#service-class) |
 | [Bleeding Edge](#bleeding-edge) | [IOA](#ioa) | [Package Index](#package-index) | [Service Collection](#service-collection) |
 | [Class](#class) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Swagger](#swagger) |
-| [Cloud Region Auto-discovery](#cloud-region-auto-discovery) | [Instance](#instance) | [Payload](#payload) | [Uber Class](#uber-class) |
+| [Cloud Region Autodiscovery](#cloud-region-autodiscovery) | [Instance](#instance) | [Payload](#payload) | [Uber Class](#uber-class) |
 | [Code Coverage](#code-coverage) | [Issue](#issue) | [Payload Module](#payload-module) | [Unit test](#unit-test) |
 | [Endpoint](#endpoint) | [Method](#method) | [PEP 8](#pep-8) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
 | [Endpoint Module](#endpoint-module) | [ML](#ml) | [PEP 257](#pep-257) | [ZTA](#zta) |
@@ -81,7 +81,7 @@ In object-oriented programming, a class is an extensible program-code-template f
 
 ---
 
-### Cloud Region Auto-discovery
+### Cloud Region Autodiscovery
 Starting in [version 0.8.6](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.6), developers using the `US1`, `US2` or `EU1` regions no
 longer need to specify their [`base_url`](#base-url) as this value is auto-discovered as part of the authentication process. 
 
