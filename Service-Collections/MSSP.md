@@ -15,7 +15,7 @@
 | <table><tr><td colspan='2'>__[createCIDGroups](#createcidgroups)__</td></tr><tr><td>PEP 8</td><td>[create_cid_groups](#createcidgroups)</td></tr></table> | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <table><tr><td colspan='2'>__[deleteCIDGroups](#deletecidgroups)__</td></tr><tr><td>PEP 8</td><td>[delete_cid_groups](#deletecidgroups)</td></tr></table> | Delete CID Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[updateCIDGroups](#updatecidgroups)__</td></tr><tr><td>PEP 8</td><td>[update_cid_groups](#updatecidgroups)</td></tr></table> | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
-| <table><tr><td colspan='2'>__[getRolesByID](#getrolesbyid)__</td></tr><tr><td>PEP 8</td><td>[get_roles_by_id](#getrolesbyid)</td></tr></table> | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
+| <table><tr><td colspan='2'>__[getRolesByID](#getrolesbyid)__</td></tr><tr><td>PEP 8</td><td>[get_roles_by_id](#getrolesbyid)</td></tr></table> | Get MSSP Role assignment(s). MSSP Role assignment is of the format: <user_group_id>.<cid_group_id>. |
 | <table><tr><td colspan='2'>__[addRole](#addrole)__</td></tr><tr><td>PEP 8</td><td>[add_role](#addrole)</td></tr></table> | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
 | <table><tr><td colspan='2'>__[deletedRoles](#deletedroles)__</td></tr><tr><td>PEP 8</td><td>[delete_roles](#deletedroles)</td></tr></table> | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
 | <table><tr><td colspan='2'>__[getUserGroupMembersByID](#getusergroupmembersbyid)__</td></tr><tr><td>PEP 8</td><td>[get_user_group_members_by_id](#getusergroupmembersbyid)</td></tr></table> | Get User Group members by User Group ID(s). |
@@ -613,7 +613,7 @@ print(response)
 ```
 
 ### getRolesByID
-Get MSSP Role assignment(s). MSSP Role assignment is of the format :.
+Get MSSP Role assignment(s). MSSP Role assignment is of the format: <user_group_id>.<cid_group_id>.
 
 #### PEP8 method name
 *get_roles_by_id*
