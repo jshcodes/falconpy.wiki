@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Sensor Update Policy service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.0-19F?logo=gitbook&logoColor=white)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.9.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -168,11 +168,27 @@ Search for members of a Sensor Update Policy in your environment by providing a 
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The ID of the Sensor Update Policy to search for members of. |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). Review the [available filters](#available-filters) table for more detail. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). Supports `asc` or `desc`.<BR/><BR/>Available sort options:<ul><li>created_by</li><li>created_timestamp</li><li>enabled</li><li>modified_by</li><li>modified_timestamp</li><li>name</li><li>platform_name</li><li>precedence</li></ul> |
+
+##### Available filters
+The following fields can be used to filter results retrieved from the API.
+
+| Name | Description |
+| :--- | :--- |
+| created_by | The username, email, or API client ID of the person who created the policy, as identified in the policy object.<BR/><BR/>When specifying an email address, use a letter p as an operator so that the @ sign is accepted.<BR/><BR/>You can also search by using the email username or the domain as the value.<BR/><BR/>For example, to filter on policies created by the email address diana.hudson@email.com:<BR/>`filter=created_by:p'diana.hudson@email.com'` (correct)<BR/>`filter=created_by:'diana.hudson'` (correct)<BR/>`filter=created_by:'email.com'` (correct)<BR/><BR/>_`filter=created_by:'diana'`_ (incorrect)<BR/><BR/>Enter only the alphanumeric value when providing an API client ID. For example, to filter on api-client-id:7a1284d634af196bff5988fb1775721b:<BR/>`filter=created_by:'7a12....721b'` (correct)<BR/><BR/>_`filter=created_by:'api-client-id:7a12....721b'`_ (incorrect)<BR/>`filter=created_by:'api-client-id'` (incorrect) |
+| created_timestamp | The full timestamp of when the policy was created in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss.sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z".<BR/><BR/>`filter=created_timestamp:'2020-11-23T19:36:24.129652084Z'` |
+| description | Search for a term found in the policy description. The value must be entered in lowercase.<BR/><BR/>`filter=description:'policy'`
+| enabled | Find policies by their enabled status. Specify true to find enabled policies or false to find disabled policies.<BR/><BR/>`filter=enabled:'true'` |
+| groups | Enter a host group ID to find the policy it's been assigned to.<BR/><BR/>`filter=groups:'1ef3....b0fe'` |
+| modified_by | The username, email, or API client ID of the person who modified the policy, as identified in the policy object. <BR/><BR/>Values for this field follow the same rules as the created_by filter. |
+| modified_timestamp | The full timestamp of when the policy was modified in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss. sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z". <BR/><BR/>Values for this field follow the same rules as the created_timestamp filter. |
+| name | Performs a free text search on single words found in a policy name.<BR/><BR/>Values must be entered as lowercase and enclosed in single quotes.<BR/><BR/>You can provide multiple name values separated by an `&`.<BR/><BR/>`filter=name:'test'` |
+| name.raw | Filters on exact matches to the full policy name.<BR/><BR/>Searches on this field are case-sensitive and require the correct input of uppercase and lowercase letters.<BR/><BR/>`filter=name.raw:'Test sensor update Policy'` |
+| platform_name | The name of the operating system listed in the policy.<BR/><BR/>One of:<ul><li>Windows</li><li>Mac</li><li>Linux</li></ul>`filter=platform_name:'Windows'` |
 
 #### Usage
 
@@ -246,11 +262,27 @@ Search for Sensor Update Policies in your environment by providing a FQL filter 
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language).  Review the [available filters](#available-filters-1) table for more detail.|
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). Supports `asc` or `desc`.<BR/><BR/>Available sort options:<ul><li>created_by</li><li>created_timestamp</li><li>enabled</li><li>modified_by</li><li>modified_timestamp</li><li>name</li><li>platform_name</li><li>precedence</li></ul> |
+
+##### Available filters
+The following fields can be used to filter results retrieved from the API.
+
+| Name | Description |
+| :--- | :--- |
+| created_by | The username, email, or API client ID of the person who created the policy, as identified in the policy object.<BR/><BR/>When specifying an email address, use a letter p as an operator so that the @ sign is accepted.<BR/><BR/>You can also search by using the email username or the domain as the value.<BR/><BR/>For example, to filter on policies created by the email address diana.hudson@email.com:<BR/>`filter=created_by:p'diana.hudson@email.com'` (correct)<BR/>`filter=created_by:'diana.hudson'` (correct)<BR/>`filter=created_by:'email.com'` (correct)<BR/><BR/>_`filter=created_by:'diana'`_ (incorrect)<BR/><BR/>Enter only the alphanumeric value when providing an API client ID. For example, to filter on api-client-id:7a1284d634af196bff5988fb1775721b:<BR/>`filter=created_by:'7a12....721b'` (correct)<BR/><BR/>_`filter=created_by:'api-client-id:7a12....721b'`_ (incorrect)<BR/>`filter=created_by:'api-client-id'` (incorrect) |
+| created_timestamp | The full timestamp of when the policy was created in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss.sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z".<BR/><BR/>`filter=created_timestamp:'2020-11-23T19:36:24.129652084Z'` |
+| description | Search for a term found in the policy description. The value must be entered in lowercase.<BR/><BR/>`filter=description:'policy'`
+| enabled | Find policies by their enabled status. Specify true to find enabled policies or false to find disabled policies.<BR/><BR/>`filter=enabled:'true'` |
+| groups | Enter a host group ID to find the policy it's been assigned to.<BR/><BR/>`filter=groups:'1ef3....b0fe'` |
+| modified_by | The username, email, or API client ID of the person who modified the policy, as identified in the policy object. <BR/><BR/>Values for this field follow the same rules as the created_by filter. |
+| modified_timestamp | The full timestamp of when the policy was modified in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss. sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z". <BR/><BR/>Values for this field follow the same rules as the created_timestamp filter. |
+| name | Performs a free text search on single words found in a policy name.<BR/><BR/>Values must be entered as lowercase and enclosed in single quotes.<BR/><BR/>You can provide multiple name values separated by an `&`.<BR/><BR/>`filter=name:'test'` |
+| name.raw | Filters on exact matches to the full policy name.<BR/><BR/>Searches on this field are case-sensitive and require the correct input of uppercase and lowercase letters.<BR/><BR/>`filter=name.raw:'Test sensor update Policy'` |
+| platform_name | The name of the operating system listed in the policy.<BR/><BR/>One of:<ul><li>Windows</li><li>Mac</li><li>Linux</li></ul>`filter=platform_name:'Windows'` |
 
 #### Usage
 
@@ -321,11 +353,27 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language).  Review the [available filters](#available-filters-2) table for more detail. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). Supports `asc` or `desc`.<BR/><BR/>Available sort options:<ul><li>created_by</li><li>created_timestamp</li><li>enabled</li><li>modified_by</li><li>modified_timestamp</li><li>name</li><li>platform_name</li><li>precedence</li></ul> |
+
+##### Available filters
+The following fields can be used to filter results retrieved from the API.
+
+| Name | Description |
+| :--- | :--- |
+| created_by | The username, email, or API client ID of the person who created the policy, as identified in the policy object.<BR/><BR/>When specifying an email address, use a letter p as an operator so that the @ sign is accepted.<BR/><BR/>You can also search by using the email username or the domain as the value.<BR/><BR/>For example, to filter on policies created by the email address diana.hudson@email.com:<BR/>`filter=created_by:p'diana.hudson@email.com'` (correct)<BR/>`filter=created_by:'diana.hudson'` (correct)<BR/>`filter=created_by:'email.com'` (correct)<BR/><BR/>_`filter=created_by:'diana'`_ (incorrect)<BR/><BR/>Enter only the alphanumeric value when providing an API client ID. For example, to filter on api-client-id:7a1284d634af196bff5988fb1775721b:<BR/>`filter=created_by:'7a12....721b'` (correct)<BR/><BR/>_`filter=created_by:'api-client-id:7a12....721b'`_ (incorrect)<BR/>`filter=created_by:'api-client-id'` (incorrect) |
+| created_timestamp | The full timestamp of when the policy was created in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss.sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z".<BR/><BR/>`filter=created_timestamp:'2020-11-23T19:36:24.129652084Z'` |
+| description | Search for a term found in the policy description. The value must be entered in lowercase.<BR/><BR/>`filter=description:'policy'`
+| enabled | Find policies by their enabled status. Specify true to find enabled policies or false to find disabled policies.<BR/><BR/>`filter=enabled:'true'` |
+| groups | Enter a host group ID to find the policy it's been assigned to.<BR/><BR/>`filter=groups:'1ef3....b0fe'` |
+| modified_by | The username, email, or API client ID of the person who modified the policy, as identified in the policy object. <BR/><BR/>Values for this field follow the same rules as the created_by filter. |
+| modified_timestamp | The full timestamp of when the policy was modified in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss. sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z". <BR/><BR/>Values for this field follow the same rules as the created_timestamp filter. |
+| name | Performs a free text search on single words found in a policy name.<BR/><BR/>Values must be entered as lowercase and enclosed in single quotes.<BR/><BR/>You can provide multiple name values separated by an `&`.<BR/><BR/>`filter=name:'test'` |
+| name.raw | Filters on exact matches to the full policy name.<BR/><BR/>Searches on this field are case-sensitive and require the correct input of uppercase and lowercase letters.<BR/><BR/>`filter=name.raw:'Test sensor update Policy'` |
+| platform_name | The name of the operating system listed in the policy.<BR/><BR/>One of:<ul><li>Windows</li><li>Mac</li><li>Linux</li></ul>`filter=platform_name:'Windows'` |
 
 #### Usage
 
@@ -1111,11 +1159,27 @@ Search for members of a Sensor Update Policy in your environment by providing a 
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The ID of the Sensor Update Policy to search for members of. |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language).  Review the [available filters](#available-filters-3) table for more detail. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). Supports `asc` or `desc`.<BR/><BR/>Available sort options:<ul><li>created_by</li><li>created_timestamp</li><li>enabled</li><li>modified_by</li><li>modified_timestamp</li><li>name</li><li>platform_name</li><li>precedence</li></ul> |
+
+##### Available filters
+The following fields can be used to filter results retrieved from the API.
+
+| Name | Description |
+| :--- | :--- |
+| created_by | The username, email, or API client ID of the person who created the policy, as identified in the policy object.<BR/><BR/>When specifying an email address, use a letter p as an operator so that the @ sign is accepted.<BR/><BR/>You can also search by using the email username or the domain as the value.<BR/><BR/>For example, to filter on policies created by the email address diana.hudson@email.com:<BR/>`filter=created_by:p'diana.hudson@email.com'` (correct)<BR/>`filter=created_by:'diana.hudson'` (correct)<BR/>`filter=created_by:'email.com'` (correct)<BR/><BR/>_`filter=created_by:'diana'`_ (incorrect)<BR/><BR/>Enter only the alphanumeric value when providing an API client ID. For example, to filter on api-client-id:7a1284d634af196bff5988fb1775721b:<BR/>`filter=created_by:'7a12....721b'` (correct)<BR/><BR/>_`filter=created_by:'api-client-id:7a12....721b'`_ (incorrect)<BR/>`filter=created_by:'api-client-id'` (incorrect) |
+| created_timestamp | The full timestamp of when the policy was created in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss.sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z".<BR/><BR/>`filter=created_timestamp:'2020-11-23T19:36:24.129652084Z'` |
+| description | Search for a term found in the policy description. The value must be entered in lowercase.<BR/><BR/>`filter=description:'policy'`
+| enabled | Find policies by their enabled status. Specify true to find enabled policies or false to find disabled policies.<BR/><BR/>`filter=enabled:'true'` |
+| groups | Enter a host group ID to find the policy it's been assigned to.<BR/><BR/>`filter=groups:'1ef3....b0fe'` |
+| modified_by | The username, email, or API client ID of the person who modified the policy, as identified in the policy object. <BR/><BR/>Values for this field follow the same rules as the created_by filter. |
+| modified_timestamp | The full timestamp of when the policy was modified in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss. sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z". <BR/><BR/>Values for this field follow the same rules as the created_timestamp filter. |
+| name | Performs a free text search on single words found in a policy name.<BR/><BR/>Values must be entered as lowercase and enclosed in single quotes.<BR/><BR/>You can provide multiple name values separated by an `&`.<BR/><BR/>`filter=name:'test'` |
+| name.raw | Filters on exact matches to the full policy name.<BR/><BR/>Searches on this field are case-sensitive and require the correct input of uppercase and lowercase letters.<BR/><BR/>`filter=name.raw:'Test sensor update Policy'` |
+| platform_name | The name of the operating system listed in the policy.<BR/><BR/>One of:<ul><li>Windows</li><li>Mac</li><li>Linux</li></ul>`filter=platform_name:'Windows'` |
 
 #### Usage
 
@@ -1189,11 +1253,27 @@ Search for Sensor Update Policies in your environment by providing a FQL filter 
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language).  Review the [available filters](#available-filters-4) table for more detail. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by in [FQL syntax](Falcon-Query-Language). Supports `asc` or `desc`.<BR/><BR/>Available sort options:<ul><li>created_by</li><li>created_timestamp</li><li>enabled</li><li>modified_by</li><li>modified_timestamp</li><li>name</li><li>platform_name</li><li>precedence</li></ul> |
+
+##### Available filters
+The following fields can be used to filter results retrieved from the API.
+
+| Name | Description |
+| :--- | :--- |
+| created_by | The username, email, or API client ID of the person who created the policy, as identified in the policy object.<BR/><BR/>When specifying an email address, use a letter p as an operator so that the @ sign is accepted.<BR/><BR/>You can also search by using the email username or the domain as the value.<BR/><BR/>For example, to filter on policies created by the email address diana.hudson@email.com:<BR/>`filter=created_by:p'diana.hudson@email.com'` (correct)<BR/>`filter=created_by:'diana.hudson'` (correct)<BR/>`filter=created_by:'email.com'` (correct)<BR/><BR/>_`filter=created_by:'diana'`_ (incorrect)<BR/><BR/>Enter only the alphanumeric value when providing an API client ID. For example, to filter on api-client-id:7a1284d634af196bff5988fb1775721b:<BR/>`filter=created_by:'7a12....721b'` (correct)<BR/><BR/>_`filter=created_by:'api-client-id:7a12....721b'`_ (incorrect)<BR/>`filter=created_by:'api-client-id'` (incorrect) |
+| created_timestamp | The full timestamp of when the policy was created in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss.sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z".<BR/><BR/>`filter=created_timestamp:'2020-11-23T19:36:24.129652084Z'` |
+| description | Search for a term found in the policy description. The value must be entered in lowercase.<BR/><BR/>`filter=description:'policy'`
+| enabled | Find policies by their enabled status. Specify true to find enabled policies or false to find disabled policies.<BR/><BR/>`filter=enabled:'true'` |
+| groups | Enter a host group ID to find the policy it's been assigned to.<BR/><BR/>`filter=groups:'1ef3....b0fe'` |
+| modified_by | The username, email, or API client ID of the person who modified the policy, as identified in the policy object. <BR/><BR/>Values for this field follow the same rules as the created_by filter. |
+| modified_timestamp | The full timestamp of when the policy was modified in ISO 8601 format. (YYYY-MM-DDTHH:mm:ss. sssZ)<BR/><BR/>The timezone is always UTC as denoted by the suffix "Z". <BR/><BR/>Values for this field follow the same rules as the created_timestamp filter. |
+| name | Performs a free text search on single words found in a policy name.<BR/><BR/>Values must be entered as lowercase and enclosed in single quotes.<BR/><BR/>You can provide multiple name values separated by an `&`.<BR/><BR/>`filter=name:'test'` |
+| name.raw | Filters on exact matches to the full policy name.<BR/><BR/>Searches on this field are case-sensitive and require the correct input of uppercase and lowercase letters.<BR/><BR/>`filter=name.raw:'Test sensor update Policy'` |
+| platform_name | The name of the operating system listed in the policy.<BR/><BR/>One of:<ul><li>Windows</li><li>Mac</li><li>Linux</li></ul>`filter=platform_name:'Windows'` |
 
 #### Usage
 
