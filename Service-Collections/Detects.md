@@ -338,6 +338,7 @@ Search for detection IDs that match a given query
 ##### Available FQL Filters
 The following tables detail acceptable values for the `filter` keyword described above.
 Filter options are broken out into four categories:
+
 + General
 + Behavioral
 + Devices
