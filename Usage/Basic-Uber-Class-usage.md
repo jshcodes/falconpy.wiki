@@ -100,6 +100,7 @@ The command method accepts only one positional argument, which is assumed to be 
 | `headers` | Dictionary of additional headers to add to request performed. |
 | `ids` | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. |
 | `partition` | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
+| `distinct_field` | Name of the field to search for distinct references. Specific to the [Sensor Update Policy](Sensor-Update-Policy) API service collection. |
 | `override` | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
 
 #### Parameter Abstraction

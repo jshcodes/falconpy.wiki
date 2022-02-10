@@ -9,6 +9,7 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[revealUninstallToken](#revealuninstalltoken)__</td></tr><tr><td>PEP 8</td><td>[reveal_uninstall_token](#revealuninstalltoken)</td></tr></table> | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
 | <table><tr><td colspan='2'>__[queryCombinedSensorUpdateBuilds](#querycombinedsensorupdatebuilds)__</td></tr><tr><td>PEP 8</td><td>[query_combined_builds](#querycombinedsensorupdatebuilds)</td></tr></table> | Retrieve available builds for use with Sensor Update Policies |
+| <table><tr><td colspan='2'>__[queryCombinedSensorUpdateKernels](#querycombinedsensorupdatekernels)__</td></tr><tr><td>PEP 8</td><td>[query_combined_kernels](#querycombinedsensorupdatekernels)</td></tr></table> | Retrieve kernel compatibility info for Sensor Update Builds |
 | <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicyMembers](#querycombinedsensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombinedsensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePolicies](#querycombinedsensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombinedsensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryCombinedSensorUpdatePoliciesV2](#querycombinedsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies_v2](#querycombinedsensorupdatepoliciesv2)</td></tr></table> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
@@ -21,6 +22,7 @@
 | <table><tr><td colspan='2'>__[getSensorUpdatePoliciesV2](#getsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[get_policies_v2](#getsensorupdatepoliciesv2)</td></tr></table> | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
 | <table><tr><td colspan='2'>__[createSensorUpdatePoliciesV2](#createsensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[create_policies_v2](#createsensorupdatepoliciesv2)</td></tr></table> | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
 | <table><tr><td colspan='2'>__[updateSensorUpdatePoliciesV2](#updatesensorupdatepoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[update_policies_v2](#updatesensorupdatepoliciesv2)</td></tr></table> | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
+| <table><tr><td colspan='2'>__[querySensorUpdateKernelsDistinct](#querysensorupdatekernelsdistinct)__</td></tr><tr><td>PEP 8</td><td>[query_kernels](#querysensorupdatekernelsdistinct)</td></tr></table> | Retrieve kernel compatibility info for Sensor Update Builds |
 | <table><tr><td colspan='2'>__[querySensorUpdatePolicyMembers](#querysensorupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querysensorupdatepolicymembers)</td></tr></table> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[querySensorUpdatePolicies](#querysensorupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querysensorupdatepolicies)</td></tr></table> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
 
@@ -151,6 +153,78 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     )
 
 response = falcon.command("queryCombinedSensorUpdateBuilds", platform="string")
+print(response)
+
+```
+
+
+### queryCombinedSensorUpdateKernels
+Retrieve kernel compatibility info for Sensor Update Builds
+
+#### PEP8 method name
+*query_combined_kernels*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
+                            )
+
+response = falcon.query_combined_kernels(filter="string",
+                                         offset=integer,
+                                         limit=integer,
+                                         )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
+                            )
+
+response = falcon.queryCombinedSensorUpdateKernels(filter="string",
+                                                   offset=integer,
+                                                   limit=integer,
+                                                   )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("queryCombinedSensorUpdateKernels",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          )
 print(response)
 
 ```
@@ -1142,6 +1216,85 @@ BODY = {
 }
 
 response = falcon.command("updateSensorUpdatePoliciesV2", body=BODY)
+print(response)
+
+```
+
+
+
+
+
+### querySensorUpdateKernelsDistinct
+Retrieve kernel compatibility info for Sensor Update Builds
+
+#### PEP8 method name
+*query_kernels*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __distinct_field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | path | _string_ | The field name to get distinct values for. If you do not specify a value for this keyword, this value will default to `id`. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results using [FQL syntax](Falcon-Query-Language). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-5000] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
+                            )
+
+response = falcon.query_kernels(distinct_field="string",
+                                filter="string",
+                                offset=integer,
+                                limit=integer,
+                                )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import SensorUpdatePolicy
+
+falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
+                            client_secret="API_CLIENT_SECRET_HERE"
+                            )
+
+response = falcon.querySensorUpdateKernelsDistinct(distinct_field="string",
+                                                   filter="string",
+                                                   offset=integer,
+                                                   limit=integer,
+                                                   )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("querySensorUpdateKernelsDistinct",
+                          distinct_field="string",
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          )
 print(response)
 
 ```
