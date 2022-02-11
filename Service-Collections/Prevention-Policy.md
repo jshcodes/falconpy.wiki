@@ -438,10 +438,10 @@ falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-policy_settings = {
+policy_settings = [{
     "id": "string",
     "value": {}
-}
+}]
 
 response = falcon.create_policies(clone_id="string",
                                   description="string",
@@ -462,10 +462,10 @@ falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-policy_settings = {
+policy_settings = [{
     "id": "string",
     "value": {}
-}
+}]
 
 response = falcon.createPreventionPolicies(clone_id="string",
                                            description="string",
