@@ -602,10 +602,10 @@ falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-policy_settings = {
+policy_settings = [{
     "id": "string",
     "value": "string"
-}
+}]
 
 response = falcon.update_policies(id="string",
                                   description="string",
@@ -625,10 +625,10 @@ falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-policy_settings = {
+policy_settings = [{
     "id": "string",
     "value": "string"
-}
+}]
 
 response = falcon.updatePreventionPolicies(id="string",
                                            description="string",
@@ -666,7 +666,6 @@ BODY = {
 
 response = falcon.command("updatePreventionPolicies", body=BODY)
 print(response)
-
 ```
 
 ### queryPreventionPolicyMembers
