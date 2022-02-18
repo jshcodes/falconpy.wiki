@@ -329,13 +329,6 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "after": "string",
-    "limit": integer,
-    "sort": "string",
-    "filter": "string"
-}
-
 response = falcon.command("queryVulnerabilities",
                           after="string",
                           limit=integer,
