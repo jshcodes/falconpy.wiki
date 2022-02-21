@@ -1751,6 +1751,8 @@ print(response)
 ### RTR_ListAllSessions
 Get a list of session_ids.
 
+> You will only be able to retrieve sessions that were created using the same API credentials.
+
 #### PEP8 method name
 *list_all_sessions*
 
