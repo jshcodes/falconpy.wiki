@@ -2,11 +2,11 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.6-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.4-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
-> These keywords may be mixed in any order or combination when creating an instance of the class. You will still need to provide authentication details based upon your selected [authentication method](Authenticating-to-the-API).
+> These keywords may be mixed in any order or combination when creating an instance of the class. You will still need to provide authentication details based upon your selected [authentication method](Authenticating-to-the-API). For most scenarios, none of the keywords listed below are required in order to create an instance of a class.
 
 | Name | Data type | Description |
 | :--- | :--- | :--- |
@@ -14,7 +14,8 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | [`proxy`](#proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
 | [`ssl_verify`](#ssl-verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
 | [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
-| [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`.
+| [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`. |
+| [`renew_window`](#renew-window) | Integer | Amount of buffer time allotted before token expiration where a token is refreshed automatically.<BR/><BR/>Minimum: __120 seconds__<BR/>Maximum: __1,200 seconds__<BR/>Default: __120__ |
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
@@ -257,6 +258,37 @@ from falconpy import APIHarness
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     client_secret="CLIENT_SECRET_HERE",
                     user_agent="company-productname/1.0"
+                    )
+
+result = falcon.command("QueryAWSAccounts")
+print(result)
+```
+
+### Renew Window
+The token renewal window is designed to allow developers to specify the amount of time to use for a buffer between token expiration and automatic token renewal.
+This value is represented by an integer and expressed in seconds. The minimum allowed value is __120__ and the maximum allowed value is __1200__ with __120__ being the default.
+
+#### Service Class example
+```python
+from falconpy import CloudConnectAWS
+
+falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
+                         client_secret="CLIENT_SECRET_HERE",
+                         renew_window=180
+                         )
+
+# You can use PEP8 or Operation ID syntax for this call
+result = falcon.query_aws_accounts()
+print(result)
+```
+
+#### Uber Class example
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="CLIENT_ID_HERE",
+                    client_secret="CLIENT_SECRET_HERE",
+                    renew_window=300
                     )
 
 result = falcon.command("QueryAWSAccounts")
