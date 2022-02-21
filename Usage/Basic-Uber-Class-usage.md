@@ -59,8 +59,8 @@ print(account_list)
 falcon.deauthenticate()
 ```
 
-### Additional constants
-Authorization status and the token are still available as constants.
+### Additional attributes
+Authorization status and the token are available as attributes.
 ```python
 from falconpy import APIHarness
 falcon = APIHarness(client_id="CLIENT_ID_HERE",
