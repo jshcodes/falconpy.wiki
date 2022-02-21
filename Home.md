@@ -21,8 +21,10 @@ removing duplicative code and allowing developers to focus on just the logic of 
 
 This SDK provides two distinct methods for interacting with the CrowdStrike Falcon OAuth2 API.
 
-+ [Service Classes](Basic-Service-Class-usage), representing a single service collection, with methods defined for every available operation within that specific service collection.
-+ The [Uber Class](Basic-Uber-Class-usage), which provides a single harness for interacting with the entire API, covering [every available operation](All-Operations) within every [service collection](Operations-by-Collection).
+| [Service Classes](Basic-Service-Class-usage) | The [Uber Class](Basic-Uber-Class-usage) |
+| :-- | :-- |
+| ![Service Classes](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/service-class-relationships.png) | ![The Uber Class](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/uber-class-relationships.png) |
+| Representing a single service collection, Service Classes have methods defined for every available operation within that specific service collection. | A single harness for interacting with the entire API, the Uber Class can interact with [every available operation](All-Operations) within every [service collection](Operations-by-Collection).|
 
 ### Service Collections
 There are currently 46 Service Classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
