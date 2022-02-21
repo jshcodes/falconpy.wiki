@@ -212,7 +212,7 @@ Upon creation, an instance of any Service Class will contain the following attri
 | `timeout` | Float or Tuple of Floats | None | Amount of time before considering a connection as `Timed out`. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. |
 | `token` | String | None | String representation of the authentication token generated when instantiating this Service Class. |
 | `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. For Service Classes, this value will be populated immediately after instantiation. |
-| `token_renew_window` | Integer | 120 | Amount of time before token expiration before a token is automatically renewed. |
+| `token_renew_window` | Integer | 120 | Amount of time before token expiration where a token is automatically renewed. |
 | `token_status` | Integer | None | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. This attribute is populated after creating an instance of any Service Class. |
 | `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
 | `ssl_verify` | Boolean | True | Flag indicating if SSL verification should be used for all requests made to the API. |

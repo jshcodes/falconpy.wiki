@@ -222,7 +222,7 @@ Upon creation, an instance of the Uber Class will contain the following attribut
 | `token` | String | None | String representation of the current authentication token. |
 | `token_expiration` | Integer | 0 | Integer representation of the remaining seconds before the current token expires. |
 | `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. This value will be populated immediately after calling the `authenticate` method, or after making your first request. |
-| `token_renew_window` | Integer | 120 | Amount of time before token expiration before a token is automatically renewed. |
+| `token_renew_window` | Integer | 120 | Amount of time before token expiration where a token is automatically renewed. |
 | `token_status` | Integer | None | The returned status code when the token was generated. For successful authentication scenarios, this value will be `201`. This attribute is populated after calling the `authenticate` method or after your first usage of the `command` method. |
 | `token_time` | Time | None | Timestamp for when the token was generated. |
 | `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
