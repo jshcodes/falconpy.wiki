@@ -175,6 +175,24 @@ print(falcon_aws.query_aws_accounts())
 print(falcon_detects.query_detects())
 ```
 
+### Example (Real Time Response and Real Time Response Admin)
+You do not need to create an instance of the OAuth2 object if you are working with more than one Service Class.
+The authentication object that is created as part of your instantiation of the first class, may be used to authenticate to subsequent classes.
+
+```python
+from falconpy import RealTimeResponse, RealTimeResponseAdmin
+
+# We authenticate to our first Service Class like normal
+rtr = RealTimeResponse(client_id="CLIENT_ID_HERE",
+                       client_secret="CLIENT_SECRET_HERE"
+                       )
+# Now we can just reuse our existing auth_object
+rtr_admin = RealTimeResponseAdmin(auth_object=rtr.auth_object)
+
+# And make use of our second class
+print(rtr_admin.list_scripts())
+```
+
 ## Legacy Authentication
 Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
