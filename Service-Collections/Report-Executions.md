@@ -287,14 +287,6 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-PARAMS = {
-    "sort": "string",
-    "filter": "string",
-    "q": "string",
-    "offset": "string",
-    "limit": integer
-}
-
 response = falcon.command("report_executions_query",
                           sort="string",
                           filter="string",
