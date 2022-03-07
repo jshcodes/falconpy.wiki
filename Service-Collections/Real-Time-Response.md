@@ -554,7 +554,7 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
 target_hosts = ["ID1", "ID2", "ID3"]
 
 response = falcon.batch_get_command(batch_id="string",
-                                    full_path="string",
+                                    file_path="string",
                                     optional_hosts=target_hosts,
                                     timeout=integer,
                                     timeout_duration="string"
@@ -575,7 +575,7 @@ falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
 target_hosts = ["ID1", "ID2", "ID3"]
 
 response = falcon.BatchGetCmd(batch_id="string",
-                              full_path="string",
+                              file_path="string",
                               optional_hosts=target_hosts,
                               timeout=integer,
                               timeout_duration="string"
