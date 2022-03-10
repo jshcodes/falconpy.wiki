@@ -1,8 +1,6 @@
 {
     "schemaVersion": 1,
-    "label": "Next release",
-    "namedLogo": "python",
-    "logoColor": "white",
-    "color": "blue",
-    "message": "feb 21 2022"
+    "label": "next release",
+    "color": "active",
+    "message": "mar 14 2022"
 }
