@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Report Executions service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.1-19F?logo=gitbook&logoColor=white)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -40,7 +40,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 save_file = "some_file.ext"
 
@@ -57,7 +57,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 save_file = "some_file.ext"
 
@@ -74,7 +74,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 save_file = "some_file.ext"
 
@@ -110,7 +110,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 response = falcon.retry_reports(ids=id_list)
 print(response)
@@ -126,7 +126,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 response = falcon.report_executions_retry(ids=id_list)
 print(response)
@@ -144,7 +144,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
 
 # To send multiple retries, pass a list of dictionaries, each holding one ID
 BODY = {
-    "id": "ID1"
+    "id": "ID HERE"
 }
 
 response = falcon.command("report_executions_retry", body=BODY)
@@ -179,7 +179,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID HERE'
 
 response = falcon.get_reports(ids=id_list)
 print(response)
@@ -195,7 +195,7 @@ falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
                           client_secret="API_CLIENT_SECRET_HERE"
                           )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID1 HERE'
 
 response = falcon.report_executions_get(ids=id_list)
 print(response)
@@ -211,7 +211,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = 'ID1 HERE'
 
 response = falcon.command("report_executions_get", ids=id_list)
 print(response)
