@@ -125,3 +125,16 @@ while offset < total:
 # We're done, show our entire list.
 print(all_ids)
 ```
+
+#### Paginating JSON responses
+Depending on the API operation performed, there may be more results available than what can be returned by the API. When this occurs, metadata is present within the result to allow developers to specify the next page of results. As demonstrated in the example above, results pagination is typically handled by leveraging the value of `offset` and `total` to determine your position within the recordset (as determined by the value specified by `limit` or by the API maximum) and to retrieve the next batch of results.  For larger data sets, CrowdStrike APIs support one of two variations of deep pagination, [tokenized](#deep-pagination-leveraging-tokens) and [timestamp](#deep-pagination-leveraging-markers).
+
+##### Deep pagination leveraging tokens (Tokenized)
+For scenarios where the amount of data requested exceeds limits set by the API, developers should leverage deep pagination to achieve the desired result. For most APIs, this is handled by using a string token to indicate the position within the overall recordset, and will be named `after`. There are a couple of API operations where this token will be stored in `offset` instead. Please refer to the documenation for that specific Service Collection and Operation for more detail as to which value to use. (See [QueryDevicesByFilterScroll](Hosts#querydevicesbyfilterscroll) for an example of this. A [sample](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts#comparing-querydevicesbyfilter-and-querydevicesbyfilterscroll-offset-vs-token) has also been developed discussing the two variations of offset found within the Hosts Service Collection.)
+
+##### Deep pagination leveraging markers (Timestamp)
+Some CrowdStrike APIs support leveraging a timestamp to indicate your position within the resultset. (Example: [QueryIntelIndicatorEntities](Intel#queryintelindicatorentities)) In this scenario, the marker value is specified as part of the `filter` keyword and provided as a timestamp (seconds from epoch), and should be named `_marker`.
+
+```python
+result = query_indicator_entities(filter="_marker:>=1649181339")
+```
