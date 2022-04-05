@@ -58,6 +58,7 @@
     + [Scheduled Reports](Scheduled-Reports)
     + [Sensor Download](Sensor-Download)
     + [Sensor Update Policy](Sensor-Update-Policy)
+    + [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic)
     + [Sensor Visibility Exclusions](Sensor-Visibility-Exclusions)
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [User Management](User-Management)
