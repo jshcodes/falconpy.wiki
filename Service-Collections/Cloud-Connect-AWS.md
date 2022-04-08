@@ -252,8 +252,7 @@ falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-response = falcon.provision_aws_accounts(mode="string",
-                                         cloudtrail_bucket_owner_id="string",
+response = falcon.provision_aws_accounts(cloudtrail_bucket_owner_id="string",
                                          cloudtrail_bucket_region="string",
                                          external_id="string",
                                          iam_role_arn="string",
@@ -274,8 +273,7 @@ falcon = CloudConnectAWS(client_id="API_CLIENT_ID_HERE",
                          client_secret="API_CLIENT_SECRET_HERE"
                          )
 
-response = falcon.ProvisionAWSAccounts(mode="string",
-                                       cloudtrail_bucket_owner_id="string",
+response = falcon.ProvisionAWSAccounts(cloudtrail_bucket_owner_id="string",
                                        cloudtrail_bucket_region="string",
                                        external_id="string",
                                        iam_role_arn="string",
