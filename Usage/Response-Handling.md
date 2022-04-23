@@ -108,9 +108,7 @@ while offset < total:
         # Retrieve our body branch
         result = response["body"]
         # Retrieve the value of the offset.
-        offset_value = result["meta"]["pagination"]["offset"]
-        # Set the value of offset to be the offset returned.
-        offset = offset_value
+        offset = result["meta"]["pagination"]["offset"]
         # This will be the same every time, overrides our initial value of 1.
         total = result["meta"]["pagination"]["total"]
         # Retrieve the list of IDs returned.
@@ -131,6 +129,68 @@ Depending on the API operation performed, there may be more results available th
 
 ##### Deep pagination leveraging tokens (Tokenized)
 For scenarios where the amount of data requested exceeds limits set by the API, developers should leverage deep pagination to achieve the desired result. For most APIs, this is handled by using a string token to indicate the position within the overall recordset, and will be named `after`. There are a couple of API operations where this token will be stored in `offset` instead. Please refer to the documenation for that specific Service Collection and Operation for more detail as to which value to use. (See [QueryDevicesByFilterScroll](Hosts#querydevicesbyfilterscroll) for an example of this. A [sample](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts#comparing-querydevicesbyfilter-and-querydevicesbyfilterscroll-offset-vs-token) has also been developed discussing the two variations of offset found within the Hosts Service Collection.)
+
+###### Example
+In this example we will interact with the QueryVulnerabilities operation within the Spotlight Vulnerabilities API. This operation provides an example of deep pagination that leverages tokenized offsets.
+
+```python
+# Import the os module so we can grab environment variables
+import os
+# Import the Spotlight Vulnerabilities Service Class
+from falconpy import SpotlightVulnerabilities
+
+# Retrieve our credentials from the environment and instantiate the Service Class.
+spotlight = SpotlightVulnerabilities(client_id=os.getenv("FALCON_CLIENT_ID"),
+                                     client_secret=os.getenv("FALCON_CLIENT_SECRET")
+                                     )
+
+# Total number of records to retrieve per request to the QueryVulnerabilities operation. (1-400)
+LIMIT = 400
+# A simple filter for the query operation
+FILTER = "last_seen_within:'45'"
+# List to hold our retreived IDs
+id_list = []
+# We set our total to one so our initial loop step executes,
+# this value is reset by the results of our API call.
+total = 1
+# We will store the returned pagination attribute 'after' here, and then
+# pass it to the method on our following executions of the loop. We do 
+# not pass a value for the after keyword on the first iteration.
+next_page = None
+# For this example our loop runs as long as our list holds less than the total results available
+while len(id_list) < total:
+    # Query the Spotlight Vulnerabilities API using the FILTER constant defined above.
+    # Set the limit to be the value of the LIMIT constant, and our positional after token to be
+    # the value of the 'next_page' variable.
+    returned = spotlight.query_vulnerabilities(limit=LIMIT, filter=FILTER, after=next_page)
+    if returned["status_code"] == 200:
+        # Retrieve pagination detail
+        page = returned["body"]["meta"]["pagination"]
+        # Total records returned for the filter used
+        total = page["total"]
+        # The 'next_page' variable holds our next positional token based
+        # upon the values of limit and the current `after` keywords.
+        next_page = page["after"]
+        # Extend our list by adding in the returned IDs for this iteration.
+        id_list.extend(returned["body"]["resources"])
+        # Display running progress
+        print(f"Total: {total}\nNext token: {next_page}\nRetrieved so far: {len(id_list)}\n")
+    else:
+        # Set total to zero to end the loop
+        total = 0
+        # Retrieve the errors branch
+        errors = returned["body"]["errors"]
+        # Display each error returned
+        for err in errors:
+            # Error code
+            ecode = err["code"]
+            # Error message
+            emsg = err["message"]
+            print(f"[{ecode}] {emsg}")
+
+# Print our grand total
+print(f"Total IDs retrieved: {total}")
+```
 
 ##### Deep pagination leveraging markers (Timestamp)
 Some CrowdStrike APIs support leveraging a timestamp to indicate your position within the resultset. (Example: [QueryIntelIndicatorEntities](Intel#queryintelindicatorentities)) In this scenario, the marker value is specified as part of the `filter` keyword and provided as a timestamp (seconds from epoch), and should be named `_marker`.
