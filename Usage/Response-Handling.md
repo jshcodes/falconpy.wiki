@@ -150,7 +150,7 @@ LIMIT = 400
 FILTER = "last_seen_within:'45'"
 # List to hold our retrieved IDs
 id_list = []
-# We set our total to one so our initial loop step executes,
+# We set our total to one (1) so our initial loop step executes,
 # this value is reset by the results of our API call.
 total = 1
 # We will store the returned pagination attribute 'after' here, and then
@@ -176,7 +176,7 @@ while len(id_list) < total:
         # Display running progress
         print(f"Total: {total}\nNext token: {next_page}\nRetrieved so far: {len(id_list)}\n")
     else:
-        # Set total to zero to end the loop
+        # Set total to zero (0) to end the loop
         total = 0
         # Retrieve the errors branch
         errors = returned["body"]["errors"]
