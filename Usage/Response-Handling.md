@@ -134,16 +134,13 @@ For scenarios where the amount of data requested exceeds limits set by the API, 
 In this example we will interact with the QueryVulnerabilities operation within the Spotlight Vulnerabilities API. This operation provides an example of deep pagination that leverages tokenized offsets.
 
 ```python
-# Import the os module so we can grab environment variables
-import os
 # Import the Spotlight Vulnerabilities Service Class
 from falconpy import SpotlightVulnerabilities
 
-# Retrieve our credentials from the environment and instantiate the Service Class.
-spotlight = SpotlightVulnerabilities(client_id=os.getenv("FALCON_CLIENT_ID"),
-                                     client_secret=os.getenv("FALCON_CLIENT_SECRET")
+# Instantiate the Service Class.
+spotlight = SpotlightVulnerabilities(client_id="API Client ID",
+                                     client_secret="API Client Secret"
                                      )
-
 # Total number of records to retrieve per request to the QueryVulnerabilities operation. (1-400)
 LIMIT = 400
 # A simple filter for the query operation
