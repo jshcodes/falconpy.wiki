@@ -148,7 +148,7 @@ spotlight = SpotlightVulnerabilities(client_id=os.getenv("FALCON_CLIENT_ID"),
 LIMIT = 400
 # A simple filter for the query operation
 FILTER = "last_seen_within:'45'"
-# List to hold our retreived IDs
+# List to hold our retrieved IDs
 id_list = []
 # We set our total to one so our initial loop step executes,
 # this value is reset by the results of our API call.
