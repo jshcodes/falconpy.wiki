@@ -247,7 +247,7 @@ while total > 0:
         errors = returned["body"]["errors"]
         # Tell the loop to stop processing
         total = 0
-        # Display the each error returned
+        # Display each error returned
         for err in errors:
             # Error code
             ecode = err["code"]
