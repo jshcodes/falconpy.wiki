@@ -193,7 +193,7 @@ print(f"Total IDs retrieved: {total}")
 ##### Deep pagination leveraging markers (Timestamp)
 Some CrowdStrike APIs support leveraging a timestamp to indicate your position within the resultset. (Example: [QueryIntelIndicatorEntities](Intel#queryintelindicatorentities)) In this scenario, the marker value is specified as part of the `filter` keyword and provided as a timestamp (seconds from epoch), and should be named `_marker`.
 
-> This is a very basic example to demonstrate pagination interactions without addressing potential performance optimizations.
+> This basic example demonstrates pagination interaction without addressing potential performance optimizations.
 
 ```python
 # Import the datetime module so we can calculate a _marker
