@@ -154,25 +154,25 @@ total = 1
 # We will store the returned pagination attribute 'after' here, and then
 # pass it to the method on our following executions of the loop. We do 
 # not pass a value for the after keyword on the first iteration.
-next_page = None
+position = None
 # For this example our loop runs as long as our list holds less than the total results available
 while len(id_list) < total:
     # Query the Spotlight Vulnerabilities API using the FILTER constant defined above.
     # Set the limit to be the value of the LIMIT constant, and our positional after token to be
-    # the value of the 'next_page' variable.
-    returned = spotlight.query_vulnerabilities(limit=LIMIT, filter=FILTER, after=next_page)
+    # the value of the 'position' variable.
+    returned = spotlight.query_vulnerabilities(limit=LIMIT, filter=FILTER, after=position)
     if returned["status_code"] == 200:
         # Retrieve pagination detail
         page = returned["body"]["meta"]["pagination"]
         # Total records returned for the filter used
         total = page["total"]
-        # The 'next_page' variable holds our next positional token based
+        # The 'position' variable holds our next positional token based
         # upon the values of limit and the current `after` keywords.
-        next_page = page["after"]
+        position = page["after"]
         # Extend our list by adding in the returned IDs for this iteration.
         id_list.extend(returned["body"]["resources"])
         # Display running progress
-        print(f"Total: {total}\nNext token: {next_page}\nRetrieved so far: {len(id_list)}\n")
+        print(f"Total: {total}\nPosition: {position}\nRetrieved so far: {len(id_list)}\n")
     else:
         # Set total to zero (0) to end the loop
         total = 0
