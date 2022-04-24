@@ -203,8 +203,7 @@ intel = Intel(client_id="API Client ID",
               client_secret="API Client Secret"
               )
 
-# Calculate our current timestamp in seconds (%s)
-# We will use this value for our _marker timestamp.
+# Calculate our current timestamp in seconds (%s), we will use this value for our _marker timestamp.
 next_page = datetime.date.today().strftime("%s")
 # List to hold the indicators retrieved
 indicators_list = []
@@ -224,7 +223,7 @@ while running:
     if returned["status_code"] == 200:
         # Retrieve the pagination detail for this result
         page = returned["body"]["meta"]["pagination"]
-        # Retrieve the total records remaining. This number will grow slightly as our loop progresses
+        # Retrieve the total records remaining. This number will grow slightly as our loop progresses.
         total = page["total"]
         # Extend our indicators list by adding in the new records retrieved
         indicators_list.extend(returned["body"]["resources"])
