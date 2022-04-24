@@ -10,6 +10,7 @@ The responses received from the CrowdStrike Falcon API will be in either `binary
 
 - [Binary Responses](#binary-responses)
 - [JSON Responses](#json-responses)
+    - [Pagination](#paginating-json-responses)
 
 ### Binary responses
 Binary responses are files that have been requested by the operation performed, and can have varying file formats. These return payloads are intended to be saved locally as part of your handling of the result.
