@@ -221,9 +221,9 @@ running = True
 while running:
     # Retrieve a batch of indicators passing in our marker timestamp and limit
     returned = intel.query_indicator_entities(filter=f"_marker:>='{next_page}'",
-                                            limit=LIMIT,
-                                            sort=SORT
-                                            )
+                                              limit=LIMIT,
+                                              sort=SORT
+                                              )
     if returned["status_code"] == 200:
         # Retrieve the pagination detail for this result
         page = returned["body"]["meta"]["pagination"]
