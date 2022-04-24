@@ -226,8 +226,14 @@ while total > 0:
     if returned["status_code"] == 200:
         # Retrieve the pagination detail for this result
         page = returned["body"]["meta"]["pagination"]
-        # Retrieve the total records remaining.
-        # This number will grow slightly as our loop progresses.
+        # Based upon the timestamp within our _marker (first 10 characters),
+        # a total number of available indicators is shown in the 'total' key.
+        # This value will be reduced by our position from this timestamp as
+        # indicated by the unique string appended to the timestamp, so as our
+        # loop progresses, the total remaining will decrement. Due to the 
+        # large number of indicators created per minute, this number will also
+        # grow slightly while the loop progresses as these new indicators are 
+        # appended to the end of the resultset we are working with.
         total = page["total"]
         # Extend our indicators list by adding in the new records retrieved
         indicators_list.extend(returned["body"]["resources"])
