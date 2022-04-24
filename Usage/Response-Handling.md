@@ -207,7 +207,7 @@ intel = Intel(client_id="API Client ID",
               )
 # Calculate our current timestamp in seconds (%s),
 # we will use this value for our _marker timestamp.
-next_page = datetime.date.today().strftime("%s")
+current_page = datetime.date.today().strftime("%s")
 # List to hold the indicators retrieved
 indicators_list = []
 # The maximum number of records to return from the QueryIndicatorEntities operation. (1-5000)
@@ -219,7 +219,7 @@ total = 1
 # Start retrieving indicators until our total is zero (0).
 while total > 0:
     # Retrieve a batch of indicators passing in our marker timestamp and limit
-    returned = intel.query_indicator_entities(filter=f"_marker:>='{next_page}'",
+    returned = intel.query_indicator_entities(filter=f"_marker:>='{current_page}'",
                                               limit=LIMIT,
                                               sort=SORT
                                               )
@@ -239,9 +239,9 @@ while total > 0:
         indicators_list.extend(returned["body"]["resources"])
         # Set our _marker to be the last one returned in our list,
         # we will use this to grab the next page of results
-        next_page = indicators_list[-1].get("_marker", "")
+        current_page = indicators_list[-1].get("_marker", "")
         # Display our running progress
-        print(f"Retrieved: {len(indicators_list)}, Remaining: {total}, Marker: {next_page}")
+        print(f"Retrieved: {len(indicators_list)}, Remaining: {total}, Marker: {current_page}")
     else:
         # Retrieve all errors returned from the API
         errors = returned["body"]["errors"]
