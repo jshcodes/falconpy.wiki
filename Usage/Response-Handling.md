@@ -192,6 +192,63 @@ print(f"Total IDs retrieved: {total}")
 ##### Deep pagination leveraging markers (Timestamp)
 Some CrowdStrike APIs support leveraging a timestamp to indicate your position within the resultset. (Example: [QueryIntelIndicatorEntities](Intel#queryintelindicatorentities)) In this scenario, the marker value is specified as part of the `filter` keyword and provided as a timestamp (seconds from epoch), and should be named `_marker`.
 
+> This is a very basic example to demonstrate pagination interactions without addressing potential performance optimizations.
+
 ```python
-result = query_indicator_entities(filter="_marker:>=1649181339")
+import datetime
+from falconpy import Intel
+
+
+intel = Intel(client_id="API Client ID",
+              client_secret="API Client Secret"
+              )
+
+# Calculate our current timestamp in seconds (%s)
+# We will use this value for our _marker timestamp.
+next_page = datetime.date.today().strftime("%s")
+# List to hold the indicators retrieved
+indicators_list = []
+# The maximum number of records to return from the QueryIndicatorEntities operation. (1-5000)
+LIMIT = 5000
+# Sort for our results. We will sort ascending using our _marker timestamp.
+SORT = "_marker.asc"
+# Boolean to track the status of our loop
+running = True
+# Start retrieving indicators until our running boolean is set to False
+while running:
+    # Retrieve a batch of indicators passing in our marker timestamp and limit
+    returned = intel.query_indicator_entities(filter=f"_marker:>='{next_page}'",
+                                            limit=LIMIT,
+                                            sort=SORT
+                                            )
+    if returned["status_code"] == 200:
+        # Retrieve the pagination detail for this result
+        page = returned["body"]["meta"]["pagination"]
+        # Retrieve the total records remaining. This number will grow slightly as our loop progresses
+        total = page["total"]
+        # Extend our indicators list by adding in the new records retrieved
+        indicators_list.extend(returned["body"]["resources"])
+        # Set our _marker to be the last one returned in our list,
+        # we will use this to grab the next page of results
+        next_page = indicators_list[-1].get("_marker", "")
+        # Display our running progress
+        print(f"Retrieved: {len(indicators_list)}, Remaining: {total}, Marker: {next_page}")
+        # When there are no more indicators available, stop processing
+        if total <= 0:
+            running = False
+    else:
+        # Retrieve all errors returned from the API
+        errors = returned["body"]["errors"]
+        # Tell the loop to stop processing
+        running = False
+        # Display the each error returned
+        for err in errors:
+            # Error code
+            ecode = err["code"]
+            # Error message
+            emsg = err["message"]
+            print(f"[{ecode}] {emsg}")
+
+# Display the grand total of indicators retrieved
+print(f"Total indicators retrieved: {len(indicators_list)}")
 ```
