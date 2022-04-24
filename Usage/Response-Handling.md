@@ -205,7 +205,6 @@ from falconpy import Intel
 intel = Intel(client_id="API Client ID",
               client_secret="API Client Secret"
               )
-
 # Calculate our current timestamp in seconds (%s),
 # we will use this value for our _marker timestamp.
 next_page = datetime.date.today().strftime("%s")
@@ -215,10 +214,10 @@ indicators_list = []
 LIMIT = 5000
 # Sort for our results. We will sort ascending using our _marker timestamp.
 SORT = "_marker.asc"
-# Boolean to track the status of our loop
-running = True
-# Start retrieving indicators until our running boolean is set to False
-while running:
+# Set total to one (1) so our initial loop starts. This will get reset by the API result.
+total = 1
+# Start retrieving indicators until our total is zero (0).
+while total > 0:
     # Retrieve a batch of indicators passing in our marker timestamp and limit
     returned = intel.query_indicator_entities(filter=f"_marker:>='{next_page}'",
                                               limit=LIMIT,
@@ -237,14 +236,11 @@ while running:
         next_page = indicators_list[-1].get("_marker", "")
         # Display our running progress
         print(f"Retrieved: {len(indicators_list)}, Remaining: {total}, Marker: {next_page}")
-        # When there are no more indicators available, stop processing
-        if total <= 0:
-            running = False
     else:
         # Retrieve all errors returned from the API
         errors = returned["body"]["errors"]
         # Tell the loop to stop processing
-        running = False
+        total = 0
         # Display the each error returned
         for err in errors:
             # Error code
