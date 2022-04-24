@@ -196,10 +196,12 @@ Some CrowdStrike APIs support leveraging a timestamp to indicate your position w
 > This is a very basic example to demonstrate pagination interactions without addressing potential performance optimizations.
 
 ```python
+# Import the datetime module so we can calculate a _marker
 import datetime
+# Import the Intel Service Class
 from falconpy import Intel
 
-
+# Instantiate the Service Class
 intel = Intel(client_id="API Client ID",
               client_secret="API Client Secret"
               )
