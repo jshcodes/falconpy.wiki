@@ -152,7 +152,7 @@ id_list = []
 # this value is reset by the results of our API call.
 total = 1
 # We will store the returned pagination attribute 'after' here, and then
-# pass it to the method on our following executions of the loop. We do 
+# pass it to the method on subsequent executions of the loop. We do 
 # not pass a value for the after keyword on the first iteration.
 position = None
 # For this example our loop runs as long as our list holds less than the total results available
