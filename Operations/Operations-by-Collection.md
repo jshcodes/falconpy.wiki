@@ -124,8 +124,12 @@
 ## Discover
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | Get details on accounts by providing one or more IDs. |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | Get details on assets by providing one or more IDs. |
+| <a href='Discover#get_logins' title='get_logins'>get_logins</a> | Get details on logins by providing one or more IDs. |
+| <a href='Discover#query_accounts' title='query_accounts'>query_accounts</a> | Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <a href='Discover#query_logins' title='query_logins'>query_logins</a> | Search for logins in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 ## Event Streams
 | Operation ID | Description |

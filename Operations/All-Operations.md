@@ -107,9 +107,11 @@
 | <a href='IOC#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | [IOC](IOC) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='Sensor-Download#downloadsensorinstallerbyid' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | [Sensor Download](Sensor-Download) | Download sensor installer by SHA256 ID |
 | <a href='IOC#entities_processes' title='entities_processes'>entities_processes</a> | [IOC](IOC) | For the provided ProcessID retrieve the process details |
+| <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | [Discover](Discover) | Get details on accounts by providing one or more IDs. |
 | <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | [Firewall Management](Firewall-Management) | Get events entities by ID and optionally version |
 | <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specifications by ID |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | [Discover](Discover) | Get details on assets by providing one or more IDs. |
+| <a href='Discover#get_logins' title='get_logins'>get_logins</a> | [Discover](Discover) | Get details on logins by providing one or more IDs. |
 | <a href='Custom-IOA#get_patterns' title='get_patterns'>get_patterns</a> | [Custom IOA](Custom-IOA) | Get pattern severities by ID. |
 | <a href='Firewall-Management#get_platforms' title='get_platforms'>get_platforms</a> | [Firewall Management](Firewall-Management) | Get platforms by ID, e.g., windows or mac or droid |
 | <a href='Custom-IOA#get_platformsmixin0' title='get_platformsMixin0'>get_platformsMixin0</a> | [Custom IOA](Custom-IOA) | Get platforms by ID. |
@@ -237,9 +239,11 @@
 | <a href='Recon#previewrulev1' title='PreviewRuleV1'>PreviewRuleV1</a> | [Recon](Recon) | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <a href='IOC#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | [IOC](IOC) | Search for processes associated with a custom IOC |
 | <a href='Cloud-Connect-AWS#provisionawsaccounts' title='ProvisionAWSAccounts'>ProvisionAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Provision AWS Accounts by specifying details about the accounts to provision |
+| <a href='Discover#query_accounts' title='query_accounts'>query_accounts</a> | [Discover](Discover) | Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | [Firewall Management](Firewall-Management) | Find all event IDs matching the query with filter |
 | <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | [Discover](Discover) | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <a href='Discover#query_logins' title='query_logins'>query_logins</a> | [Discover](Discover) | Search for logins in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Custom-IOA#query_patterns' title='query_patterns'>query_patterns</a> | [Custom IOA](Custom-IOA) | Get all pattern severity IDs. |
 | <a href='Firewall-Management#query_platforms' title='query_platforms'>query_platforms</a> | [Firewall Management](Firewall-Management) | Get the list of platform names |
 | <a href='Custom-IOA#query_platformsmixin0' title='query_platformsMixin0'>query_platformsMixin0</a> | [Custom IOA](Custom-IOA) | Get all platform IDs. |
