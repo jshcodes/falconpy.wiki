@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.9-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.10-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr) posted to the repository.
@@ -1288,6 +1288,66 @@ print(response)
 
 ```
 
+### RTR_ListFilesV2
+Get a list of files for the specified RTR session.
+
+#### PEP8 method name
+*list_files_v2*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import RealTimeResponse
+
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.list_files_v2(session_id="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import RealTimeResponse
+
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.RTR_ListFilesV2(session_id="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("RTR_ListFilesV2", session_id="string")
+print(response)
+
+```
+
 ### RTR_DeleteFile
 Delete a RTR session file.
 
@@ -1344,6 +1404,67 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     )
 
 response = falcon.command("RTR_DeleteFile", session_id="string", ids="string")
+print(response)
+
+```
+
+
+### RTR_DeleteFileV2
+Delete a RTR session file.
+
+#### PEP8 method name
+*delete_file_v2*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Full query string parameters payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session file ID (SHA256). |
+| __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | RTR Session ID. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import RealTimeResponse
+
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.delete_file_v2(session_id="string", ids="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import RealTimeResponse
+
+falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
+                          client_secret="API_CLIENT_SECRET_HERE"
+                          )
+
+response = falcon.RTR_DeleteFileV2(session_id="string", ids="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("RTR_DeleteFileV2", session_id="string", ids="string")
 print(response)
 
 ```

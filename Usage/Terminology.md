@@ -2,11 +2,11 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Glossary of Terms
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.6-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.10-19F?logo=gitbook&logoColor=white)
 
 
 ## Table of contents
-The following terms have specific definitions for usage within this repository.
+The following terms have specific definitions for usage within this documentation.
 
 | | | | |
 | :--- | :--- | :--- | :--- |
