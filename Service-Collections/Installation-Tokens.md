@@ -2,7 +2,10 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the Installation Tokens service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.0-19F?logo=gitbook&logoColor=white)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -11,7 +14,7 @@
 | <table><tr><td colspan='2'>__[customer_settings_read](#customer_settings_read)__</td></tr><tr><td>PEP 8</td><td>[customer_settings_read](#customer_settings_read)</td></tr></table> | Check current installation token settings. |
 | <table><tr><td colspan='2'>__[tokens_read](#tokens_read)__</td></tr><tr><td>PEP 8</td><td>[tokens_read](#tokens_read)</td></tr></table> | Gets the details of one or more tokens by id. |
 | <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP 8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
-| <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP 8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
+| <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP 8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use [tokens_update](#tokens_update) instead. |
 | <table><tr><td colspan='2'>__[tokens_update](#tokens_update)__</td></tr><tr><td>PEP 8</td><td>[tokens_update](#tokens_update)</td></tr></table> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
 | <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP 8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing a FQL filter and paging details. |
 | <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP 8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing a FQL filter and paging details. |
