@@ -343,7 +343,7 @@ More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Clas
 ---
 
 ### Unit test 
-A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm programmatic logic executes as intended. One unit test may be compromised of multiple real or simulated API operations.
+A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm programmatic logic executes as intended. One unit test may be comprised of multiple real or simulated API operations.
 
 [Back to top](#glossary-of-terms)
 
