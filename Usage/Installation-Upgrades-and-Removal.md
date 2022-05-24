@@ -101,7 +101,7 @@ need to use the _PyPI test index_.
 #### Bleeding Edge installation using Poetry
 In order to install the Bleeding Edge release, you will need to add the test index to your `pyproject.toml` file.
 
-> **PLEASE NOTE**: The `source` command is available in Poetry __v1.2.0+__, for scenarios where you are unable to the upgrade to the latest version of Poetry, these changes will need to be manually implemented within your `pyproject.toml` file.
+> **PLEASE NOTE**: The `source` command is available in Poetry __v1.2.0+__. For scenarios where you are unable to the upgrade to the latest version of Poetry, these changes will need to be manually implemented within your `pyproject.toml` file.
 
 ```shell
 poetry source add -s testpypi https://test.pypi.org/simple/
