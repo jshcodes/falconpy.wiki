@@ -22,7 +22,21 @@ For most developer scenarios, the production package will be the preferred solut
 - [Uninstallation](#uninstalling-and-removing-the-package)
 
 ### Installing the stable release
-Stable releases of FalconPy are available on the Python Package Index and are the default installation option:
+Stable releases of FalconPy are available on the Python Package Index and are the default installation option.
+
+#### Virtual environment installation using Poetry
+
+```shell
+poetry add crowdstrike-falconpy
+```
+
+#### Virtual environment installation using Pipenv
+
+```shell
+pipenv install crowdstrike-falconpy
+```
+
+#### Local installation
 
 ```shell
 python3 -m pip install crowdstrike-falconpy
@@ -34,8 +48,24 @@ You may also call `pip3` directly to perform an installation:
 pip3 install crowdstrike-falconpy
 ```
 
-### Upgrading
-Upgrading the package to the latest stable release follows a similar pattern:
+### Upgrading the stable release
+Upgrading the package to the latest stable release follows a similar pattern.
+
+#### Upgrading in a virtual environment using Poetry
+Updates are performed as dictated by the contents of your `pyproject.toml` file. If this file is pinned to a specific version, the following command will have no effect.
+
+```shell
+poetry update crowdstrike-falconpy
+```
+
+#### Upgrading in a virtual environment using Pipenv
+Updates are performed as dictated by the contents of your `Pipfile`. If this file is pinned to a specific version, the following command will have no effect.
+
+```shell
+pipenv update crowdstrike-falconpy
+```
+
+#### Upgrading your local environment
 
 ```shell
 python3 -m pip install crowdstrike-falconpy --upgrade
@@ -53,7 +83,67 @@ The Bleeding Edge release is the latest release of the production package after 
 this package to the production index. The period of time between the Bleeding Edge release and the production release is
 referred to as [soak time](https://github.com/CrowdStrike/falconpy/blob/main/docs/PACKAGING.md#process-overview) and 
 typically lasts for a few days to a week. If you'd like to try the Bleeding Edge version of the stable release, you will 
-need to use the _PyPI test index_:
+need to use the _PyPI test index_.
+
+#### Bleeding Edge installation using Poetry
+In order to install the Bleeding Edge release, you will need to add the test index to your `pyproject.toml` file.
+
+> **PLEASE NOTE**: The `source` command is available in Poetry __v1.2.0+__, for scenarios where you are unable to the upgrade to the latest version of Poetry, these changes will need to be manually implemented within your `pyproject.toml` file.
+
+```shell
+poetry source add -s testpypi https://test.pypi.org/simple/
+```
+
+This will add the following to your `pyproject.toml` file.
+
+```ini
+[[tool.poetry.source]]
+name = "testpypi"
+url = "https://test.pypi.org/simple/"
+default = false
+secondary = true
+```
+
+Once the test index is enabled for your project, you can update the crowdstrike-falconpy package using this new index.
+
+First we remove the production package.
+
+```shell
+poetry remove crowdstrike-falconpy
+```
+
+Then we add in the Bleeding Edge package.
+
+```shell
+poetry add --source testpypi crowdstrike-falconpy
+```
+
+This will update your `pyproject.toml` file as follows.
+
+```ini
+crowdstrike-falconpy = {version = "^1.1.2", source = "testpypi"}
+```
+
+When you have completed testing and want to swap back to the production package, you can revert these changes quickly.
+
+Remove the Bleeding Edge package.
+```shell
+poetry remove crowdstrike-falconpy
+```
+
+Install the production package.
+```shell
+poetry add crowdstrike-falconpy
+```
+
+#### Bleeding Edge installation using Pipenv
+You can specify the index you wish to install from using the `--pypi-mirror` flag.
+
+```shell
+pipenv install --pypi-mirror https://test.pypi.org/simple crowdstrike-falconpy
+```
+
+#### Local installation
 
 ```shell
 python3 -m pip install -i https://test.pypi.org/simple crowdstrike-falconpy
@@ -66,6 +156,12 @@ pip3 install -i https://test.pypi.org/simple crowdstrike-falconpy
 ```
 
 ### Upgrading to the Bleeding Edge release
+This package is updated as part of our regular build cycle, you may move to the Bleeding Edge release at any time and maintain it in your environment exactly as you would the stable release.
+
+#### Using Poetry or Pipenv to upgrade to the Bleeding Edge release
+You may use Poetry or Pipenv to upgrade to the latest Bleeding Edge release by following the [installation procedure](#installing-the-bleeding-edge-release) detailed above.
+
+#### Local upgrades
 To upgrade to the Bleeding Edge version you can use the following command:
 
 ```shell
@@ -79,7 +175,21 @@ pip3 install -i https://test.pypi.org/simple crowdstrike-falconpy --upgrade
 ```
 
 ### Uninstalling and removing the package
-To uninstall and remove the FalconPy package entirely:
+Uninstalling and removing the FalconPy package entirely can be performed quickly regardless of your preferred solution.
+
+#### Uninstalling from a virtual environment using Poetry
+
+```shell
+poetry remove crowdstrike-falconpy
+```
+
+#### Uninstalling from a virtual environment using Pipenv
+
+```shell
+pipenv uninstall crowdstrike-falconpy
+```
+
+#### Uninstalling locally
 
 ```shell
 python3 -m pip uninstall crowdstrike-falconpy
@@ -103,6 +213,21 @@ The FalconPy development package (crowdstrike-falconpy-dev) is released from the
 - [Uninstallation](#uninstalling-and-removing-the-development-package)
 
 ### Installing the development release
+The development package can be installed to your local or virtual environment using the same commands.
+
+#### Virtual environment installation using Poetry
+
+```shell
+poetry add crowdstrike-falconpy-dev
+```
+
+#### Virtual environment installation using Pipenv
+
+```shell
+pipenv install crowdstrike-falconpy-dev
+```
+
+#### Local installation
 
 ```shell
 python3 -m pip install crowdstrike-falconpy-dev
@@ -117,6 +242,22 @@ pip3 install crowdstrike-falconpy-dev
 ### Upgrading to the most recent development release
 You can upgrade to the latest release by installing updates via the Python Package Index.
 
+#### Upgrading in a virtual environment using Poetry
+Updates are performed as dictated by the contents of your `pyproject.toml` file. If this file is pinned to a specific version, the following command will have no effect.
+
+```shell
+poetry update crowdstrike-falconpy-dev
+```
+
+#### Upgrading in a virtual environment using Pipenv
+Updates are performed as dictated by the contents of your `Pipfile`. If this file is pinned to a specific version, the following command will have no effect.
+
+```shell
+pipenv update crowdstrike-falconpy-dev
+```
+
+#### Upgrading your local environment
+
 ```shell
 python3 -m pip install crowdstrike-falconpy-dev --upgrade
 ```
@@ -128,7 +269,21 @@ pip3 install crowdstrike-falconpy-dev --upgrade
 ```
 
 ### Uninstalling and removing the development package
-To uninstall and remove the FalconPy development package entirely:
+As before, uninstalling the development package is also a simple process.
+
+#### Uninstalling from a virtual environment using Poetry
+
+```shell
+poetry remove crowdstrike-falconpy
+```
+
+#### Uninstalling from a virtual environment using Pipenv
+
+```shell
+pipenv uninstall crowdstrike-falconpy
+```
+
+#### Uninstalling locally
 
 ```shell
 python3 -m pip uninstall crowdstrike-falconpy-dev
