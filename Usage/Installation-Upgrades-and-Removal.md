@@ -220,6 +220,8 @@ pip3 uninstall crowdstrike-falconpy
 ## Development package
 The FalconPy development package (crowdstrike-falconpy-dev) is released from the `dev` branch as part of the [code review](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#code-quality-and-style-linting) and [testing](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#unit-testing-and-code-coverage) process. New library functionality and changes will be released to the development package prior to the production package and are available for pre-release testing.
 
+> **NOTE**: Developers should [uninstall](#uninstalling-and-removing-the-package) the production package before installing the development package in an environment.
+
 - [Development release](#installing-the-development-release)
     - [Poetry](#virtual-environment-installation-using-poetry-1)
     - [Pipenv](#virtual-environment-installation-using-pipenv-1)
