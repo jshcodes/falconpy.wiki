@@ -16,10 +16,22 @@ FalconPy leverages the Python Package Index for distribution, making installatio
 For most developer scenarios, the production package will be the preferred solution.
 
 - [Stable release](#installing-the-stable-release)
+    - [Poetry](#virtual-environment-installation-using-poetry)
+    - [Pipenv](#virtual-environment-installation-using-pipenv)
+    - [Local](#local-installation)
 - [Stable release upgrades](#upgrading)
+    - [Poetry](#upgrading-in-a-virtual-environment-using-poetry)
+    - [Pipenv](#upgrading-in-a-virtual-environment-using-pipenv)
+    - [Local](#upgrading-your-local-environment)
 - [Bleeding Edge release](#installing-the-bleeding-edge-release)
+    - [Poetry](#bleeding-edge-installation-using-poetry)
+    - [Pipenv](#bleeding-edge-installation-using-pipenv)
+    - [Local](#local-installation-1)
 - [Bleeding Edge upgrades](#upgrading-to-the-bleeding-edge-release)
 - [Uninstallation](#uninstalling-and-removing-the-package)
+    - [Poetry](#uninstalling-from-a-virtual-environment-using-poetry)
+    - [Pipenv](#uninstalling-from-a-virtual-environment-using-pipenv)
+    - [Local](#uninstalling-locally)
 
 ### Installing the stable release
 Stable releases of FalconPy are available on the Python Package Index and are the default installation option.
@@ -121,7 +133,7 @@ poetry add --source testpypi crowdstrike-falconpy
 This will update your `pyproject.toml` file as follows.
 
 ```ini
-crowdstrike-falconpy = {version = "^1.1.2", source = "testpypi"}
+crowdstrike-falconpy = {version = "^1.x.x", source = "testpypi"}
 ```
 
 When you have completed testing and want to swap back to the production package, you can revert these changes quickly.
@@ -209,8 +221,17 @@ pip3 uninstall crowdstrike-falconpy
 The FalconPy development package (crowdstrike-falconpy-dev) is released from the `dev` branch as part of the [code review](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#code-quality-and-style-linting) and [testing](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#unit-testing-and-code-coverage) process. New library functionality and changes will be released to the development package prior to the production package and are available for pre-release testing.
 
 - [Development release](#installing-the-development-release)
+    - [Poetry](#virtual-environment-installation-using-poetry-1)
+    - [Pipenv](#virtual-environment-installation-using-pipenv-1)
+    - [Local](#local-installation-2)
 - [Development release upgrades](#upgrading-to-the-most-recent-development-release)
+    - [Poetry](#upgrading-in-a-virtual-environment-using-poetry-1)
+    - [Pipenv](#upgrading-in-a-virtual-environment-using-pipenv-1)
+    - [Local](#upgrading-your-local-environment-1)
 - [Uninstallation](#uninstalling-and-removing-the-development-package)
+    - [Poetry](#uninstalling-from-a-virtual-environment-using-poetry-1)
+    - [Pipenv](#uninstalling-from-a-virtual-environment-using-pipenv-1)
+    - [Local](#uninstalling-locally-1)
 
 ### Installing the development release
 The development package can be installed to your local or virtual environment using the same commands.
