@@ -5,7 +5,8 @@
 ![PyPI](https://img.shields.io/pypi/v/crowdstrike-falconpy)
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/crowdstrike-falconpy) 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/crowdstrike-falconpy)
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.9-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
 
 FalconPy leverages the Python Package Index for distribution, making installation and maintenance easy. There are two packages for FalconPy, the production package `crowdstrike-falconpy` (also referred to as the 'stable release'), and the development package `crowdstrike-falconpy-dev`.
 
