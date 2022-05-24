@@ -167,7 +167,7 @@ ranges = [
     }
 ]
 
-BODY = {
+BODY = [{
     "date_ranges": date_ranges,
     "field": "string",
     "filter": "string",
@@ -181,7 +181,7 @@ BODY = {
     "sort": "string",
     "time_zone": "string",
     "type": "string"
-}
+}]
 
 response = falcon.command("AggregateNotificationsV1", body=BODY)
 print(response)
