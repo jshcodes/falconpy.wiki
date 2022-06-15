@@ -9,7 +9,7 @@
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
 
 - [Binary Responses](#binary-responses)
-    - [Results object expansion](#results-object-expansion)
+    - [Result object expansion](#result-object-expansion)
 - [JSON Responses](#json-responses)
     - [Pagination](#paginating-json-responses)
 
