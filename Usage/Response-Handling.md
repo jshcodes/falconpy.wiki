@@ -43,7 +43,7 @@ with open(save_file, 'wb') as save_to:
 ```
 
 #### Result object expansion
-Beginning in [v1.1.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.1.0), FalconPy supports _result object expansion_. Result object expansion provides support for scenarios where a binary response is expected from the endpoint, but HTTP status code or headers retrieval is necessary. Result expansion is supported for all operations, but provides little advantage for operations that do not produce binary responses.
+Beginning in [v1.1.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.1.0), FalconPy supports _result object expansion_. Result object expansion provides support for scenarios where a binary response is expected as the result of the operation, but HTTP status code or headers retrieval is also necessary. Result expansion is supported for all operations, but provides little advantage for operations that do not produce binary responses.
 
 Expanded results can be requested using the `expand_result` keyword when calling the operation. Results are returned as a tuple, (`status_code`, `headers`, `content`).
 
