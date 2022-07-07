@@ -205,16 +205,9 @@ falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
-act_params = [{
-    "name": "string",
-    "value": "string"
-}]
-
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
 response = falcon.perform_group_action(action_name="string",
-                                       ids=id_list,
-                                       action_parameters=act_params
+                                       ids="ID_TO_UPDATE",
+                                       filter="string"
                                        )
 print(response)
 
@@ -229,15 +222,14 @@ falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
                    client_secret="API_CLIENT_SECRET_HERE"
                    )
 
+# Can also be provided using the keyword `filter`
 act_params = [{
-    "name": "string",
+    "name": "filter",
     "value": "string"
 }]
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
 response = falcon.performGroupAction(action_name="string",
-                                     ids=id_list,
+                                     ids="ID_TO_UPDATE",
                                      action_parameters=act_params
                                      )
 print(response)
@@ -257,16 +249,15 @@ PARAMS = {
     "action_name": "string"     # Can also pass this using the action_name keyword
 }
 
-id_list = ['ID1', 'ID2', 'ID3']
-
+# Only one ID may be updated at a time
 BODY = {
     "action_parameters": [
         {
-            "name": "string",
+            "name": "filter",
             "value": "string"
         }
     ],
-    "ids": id_list
+    "ids": ["ID_TO_UPDATE"]
 }
 
 response = falcon.command("performGroupAction", parameters=PARAMS, body=BODY)

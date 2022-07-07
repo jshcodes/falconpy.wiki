@@ -542,15 +542,9 @@ falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
-act_params = {
-    "name": "string",
-    "value": "string"
-}
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
-
 response = falcon.perform_policies_action(action_name="string",
-                                          action_parameters=act_params,
-                                          ids=id_list
+                                          group_id="HOST_GROUP_ID",
+                                          ids="ID_TO_UPDATE"
                                           )
 print(response)
 
@@ -565,15 +559,15 @@ falcon = SensorUpdatePolicy(client_id="API_CLIENT_ID_HERE",
                             client_secret="API_CLIENT_SECRET_HERE"
                             )
 
+# Can also be provided as the keyword `group_id`
 act_params = [{
-    "name": "string",
-    "value": "string"
+    "name": "group_id",
+    "value": "HOST_GROUP_ID"
 }]
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.performSensorUpdatePoliciesAction(action_name="string",
                                                     action_parameters=act_params,
-                                                    ids=id_list
+                                                    ids="ID_TO_UPDATE"
                                                     )
 print(response)
 
@@ -588,16 +582,15 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-id_list = ['ID1', 'ID2', 'ID3']
-
+# Only one ID may be updated at a time
 BODY = {
     "action_parameters": [
         {
-            "name": "string",
-            "value": "string"
+            "name": "group_id",
+            "value": "HOST_GROUP_ID"
         }
     ],
-    "ids": id_list
+    "ids": ["ID_TO_UPDATE"]
 }
 
 response = falcon.command("performSensorUpdatePoliciesAction", action_name="string", body=BODY)
