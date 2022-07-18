@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -17,6 +17,7 @@
 | <table><tr><td colspan='2'>__[GetCSPMAzureUserScripts](#getcspmazureuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts](#getcspmazureuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
 | <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
 | <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[DiscoverCloudAzureDownloadCertificate](#discovercloudazuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#discovercloudazuredownloadcertificate)</td></tr></table> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetCSPMGCPUserScripts](#getcspmgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getcspmgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 
@@ -464,6 +465,67 @@ BODY = {
 }
 
 response = falcon.command("CreateCSPMGCPAccount", body=BODY)
+print(response)
+
+```
+
+### DiscoverCloudAzureDownloadCertificate
+Returns JSON object(s) that contain the base64 encoded certificate for a service principal.
+
+#### PEP8 method name
+*azure_download_certificate*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __refresh__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Force a refresh of the certificate. Defaults to `False`. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure Client ID to generate script for. Defaults to the most recently registered tenant. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import D4CRegistration
+
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
+                         )
+
+response = falcon.azure_download_certificate(refresh=boolean, tenant_id="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import D4CRegistration
+
+falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
+                         client_secret="API_CLIENT_SECRET_HERE"
+                         )
+
+response = falcon.DiscoverCloudAzureDownloadCertificate(refresh=boolean, tenant_id="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("DiscoverCloudAzureDownloadCertificate", refresh=boolean, tenant_id="string")
 print(response)
 
 ```

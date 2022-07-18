@@ -3,26 +3,35 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-47-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-409-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.10-19F?logo=gitbook&logoColor=white)
+![Total Service Collections](https://img.shields.io/badge/collections-48-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-417-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) | [D4C Registration](#d4c-registration) |
-| [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Event Streams](#event-streams) |
-| [Falcon Container](#falcon-container) | [Hosts](#hosts) | [Host Group](#host-group) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
-| [FalconX Sandbox](#falconx-sandbox) | [FileVantage](#filevantage)  | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) |
-| [Identity Protection](#identity-protection) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) |
-| [IOC](#ioc) | [IOCs](#iocs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [MalQuery](#malquery) |
-| [Message Center](#message-center) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [Overwatch Dashboard](#overwatch-dashboard) |
-| [Prevention Policies](#prevention-policies) | [Response Policies](#response-policies) | [Sensor Update Policies](#sensor-update-policies) | [IOA Exclusions](#ioa-exclusions) |
-| [ML Exclusions](#ml-exclusions) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) |
-| [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) | [Report Executions](#report-executions) | [Sample Uploads](#sample-uploads) |
-| [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
-| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
+| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws)  | [CSPM Registration](#cspm-registration)  | [Custom IOA](#custom-ioa)  |
+| [D4C Registration](#d4c-registration) | [Detects](#detects)  | [Device Control Policies](#device-control-policies)  | [Discover](#discover)  |
+| [Event Streams](#event-streams) | [Falcon Container](#falcon-container)  | [Hosts](#hosts)  | [Host Group](#host-group)  |
+| [Falcon Complete Dashboard](#falcon-complete-dashboard) | [FalconX Sandbox](#falconx-sandbox)  | [FileVantage](#filevantage)   | [Firewall Management](#firewall-management)  |
+| [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection)  | [Incidents](#incidents)  | [Installation Tokens](#installation-tokens)  |
+| [Intel](#intel) | [IOC](#ioc)  | [IOCs](#iocs) ![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Deprecated](https://img.shields.io/badge/-deprecated-red)  | [Kubernetes Protection](#kubernetes-protection) | 
+| [MalQuery](#malquery) | [Message Center](#message-center)  | [MSSP (Flight Control)](#mssp-flight-control)  | [OAuth2](#oauth2)  |
+| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies)  | [Response Policies](#response-policies)  | [Sensor Update Policies](#sensor-update-policies)  |
+| [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions)  | [Quarantine](#quarantine)  | [Quick Scan](#quick-scan)  |
+| [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin)  | [Recon](#recon)  | [Report Executions](#report-executions)  |
+| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports)  | [Sensor Download](#sensor-download)  | [Sensor Visibility Exclusions](#sensor-visibility-exclusions)  |
+| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities)  | [User Management](#user-management)  | [Zero Trust Assessment](#zero-trust-assessment)  |
 
+
+## Alerts
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Alerts#postaggregatealertsv1' title='PostAggregateAlertsV1'>PostAggregateAlertsV1</a> | Retrieve aggregates for Alerts across all CIDs. |
+| <a href='Alerts#patchentitiesalertsv1' title='PatchEntitiesAlertsV1'>PatchEntitiesAlertsV1</a> | Perform actions on alerts identified by alert ID(s) in request. |
+| <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | Retrieve all Alerts given their IDs. |
+| <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | Search for alert IDs that match a given query. |
 
 
 ## Cloud Connect AWS
@@ -51,7 +60,8 @@
 | <a href='CSPM-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <a href='CSPM-Registration#deletecspmazureaccount' title='DeleteCSPMAzureAccount'>DeleteCSPMAzureAccount</a> | Deletes an Azure subscription from the system. |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | Update an Azure default subscription_id in our system for given tenant_id |
+| <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | Update an Azure default subscription_id in our system for given `tenant_id`. |
+| <a href='CSPM-Registration#azuredownloadcertificate' title='AzureDownloadCertificate'>AzureDownloadCertificate</a> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <a href='CSPM-Registration#getcspmazureuserscriptsattachment' title='GetCSPMAzureUserScriptsAttachment'>GetCSPMAzureUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <a href='CSPM-Registration#getbehaviordetections' title='GetBehaviorDetections'>GetBehaviorDetections</a> | Get list of detected behaviors |
 | <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | Get list of active misconfigurations |
@@ -96,6 +106,7 @@
 | <a href='D4C-Registration#getcspmazureuserscripts' title='GetCSPMAzureUserScripts'>GetCSPMAzureUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
 | <a href='D4C-Registration#getcspmcgpaccount' title='GetCSPMCGPAccount'>GetCSPMCGPAccount</a> | Returns information about the current status of an GCP account. |
 | <a href='D4C-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <a href='D4c-Registration#discovercloudazuredownloadcertificate' title='DiscoverCloudAzureDownloadCertificate'>DiscoverCloudAzureDownloadCertificate</a> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <a href='D4C-Registration#getcspmgcpuserscriptsattachment' title='GetCSPMGCPUserScriptsAttachment'>GetCSPMGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <a href='D4C-Registration#getcspmgcpuserscripts' title='GetCSPMGCPUserScripts'>GetCSPMGCPUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 
@@ -150,6 +161,7 @@
 | <a href='Hosts#performactionv2' title='PerformActionV2'>PerformActionV2</a> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
 | <a href='Hosts#updatedevicetags' title='UpdateDeviceTags'>UpdateDeviceTags</a> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
 | <a href='Hosts#getdevicedetails' title='GetDeviceDetails'>GetDeviceDetails</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
+| <a href='Hosts#getonlinestate_v1' title='GetOnlineState_V1'>GetOnlineState_V1</a> | Get the online status for one or more hosts by specifying each host’s unique ID. |
 | <a href='Hosts#queryhiddendevices' title='QueryHiddenDevices'>QueryHiddenDevices</a> | Retrieve hidden hosts that match the provided filter criteria. |
 | <a href='Hosts#querydevicesbyfilterscroll' title='QueryDevicesByFilterScroll'>QueryDevicesByFilterScroll</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
 | <a href='Hosts#querydevicesbyfilter' title='QueryDevicesByFilter'>QueryDevicesByFilter</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
@@ -531,9 +543,11 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Real-Time-Response-Admin#rtr_checkadmincommandstatus' title='RTR_CheckAdminCommandStatus'>RTR_CheckAdminCommandStatus</a> | Get status of an executed RTR administrator command on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_executeadmincommand' title='RTR_ExecuteAdminCommand'>RTR_ExecuteAdminCommand</a> | Execute a RTR administrator command on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_getput_files' title='RTR_GetPut_Files'>RTR_GetPut_Files</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
+| <a href='Real-Time-Response-Admin#rtr_getput_filesv2' title='RTR_GetPut_FilesV2'>RTR_GetPut_FilesV2</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_createput_files' title='RTR_CreatePut_Files'>RTR_CreatePut_Files</a> | Upload a new put-file to use for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_deleteput_files' title='RTR_DeletePut_Files'>RTR_DeletePut_Files</a> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
 | <a href='Real-Time-Response-Admin#rtr_getscripts' title='RTR_GetScripts'>RTR_GetScripts</a> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
+| <a href='Real-Time-Response-Admin#rtr_getscriptsv2' title='RTR_GetScriptsV2'>RTR_GetScriptsV2</a> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_createscripts' title='RTR_CreateScripts'>RTR_CreateScripts</a> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_deletescripts' title='RTR_DeleteScripts'>RTR_DeleteScripts</a> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | Upload a new scripts to replace an existing one. |

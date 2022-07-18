@@ -16,6 +16,7 @@
     + [Alphabetical listing](All-Operations)
     + [Operations by Collection](Operations-by-Collection)
 * __Service Collections__
+    + [Alerts](Alerts)
     + [Cloud Connect AWS](Cloud-Connect-AWS)
     + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
