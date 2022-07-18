@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetAggregateAlerts](#getaggregatealerts)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts](#getaggregatealerts)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
+| <table><tr><td colspan='2'>__[PostAggregateAlertsV1](#postaggregatealertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts](#postaggregatealertsv1)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
 | <table><tr><td colspan='2'>__[PatchEntitiesAlertsV1](#patchentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[update_alerts](#patchentitiesalertsv1)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts](#postentitiesalertsv1)</td></tr></table> | Retrieve all alerts given their IDs. |
 | <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts](#getqueriesalertsv1)</td></tr></table> | Search for alert IDs that match a given query. |
