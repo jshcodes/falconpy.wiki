@@ -21,6 +21,8 @@ As of [version 0.6.2](https://github.com/CrowdStrike/falconpy/releases/tag/v0.6.
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
++ You _**cannot**_ mix Direct Authentication and [Credential Authentication](#credential-authentication). Values provided directly via keywords will be __overridden__ by any `creds` dictionaries provided (regardless if that value is used).
+
 ### Service Class Example (Hosts)
 ```python
 from falconpy import Hosts
@@ -82,6 +84,7 @@ print(response)
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
++ Credential Authentication __has precedence__ and will override authentication values provided when you use [Direct Authentication](#direct-authentication). This means that if you provide a `creds` dictionary the `client_id`, `client_secret` and `member_cid` keyword value s will be overridden by the contents of this dictionary.
 
 ### Service Class Example (Cloud Connect AWS)
 ```python

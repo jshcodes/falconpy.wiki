@@ -38,6 +38,8 @@ print(account_list)
 falcon.deauthenticate()
 ```
 
+For more detail, please review the full [Direct Authentication](Authenticating-to-the-API#direct-authentication) documentation.
+
 ### Credential Authentication
 Credential Authentication allows you to pass your credentials as a dictionary to the class when you create it.
 
@@ -58,6 +60,8 @@ print(account_list)
 # Only de-auth when you are done interacting with the API
 falcon.deauthenticate()
 ```
+
+For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
 
 ### Additional attributes
 Authorization status and the token are available as attributes.

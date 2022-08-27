@@ -31,6 +31,8 @@ auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
                        )
 ```
 
+For more detail, please review the full [Direct Authentication](Authenticating-to-the-API#direct-authentication) documentation.
+
 ### Credential Authentication
 Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
 
@@ -43,9 +45,11 @@ auth = CloudConnectAWS(creds={
     })
 ```
 
+For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
+
 ### Object Authentication
 Object Authentication allows you to create an instance of the OAuth2 Service Class, authenticate, and then use
-this object to interact with other API service collections. [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) may be used to authenticate to the OAuth2 Service Class.
+this object to interact with other API service collections. Either [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) may be used to create the instance of the OAuth2 Service Class (`auth_object`).
 
 #### Object Authentication using keywords
 
@@ -59,6 +63,8 @@ auth = OAuth2(client_id="CLIENT_ID_HERE",
 
 falcon = CloudConnectAWS(auth_object=auth)
 ```
+
+For more detail, please review the full [Object Authentication](Authenticating-to-the-API#object-authentication) documentation.
 
 #### Object Authentication using a credential dictionary
 
@@ -75,7 +81,7 @@ falcon = CloudConnectAWS(auth_object=auth)
 ```
 
 ### Legacy Authentication
-In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token. You may use [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) when you create an instance of this class.
+In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token. You may use [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) when you create an instance of this class but you may not mix the two.
 
 ```python
 from falconpy import OAuth2
@@ -93,6 +99,8 @@ except:
     token = False
     # Failure handling here
 ```
+
+For more detail, please review the full [Legacy Authentication](Authenticating-to-the-API#legacy-authentication) documentation.
 
 ## Performing a request
 Once you have provided your API credentials (and any necessary [customization options](Environment-Configuration)) you are ready to interact with different API service collections. Each Service Class has a method defined for every [Operation](All-Operations) within the [API service collection](Operations-by-Collection). You may leverage either [PEP8](Terminology#PEP8) or [Operation ID](Operations-Overview#Operation-Ids) syntax to perform the operations. Depending on the requirements of the selected operation, different [payloads](Payload-Handling) will also need to be specified at the time of the request. More detail regarding the requirements of specific API operations and their payloads are provided in the wiki page for the related API service collection.
