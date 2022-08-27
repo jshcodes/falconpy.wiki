@@ -10,6 +10,8 @@
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/flight_control) posted to the repository.
 
+> For examples on how to authenticate to a child tenant as a MSSP, please review the [MSSP authentication examples](https://www.falconpy.io/Usage/Authenticating-to-the-API.html#mssp-examples-hosts).
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
