@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.4-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -16,6 +16,7 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
 | [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`. |
 | [`renew_window`](#renew-window) | Integer | Amount of buffer time allotted before token expiration where a token is refreshed automatically.<BR/><BR/>Minimum: __120 seconds__<BR/>Maximum: __1,200 seconds__<BR/>Default: __120__ |
+| [`ext_headers`](#ext-headers) | String | Extended headers that are pre-pended to the default headers dictionary for the newly created Service Class.<BR/><BR/>**Service Classes only** |
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
@@ -292,5 +293,22 @@ falcon = APIHarness(client_id="CLIENT_ID_HERE",
                     )
 
 result = falcon.command("QueryAWSAccounts")
+print(result)
+```
+
+### Extended Headers
+You can provided additional headers that will be included in all requests made to the API by providing the `ext_headers` keyword. Values should be provided to the Service Class constructor as a dictionary.
+
+> This keyword is not supported in the Uber Class as the Uber Class already supports providing custom headers using the `headers` keyword within the [`command`](Basic-Uber-Class-usage.html#the-command-method) method.
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="CLIENT_ID_HERE",
+               client_secret="CLIENT_SECRET_HERE",
+               ext_headers={"X-SOME-HEADER", "Value"}
+               )
+
+result = falcon.query_devices_by_filter_scroll()
 print(result)
 ```

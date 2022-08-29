@@ -5,13 +5,13 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[PostAggregateAlertsV1](#postaggregatealertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts](#postaggregatealertsv1)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
-| <table><tr><td colspan='2'>__[PatchEntitiesAlertsV1](#patchentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[update_alerts](#patchentitiesalertsv1)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
+| <table><tr><td colspan='2'>__[PatchEntitiesAlertsV2](#patchentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[update_alerts](#patchentitiesalertsv2)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts](#postentitiesalertsv1)</td></tr></table> | Retrieve all alerts given their IDs. |
 | <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts](#getqueriesalertsv1)</td></tr></table> | Search for alert IDs that match a given query. |
 
@@ -161,7 +161,7 @@ print(response)
 
 ```
 
-### PatchEntitiesAlertsV1
+### PatchEntitiesAlertsV2
 Perform actions on alerts identified by alert ID(s) in request.
 
 #### PEP8 method name
@@ -230,7 +230,7 @@ falcon = Alerts(client_id="API_CLIENT_ID_HERE",
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.PatchEntitiesAlertsV1(add_tag="string",
+response = falcon.PatchEntitiesAlertsV2(add_tag="string",
                                         append_comment="string",
                                         assign_to_name="string",
                                         assign_to_user_id="string",
@@ -270,7 +270,7 @@ BODY = {
     }
 }
 
-response = falcon.command("PatchEntitiesAlertsV1", body=BODY)
+response = falcon.command("PatchEntitiesAlertsV2", body=BODY)
 print(response)
 
 ```
