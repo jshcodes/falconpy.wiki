@@ -188,7 +188,7 @@ response = falcon.command("combinedUserRolesV1",
 print(response)
 ```
 
-### queryRolesV1
+### queriesRolesV1
 Show role IDs for all roles available in your customer account. Supports Flight Control.
 
 #### PEP8 method name
@@ -231,7 +231,7 @@ falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
                         client_secret="API_CLIENT_SECRET_HERE"
                         )
 
-response = falcon.queryRolesV1(cid="string",
+response = falcon.queriesRolesV1(cid="string",
                                user_uuid="string"
                                )
 print(response)
@@ -246,7 +246,7 @@ falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
                     client_secret="API_CLIENT_SECRET_HERE"
                     )
 
-response = falcon.command("queryRolesV1",
+response = falcon.command("queriesRolesV1",
                           cid="string",
                           user_uuid="string"
                           )
