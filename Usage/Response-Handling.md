@@ -3,7 +3,7 @@
 
 # Consuming responses from the CrowdStrike API
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.3-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
 
 ## Response types
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
@@ -229,7 +229,7 @@ intel = Intel(client_id="API Client ID",
               )
 # Calculate our current timestamp in seconds (%s),
 # we will use this value for our _marker timestamp.
-current_page = datetime.date.today().strftime("%s")
+current_page = datetime.datetime.now().timestamp()
 # List to hold the indicators retrieved
 indicators_list = []
 # The maximum number of records to return from the QueryIndicatorEntities operation. (1-5000)

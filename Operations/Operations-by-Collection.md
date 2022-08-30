@@ -3,33 +3,34 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-48-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-417-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-49-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-431-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws)  | [CSPM Registration](#cspm-registration)  | [Custom IOA](#custom-ioa)  |
-| [D4C Registration](#d4c-registration) | [Detects](#detects)  | [Device Control Policies](#device-control-policies)  | [Discover](#discover)  |
+| [D4C Registration](#d4c-registration) | [Detects](#detects)  | [Device Control Policies](#device-control-policies)  | [Discover](#discover) | 
 | [Event Streams](#event-streams) | [Falcon Container](#falcon-container)  | [Hosts](#hosts)  | [Host Group](#host-group)  |
 | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [FalconX Sandbox](#falconx-sandbox)  | [FileVantage](#filevantage)   | [Firewall Management](#firewall-management)  |
 | [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection)  | [Incidents](#incidents)  | [Installation Tokens](#installation-tokens)  |
-| [Intel](#intel) | [IOC](#ioc)  | [IOCs](#iocs) ![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Deprecated](https://img.shields.io/badge/-deprecated-red)  | [Kubernetes Protection](#kubernetes-protection) | 
-| [MalQuery](#malquery) | [Message Center](#message-center)  | [MSSP (Flight Control)](#mssp-flight-control)  | [OAuth2](#oauth2)  |
-| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies)  | [Response Policies](#response-policies)  | [Sensor Update Policies](#sensor-update-policies)  |
-| [IOA Exclusions](#ioa-exclusions) | [ML Exclusions](#ml-exclusions)  | [Quarantine](#quarantine)  | [Quick Scan](#quick-scan)  |
-| [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin)  | [Recon](#recon)  | [Report Executions](#report-executions)  |
-| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports)  | [Sensor Download](#sensor-download)  | [Sensor Visibility Exclusions](#sensor-visibility-exclusions)  |
-| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities)  | [User Management](#user-management)  | [Zero Trust Assessment](#zero-trust-assessment)  |
+| [Intel](#intel) | [IOC](#ioc)  | [IOCs](#iocs) ![Deprecated](https://img.shields.io/badge/-deprecated-red)  | [Kubernetes Protection](#kubernetes-protection) |
+| [MalQuery](#malquery) | [Message Center](#message-center)  | [ML Exclusions](#ml-exclusions)  | [Mobile Enrollment](#mobile-enrollment) |
+| [MSSP (Flight Control)](#mssp-flight-control)  | [OAuth2](#oauth2)  | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [Response Policies](#response-policies)  | [Sensor Update Policies](#sensor-update-policies)  | [IOA Exclusions](#ioa-exclusions) | [Quarantine](#quarantine)  |
+| [Quick Scan](#quick-scan)  | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin)  | [Recon](#recon)  |
+| [Report Executions](#report-executions)  | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports)  | [Sensor Download](#sensor-download)  |
+| [Sensor Visibility Exclusions](#sensor-visibility-exclusions)  | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities)  | [User Management](#user-management)  |
+| [Zero Trust Assessment](#zero-trust-assessment) |  &nbsp;  |  &nbsp; |  &nbsp; |
 
 
 ## Alerts
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Alerts#postaggregatealertsv1' title='PostAggregateAlertsV1'>PostAggregateAlertsV1</a> | Retrieve aggregates for Alerts across all CIDs. |
-| <a href='Alerts#patchentitiesalertsv1' title='PatchEntitiesAlertsV1'>PatchEntitiesAlertsV1</a> | Perform actions on alerts identified by alert ID(s) in request. |
+| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on alerts identified by alert ID(s) in request. |
 | <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | Retrieve all Alerts given their IDs. |
 | <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | Search for alert IDs that match a given query. |
 
@@ -482,6 +483,11 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
 | <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
 
+## Mobile Enrollment
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Mobile-Enrollment#requestdeviceenrollmentv3' title='RequestDeviceEnrollmentV3'>RequestDeviceEnrollmentV3</a> | Trigger on-boarding process for a mobile device. |
+
 ## Sensor Visibility Exclusions
 | Operation ID | Description |
 | :--- | :--- |
@@ -630,15 +636,25 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='User-Management#getroles' title='GetRoles'>GetRoles</a> | Get info about a role |
 | <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | Assign one or more roles to a user |
 | <a href='User-Management#revokeuserroleids' title='RevokeUserRoleIds'>RevokeUserRoleIds</a> | Revoke one or more roles from a user |
-| <a href='User-Management#getavailableroleids' title='GetAvailableRoleIds'>GetAvailableRoleIds</a> | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
-| <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| <a href='User-Management#getavailableroleids' title='GetAvailableRoleIds'>GetAvailableRoleIds</a> | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `GetRoles`. |
+| <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `GetRoles`. |
 | <a href='User-Management#retrieveuser' title='RetrieveUser'>RetrieveUser</a> | Get info about a user |
-| <a href='User-Management#createuser' title='CreateUser'>CreateUser</a> | Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
+| <a href='User-Management#createuser' title='CreateUser'>CreateUser</a> | Create a new user. After creating a user, assign one or more roles with `GrantUserRoleIds`. |
 | <a href='User-Management#deleteuser' title='DeleteUser'>DeleteUser</a> | Delete a user permanently |
 | <a href='User-Management#updateuser' title='UpdateUser'>UpdateUser</a> | Modify an existing user's first or last name |
 | <a href='User-Management#retrieveemailsbycid' title='RetrieveEmailsByCID'>RetrieveEmailsByCID</a> | List the usernames (usually an email address) for all users in your customer account |
-| <a href='User-Management#retrieveuseruuidsbycid' title='RetrieveUserUUIDsByCID'>RetrieveUserUUIDsByCID</a> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
+| <a href='User-Management#retrieveuseruuidsbycid' title='RetrieveUserUUIDsByCID'>RetrieveUserUUIDsByCID</a> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `RetrieveUser`. |
 | <a href='User-Management#retrieveuseruuid' title='RetrieveUserUUID'>RetrieveUserUUID</a> | Get a user's ID by providing a username (usually an email address) |
+| <a href='User-Management#combineduserrolesv1' title='combinedUserRolesV1'>combinedUserRolesV1</a> | Get User Grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
+| <a href='User-Management#queriesrolesv1' title='queriesRolesV1'>queriesRolesV1</a> | Show role IDs for all roles available in your customer account. Supports Flight Control. |
+| <a href='User-Management#queryuserv1' title='queryUserV1'>queryUserV1</a> | List user IDs for all users in your customer account. |
+| <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | Get information about a role, supports Flight Control. |
+| <a href='User-Management#useractionv1' title='userActionV1'>userActionV1</a> | Apply actions to one or more users. |
+| <a href='User-Management#userrolesactionv1' title='userRolesActionV1'>userRolesActionV1</a> | Grant or Revoke one or more role(s) to a user against a CID. |
+| <a href='User-Management#retrieveusersgetv1' title='retrieveUsersGETV1'>retrieveUsersGETV1</a> | Get info about users including their name, UID and CID by providing user UUIDs. |
+| <a href='User-Management#createuserv1' title='createUserV1'>createUserV1</a> | Create a new user. Supports Flight Control. |
+| <a href='User-Management#deleteuserv1' title='deleteUserV1'>deleteUserV1</a> | Delete a user permanently. Supports Flight Control. |
+| <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | Modify an existing user's first or last name. Supports Flight Control. |
 
 ## Zero Trust Assessment
 | Operation ID | Description |
