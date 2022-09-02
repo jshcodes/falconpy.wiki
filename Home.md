@@ -60,6 +60,7 @@ There are currently 49 Service Classes defined that provide an interface to indi
 | MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
 | Message Center | [MessageCenter](Message-Center) | CrowdStrike Message Center |
 | ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
+| Mobile Enrollment | [MobileEnrollment](Mobile-Enrollment) | CrowdStrike Falcon Mobile Enrollment |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
 | Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard |
 | Prevention Policy | [PreventionPolicy](Prevention-Policy) | CrowdStrike Falcon Prevention Policy |

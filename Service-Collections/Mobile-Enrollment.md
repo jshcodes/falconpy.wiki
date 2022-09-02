@@ -7,7 +7,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv1)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv1)</td></tr></table> | Gets the registry credentials |
+| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Gets the registry credentials |
 
 
 ### RequestDeviceEnrollmentV3
