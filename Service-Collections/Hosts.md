@@ -29,7 +29,7 @@
 ### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
-> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation redirects to the [PostDeviceDetailsV2](#postdevicedetailsv2) operation. In prior versions, this operation ID represented a `GET` operation, whereas now it is a `POST` operation. For backwards-compatibility purposes, IDs provided to this operation as part of a query string payload (`parameters`) will be converted to the body payload. This migration of IDs will not override a previously provided `body` payload, or `ids` array.
+> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation redirects to the [PostDeviceDetailsV2](#postdevicedetailsv2) operation. In prior versions, this operation ID represented a `GET` operation, whereas now it is a `POST` operation. For backwards-compatibility purposes, IDs provided to this operation as part of a query string payload (`parameters`) will be converted to the body payload. This migration of IDs will not override a provided `body` payload, or `ids` array.
 
 #### PEP8 method name
 *get_device_details* (or *post_device_details_v2*)
