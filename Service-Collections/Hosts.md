@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.0-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts) posted to the repository.
@@ -13,7 +13,10 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetDeviceDetails](#getdevicedetails)__</td></tr><tr><td>PEP 8</td><td>[get_device_details](#getdevicedetails)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilter](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilter) operation, the Falcon console or the Streaming API |
+| <table><tr><td colspan='2'>__[GetDeviceDetails](#getdevicedetails)__ ![Redirect](https://img.shields.io/badge/-redirect-yellow) ![Recommended](https://img.shields.io/badge/-recommended-green)</td></tr><tr><td>PEP 8</td><td>[get_device_details](#getdevicedetails)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __5000__) |
+| <table><tr><td colspan='2'>__[GetDeviceDetailsV1](#getdevicedetailsv1)__ ![Deprecated](https://img.shields.io/badge/-deprecated-red)</td></tr><tr><td>PEP 8</td><td>[get_device_details_v1](#getdevicedetailsv1)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __500__) |
+| <table><tr><td colspan='2'>__[GetDeviceDetailsV2](#getdevicedetailsv2)__</td></tr><tr><td>PEP 8</td><td>[get_device_details_v2](#getdevicedetailsv2)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __100__) |
+| <table><tr><td colspan='2'>__[PostDeviceDetailsV2](#postdevicedetailsv2)__</td></tr><tr><td>PEP 8</td><td>[post_device_details_v2](#getdevicedetailsv2)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __5000__)|
 | <table><tr><td colspan='2'>__[PerformActionV2](#performactionv2)__</td></tr><tr><td>PEP 8</td><td>[perform_action](#performactionv2)</td></tr></table> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
 | <table><tr><td colspan='2'>__[QueryDevicesByFilter](#querydevicesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_devices_by_filter](#querydevicesbyfilter)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
 | <table><tr><td colspan='2'>__[QueryDevicesByFilterScroll](#querydevicesbyfilterscroll)__</td></tr><tr><td>PEP 8</td><td>[query_devices_by_filter_scroll](#querydevicesbyfilterscroll)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
@@ -24,10 +27,12 @@
 | <table><tr><td colspan='2'>__[UpdateDeviceTags](#updatedevicetags)__</td></tr><tr><td>PEP 8</td><td>[update_device_tags](#updatedevicetags)</td></tr></table> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
 
 ### GetDeviceDetails
-Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilter](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilter) operation, the Falcon console or the Streaming API
+Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
+
+> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation redirects to the [PostDeviceDetailsV2](#postdevicedetailsv2) operation. In prior versions, this operation ID represented a `GET` operation, whereas now it is a `POST` operation. For backwards-compatibility purposes, IDs provided to this operation as part of a query string payload (`parameters`) will be converted to the body payload. This migration of IDs will not override a previously provided `body` payload, or `ids` array.
 
 #### PEP8 method name
-*get_device_details*
+*get_device_details* (or *post_device_details_v2*)
 
 #### Content-Type
 - Produces: _application/json_
@@ -35,8 +40,9 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agentIDs used to get details on |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __5000__. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query<BR/>(_will be converted to body_) | _dictionary_ | Full query string parameters payload in JSON format.<BR/><BR/>_This operation does use a query string payload_. This keyword is maintained for backwards compatibility purposes only. When provided, this dictionary is converted to be the body payload, but it will __not__ override an existing body payload. |
 
 #### Usage
 
@@ -88,6 +94,205 @@ print(response)
 
 ```
 
+
+### GetDeviceDetailsV1
+Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
+
+> This operation is deprecated and scheduled to be removed from the API in 2023.
+
+#### PEP8 method name
+*get_device_details_v1*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __500__ |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_device_details_v1(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetDeviceDetailsV1(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetDeviceDetailsV1", ids=id_list)
+print(response)
+
+```
+
+### GetDeviceDetailsV2
+Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
+
+#### PEP8 method name
+*get_device_details_v2*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __100__ |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_device_details_v2(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetDeviceDetailsV2(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetDeviceDetailsV2", ids=id_list)
+print(response)
+
+```
+
+### PostDeviceDetailsV2
+Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
+
+> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation is redirected to from the [GetDeviceDetails](#getdevicedetails) operation. The PEP 8 and Operation ID methods for this operation are aliases for the new `get_device_details` method. Developers may use either operation ID and either syntax as per their preference to access this operation.
+
+#### PEP8 method name
+*post_device_details_v2* (or *get_device_details*)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __5000__ |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.post_device_details_v2(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id="API_CLIENT_ID_HERE",
+               client_secret="API_CLIENT_SECRET_HERE"
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.PostDeviceDetailsV2(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("PostDeviceDetailsV2", ids=id_list)
+print(response)
+
+```
 
 ### PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
