@@ -29,7 +29,7 @@
 ### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
-> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation redirects to the [PostDeviceDetailsV2](#postdevicedetailsv2) operation. In prior versions, this operation ID represented a `GET` operation, whereas now it is a `POST` operation. For backwards-compatibility purposes, IDs provided to this operation as part of a query string payload (`parameters`) will be converted to the body payload. This migration of IDs will not override a provided `body` payload, or `ids` array.
+> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) all methods for this operation redirect to the new [PostDeviceDetailsV2](#postdevicedetailsv2) operation. In prior versions, this operation ID represented a `GET` operation, whereas now it is a `POST` operation. For backwards-compatibility purposes, IDs provided to this operation as part of a query string payload (`parameters`) will be converted to the body payload. This migration of IDs will not override a provided `body` payload, or `ids` array.
 
 #### PEP8 method name
 *get_device_details* (or *post_device_details_v2*)
@@ -41,8 +41,8 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __5000__. |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query<BR/>(_will be converted to body_) | _dictionary_ | Full query string parameters payload in JSON format.<BR/><BR/>_This operation does use a query string payload_. This keyword is maintained for backwards compatibility purposes only. When provided, this dictionary is converted to be the body payload, but it will __not__ override an existing body payload. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __5000__. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query<BR/>(_will be converted to body_) | _dictionary_ | Full query string parameters payload in JSON format.<BR/><BR/>_This operation does not use a query string payload_. This keyword is maintained for backwards compatibility purposes only. When provided, this dictionary is converted to be the body payload, but it will __not__ override an existing body payload. |
 
 #### Usage
 
@@ -109,7 +109,7 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __500__ |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __500__ |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -174,7 +174,7 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __100__ |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __100__ |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -230,7 +230,7 @@ print(response)
 ### PostDeviceDetailsV2
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
-> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation is redirected to from the [GetDeviceDetails](#getdevicedetails) operation. The PEP 8 and Operation ID methods for this operation are aliases for the new `get_device_details` method. Developers may use either operation ID and either syntax as per their preference to access this operation.
+> Starting in [v1.2.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.0) this operation is redirected to from methods previously providing the [GetDeviceDetails](#getdevicedetails) operation. The PEP 8 and Operation ID methods for this operation are aliases for the new `get_device_details` method. Developers may use either operation ID and either syntax as per their preference to access this operation.
 
 #### PEP8 method name
 *post_device_details_v2* (or *get_device_details*)
@@ -242,7 +242,7 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agentIDs used to get details on.<BR/>Maximum: __5000__ |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __5000__ |
 
 #### Usage
 
