@@ -13,7 +13,11 @@ FalconPy is designed to make authentication and token management easy and suppor
 * [Object Authentication](#object-authentication)
 * [Legacy Authentication](#legacy-authentication)
 
-> <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
+> :bangbang: **IMPORTANT** :bangbang:
+>
+> `client_id`, `client_secret` and `member_cid` are input variables that contain your CrowdStrike API credentials (Client ID / Secret) and the Customer ID of the child tenant (Member CID). Please note that all examples below do not have hard coded credentials.
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
 ## Direct Authentication
 As of [version 0.6.2](https://github.com/CrowdStrike/falconpy/releases/tag/v0.6.2), `Direct Authentication` is the standard method used for authenticating.
@@ -23,12 +27,14 @@ As of [version 0.6.2](https://github.com/CrowdStrike/falconpy/releases/tag/v0.6.
 + Your token and your authentication status will not be valid / True until the first request is made.
 + You _**cannot**_ mix Direct Authentication and [Credential Authentication](#credential-authentication). Values provided directly via keywords will be __overridden__ by any `creds` dictionaries provided (regardless if that value is used).
 
+> <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
+
 ### Service Class Example (Hosts)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE"
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 # You can use PEP8 or Operation ID syntax for this call
@@ -40,8 +46,8 @@ response = falcon.query_devices_by_filter()
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryDevicesByFilter")
@@ -56,9 +62,9 @@ Starting in [version 0.8.3](https://github.com/CrowdStrike/falconpy/releases/tag
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE",
-               member_cid="CHILD_CID_HERE"
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               member_cid=CHILD_CID
                )
 
 # You can use PEP8 or Operation ID syntax for this call
@@ -71,9 +77,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
-                    member_cid="CHILD_CID_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    member_cid=CHILD_CID
                     )
 
 response = falcon.command("QueryDevicesByFilter")
@@ -86,13 +92,15 @@ print(response)
 + Your token and your authentication status will not be valid / True until the first request is made.
 + Credential Authentication __has precedence__ and will override authentication values provided when you use [Direct Authentication](#direct-authentication). This means that if you provide a `creds` dictionary the `client_id`, `client_secret` and `member_cid` keyword value s will be overridden by the contents of this dictionary.
 
+> <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
+
 ### Service Class Example (Cloud Connect AWS)
 ```python
 from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
-     "client_id": "CLIENT_ID_HERE",
-     "client_secret": "CLIENT_SECRET_HERE"
+     "client_id": CLIENT_ID,
+     "client_secret": CLIENT_SECRET
 })
 
 # You can use PEP8 or Operation ID syntax for this call
@@ -106,8 +114,8 @@ print(response)
 from falconpy import APIHarness
 
 falcon = APIHarness(creds={
-      "client_id": "CLIENT_ID_HERE",
-      "client_secret": "CLIENT_SECRET_HERE"
+      "client_id": CLIENT_ID,
+      "client_secret": CLIENT_SECRET
    }
 )
 
@@ -124,9 +132,9 @@ MSSP authentication scenarios are also supported using Credential Authentication
 from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
-     "client_id": "CLIENT_ID_HERE",
-     "client_secret": "CLIENT_SECRET_HERE",
-     "member_cid": "CHILD_CID_HERE"
+     "client_id": CLIENT_ID,
+     "client_secret": CLIENT_SECRET
+     "member_cid": CHILD_CID
 })
 
 # You can use PEP8 or Operation ID syntax for this call
@@ -140,9 +148,9 @@ print(response)
 from falconpy import APIHarness
 
 falcon = APIHarness(creds={
-      "client_id": "CLIENT_ID_HERE",
-      "client_secret": "CLIENT_SECRET_HERE",
-      "member_cid": "CHILD_CID_HERE"
+      "client_id": CLIENT_ID,
+      "client_secret": CLIENT_SECRET
+      "member_cid": CHILD_CID
    }
 )
 
@@ -164,8 +172,8 @@ from falconpy import Detects
 
 # You may also use Credential Authentication to
 # create the instance of the authentication object
-auth = OAuth2(client_id="CLIENT_ID_HERE",
-              client_secret="CLIENT_SECRET_HERE"
+auth = OAuth2(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
               )
 
 # The auth object is then passed when instantiating
@@ -186,8 +194,8 @@ The authentication object that is created as part of your instantiation of the f
 from falconpy import RealTimeResponse, RealTimeResponseAdmin
 
 # We authenticate to our first Service Class like normal
-rtr = RealTimeResponse(client_id="CLIENT_ID_HERE",
-                       client_secret="CLIENT_SECRET_HERE"
+rtr = RealTimeResponse(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 # Now we can just reuse our existing auth_object
 rtr_admin = RealTimeResponseAdmin(auth_object=rtr.auth_object)
@@ -212,8 +220,8 @@ from falconpy import FalconXSandbox
 
 # You may also use Credential Authentication to
 # create the instance of the authentication object
-auth = OAuth2(client_id="CLIENT_ID_HERE",
-              client_secret="CLIENT_SECRET_HERE"
+auth = OAuth2(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
               )
 
 try:
