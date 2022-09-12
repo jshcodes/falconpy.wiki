@@ -3,7 +3,7 @@
 
 # Using Service Classes
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)
@@ -20,14 +20,21 @@ Service Classes support multiple methods of authentication depending on the need
 + [Object Authentcation](#object-authentication)
 + [Legacy Authentication](#legacy-authentication)
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
+
 ### Direct Authentication
 Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
 
 ```python
 from falconpy import CloudConnectAWS
 
-auth = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                       client_secret="CLIENT_SECRET_HERE"
+auth = CloudConnectAWS(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 ```
 
@@ -40,8 +47,8 @@ Credential Authentication allows you to pass your credentials as a dictionary di
 from falconpy import CloudConnectAWS
 
 auth = CloudConnectAWS(creds={
-        "client_id": "CLIENT_ID_HERE",
-        "client_secret": "CLIENT_SECRET_HERE"
+        "client_id": CLIENT_ID,
+        "client_secret": CLIENT_SECRET
     })
 ```
 
@@ -57,8 +64,8 @@ this object to interact with other API service collections. Either [Direct Authe
 from falconpy import OAuth2
 from falconpy import CloudConnectAWS
 
-auth = OAuth2(client_id="CLIENT_ID_HERE",
-              client_secret="CLIENT_SECRET_HERE"
+auth = OAuth2(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
               )
 
 falcon = CloudConnectAWS(auth_object=auth)
@@ -73,8 +80,8 @@ from falconpy import OAuth2
 from falconpy import CloudConnectAWS
 
 auth = OAuth2(creds={
-        "client_id": "CLIENT_ID_HERE",
-        "client_secret": "CLIENT_SECRET_HERE"
+        "client_id": CLIENT_ID,
+        "client_secret": CLIENT_SECRET
     })
 
 falcon = CloudConnectAWS(auth_object=auth)
@@ -88,8 +95,8 @@ from falconpy import OAuth2
 from falconpy import CloudConnectAWS
 
 authorization = OAuth2(creds={
-        "client_id": "CLIENT_ID_HERE",
-        "client_secret": "CLIENT_SECRET_HERE"
+        "client_id": CLIENT_ID,
+        "client_secret": CLIENT_SECRET
     })
 
 try:
@@ -110,8 +117,8 @@ Once you have provided your API credentials (and any necessary [customization op
 ```python
 from falconpy import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                         client_secret="CLIENT_SECRET_HERE"
+falcon = CloudConnectAWS(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 # You can use PEP8 or Operation ID syntax for this call

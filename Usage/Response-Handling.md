@@ -3,7 +3,7 @@
 
 # Consuming responses from the CrowdStrike API
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 ## Response types
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
@@ -13,6 +13,13 @@ The responses received from the CrowdStrike Falcon API will be in either `binary
 - [JSON Responses](#json-responses)
     - [Pagination](#paginating-json-responses)
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
+
 ### Binary responses
 Binary responses are files that have been requested by the operation performed, and can have varying file formats. These return payloads are intended to be saved locally as part of your handling of the result.
 
@@ -21,8 +28,8 @@ Binary responses are files that have been requested by the operation performed, 
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 # File unique identifier
@@ -161,8 +168,8 @@ In this example we will interact with the QueryVulnerabilities operation within 
 from falconpy import SpotlightVulnerabilities
 
 # Instantiate the Service Class.
-spotlight = SpotlightVulnerabilities(client_id="API Client ID",
-                                     client_secret="API Client Secret"
+spotlight = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
                                      )
 # Total number of records to retrieve per request to the QueryVulnerabilities operation. (1-400)
 LIMIT = 400
@@ -224,8 +231,8 @@ import datetime
 from falconpy import Intel
 
 # Instantiate the Service Class
-intel = Intel(client_id="API Client ID",
-              client_secret="API Client Secret"
+intel = Intel(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
               )
 # Calculate our current timestamp in seconds (%s),
 # we will use this value for our _marker timestamp.

@@ -3,7 +3,7 @@
 
 # Falcon Query Language (FQL)
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 Many of the CrowdStrike Falcon API endpoints support the use of Falcon Query Language (FQL) syntax to select and sort records or filter results.
 
@@ -25,6 +25,13 @@ Standard syntax for a FQL sort expression is: `sort:<property>.<direction>`.
     - [Complex expressions](#complex-expressions)
     - [Passing the filter keyword](#passing-the-filter-keyword)
 + [Sorting with FQL](#using-fql-in-a-sort)
+
+
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
 ## Properties
 Properties are the elements within CrowdStrike Falcon data that you use to filter, select and sort.
@@ -65,8 +72,8 @@ This example will retrieve the first AID returned for any host with a hostname p
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE"
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 hostname = "search-string"
@@ -224,8 +231,8 @@ This example returns a list of host IDs, sorted ascending by hostname.
 ```python
 from falconpy.hosts import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE"
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 returned = falcon.query_devices_by_filter(

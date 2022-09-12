@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -20,6 +20,12 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
+
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### Base URL
 The `base_url` keyword allows you to point your requests to the CrowdStrike cloud where your environment resides.
@@ -46,8 +52,8 @@ Specifying EU1 using the full Base URL.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE",
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET,
                base_url="https://api.eu-1.crowdstrike.com"
                )
 
@@ -59,8 +65,8 @@ Specifying US2 using the short name.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE",
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET,
                base_url="us2"
                )
 
@@ -74,8 +80,8 @@ Specifying EU1 using the full Base URL.
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     base_url="https://api.eu-1.crowdstrike.com"
                     )
 PARAMS = {
@@ -91,8 +97,8 @@ Specifying US2 using the short name.
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     base_url="us2"
                     )
 
@@ -108,8 +114,8 @@ For scenarios where you wish to route API request traffic through a proxy, or li
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="CLIENT_ID_HERE",
-                 client_secret="CLIENT_SECRET_HERE",
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET,
                  proxy={"http": "http://myproxy:8888",
                         "https": "https://myotherproxy:8080"
                         }
@@ -124,8 +130,8 @@ print(result)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     proxy={"http": "http://myproxy:8888",
                            "https": "https://myotherproxy:8080"
                            }
@@ -144,8 +150,8 @@ For environments where SSL verification cannot be performed at the application l
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE",
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET,
                ssl_verify=False
                )
 
@@ -158,8 +164,8 @@ print(result)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     ssl_verify=False
                     )
 
@@ -177,8 +183,8 @@ Specifying a global timeout for the entire operation.
 # Times out after thirty seconds for the entire operation
 from falconpy import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                         client_secret="CLIENT_SECRET_HERE",
+falcon = CloudConnectAWS(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET,
                          timeout=30
                          )
 
@@ -193,8 +199,8 @@ Specifying individual timeouts for connect and read operations.
 # Times out after 3 seconds for connect and 27 seconds for read
 from falconpy import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                   client_secret="CLIENT_SECRET_HERE",
+falcon = CloudConnectAWS(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    timeout=(3.05,26.95)
                    )
 
@@ -210,8 +216,8 @@ Specifying a global timeout for the entire operation.
 # Times out after thirty seconds for the entire operation
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     timeout=30
                     )
 
@@ -225,8 +231,8 @@ Specifying individual timeouts for connect and read operations.
 # Times out after 3 seconds for connect and 27 seconds for read
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     timeout=(3.05,26.95)
                     )
 
@@ -242,8 +248,8 @@ This allows developers to properly identify their integrations as per CrowdStrik
 ```python
 from falconpy import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                         client_secret="CLIENT_SECRET_HERE",
+falcon = CloudConnectAWS(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET,
                          user_agent="company-productname/1.0"
                          )
 
@@ -256,8 +262,8 @@ print(result)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     user_agent="company-productname/1.0"
                     )
 
@@ -273,8 +279,8 @@ This value is represented by an integer and expressed in seconds. The minimum al
 ```python
 from falconpy import CloudConnectAWS
 
-falcon = CloudConnectAWS(client_id="CLIENT_ID_HERE",
-                         client_secret="CLIENT_SECRET_HERE",
+falcon = CloudConnectAWS(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET,
                          renew_window=180
                          )
 
@@ -287,8 +293,8 @@ print(result)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE",
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
                     renew_window=300
                     )
 
@@ -304,8 +310,8 @@ You can provided additional headers that will be included in all requests made t
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="CLIENT_ID_HERE",
-               client_secret="CLIENT_SECRET_HERE",
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET,
                ext_headers={"X-SOME-HEADER", "Value"}
                )
 

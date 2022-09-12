@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Payload Handling
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.0-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
 
@@ -16,6 +16,13 @@ There are multiple types of payloads that are consumed by CrowdStrike API endpoi
     - [File arrays](#file-arrays)
 * [Headers](#customizing-headers)
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
+
 ## Body payloads
 Body payloads are typically used for __PATCH__, __POST__, __PUT__ and __UPDATE__ operations, but this is not a hard restriction. They are either JSON formatted or binary depending on the endpoint.
 
@@ -25,8 +32,8 @@ Body payloads are specified using the `body` keyword.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 BODY = {
@@ -44,8 +51,8 @@ The Body Payload Abstraction feature was released for a limited number of Servic
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.init_session(device_id="123a4bc567de890f123a4b56cde")
@@ -63,8 +70,8 @@ Query string payloads can be specified individually as keywords (Parameter Abstr
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 PARAMS = {
     "limit": 100
@@ -84,8 +91,8 @@ Available starting in [`v0.5.4`](https://github.com/CrowdStrike/falconpy/release
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 # Query string provided using parameter abstraction
@@ -99,8 +106,8 @@ Available starting in [`v0.8.0`](../releases/tag/v0.8.0).
 # Uber class example
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("querySensorVisibilityExclusionsV1", limit=100)
@@ -114,8 +121,8 @@ print(response)
 # Uber class example for version prior to v0.8.0
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 PARAMS = {
     "limit": 100
@@ -134,8 +141,8 @@ Form data payloads can be specified using the `data` keyword.
 ```python
 from falconpy import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 PAYLOAD = {
@@ -163,8 +170,8 @@ Raw file data payloads can be specified using the `file_data` keyword.
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 FILENAME = 'test_file.ext'
@@ -189,8 +196,8 @@ File array payloads can be specified using the `files` keyword.
 ```python
 from falconpy import RealTimeResponseAdmin
 
-falcon = RealTimeResponseAdmin(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 PAYLOAD = {
@@ -220,8 +227,8 @@ Custom headers can be used with any endpoint and any HTTP method. Most operation
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 HEADERS = {

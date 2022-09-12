@@ -3,7 +3,7 @@
 
 # Using the Uber Class
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 + [Import and Authentication](#import-and-authentication)
 + [The command method](#the-command-method)
@@ -13,9 +13,17 @@
 ## Import and Authentication
 To make use of the Uber Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
 
-The Uber class leverages two [authentication methods](Authenticating-to-the-API), `Direct Authentication` and `Credential Authentication`. These methods abstract token administration and allow developers to skip the initial authentication step if desired.
-> You will not authenticate until your first request to the API is made. If you check your authentication status,
-your token or your token_expiration before doing so, the results will be __False__.
+The Uber class leverages two [authentication methods](Authenticating-to-the-API), `Direct Authentication` and `Credential Authentication`. These methods abstract token administration and allow developers to skip the initial authentication step if desired[^1].
+
+[^1]: You will not authenticate until your first request to the API is made. If you check your authentication status, your token or your token_expiration before performing a request, the results will be __False__.
+
+#### Passing credentials
+
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### Direct Authentication
 Direct Authentication allows you to pass your credentials to the class as keywords when you create it.
@@ -23,8 +31,8 @@ Direct Authentication allows you to pass your credentials to the class as keywor
 ```python
 from falconpy import APIHarness
 
-auth = APIHarness(client_id="CLIENT_ID_HERE",
-                  client_secret="CLIENT_SECRET_HERE"
+auth = APIHarness(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 # This example also demonstrates Parameter Abstraction
@@ -47,8 +55,8 @@ Credential Authentication allows you to pass your credentials as a dictionary to
 from falconpy import APIHarness
 
 falcon = APIHarness(creds={
-            "client_id": "CLIENT_ID_HERE",
-            "client_secret": "CLIENT_SECRET_HERE"
+            "client_id": CLIENT_ID,
+            "client_secret": CLIENT_SECRET
             })
 
 PARAMS = {"limit": 100}
@@ -67,8 +75,8 @@ For more detail, please review the full [Credential Authentication](Authenticati
 Authorization status and the token are available as attributes.
 ```python
 from falconpy import APIHarness
-falcon = APIHarness(client_id="CLIENT_ID_HERE",
-                    client_secret="CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 falcon.authenticate()
