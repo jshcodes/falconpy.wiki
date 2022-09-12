@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Authenticating to the API
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
 
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
@@ -13,9 +13,9 @@ FalconPy is designed to make authentication and token management easy and suppor
 * [Object Authentication](#object-authentication)
 * [Legacy Authentication](#legacy-authentication)
 
-> :bangbang: **IMPORTANT** :bangbang:
+> :bangbang: **WARNING** :bangbang:
 >
-> `client_id`, `client_secret` and `member_cid` are input variables that contain your CrowdStrike API credentials (Client ID / Secret) and the Customer ID of the child tenant (Member CID). Please note that all examples below do not have hard coded credentials.
+> `client_id`, `client_secret` and `member_cid` are input variables that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
 >
 > CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
