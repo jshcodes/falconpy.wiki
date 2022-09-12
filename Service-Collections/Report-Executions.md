@@ -15,6 +15,13 @@
 | <table><tr><td colspan='2'>__[report_executions_get](#report_executions_get)__</td></tr><tr><td>PEP 8</td><td>[get_reports](#report_executions_get)</td></tr></table> | Retrieve report details for the provided report IDs. |
 | <table><tr><td colspan='2'>__[report_executions_query](#report_executions_query)__</td></tr><tr><td>PEP 8</td><td>[query_reports](#report_executions_query)</td></tr></table> | Find all report execution IDs matching the query with filter |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### report_executions_download_get
 Get report entity download
@@ -39,8 +46,9 @@ Get report entity download
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID HERE'
@@ -56,8 +64,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID HERE'
@@ -73,8 +82,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID HERE'
@@ -109,8 +119,9 @@ Retry the execution of a report by ID.
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID HERE'
@@ -125,8 +136,9 @@ print(response)
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID HERE'
@@ -141,8 +153,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 # To send multiple retries, pass a list of dictionaries, each holding one ID
@@ -178,8 +191,9 @@ Retrieve report details for the provided report IDs.
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID HERE'
@@ -194,8 +208,9 @@ print(response)
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1 HERE'
@@ -210,8 +225,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1 HERE'
@@ -248,8 +264,9 @@ Find all report execution IDs matching the query with filter
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_reports(sort="string",
@@ -267,8 +284,9 @@ print(response)
 ```python
 from falconpy import ReportExecutions
 
-falcon = ReportExecutions(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ReportExecutions(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.report_executions_query(sort="string",
@@ -286,8 +304,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("report_executions_query",

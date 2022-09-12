@@ -26,6 +26,13 @@
 | <table><tr><td colspan='2'>__[DeleteSampleV2](#deletesamplev2)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev2)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection |
 | <table><tr><td colspan='2'>__[QuerySampleV1](#querysamplev1)__</td></tr><tr><td>PEP 8</td><td>[query_sample](#querysamplev1)</td></tr></table> | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetArtifacts
 Download IOC packs, PCAP files, and other analysis artifacts.
@@ -49,8 +56,9 @@ Download IOC packs, PCAP files, and other analysis artifacts.
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_artifacts(id="string", name="string")
@@ -63,8 +71,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetArtifacts(id="string", name="string")
@@ -77,8 +86,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 HEADERS = {
@@ -112,8 +122,9 @@ Get a short summary version of a sandbox report.
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -128,8 +139,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -144,8 +156,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -177,8 +190,9 @@ Get a full sandbox report.
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -193,8 +207,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -209,8 +224,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -242,8 +258,9 @@ Delete report based on the report ID. Operation can be checked for success by po
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -258,8 +275,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -274,8 +292,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -307,8 +326,9 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -323,8 +343,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -339,8 +360,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -384,8 +406,9 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 tags = ['TAG1', 'TAG2', 'TAG3']
@@ -413,8 +436,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 tags = ['TAG1', 'TAG2', 'TAG3']
@@ -442,8 +466,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 tags = ['TAG1', 'TAG2', 'TAG3']
@@ -498,8 +523,9 @@ Find sandbox reports by providing a FQL filter and paging details. Returns a set
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.query_reports(filter="string",
@@ -516,8 +542,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.QueryReports(filter="string",
@@ -534,8 +561,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryReports",
@@ -573,8 +601,9 @@ Find submission IDs for uploaded files by providing a FQL filter and paging deta
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.query_submissions(filter="string",
@@ -591,8 +620,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.QuerySubmissions(filter="string",
@@ -609,8 +639,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QuerySubmissions",
@@ -646,8 +677,9 @@ Retrieves the file associated with the given ID (SHA256)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -663,8 +695,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -680,8 +713,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -719,8 +753,9 @@ Upload a file for sandbox analysis. After uploading, use `/falconx/entities/subm
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 FILENAME = 'test_file.ext'
@@ -740,8 +775,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 FILENAME = 'test_file.ext'
@@ -761,8 +797,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 FILENAME = 'test_file.ext'
@@ -801,8 +838,9 @@ Removes a sample, including file, meta and submissions from the collection
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -817,8 +855,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -833,8 +872,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -868,8 +908,9 @@ Retrieves a list with sha256 of samples that exist and customer has rights to ac
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'SHA1,SHA2,SHA3'  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
@@ -884,8 +925,9 @@ print(response)
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'SHA1,SHA2,SHA3'  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
@@ -900,8 +942,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {

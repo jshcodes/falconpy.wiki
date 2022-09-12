@@ -30,6 +30,13 @@
 | <table><tr><td colspan='2'>__[QueryNotificationsV1](#querynotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[query_notifications](#querynotificationsv1)</td></tr></table> | Query notifications based on provided criteria. Use the IDs from this response to get the notification entities on GET /entities/notifications/v1 or GET /entities/notifications-detailed/v1. |
 | <table><tr><td colspan='2'>__[QueryRulesV1](#queryrulesv1)__</td></tr><tr><td>PEP 8</td><td>[query_rules](#queryrulesv1)</td></tr></table> | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregateNotificationsV1
 Get notification aggregates as specified via JSON in request body.
@@ -67,8 +74,9 @@ Get notification aggregates as specified via JSON in request body.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 date_ranges = [
@@ -108,8 +116,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 date_ranges = [
@@ -149,8 +158,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -211,8 +221,9 @@ Preview rules notification count and distribution. This will return aggregations
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.preview_rule(filter="string", topic="string")
@@ -225,8 +236,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.PreviewRuleV1(filter="string", topic="string")
@@ -239,8 +251,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -275,8 +288,9 @@ Get actions based on their IDs. IDs can be retrieved using the GET /queries/acti
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -291,8 +305,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -307,8 +322,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -345,8 +361,9 @@ Create actions for a monitoring rule. Accepts a list of actions that will be att
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -365,8 +382,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -385,8 +403,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -429,8 +448,9 @@ Delete an action from a monitoring rule based on the action ID.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.delete_action(id="string")
@@ -443,8 +463,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.DeleteActionV1(id="string")
@@ -457,8 +478,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DeleteActionV1", id="string")
@@ -492,8 +514,9 @@ Update an action for a monitoring rule.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -512,8 +535,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -532,8 +556,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 recips = ["RECIP1", "RECIP2", "RECIP3"]
@@ -572,8 +597,9 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -588,8 +614,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -604,8 +631,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -637,8 +665,9 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -653,8 +682,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -669,8 +699,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -702,8 +733,9 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -718,8 +750,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -734,8 +767,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -767,8 +801,9 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -783,8 +818,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -799,8 +835,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -832,8 +869,9 @@ Delete notifications based on IDs. Notifications cannot be recovered after they 
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -848,8 +886,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -864,8 +903,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -900,8 +940,9 @@ Update notification status or assignee. Accepts bulk requests
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.update_notifications(assigned_to_uuid="string",
@@ -917,8 +958,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.UpdateNotificationsV1(assigned_to_uuid="string",
@@ -934,8 +976,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = [
@@ -973,8 +1016,9 @@ Get monitoring rules rules by provided IDs.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -989,8 +1033,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1005,8 +1050,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1042,8 +1088,9 @@ Create monitoring rules.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.create_rules(filter="string",
@@ -1061,8 +1108,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.CreateRulesV1(filter="string",
@@ -1080,8 +1128,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = [
@@ -1121,8 +1170,9 @@ Delete monitoring rules.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1137,8 +1187,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1153,8 +1204,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1190,8 +1242,9 @@ Update monitoring rules.
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.update_rules(filter="string",
@@ -1209,8 +1262,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 BODY = {
@@ -1232,8 +1286,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = [
@@ -1278,8 +1333,9 @@ Query actions based on provided criteria. Use the IDs from this response to get 
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_actions(offset="string",
@@ -1297,8 +1353,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryActionsV1(offset="string",
@@ -1316,8 +1373,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryActionsV1",
@@ -1358,8 +1416,9 @@ Query notifications based on provided criteria. Use the IDs from this response t
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_notifications(offset=integer,
@@ -1377,8 +1436,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryNotificationsV1(offset=integer,
@@ -1396,8 +1456,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryNotificationsV1",
@@ -1438,8 +1499,9 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_rules(offset="string",
@@ -1457,8 +1519,9 @@ print(response)
 ```python
 from falconpy import Recon
 
-falcon = Recon(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Recon(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryRulesV1(offset="string",
@@ -1476,8 +1539,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryRulesV1",

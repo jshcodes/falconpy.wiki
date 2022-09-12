@@ -17,6 +17,13 @@
 | <table><tr><td colspan='2'>__[QueryQuarantineFiles](#queryquarantinefiles)__</td></tr><tr><td>PEP 8</td><td>[query_quarantine_files](#queryquarantinefiles)</td></tr></table> | Get quarantine file ids that match the provided filter criteria. |
 | <table><tr><td colspan='2'>__[UpdateQfByQuery](#updateqfbyquery)__</td></tr><tr><td>PEP 8</td><td>[update_quarantined_detects_by_query](#updateqfbyquery)</td></tr></table> | Apply quarantine file actions by query. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### ActionUpdateCount
 Returns count of potentially affected quarantined files for each action.
@@ -41,8 +48,9 @@ Returns count of potentially affected quarantined files for each action.
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.action_update_count(filter="string")
@@ -55,8 +63,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.ActionUpdateCount(filter="string")
@@ -69,8 +78,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("ActionUpdateCount", filter="string")
@@ -114,8 +124,9 @@ Get quarantine file aggregates as specified via json in request body.
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -155,8 +166,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -196,8 +208,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 date_ranges = [
     {
@@ -257,8 +270,9 @@ Get quarantine file metadata for specified ids.
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -273,8 +287,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -289,8 +304,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -329,8 +345,9 @@ Apply action by quarantine file ids
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -348,8 +365,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -367,8 +385,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -410,8 +429,9 @@ Get quarantine file ids that match the provided filter criteria.
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.query_quarantine_files(offset="string",
@@ -429,8 +449,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.QueryQuarantineFiles(offset="string",
@@ -448,8 +469,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryQuarantineFiles",
@@ -489,8 +511,9 @@ Apply quarantine file actions by query.
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.update_quarantined_detects_by_query(action="string",
@@ -507,8 +530,9 @@ print(response)
 ```python
 from falconpy import Quarantine
 
-falcon = Quarantine(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Quarantine(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.UpdateQfByQuery(action="string",
@@ -525,8 +549,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {

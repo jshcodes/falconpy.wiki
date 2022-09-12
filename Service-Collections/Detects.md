@@ -18,6 +18,13 @@
 | <table><tr><td colspan='2'>__[GetDetectSummaries](#getdetectsummaries)__</td></tr><tr><td>PEP 8</td><td>[get_detect_summaries](#getdetectsummaries)</td></tr></table> | View information about detections |
 | <table><tr><td colspan='2'>__[QueryDetects](#querydetects)__</td></tr><tr><td>PEP 8</td><td>[query_detects](#querydetects)</td></tr></table> | Search for detection IDs that match a given query |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetAggregateDetects
 Get detect aggregates as specified via json in request body.
@@ -55,8 +62,9 @@ Get detect aggregates as specified via json in request body.
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 date_range = {
@@ -91,8 +99,9 @@ print(response)
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 date_range = {
@@ -127,8 +136,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = [
@@ -191,8 +201,9 @@ Modify the state, assignee, and visibility of detections. You can update one or 
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -212,8 +223,9 @@ print(response)
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -233,8 +245,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -275,8 +288,9 @@ In order to use this method, either a `body` keyword or the `ids` keyword must b
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -291,8 +305,9 @@ print(response)
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -307,8 +322,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -409,8 +425,9 @@ _Example: device.platform_name_
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 response = falcon.query_detects(offset=integer,
@@ -428,8 +445,9 @@ print(response)
 ```python
 from falconpy import Detects
 
-falcon = Detects(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Detects(client_id=CLIENT_ID,
+                 client_secret=CLIENT_SECRET
                  )
 
 response = falcon.QueryDetects(offset=integer,
@@ -447,8 +465,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {

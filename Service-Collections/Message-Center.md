@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[QueryActivityByCaseID](#queryactivitybycaseid)__</td></tr><tr><td>PEP8</td><td>[query_activities](#queryactivitybycaseid)</td></tr></table> | Retrieve activities id's for a case |
 | <table><tr><td colspan='2'>__[QueryCasesIdsByFilter](#querycasesidsbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_cases](#querycasesidsbyfilter)</td></tr></table> | Retrieve case id's that match the provided filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregateCases
 Retrieve aggregate case values based on the matched filter
@@ -58,8 +65,9 @@ Retrieve aggregate case values based on the matched filter
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 date_ranges = [
@@ -99,8 +107,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 date_ranges = [
@@ -140,8 +149,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -205,8 +215,9 @@ Retrieve activities for given id's
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -221,8 +232,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -237,8 +249,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -278,8 +291,9 @@ Add an activity to case. Only activities of type comment are allowed via API
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.add_case_activity(case_id="string"
@@ -295,8 +309,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.CaseAddActivity(case_id="string"
@@ -312,8 +327,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 # Raw BODY payload uses the key `body` not `content`
@@ -352,8 +368,9 @@ retrieves an attachment for the case, given the attachment id
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 with open("savefile.exe", "w") as save_file:
@@ -365,8 +382,9 @@ with open("savefile.exe", "w") as save_file:
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 with open("savefile.exe", "w") as save_file:
@@ -378,8 +396,9 @@ with open("savefile.exe", "w") as save_file:
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 with open("savefile.exe", "w") as save_file:
@@ -412,8 +431,9 @@ Upload an attachment for the case.
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 FILENAME = "testfile.png"
@@ -432,8 +452,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 FILENAME = "testfile.png"
@@ -452,8 +473,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 FILENAME = "testfile.png"
@@ -497,8 +519,9 @@ create a new case
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 detect_list = [
@@ -530,8 +553,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 detect_list = [
@@ -563,8 +587,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 detect_list = [
@@ -622,8 +647,9 @@ update an existing case
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 detect_list = [
@@ -654,8 +680,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 detect_list = [
@@ -686,8 +713,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 detect_list = [
@@ -740,8 +768,9 @@ Retrieve message center cases
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -756,8 +785,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -772,8 +802,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -814,8 +845,9 @@ Retrieve activities id's for a case
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_activities(case_id="string",
@@ -832,8 +864,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.QueryActivityByCaseID(case_id="string",
@@ -850,8 +883,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryActivityByCaseID",
@@ -890,8 +924,9 @@ Retrieve case id's that match the provided filter criteria
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_cases(limit=integer,
@@ -907,8 +942,9 @@ print(response)
 ```python
 from falconpy import MessageCenter
 
-falcon = MessageCenter(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.QueryCasesIdsByFilter(limit=integer,
@@ -924,8 +960,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryCasesIdsByFilter",

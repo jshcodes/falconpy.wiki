@@ -36,6 +36,13 @@
 | <table><tr><td colspan='2'>__[GetCSPMScanSchedule](#getcspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[get_scan_schedule](#getcspmscanschedule)</td></tr></table> | Returns scan schedule configuration for one or more cloud platforms. |
 | <table><tr><td colspan='2'>__[UpdateCSPMScanSchedule](#updatecspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[update_scan_schedule](#updatecspmscanschedule)</td></tr></table> | Updates scan schedule configuration for one or more cloud platforms. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
@@ -66,8 +73,9 @@ Returns information about the current status of an AWS account.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -91,8 +99,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -116,8 +125,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -163,8 +173,9 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.create_aws_account(account_id="string",
@@ -180,8 +191,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.CreateCSPMAwsAccount(account_id="string",
@@ -197,8 +209,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -240,8 +253,9 @@ Deletes an existing AWS account or organization in our system.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -258,8 +272,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -276,8 +291,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -320,8 +336,9 @@ Patches a existing account in our system for a customer.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.update_aws_account(account_id="string", cloudtrail_region="string")
@@ -334,8 +351,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.PatchCSPMAwsAccount(account_id="string", cloudtrail_region="string")
@@ -348,8 +366,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -386,8 +405,9 @@ No keywords or arguments are accepted.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_aws_console_setup_urls()
@@ -400,8 +420,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetCSPMAwsConsoleSetupURLs()
@@ -414,8 +435,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMAwsConsoleSetupURLs")
@@ -442,8 +464,9 @@ No keywords or arguments are accepted.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_aws_account_scripts_attachment()
@@ -456,8 +479,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetCSPMAwsAccountScriptsAttachment()
@@ -470,8 +494,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMAwsAccountScriptsAttachment")
@@ -506,8 +531,9 @@ Return information about Azure account registration
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -527,8 +553,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -548,8 +575,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -589,8 +617,9 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.create_azure_account(subscription_id="string", tenant_id="string")
@@ -603,8 +632,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.CreateCSPMAzureAccount(subscription_id="string", tenant_id="string")
@@ -617,8 +647,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -658,8 +689,9 @@ Deletes an Azure subscription from the system.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -674,8 +706,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -690,8 +723,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -726,8 +760,9 @@ Update an Azure service account in our system by with the user-created client_id
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.update_azure_account_client_id(id="string", tenant_id="string")
@@ -740,8 +775,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.UpdateCSPMAzureAccountClientID(id="string", tenant_id="string")
@@ -754,8 +790,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("UpdateCSPMAzureAccountClientID", id="string", tenant_id="string")
@@ -787,8 +824,9 @@ Update an Azure default subscription_id in our system for given tenant_id
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.update_azure_tenant_default_subscription_id(tenant_id="string",
@@ -803,8 +841,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.UpdateCSPMAzureTenantDefaultSubscriptionID(tenant_id="string",
@@ -819,8 +858,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("UpdateCSPMAzureTenantDefaultSubscriptionID",
@@ -855,8 +895,9 @@ Returns JSON object(s) that contain the base64 encoded certificate for a service
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.azure_download_certificate(refresh=boolean, tenant_id="string")
@@ -869,8 +910,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.AzureDownloadCertificate(refresh=boolean, tenant_id="string")
@@ -883,8 +925,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("AzureDownloadCertificate", refresh=boolean, tenant_id="string")
@@ -914,8 +957,9 @@ Return a script for customer to run in their cloud environment to grant us acces
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_azure_user_scripts_attachment(tenant_id="string")
@@ -928,8 +972,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetCSPMAzureUserScriptsAttachment(tenant_id="string")
@@ -942,8 +987,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment", tenant_id="string")
@@ -1019,8 +1065,9 @@ Retrieve list of detected behaviors.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_behavior_detections(account_id="string",
@@ -1044,8 +1091,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetBehaviorDetections(account_id="string",
@@ -1069,8 +1117,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetBehaviorDetections",
@@ -1155,8 +1204,9 @@ Retrieve list of detected behaviors.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_configuration_detections(account_id="string",
@@ -1180,8 +1230,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetConfigurationDetections(account_id="string",
@@ -1205,8 +1256,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetConfigurationDetections",
@@ -1258,8 +1310,9 @@ For CSPM IOA events, gets list of IOA events.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1284,8 +1337,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1310,8 +1364,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1361,8 +1416,9 @@ For CSPM IOA users, gets list of IOA users.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_ioa_users(policy_id="string",
@@ -1382,8 +1438,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetIOAUsers(policy_id="string",
@@ -1403,8 +1460,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetIOAUsers",
@@ -1443,8 +1501,9 @@ Given a policy ID, returns detailed policy information.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1459,8 +1518,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1475,8 +1535,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1511,8 +1572,9 @@ Returns information about current policy settings.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.get_policy_settings(service="string",
@@ -1528,8 +1590,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.GetCSPMPolicySettings(service="string",
@@ -1545,8 +1608,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMPolicySettings",
@@ -1586,8 +1650,9 @@ Updates a policy setting - can be used to override policy severity or to disable
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 region_list = 'REG1,REG2,REG3'  # Can also pass a list here: ['REG1', 'REG2', 'REG3']
@@ -1608,8 +1673,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 region_list = 'REG1,REG2,REG3'  # Can also pass a list here: ['REG1', 'REG2', 'REG3']
@@ -1630,8 +1696,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1677,8 +1744,9 @@ Returns scan schedule configuration for one or more cloud platforms.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1693,8 +1761,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1709,8 +1778,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 clouds = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1745,8 +1815,9 @@ Updates scan schedule configuration for one or more cloud platforms.
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.update_scan_schedule(cloud_platform="string",
@@ -1762,8 +1833,9 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
-falcon = CSPMRegistration(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.UpdateCSPMScanSchedule(cloud_platform="string",
@@ -1779,8 +1851,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {

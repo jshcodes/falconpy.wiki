@@ -16,6 +16,13 @@
 | <table><tr><td colspan='2'>__[AggregatesIncidentsGlobalCounts](#aggregatesincidentsglobalcounts)__</td></tr><tr><td>PEP 8</td><td>[aggregates_incidents_global_counts](#aggregatesincidentsglobalcounts)</td></tr></table> | Get the total number of incidents pushed across all customers |
 | <table><tr><td colspan='2'>__[AggregatesOWEventsGlobalCounts](#aggregatesoweventsglobalcounts)__</td></tr><tr><td>PEP 8</td><td>[aggregates_events_global_counts](#aggregatesoweventsglobalcounts)</td></tr></table> | Get the total number of OverWatch events across all customers |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregatesDetectionsGlobalCounts
 Get the total number of detections pushed across all customers
@@ -40,8 +47,9 @@ Get the total number of detections pushed across all customers
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.aggregates_detections_global_counts(filter="string")
@@ -54,8 +62,9 @@ print(response)
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.AggregatesDetectionsGlobalCounts(filter="string")
@@ -68,8 +77,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -117,8 +127,9 @@ Get OverWatch detection event collection info by providing an aggregate query
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 date_ranges = [
@@ -158,8 +169,9 @@ print(response)
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 date_ranges = [
@@ -199,8 +211,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -277,8 +290,9 @@ Get aggregate OverWatch detection event info by providing an aggregate query
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 date_ranges = [
@@ -318,8 +332,9 @@ print(response)
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 date_ranges = [
@@ -359,8 +374,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -424,8 +440,9 @@ Get the total number of incidents pushed across all customers
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.aggregates_incidents_global_counts(filter="string")
@@ -438,8 +455,9 @@ print(response)
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.AggregatesIncidentsGlobalCounts(filter="string")
@@ -452,8 +470,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("AggregatesIncidentsGlobalCounts", filter="string")
@@ -484,8 +503,9 @@ Get the total number of OverWatch events across all customers
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.aggregates_events_global_counts(filter="string")
@@ -498,8 +518,9 @@ print(response)
 ```python
 from falconpy import OverwatchDashboard
 
-falcon = OverwatchDashboard(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OverwatchDashboard(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.AggregatesOWEventsGlobalCounts(filter="string")
@@ -512,8 +533,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("AggregatesOWEventsGlobalCounts", filter="string")

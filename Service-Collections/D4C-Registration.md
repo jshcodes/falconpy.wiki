@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetCSPMGCPUserScripts](#getcspmgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getcspmgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetCSPMAzureAccount
 Return information about Azure account registration
@@ -46,8 +53,9 @@ Return information about Azure account registration
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -62,8 +70,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -78,8 +87,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -114,8 +124,9 @@ Creates a new account in our system for a customer and generates a script for th
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.create_azure_account(subscription_id="string", tenant_id="string")
@@ -128,8 +139,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.CreateCSPMAzureAccount(subscription_id="string", tenant_id="string")
@@ -142,8 +154,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -183,8 +196,9 @@ Update an Azure service account in our system by with the user-created client_id
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.update_azure_account_client_id(id="string")
@@ -197,8 +211,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.UpdateCSPMAzureAccountClientID(id="string")
@@ -211,8 +226,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("UpdateCSPMAzureAccountClientID", id="string")
@@ -239,8 +255,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_azure_user_scripts_attachment()
@@ -253,8 +270,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCSPMAzureUserScriptsAttachment()
@@ -267,8 +285,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment")
@@ -296,8 +315,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_azure_user_scripts()
@@ -310,8 +330,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCSPMAzureUserScripts()
@@ -324,8 +345,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMAzureUserScripts")
@@ -357,8 +379,9 @@ Returns information about the current status of an GCP account.
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -373,8 +396,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -389,8 +413,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -424,8 +449,9 @@ Creates a new account in our system for a customer and generates a new service a
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.create_gcp_account(parent_id="string")
@@ -438,8 +464,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.CreateCSPMGCPAccount(parent_id="string")
@@ -452,8 +479,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -493,8 +521,9 @@ Returns JSON object(s) that contain the base64 encoded certificate for a service
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.azure_download_certificate(refresh=boolean, tenant_id="string")
@@ -507,8 +536,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.DiscoverCloudAzureDownloadCertificate(refresh=boolean, tenant_id="string")
@@ -521,8 +551,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DiscoverCloudAzureDownloadCertificate", refresh=boolean, tenant_id="string")
@@ -549,8 +580,9 @@ No keywords or arguments are accepted.
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_gcp_user_scripts_attachment()
@@ -563,8 +595,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCSPMGCPUserScriptsAttachment()
@@ -577,8 +610,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMGCPUserScriptsAttachment")
@@ -606,8 +640,9 @@ No keywords or arguments are accepted.
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_gcp_user_scripts()
@@ -620,8 +655,9 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
-falcon = D4CRegistration(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCSPMGCPUserScripts()
@@ -634,8 +670,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCSPMGCPUserScripts")

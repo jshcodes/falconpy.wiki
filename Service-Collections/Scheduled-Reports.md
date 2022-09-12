@@ -14,6 +14,13 @@
 | <table><tr><td colspan='2'>__[scheduled_reports_get](#scheduled_reports_get)__</td></tr><tr><td>PEP 8</td><td>[get_reports](#scheduled_reports_get)</td></tr></table> | Retrieve scheduled reports for the provided report IDs. |
 | <table><tr><td colspan='2'>__[scheduled_reports_query](#scheduled_reports_query)__</td></tr><tr><td>PEP 8</td><td>[query_reports](#scheduled_reports_query)</td></tr></table> | Find all report IDs matching the query with filter |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### scheduled_reports_launch
 Launch scheduled report executions for the provided ID(s).
@@ -38,8 +45,9 @@ Launch scheduled report executions for the provided ID(s).
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -54,8 +62,9 @@ print(response)
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -70,8 +79,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 # To send multiple retries, pass a list of dictionaries, each holding one ID
@@ -115,8 +125,9 @@ Retrieve scheduled reports for the provided report IDs.
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -131,8 +142,9 @@ print(response)
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -147,8 +159,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -185,8 +198,9 @@ Find all report IDs matching the query with filter
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_reports(sort="string",
@@ -204,8 +218,9 @@ print(response)
 ```python
 from falconpy import ScheduledReports
 
-falcon = ScheduledReports(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ScheduledReports(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.scheduled_reports_query(sort="string",
@@ -223,8 +238,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("scheduled_reports_query",

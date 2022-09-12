@@ -26,6 +26,14 @@
 | <table><tr><td colspan='2'>__[QueryHiddenDevices](#queryhiddendevices)__</td></tr><tr><td>PEP 8</td><td>[query_hidden_devices](#queryhiddendevices)</td></tr></table> | Retrieve hidden hosts that match the provided filter criteria. |
 | <table><tr><td colspan='2'>__[UpdateDeviceTags](#updatedevicetags)__</td></tr><tr><td>PEP 8</td><td>[update_device_tags](#updatedevicetags)</td></tr></table> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
@@ -51,8 +59,9 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -67,8 +76,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -83,8 +93,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -119,8 +130,9 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -135,8 +147,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -151,8 +164,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -184,8 +198,9 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -200,8 +215,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -216,8 +232,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -251,8 +268,9 @@ Get details on one or more hosts by providing agent IDs (AID). You can get a hos
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -267,8 +285,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -283,8 +302,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -320,8 +340,9 @@ In order to use this method, either a __body__ payload or the __ids__ keyword mu
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -336,8 +357,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -352,8 +374,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -439,8 +462,9 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_devices_by_filter(offset=integer,
@@ -457,8 +481,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryDevicesByFilter(offset=integer,
@@ -475,8 +500,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryDevicesByFilter",
@@ -555,8 +581,9 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_devices_by_filter_scroll(offset="string",
@@ -573,8 +600,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryDevicesByFilterScroll(offset="string",
@@ -591,8 +619,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryDevicesByFilterScroll",
@@ -630,8 +659,9 @@ In order to use this method, either a __body__ payload or the __ids__ keyword mu
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -646,8 +676,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -662,8 +693,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -700,8 +732,9 @@ In order to use this method, either a __body__ payload or the __ids__ keyword mu
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -716,8 +749,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -732,8 +766,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -770,8 +805,9 @@ Get the online status for one or more hosts by specifying each host’s unique I
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -786,8 +822,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -802,8 +839,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -840,8 +878,9 @@ Retrieve hidden hosts that match the provided filter criteria.
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_hidden_devices(offset=integer,
@@ -858,8 +897,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryHiddenDevices(offset=integer,
@@ -876,8 +916,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryHiddenDevices",
@@ -917,8 +958,9 @@ This operation only supports the Uber class providing __body__ payloads directly
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -934,8 +976,9 @@ print(response)
 ```python
 from falconpy import Hosts
 
-falcon = Hosts(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -951,8 +994,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {

@@ -20,6 +20,13 @@
 | <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service |
 | <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP 8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetAWSAccountsMixin0
 Provides a list of AWS accounts.
@@ -47,8 +54,9 @@ Provides a list of AWS accounts.
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -67,8 +75,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -87,8 +96,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -129,8 +139,9 @@ Creates a new AWS account in our system for a customer and generates the install
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.create_aws_account(account_id="string", region="string")
@@ -143,8 +154,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.CreateAWSAccount(account_id="string", region="string")
@@ -157,8 +169,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -199,8 +212,9 @@ Delete AWS accounts.
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -215,8 +229,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -231,8 +246,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -266,8 +282,9 @@ Updates the AWS account per the query parameters provided
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -282,8 +299,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -298,8 +316,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -332,8 +351,9 @@ Provides the cloud locations acknowledged by the Kubernetes Protection service
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
@@ -348,8 +368,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
@@ -364,8 +385,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
@@ -398,8 +420,9 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.get_helm_values_yaml(cluster_name="string")
@@ -412,8 +435,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.GetHelmValuesYaml(cluster_name="string")
@@ -426,8 +450,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetHelmValuesYaml", cluster_name="string")
@@ -455,8 +480,9 @@ No keywords are arguments are required.
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.regenerate()
@@ -469,8 +495,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.RegenerateAPIKey()
@@ -483,8 +510,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RegenerateAPIKey")
@@ -520,8 +548,9 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 clusters = 'CLID1,CLID2,CLID3'  # Can also pass a list here: ['CLID1', 'CLID2', 'CLID3']
@@ -546,8 +575,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 clusters = 'CLID1,CLID2,CLID3'  # Can also pass a list here: ['CLID1', 'CLID2', 'CLID3']
@@ -572,8 +602,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 clusters = 'CLID1,CLID2,CLID3'  # Can also pass a list here: ['CLID1', 'CLID2', 'CLID3']
@@ -617,8 +648,9 @@ Triggers a dry run or a full scan of a customer's kubernetes footprint.
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.trigger_scan(scan_type="string")
@@ -631,8 +663,9 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
-falcon = KubernetesProtection(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.TriggerScan(scan_type="string")
@@ -645,8 +678,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("TriggerScan", scan_type="string")

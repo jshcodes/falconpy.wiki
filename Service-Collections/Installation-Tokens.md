@@ -19,6 +19,13 @@
 | <table><tr><td colspan='2'>__[audit_events_query](#audit_events_query)__</td></tr><tr><td>PEP 8</td><td>[audit_events_query](#audit_events_query)</td></tr></table> | Search for audit events by providing a FQL filter and paging details. |
 | <table><tr><td colspan='2'>__[tokens_query](#tokens_query)__</td></tr><tr><td>PEP 8</td><td>[tokens_query](#tokens_query)</td></tr></table> | Search for tokens by providing a FQL filter and paging details. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### audit_events_read
 Gets the details of one or more audit events by id.
@@ -43,8 +50,9 @@ Gets the details of one or more audit events by id.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -59,8 +67,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -90,8 +99,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.customer_settings_read()
@@ -104,8 +114,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("customer_settings_read")
@@ -136,8 +147,9 @@ Gets the details of one or more tokens by id.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -152,8 +164,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -188,8 +201,9 @@ Creates a token.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.tokens_create(expires_timestamp="string",
@@ -205,8 +219,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -242,8 +257,9 @@ Deletes a token immediately. To revoke a token, use [`tokens_update`](#tokens_up
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -258,8 +274,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -296,8 +313,9 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -316,8 +334,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -359,8 +378,9 @@ Search for audit events by providing a FQL filter and paging details.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.audit_events_query(offset=integer,
@@ -377,8 +397,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("audit_events_query",
@@ -417,8 +438,9 @@ Search for tokens by providing a FQL filter and paging details.
 ```python
 from falconpy import InstallationTokens
 
-falcon = InstallationTokens(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 response = falcon.tokens_query(offset=integer,
@@ -435,8 +457,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("tokens_query",

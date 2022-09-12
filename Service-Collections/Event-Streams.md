@@ -16,6 +16,13 @@
 | <table><tr><td colspan='2'>__[refreshActiveStreamSession](#refreshactivestreamsession)__</td></tr><tr><td>PEP 8</td><td>[refresh_active_stream](#refreshactivestreamsession)</td></tr></table> | Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAuth2](#listavailablestreamsoauth2) response. |
 | <table><tr><td colspan='2'>__[listAvailableStreamsOAuth2](#listavailablestreamsoauth2)__</td></tr><tr><td>PEP 8</td><td>[list_available_streams](#listavailablestreamsoauth2)</td></tr></table> | Discover all event streams in your environment |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### refreshActiveStreamSession
 Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAuth2](#listavailablestreamsoauth2) response.
@@ -42,8 +49,9 @@ Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAut
 ```python
 from falconpy import EventStreams
 
-falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = EventStreams(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
@@ -61,8 +69,9 @@ print(response)
 ```python
 from falconpy import EventStreams
 
-falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = EventStreams(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 PARTITION = 0   #Refresh the partition we are working with
@@ -80,8 +89,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARTITION = 0   #Refresh the partition we are working with
@@ -119,8 +129,9 @@ Discover all event streams in your environment
 ```python
 from falconpy import EventStreams
 
-falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = EventStreams(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 response = falcon.list_available_streams(app_id="string", format="string")
@@ -133,8 +144,9 @@ print(response)
 ```python
 from falconpy import EventStreams
 
-falcon = EventStreams(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = EventStreams(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 response = falcon.listAvailableStreamsOAuth2(app_id="string", format="string")
@@ -147,8 +159,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("listAvailableStreamsOAuth2", app_id="string", format="string")

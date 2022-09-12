@@ -12,6 +12,13 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[api_preempt_proxy_post_graphql](#api_preempt_proxy_post_graphql)__</td></tr><tr><td>PEP 8</td><td>[graphql](#api_preempt_proxy_post_graphql)</td></tr></table> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### api_preempt_proxy_post_graphql
 Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents.
@@ -36,8 +43,9 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 ```python
 from falconpy import IdentityProtection
 
-falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
@@ -52,8 +60,9 @@ print(response)
 ```python
 from falconpy import IdentityProtection
 
-falcon = IdentityProtection(client_id="API_CLIENT_ID_HERE",
-                            client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
                             )
 
 idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
@@ -68,8 +77,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 BODY = {
     "query": "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"

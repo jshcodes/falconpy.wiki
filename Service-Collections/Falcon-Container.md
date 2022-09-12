@@ -15,6 +15,14 @@
 | <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
 | <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP 8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### GetCredentials
 Gets the registry credentials
 
@@ -34,8 +42,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_credentials()
@@ -48,8 +57,9 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCredentials()
@@ -62,8 +72,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCredentials")
@@ -94,8 +105,9 @@ Retrieve an assessment report for an image by specifying repository and tag.
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_assessment(repository="string", tag="string")
@@ -108,8 +120,9 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetImageAssessmentReport(repository="string", tag="string")
@@ -122,8 +135,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetImageAssessmentReport", repository="string", tag="string")
@@ -152,8 +166,9 @@ Delete image details from the CrowdStrike registry.
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.delete_image_details(image_id="string")
@@ -166,8 +181,9 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.DeleteImageDetails(image_id="string")
@@ -180,8 +196,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DeleteImageDetails", image_id="string")
@@ -213,8 +230,9 @@ Check if an image matches a policy by specifying repository and tag.
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.image_matches_policy(repository="string", tag="string")
@@ -227,8 +245,9 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
-falcon = FalconContainer(client_id="API_CLIENT_ID_HERE",
-                         client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
                          )
 
 response = falcon.ImageMatchesPolicy(repository="string", tag="string")
@@ -241,8 +260,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("ImageMatchesPolicy", repository="string", tag="string")

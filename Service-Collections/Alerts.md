@@ -15,6 +15,13 @@
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts](#postentitiesalertsv1)</td></tr></table> | Retrieve all alerts given their IDs. |
 | <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts](#getqueriesalertsv1)</td></tr></table> | Search for alert IDs that match a given query. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### PostAggregateAlertsV1
 Get alert aggregates as specified via json in request body.
@@ -52,9 +59,10 @@ Get alert aggregates as specified via json in request body.
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
-                 )
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
 
 date_range = {
     "from": "string",
@@ -88,9 +96,10 @@ print(response)
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
-                 )
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
 
 date_range = {
     "from": "string",
@@ -124,8 +133,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = [
@@ -196,9 +206,10 @@ Perform actions on alerts identified by alert ID(s) in request.
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
-                 )
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -224,9 +235,10 @@ print(response)
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                 client_secret="API_CLIENT_SECRET_HERE"
-                 )
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -252,8 +264,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -299,8 +312,9 @@ In order to use this method, either a `body` keyword or the `ids` keyword must b
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -315,8 +329,9 @@ print(response)
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -331,8 +346,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -368,8 +384,9 @@ Search for alert IDs that match a given query.
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.query_alerts(offset=integer,
@@ -387,8 +404,9 @@ print(response)
 ```python
 from falconpy import Alerts
 
-falcon = Alerts(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Alerts(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.GetQueriesAlertsV1(offset=integer,
@@ -406,8 +424,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetQueriesAlertsV1",

@@ -20,6 +20,13 @@
 | <table><tr><td colspan='2'>__[QueryBehaviors](#querybehaviors)__</td></tr><tr><td>PEP 8</td><td>[query_behaviors](#querybehaviors)</td></tr></table> | Search for behaviors by providing a FQL filter, sorting, and paging details. |
 | <table><tr><td colspan='2'>__[QueryIncidents](#queryincidents)__</td></tr><tr><td>PEP 8</td><td>[query_incidents](#queryincidents)</td></tr></table> | Search for incidents by providing a FQL filter, sorting, and paging details. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### CrowdScore
 Query environment wide CrowdScore and return the entity data
@@ -47,8 +54,9 @@ Query environment wide CrowdScore and return the entity data
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.crowdscore(filter="string",
@@ -65,8 +73,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.CrowdScore(filter="string",
@@ -83,8 +92,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("CrowdScore",
@@ -120,8 +130,9 @@ Get details on behaviors by providing behavior IDs
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -136,8 +147,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -152,8 +164,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -198,8 +211,9 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 act_params = [{
@@ -221,8 +235,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 act_params = [{
@@ -244,8 +259,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 act_params = [{
     "name": "string",
@@ -287,8 +303,9 @@ Get details on incidents by providing incident IDs
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -303,8 +320,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -319,8 +337,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -360,8 +379,9 @@ Search for behaviors by providing a FQL filter, sorting, and paging details
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_behaviors(filter="string",
@@ -378,8 +398,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.QueryBehaviors(filter="string",
@@ -396,8 +417,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryBehaviors",
@@ -459,8 +481,9 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_incidents(sort="string",
@@ -477,8 +500,9 @@ print(response)
 ```python
 from falconpy import Incidents
 
-falcon = Incidents(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Incidents(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.QueryIncidents(sort="string",
@@ -495,8 +519,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIncidents",

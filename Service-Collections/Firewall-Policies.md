@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[queryFirewallPolicyMembers](#queryfirewallpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryfirewallpolicymembers)</td></tr></table> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryFirewallPolicies](#queryfirewallpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryfirewallpolicies)</td></tr></table> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedFirewallPolicyMembers
 Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -48,8 +55,9 @@ Search for members of a Firewall Policy in your environment by providing a FQL f
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policy_members(id="string",
@@ -67,8 +75,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedFirewallPolicyMembers(id="string",
@@ -86,8 +95,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedFirewallPolicyMembers",
@@ -126,8 +136,9 @@ Search for Firewall Policies in your environment by providing a FQL filter and p
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policies(filter="string",
@@ -144,8 +155,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedFirewallPolicies(filter="string",
@@ -162,8 +174,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedFirewallPolicies",
@@ -202,8 +215,9 @@ Perform the specified action on the Firewall Policies specified in the request
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.perform_policies_action(action_name="string",
@@ -219,8 +233,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 # Can also be provided using the keyword `group_id`
@@ -242,8 +257,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -289,8 +305,9 @@ Sets the precedence of Firewall Policies based on the order of IDs specified in 
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -305,8 +322,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -321,8 +339,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -359,8 +378,9 @@ Retrieve a set of Firewall Policies by specifying their IDs
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -375,8 +395,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -391,8 +412,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -427,8 +449,9 @@ Create Firewall Policies by specifying details about the policy to create
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.create_policies(clone_id="string",
@@ -445,8 +468,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.createFirewallPolicies(clone_id="string",
@@ -463,8 +487,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -505,8 +530,9 @@ Delete a set of Firewall Policies by specifying their IDs
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -521,8 +547,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -537,8 +564,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -573,8 +601,9 @@ Update Firewall Policies by specifying the ID of the policy and details to updat
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.update_policies(description="string",
@@ -591,8 +620,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.updateFirewallPolicies(description="string",
@@ -609,8 +639,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -655,8 +686,9 @@ Search for members of a Firewall Policy in your environment by providing a FQL f
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policy_members(id="string",
@@ -674,8 +706,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryFirewallPolicyMembers(id="string",
@@ -693,8 +726,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryFirewallPolicyMembers",
@@ -733,8 +767,9 @@ Search for Firewall Policies in your environment by providing a FQL filter and p
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policies(filter="string",
@@ -751,8 +786,9 @@ print(response)
 ```python
 from falconpy import FirewallPolicies
 
-falcon = FirewallPolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FirewallPolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryFirewallPolicies(filter="string",
@@ -769,8 +805,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryFirewallPolicies",

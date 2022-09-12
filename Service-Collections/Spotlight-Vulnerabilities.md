@@ -18,6 +18,13 @@
 | <table><tr><td colspan='2'>__[getVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get details on vulnerabilities by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[queryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### combinedQueryVulnerabilities
 Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability entities which match the filter criteria.
@@ -66,8 +73,9 @@ You must provide a value for _filter_ to make use of this operation, either by u
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.query_vulnerabilities_combined(filter="string",
@@ -85,8 +93,9 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.combinedQueryVulnerabilities(filter="string",
@@ -104,8 +113,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("combinedQueryVulnerabilities",
@@ -142,8 +152,9 @@ Get details on remediation by providing one or more IDs
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -158,8 +169,9 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -174,8 +186,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -207,8 +220,9 @@ Get details on vulnerabilities by providing one or more IDs
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -223,8 +237,9 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -239,8 +254,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -295,8 +311,9 @@ You must provide a value for _filter_ to make use of this operation, either by u
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.query_vulnerabilities(after="string",
@@ -313,8 +330,9 @@ print(response)
 ```python
 from falconpy import SpotlightVulnerabilities
 
-falcon = SpotlightVulnerabilities(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightVulnerabilities(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.queryVulnerabilities(after="string",
@@ -331,8 +349,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryVulnerabilities",

@@ -10,6 +10,13 @@
 | <table><tr><td colspan='2'>__[oauth2RevokeToken](#oauth2revoketoken)__</td></tr><tr><td>PEP 8</td><td>[revoke](#oauth2revoketoken)</td></tr></table> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
 | <table><tr><td colspan='2'>__[oauth2AccessToken](#oauth2accesstoken)__</td></tr><tr><td>PEP 8</td><td>[token](#oauth2accesstoken)</td></tr></table> | Generate an OAuth2 access token |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### oauth2RevokeToken
 Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan.
@@ -34,8 +41,9 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 ```python
 from falconpy import OAuth2
 
-falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OAuth2(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.revoke(token="string")
@@ -48,8 +56,9 @@ print(response)
 ```python
 from falconpy import OAuth2
 
-falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OAuth2(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.oauth2RevokeToken(token="string")
@@ -62,8 +71,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PAYLOAD = {
@@ -99,8 +109,9 @@ provided when creating an instance of the Service Class.
 ```python
 from falconpy import OAuth2
 
-falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OAuth2(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.token()
@@ -115,8 +126,9 @@ provided when creating an instance of the Service Class.
 ```python
 from falconpy import OAuth2
 
-falcon = OAuth2(client_id="API_CLIENT_ID_HERE",
-                client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = OAuth2(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
                 )
 
 response = falcon.oauth2AccessToken()
@@ -132,8 +144,9 @@ of the Uber class.
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PAYLOAD = {

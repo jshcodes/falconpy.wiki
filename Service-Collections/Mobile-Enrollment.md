@@ -9,6 +9,13 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Gets the registry credentials |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### RequestDeviceEnrollmentV3
 Trigger on-boarding process for a mobile device.
@@ -36,8 +43,9 @@ Trigger on-boarding process for a mobile device.
 ```python
 from falconpy import MobileEnrollment
 
-falcon = MobileEnrollment(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MobileEnrollment(client_id=CLIENT_ID_HERE,
+                          client_secret=CLIENT_SECRET
                           )
 
 emails = "address@somewhere.com,address2@somewhere.com"
@@ -56,8 +64,9 @@ print(response)
 ```python
 from falconpy import MobileEnrollment
 
-falcon = MobileEnrollment(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MobileEnrollment(client_id=CLIENT_ID_HERE,
+                          client_secret=CLIENT_SECRET
                           )
 
 emails = "address@somewhere.com,address2@somewhere.com"
@@ -75,8 +84,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 emails = ["address@somewhere.com", "address2@somewhere.com"]

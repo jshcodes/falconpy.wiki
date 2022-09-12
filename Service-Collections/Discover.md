@@ -20,6 +20,14 @@
 | <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### get_accounts
 Get details on assets by providing one or more IDs.
 
@@ -42,8 +50,9 @@ Get details on assets by providing one or more IDs.
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -58,8 +67,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -91,8 +101,9 @@ Get details on assets by providing one or more IDs.
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -107,8 +118,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -140,8 +152,9 @@ Get details on assets by providing one or more IDs.
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -156,8 +169,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -214,8 +228,9 @@ The following table lists acceptable values for the filter keyword described abo
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.query_accounts(offset=integer,
@@ -232,8 +247,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("query_accounts",
@@ -299,8 +315,9 @@ The following table lists acceptable values for the filter keyword described abo
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.query_hosts(offset=integer,
@@ -317,8 +334,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("query_hosts",
@@ -380,8 +398,9 @@ The following table lists acceptable values for the filter keyword described abo
 ```python
 from falconpy import Discover
 
-falcon = Discover(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.query_logins(offset=integer,
@@ -398,8 +417,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("query_logins",

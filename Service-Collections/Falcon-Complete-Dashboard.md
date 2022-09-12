@@ -25,6 +25,13 @@
 | <table><tr><td colspan='2'>__[QueryIncidentIdsByFilter](#queryincidentidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_incident_ids_by_filter](#queryincidentidsbyfilter)</td></tr></table> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryRemediationsFilter](#queryremediationsfilter)__</td></tr><tr><td>PEP 8</td><td>[query_remediations_filter](#queryremediationsfilter)</td></tr></table> | Retrieve remediation tickets that match the provided filter criteria with scrolling enabled |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregateAllowList
 Retrieve aggregate allowlist ticket values based on the matched filter
@@ -62,8 +69,9 @@ Retrieve aggregate allowlist ticket values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -103,8 +111,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -144,8 +153,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -222,8 +232,9 @@ Retrieve aggregate blocklist ticket values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -263,8 +274,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -304,8 +316,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -382,8 +395,9 @@ Retrieve aggregate detection values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -423,8 +437,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -464,8 +479,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -542,8 +558,9 @@ Retrieve aggregate host/devices count based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -583,8 +600,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -624,8 +642,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -702,8 +721,9 @@ Retrieve aggregate escalation ticket values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -743,8 +763,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -784,8 +805,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -862,8 +884,9 @@ Retrieve aggregate incident values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -903,8 +926,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -944,8 +968,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -1022,8 +1047,9 @@ Retrieve aggregate remediation ticket values based on the matched filter
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -1063,8 +1089,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 date_ranges = [
@@ -1104,8 +1131,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -1172,8 +1200,9 @@ Retrieve allowlist tickets that match the provided filter criteria with scrollin
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_allow_list_filter(limit=integer,
@@ -1190,8 +1219,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryAllowListFilter(limit=integer,
@@ -1208,8 +1238,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryAllowListFilter",
@@ -1248,8 +1279,9 @@ Retrieve block listtickets that match the provided filter criteria with scrollin
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_block_list_filter(limit=integer,
@@ -1266,8 +1298,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryBlockListFilter(limit=integer,
@@ -1284,8 +1317,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryBlockListFilter",
@@ -1324,8 +1358,9 @@ Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolli
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_detection_ids_by_filter(limit=integer,
@@ -1342,8 +1377,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryDetectionIdsByFilter(limit=integer,
@@ -1360,8 +1396,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryDetectionIdsByFilter",
@@ -1400,8 +1437,9 @@ Retrieve device count collection Ids that match the provided FQL filter, criteri
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.get_device_count_collection_queries_by_filter(limit=integer,
@@ -1418,8 +1456,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.GetDeviceCountCollectionQueriesByFilter(limit=integer,
@@ -1436,8 +1475,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetDeviceCountCollectionQueriesByFilter",
@@ -1476,8 +1516,9 @@ Retrieve escalation tickets that match the provided filter criteria with scrolli
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_escalations_filter(limit=integer,
@@ -1494,8 +1535,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryEscalationsFilter(limit=integer,
@@ -1512,8 +1554,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryEscalationsFilter",
@@ -1552,8 +1595,9 @@ Retrieve incidents that match the provided filter criteria with scrolling enable
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_incident_ids_by_filter(limit=integer,
@@ -1570,8 +1614,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryIncidentIdsByFilter(limit=integer,
@@ -1588,8 +1633,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIncidentIdsByFilter",
@@ -1628,8 +1674,9 @@ Retrieve remediation tickets that match the provided filter criteria with scroll
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_remediations_filter(limit=integer,
@@ -1646,8 +1693,9 @@ print(response)
 ```python
 from falconpy import CompleteDashboard
 
-falcon = CompleteDashboard(client_id="API_CLIENT_ID_HERE",
-                           client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = CompleteDashboard(client_id=CLIENT_ID,
+                           client_secret=CLIENT_SECRET
                            )
 
 response = falcon.QueryRemediationsFilter(limit=integer,
@@ -1664,8 +1712,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryRemediationsFilter",

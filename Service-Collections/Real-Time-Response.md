@@ -37,6 +37,13 @@
 | <table><tr><td colspan='2'>__[RTR_DeleteSession](#rtr_deletesession)__</td></tr><tr><td>PEP 8</td><td>[delete_session](#rtr_deletesession)</td></tr></table> | Delete a session. |
 | <table><tr><td colspan='2'>__[RTR_ListAllSessions](#rtr_listallsessions)__</td></tr><tr><td>PEP 8</td><td>[list_all_sessions](#rtr_listallsessions)</td></tr></table> | Get a list of session_ids. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### RTR_AggregateSessions
 Get aggregates on session data.
@@ -72,8 +79,9 @@ Get aggregates on session data.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 date_ranges = [
@@ -114,8 +122,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 date_ranges = [
@@ -155,8 +164,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 date_ranges = [
     {
@@ -259,8 +269,9 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -282,8 +293,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -305,8 +317,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -378,8 +391,9 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -401,8 +415,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -424,8 +439,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -471,8 +487,9 @@ Retrieves the status of the specified batch get command.  Will return successful
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.batch_get_command_status(timeout=integer,
@@ -488,8 +505,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.BatchGetCmdStatus(timeout=integer,
@@ -505,8 +523,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("BatchGetCmdStatus",
@@ -546,8 +565,9 @@ Batch executes a `get` command across hosts to retrieve files. After this call i
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -567,8 +587,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -588,8 +609,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -637,8 +659,9 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -658,8 +681,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -679,8 +703,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 target_hosts = ["ID1", "ID2", "ID3"]
@@ -726,8 +751,9 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 remove_hosts = ["ID1", "ID2", "ID3"]
@@ -746,8 +772,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 remove_hosts = ["ID1", "ID2", "ID3"]
@@ -766,8 +793,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 remove_hosts = ["ID1", "ID2", "ID3"]
@@ -809,8 +837,9 @@ Get status of an executed active-responder command on a single host.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.check_active_responder_command_status(cloud_request_id="string",
@@ -825,8 +854,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_CheckActiveResponderCommandStatus(cloud_request_id="string",
@@ -841,8 +871,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_CheckActiveResponderCommandStatus",
@@ -914,8 +945,9 @@ Execute an active responder command on a single host.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.execute_active_responder_command(base_command="string",
@@ -934,8 +966,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_ExecuteActiveResponderCommand(base_command="string",
@@ -954,8 +987,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -997,8 +1031,9 @@ Get status of an executed command on a single host.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.check_command_status(cloud_request_id="string", sequence_id=integer)
@@ -1011,8 +1046,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_CheckCommandStatus(cloud_request_id="string", sequence_id=integer)
@@ -1025,8 +1061,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_CheckCommandStatus",
@@ -1083,8 +1120,9 @@ Execute a command on a single host.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.execute_command(base_command="string",
@@ -1101,8 +1139,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_ExecuteCommand(base_command="string",
@@ -1119,8 +1158,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1159,8 +1199,9 @@ Get RTR extracted file contents for specified session and sha256.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 save_file = "some_file.7z"
@@ -1177,8 +1218,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 save_file = "some_file.7z"
@@ -1195,8 +1237,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 save_file = "some_file.7z"
@@ -1233,8 +1276,9 @@ Get a list of files for the specified RTR session.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.list_files(session_id="string")
@@ -1247,8 +1291,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_ListFiles(session_id="string")
@@ -1261,8 +1306,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_ListFiles", session_id="string")
@@ -1293,8 +1339,9 @@ Get a list of files for the specified RTR session.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.list_files_v2(session_id="string")
@@ -1307,8 +1354,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_ListFilesV2(session_id="string")
@@ -1321,8 +1369,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_ListFilesV2", session_id="string")
@@ -1353,8 +1402,9 @@ Delete a RTR session file.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.delete_file(session_id="string", ids="string")
@@ -1367,8 +1417,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_DeleteFile(session_id="string", ids="string")
@@ -1381,8 +1432,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_DeleteFile", session_id="string", ids="string")
@@ -1414,8 +1466,9 @@ Delete a RTR session file.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.delete_file_v2(session_id="string", ids="string")
@@ -1428,8 +1481,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_DeleteFileV2(session_id="string", ids="string")
@@ -1442,8 +1496,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_DeleteFileV2", session_id="string", ids="string")
@@ -1473,8 +1528,9 @@ Get queued session metadata by session ID.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
@@ -1489,8 +1545,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
@@ -1505,8 +1562,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1','ID2','ID3']
@@ -1543,8 +1601,9 @@ Delete a queued session command
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.delete_queued_session(session_id="string", cloud_request_id="string")
@@ -1557,8 +1616,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_DeleteQueuedSession(session_id="string", cloud_request_id="string")
@@ -1571,8 +1631,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_DeleteQueuedSession",
@@ -1607,8 +1668,9 @@ Refresh a session timeout on a single host.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.pulse_session(device_id="string",
@@ -1624,8 +1686,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_PulseSession(device_id="string",
@@ -1641,8 +1704,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1678,8 +1742,9 @@ Get session metadata by session id.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
@@ -1694,8 +1759,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also use a list here ['ID1','ID2','ID3']
@@ -1710,8 +1776,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1','ID2','ID3']
@@ -1749,8 +1816,9 @@ Initialize a new session with the RTR cloud.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.init_session(device_id="string",
@@ -1766,8 +1834,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_InitSession(device_id="string",
@@ -1783,8 +1852,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1820,8 +1890,9 @@ Delete a session.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.delete_session(session_id="string")
@@ -1834,8 +1905,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_DeleteSession(session_id="string")
@@ -1848,8 +1920,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_DeleteSession", session_id="string")
@@ -1884,8 +1957,9 @@ Get a list of session_ids.
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.list_all_sessions(offset="string",
@@ -1902,8 +1976,9 @@ print(response)
 ```python
 from falconpy import RealTimeResponse
 
-falcon = RealTimeResponse(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = RealTimeResponse(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.RTR_ListAllSessions(offset="string",
@@ -1920,8 +1995,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RTR_ListAllSessions",

@@ -16,6 +16,13 @@
 | <table><tr><td colspan='2'>__[updateMLExclusionsV1](#updatemlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatemlexclusionsv1)</td></tr></table> | Update the ML exclusions. |
 | <table><tr><td colspan='2'>__[queryMLExclusionsV1](#querymlexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#querymlexclusionsv1)</td></tr></table> | Search for ML exclusions. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### getMLExclusionsV1
 Get a set of ML Exclusions by specifying their IDs
@@ -39,8 +46,9 @@ Get a set of ML Exclusions by specifying their IDs
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -55,8 +63,9 @@ print(response)
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -71,8 +80,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -107,8 +117,9 @@ Create the ML exclusions
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -127,8 +138,9 @@ print(response)
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -147,8 +159,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 group_list = ['ID1', 'ID2', 'ID3']
 exclude_list = ['EX1', 'EX2', 'EX3']
@@ -187,8 +200,9 @@ Delete the ML exclusions by id
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -203,8 +217,9 @@ print(response)
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -219,8 +234,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -255,8 +271,9 @@ Update the ML exclusions
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -274,8 +291,9 @@ print(response)
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -293,8 +311,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -335,8 +354,9 @@ Search for ML exclusions.
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 response = falcon.query_exclusions(filter="string",
@@ -352,8 +372,9 @@ print(response)
 ```python
 from falconpy import MLExclusions
 
-falcon = MLExclusions(client_id="API_CLIENT_ID_HERE",
-                      client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MLExclusions(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
                       )
 
 response = falcon.queryMLExclusionsV1(filter="string",
@@ -369,8 +390,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryMLExclusionsV1",

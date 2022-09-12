@@ -17,6 +17,13 @@
 | <table><tr><td colspan='2'>__[UploadSampleV3](#uploadsamplev3)__</td></tr><tr><td>PEP 8</td><td>[upload_sample](#uploadsamplev3)</td></tr></table> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <table><tr><td colspan='2'>__[DeleteSampleV3](#deletesamplev3)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev3)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetSampleV3
 Retrieves the file associated with the given ID (SHA256)
@@ -41,8 +48,9 @@ Retrieves the file associated with the given ID (SHA256)
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -58,8 +66,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -75,8 +84,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -115,8 +125,9 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 FILENAME = 'test_file.ext'
@@ -136,8 +147,9 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 FILENAME = 'test_file.ext'
@@ -157,8 +169,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 FILENAME = 'test_file.ext'
@@ -197,8 +210,9 @@ Removes a sample, including file, meta and submissions from the collection
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -213,8 +227,9 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SampleUploads(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -229,8 +244,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"

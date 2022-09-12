@@ -20,6 +20,13 @@
 | <table><tr><td colspan='2'>__[queryGroupMembers](#querygroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_group_members](#querygroupmembers)</td></tr></table> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryHostGroups](#queryhostgroups)__</td></tr><tr><td>PEP 8</td><td>[query_host_groups](#queryhostgroups)</td></tr></table> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedGroupMembers
 Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -47,8 +54,9 @@ Search for members of a Host Group in your environment by providing a FQL filter
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_combined_group_members(id="string",
@@ -66,8 +74,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.queryCombinedGroupMembers(id="string",
@@ -85,8 +94,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedGroupMembers",
@@ -125,8 +135,9 @@ Search for Host Groups in your environment by providing a FQL filter and paging 
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_combined_host_groups(filter="string",
@@ -143,8 +154,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.queryCombinedHostGroups(filter="string",
@@ -161,8 +173,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedHostGroups",
@@ -201,8 +214,9 @@ Perform the specified action on the Host Groups specified in the request
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.perform_group_action(action_name="string",
@@ -218,8 +232,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 # Can also be provided using the keyword `filter`
@@ -241,8 +256,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -287,8 +303,9 @@ Retrieve a set of Host Groups by specifying their IDs
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -303,8 +320,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -319,8 +337,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -355,8 +374,9 @@ Create Host Groups by specifying details about the group to create
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.create_host_groups(assignment_rule="string",
@@ -373,8 +393,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.createHostGroups(assignment_rule="string",
@@ -391,8 +412,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -433,8 +455,9 @@ Delete a set of Host Groups by specifying their IDs
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -449,8 +472,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -465,8 +489,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -501,8 +526,9 @@ Update Host Groups by specifying the ID of the group and details to update
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.update_host_groups(assignment_rule="string",
@@ -519,8 +545,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.updateHostGroups(assignment_rule="string",
@@ -537,8 +564,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -583,8 +611,9 @@ Search for members of a Host Group in your environment by providing a FQL filter
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_group_members(id="string",
@@ -602,8 +631,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.queryGroupMembers(id="string",
@@ -621,8 +651,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryGroupMembers",
@@ -661,8 +692,9 @@ Search for Host Groups in your environment by providing a FQL filter and paging 
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_host_groups(filter="string",
@@ -679,8 +711,9 @@ print(response)
 ```python
 from falconpy import HostGroup
 
-falcon = HostGroup(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = HostGroup(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.queryHostGroups(filter="string",
@@ -697,8 +730,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryHostGroups",

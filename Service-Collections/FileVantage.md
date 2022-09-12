@@ -13,6 +13,13 @@
 | <table><tr><td colspan='2'>__[getChanges](#getchanges)__</td></tr><tr><td>PEP8</td><td>[get_changes](#getchanges)</td></tr></table> | Retrieve information on changes. |
 | <table><tr><td colspan='2'>__[queryChanges](#querychanges)__</td></tr><tr><td>PEP8</td><td>[query_changes](#querychanges)</td></tr></table> | Returns one or more change IDs. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### getChanges
 Retrieve information on changes
@@ -36,8 +43,9 @@ Retrieve information on changes
 ```python
 from falconpy import FileVantage
 
-falcon = FileVantage(client_id="API_CLIENT_ID_HERE",
-                     client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -51,8 +59,9 @@ print(response)
 ```python
 from falconpy import FileVantage
 
-falcon = FileVantage(client_id="API_CLIENT_ID_HERE",
-                     client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -66,8 +75,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -102,8 +112,9 @@ Returns one or more change IDs
 ```python
 from falconpy import FileVantage
 
-falcon = FileVantage(client_id="API_CLIENT_ID_HERE",
-                     client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
                      )
 
 response = falcon.query_changes(offset=integer,
@@ -120,8 +131,9 @@ print(response)
 ```python
 from falconpy import FileVantage
 
-falcon = FileVantage(client_id="API_CLIENT_ID_HERE",
-                     client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
                      )
 
 response = falcon.queryChanges(offset=integer,
@@ -138,8 +150,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryChanges", 

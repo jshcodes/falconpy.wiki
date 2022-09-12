@@ -28,6 +28,13 @@
 | <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### QueryIntelActorEntities
 Get info about actors that match provided FQL filters.
@@ -56,8 +63,9 @@ Get info about actors that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_actor_entities(offset=integer,
@@ -76,8 +84,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelActorEntities(offset=integer,
@@ -96,8 +105,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelActorEntities", 
@@ -141,8 +151,9 @@ Get info about indicators that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_indicator_entities(offset=integer,
@@ -161,8 +172,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelIndicatorEntities(offset=integer,
@@ -181,8 +193,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelIndicatorEntities",
@@ -226,8 +239,9 @@ Get info about reports that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_report_entities(offset=integer,
@@ -246,8 +260,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelReportEntities(offset=integer,
@@ -266,8 +281,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelReportEntities",
@@ -305,8 +321,9 @@ Retrieve specific actors using their actor IDs.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -321,8 +338,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -337,8 +355,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -373,8 +392,9 @@ You must use either the `body` or the `ids` keywords in order to use this method
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -389,8 +409,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -405,8 +426,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -443,8 +465,9 @@ The `id` parameter must be passed to the Uber class as part of the parameters di
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.ext"
@@ -458,8 +481,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.ext"
@@ -473,8 +497,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 save_file = "some_file.ext"
@@ -506,8 +531,9 @@ Retrieve specific reports using their report IDs.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -522,8 +548,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -538,8 +565,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -572,8 +600,9 @@ Download earlier rule sets.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.zip"
@@ -587,8 +616,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.zip"
@@ -602,8 +632,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 save_file = "some_file.zip"
@@ -635,8 +666,9 @@ Download the latest rule set.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.zip"
@@ -650,8 +682,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 save_file = "some_file.zip"
@@ -665,8 +698,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 save_file = "some_file.zip"
@@ -697,8 +731,9 @@ Retrieve details for rule sets for the specified ids.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -713,8 +748,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -729,8 +765,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -766,8 +803,9 @@ Get actor IDs that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_actor_ids(offset=integer,
@@ -785,8 +823,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelActorIds(offset=integer,
@@ -804,8 +843,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelActorIds",
@@ -847,8 +887,9 @@ Get indicators IDs that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_indicator_ids(offset=integer,
@@ -867,8 +908,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelIndicatorIds(offset=integer,
@@ -887,8 +929,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelIndicatorIds",
@@ -930,8 +973,9 @@ Get report IDs that match provided FQL filters.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_report_ids(offset=integer,
@@ -949,8 +993,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelReportIds(offset=integer,
@@ -968,8 +1013,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelReportIds",
@@ -1014,8 +1060,9 @@ Search for rule IDs that match provided filter criteria.
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.query_rule_ids(offset=integer,
@@ -1038,8 +1085,9 @@ print(response)
 ```python
 from falconpy import Intel
 
-falcon = Intel(client_id="API_CLIENT_ID_HERE",
-               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
                )
 
 response = falcon.QueryIntelRuleIds(offset=integer,
@@ -1062,8 +1110,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryIntelRuleIds",

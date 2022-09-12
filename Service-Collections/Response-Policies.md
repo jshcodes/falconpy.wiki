@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[queryRTResponsePolicyMembers](#queryrtresponsepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#queryrtresponsepolicymembers)</td></tr></table> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryRTResponsePolicies](#queryrtresponsepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queryrtresponsepolicies)</td></tr></table> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedRTResponsePolicyMembers
 Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -48,8 +55,9 @@ Search for members of a Response policy in your environment by providing a FQL f
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policy_members(id="string",
@@ -67,8 +75,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedRTResponsePolicyMembers(id="string",
@@ -86,8 +95,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedRTResponsePolicyMembers",
@@ -126,8 +136,9 @@ Search for Response Policies in your environment by providing a FQL filter and p
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policies(filter="string",
@@ -144,8 +155,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedRTResponsePolicies(filter="string",
@@ -162,8 +174,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -209,8 +222,9 @@ Perform the specified action on the Response Policies specified in the request
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.perform_policies_action(action_name="string",
@@ -226,8 +240,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 # Can also be provided using the keyword `group_id`
@@ -249,8 +264,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -296,8 +312,9 @@ Sets the precedence of Response Policies based on the order of IDs specified in 
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -312,8 +329,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -328,8 +346,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -366,8 +385,9 @@ Retrieve a set of Response Policies by specifying their IDs
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -382,8 +402,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -398,8 +419,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -435,8 +457,9 @@ Create Response Policies by specifying details about the policy to create
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = {
@@ -459,8 +482,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = {
@@ -483,8 +507,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -531,8 +556,9 @@ Delete a set of Response Policies by specifying their IDs
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -547,8 +573,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -563,8 +590,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -599,8 +627,9 @@ Update Response Policies by specifying the ID of the policy and details to updat
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = {
@@ -622,8 +651,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = {
@@ -645,8 +675,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -696,8 +727,9 @@ Search for members of a Response policy in your environment by providing a FQL f
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policy_members(id="string",
@@ -715,8 +747,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryRTResponsePolicyMembers(id="string",
@@ -734,8 +767,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryRTResponsePolicyMembers", 
@@ -774,8 +808,9 @@ Search for Response Policies in your environment by providing a FQL filter with 
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policies(filter="string",
@@ -792,8 +827,9 @@ print(response)
 ```python
 from falconpy import ResponsePolicies
 
-falcon = ResponsePolicies(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ResponsePolicies(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryRTResponsePolicies(filter="string",
@@ -810,8 +846,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryRTResponsePolicies",

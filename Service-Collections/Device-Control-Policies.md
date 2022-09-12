@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[queryDeviceControlPolicyMembers](#querydevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querydevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryDeviceControlPolicies](#querydevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querydevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -48,8 +55,9 @@ Search for members of a Device Control Policy in your environment by providing a
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.query_combined_policy_members(id="string",
@@ -67,8 +75,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.queryCombinedDeviceControlPolicyMembers(id="string",
@@ -86,8 +95,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedDeviceControlPolicyMembers",
@@ -126,8 +136,9 @@ Search for Device Control Policies in your environment by providing a FQL filter
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.query_combined_policies(filter="string",
@@ -144,8 +155,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.queryCombinedDeviceControlPolicies(filter="string",
@@ -162,8 +174,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedDeviceControlPolicies",
@@ -202,8 +215,9 @@ Perform the specified action on the Device Control Policies specified in the req
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.perform_action(action_name="string",
@@ -219,8 +233,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 act_params = [{
@@ -241,8 +256,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 act_params = [{
@@ -288,8 +304,9 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -304,8 +321,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -320,8 +338,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -358,8 +377,9 @@ Retrieve a set of Device Control Policies by specifying their IDs
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -374,8 +394,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -390,8 +411,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -427,8 +449,9 @@ Create Device Control Policies by specifying details about the policy to create
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 dc_settings = {
@@ -474,8 +497,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 dc_settings = {
@@ -522,8 +546,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -591,8 +616,9 @@ Delete a set of Device Control Policies by specifying their IDs
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -607,8 +633,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -623,8 +650,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -659,8 +687,9 @@ Update Device Control Policies by specifying the ID of the policy and details to
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.update_policies(description="string",
@@ -677,8 +706,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.updateDeviceControlPolicies(description="string",
@@ -695,8 +725,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -768,8 +799,9 @@ Search for members of a Device Control Policy in your environment by providing a
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.query_policy_members(id="string",
@@ -787,8 +819,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.queryDeviceControlPolicyMembers(id="string",
@@ -806,8 +839,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryDeviceControlPolicyMembers",
@@ -846,8 +880,9 @@ Search for Device Control Policies in your environment by providing a FQL filter
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.query_policies(filter="string",
@@ -864,8 +899,9 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
-falcon = DeviceControlPolicies(client_id="API_CLIENT_ID_HERE",
-                               client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
                                )
 
 response = falcon.queryDeviceControlPolicies(filter="string",
@@ -882,8 +918,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryDeviceControlPolicies",

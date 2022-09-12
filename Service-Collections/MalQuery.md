@@ -23,6 +23,13 @@
 | <table><tr><td colspan='2'>__[PostMalQueryExactSearchV1](#postmalqueryexactsearchv1)__</td></tr><tr><td>PEP 8</td><td>[exact_search](#postmalqueryexactsearchv1)</td></tr></table> | Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint |
 | <table><tr><td colspan='2'>__[PostMalQueryHuntV1](#postmalqueryhuntv1)__</td></tr><tr><td>PEP 8</td><td>[hunt](#postmalqueryhuntv1)</td></tr></table> | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetMalQueryQuotasV1
 Get information about search and download quotas in your environment
@@ -43,8 +50,9 @@ No keywords are arguments are accepted.
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.get_quotas()
@@ -57,8 +65,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.GetMalQueryQuotasV1()
@@ -71,8 +80,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetMalQueryQuotasV1")
@@ -105,8 +115,9 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 pattern = [{
@@ -129,8 +140,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 pattern = [{
@@ -153,8 +165,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 pattern = [{
@@ -199,8 +212,9 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -216,8 +230,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -233,8 +248,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -267,8 +283,9 @@ Retrieve indexed files metadata by their hash
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -283,8 +300,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -299,8 +317,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -332,8 +351,9 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.get_request(ids="string")
@@ -346,8 +366,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 response = falcon.GetMalQueryRequestV1(ids="string")
@@ -360,8 +381,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetMalQueryRequestV1", ids="string")
@@ -391,8 +413,9 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -408,8 +431,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -425,8 +449,9 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -460,8 +485,9 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -476,8 +502,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -492,8 +519,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -537,8 +565,9 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 filter_types = ["string", "string"]
@@ -567,8 +596,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 filter_types = ["string", "string"]
@@ -597,8 +627,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 filter_types = ["string", "string"]
@@ -657,8 +688,9 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 filter_types = ["string", "string"]
@@ -682,8 +714,9 @@ print(response)
 ```python
 from falconpy import MalQuery
 
-falcon = MalQuery(client_id="API_CLIENT_ID_HERE",
-                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = MalQuery(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
                   )
 
 filter_types = ["string", "string"]
@@ -707,8 +740,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 filter_types = ["string", "string"]

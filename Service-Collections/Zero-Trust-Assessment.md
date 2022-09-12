@@ -13,6 +13,13 @@
 | <table><tr><td colspan='2'>__[getAssessmentV1](#getassessmentv1)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getassessmentv1)</td></tr></table> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
 | <table><tr><td colspan='2'>__[getComplianceV1](#getcompliancev1)__</td></tr><tr><td>PEP 8</td><td>[get_compliance](#getcompliancev1)</td></tr></table> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### getAssessmentV1
 Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID).
@@ -37,8 +44,9 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 ```python
 from falconpy import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
-                             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
+                             client_secret=CLIENT_SECRET
                              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -53,8 +61,9 @@ print(response)
 ```python
 from falconpy import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
-                             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
+                             client_secret=CLIENT_SECRET
                              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -69,8 +78,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -100,8 +110,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
-                             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
+                             client_secret=CLIENT_SECRET
                              )
 
 response = falcon.get_compliance()
@@ -114,8 +125,9 @@ print(response)
 ```python
 from falconpy import ZeroTrustAssessment
 
-falcon = ZeroTrustAssessment(client_id="API_CLIENT_ID_HERE",
-                             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
+                             client_secret=CLIENT_SECRET
                              )
 
 response = falcon.getComplianceV1()
@@ -128,8 +140,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("getComplianceV1")

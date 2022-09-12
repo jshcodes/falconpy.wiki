@@ -14,6 +14,13 @@
 | <table><tr><td colspan='2'>__[getEvaluationLogic](#getevaluationlogic)__</td></tr><tr><td>PEP8</td><td>[get_evaluation_logic](#getevaluationlogic)</td></tr></table> | Get details on evaluation logic items by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[queryEvaluationLogic](#queryevaluationlogic)__</td></tr><tr><td>PEP8</td><td>[query_evaluation_logic](#queryevaluationlogic)</td></tr></table> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### combinedQueryEvaluationLogic
 Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic entities which match the filter criteria.
@@ -40,8 +47,9 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 ```python
 from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.query_evaluation_logic_combined(after="string",
@@ -57,8 +65,9 @@ print(response)
 ```python
 from falconpy import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.combinedQueryEvaluationLogic(after="string",
@@ -74,8 +83,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("combinedQueryEvaluationLogic",
@@ -109,8 +119,9 @@ Get details on evaluation logic items by providing one or more IDs.
 ```python
 from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -124,8 +135,9 @@ print(response)
 ```python
 from falconpy import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -139,8 +151,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -174,8 +187,9 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 ```python
 from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.query_evaluation_logic(after="string",
@@ -191,8 +205,9 @@ print(response)
 ```python
 from falconpy import SpotlightEvaluationLogic
 
-falcon = SpotlightEvaluationLogic(client_id="API_CLIENT_ID_HERE",
-                                  client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
                                   )
 
 response = falcon.queryEvaluationLogic(after="string",
@@ -208,8 +223,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryEvaluationLogic",

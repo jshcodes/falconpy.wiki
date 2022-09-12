@@ -40,6 +40,13 @@
 | <table><tr><td colspan='2'>__[queryUserGroupMembers](#queryusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_user_group_members](#queryusergroupmembers)</td></tr></table> | Query User Group member by User UUID. |
 | <table><tr><td colspan='2'>__[queryUserGroups](#queryusergroups)__</td></tr><tr><td>PEP 8</td><td>[query_user_groups](#queryusergroups)</td></tr></table> | Query User Groups. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### getChildren
 Get link to child customer by child CID(s)
@@ -64,8 +71,9 @@ Get link to child customer by child CID(s)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -80,8 +88,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -96,8 +105,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -130,8 +140,9 @@ Get CID Group members by CID Group IDs.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -146,8 +157,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -162,8 +174,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -197,8 +210,9 @@ Add new CID Group member.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
@@ -213,8 +227,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
@@ -229,8 +244,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['CID1', 'CID2', 'CID3']
@@ -273,8 +289,9 @@ Delete CID Group members entry.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
@@ -289,8 +306,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
@@ -304,8 +322,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
@@ -347,8 +366,9 @@ Get CID Group(s) by ID(s).
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -363,8 +383,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -379,8 +400,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -416,8 +438,9 @@ Create new CID Group(s). Maximum 500 CID Group(s) allowed.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.create_cid_groups(cid_group_id="string",
@@ -434,8 +457,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.createCIDGroups(cid_group_id="string",
@@ -452,8 +476,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -495,8 +520,9 @@ Delete CID Group(s) by ID(s).
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -511,8 +537,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -527,8 +554,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -564,8 +592,9 @@ Update existing CID Group(s). CID Group ID is expected for each CID Group defini
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.update_cid_groups(cid_group_id="string",
@@ -582,8 +611,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.updateCIDGroups(cid_group_id="string",
@@ -600,8 +630,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -643,8 +674,9 @@ Get MSSP Role assignment(s). MSSP Role assignment is of the format: <user_group_
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -659,8 +691,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -675,8 +708,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -712,8 +746,9 @@ Assign new MSSP Role(s) between User Group and CID Group. It does not revoke exi
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -732,8 +767,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -752,8 +788,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -800,8 +837,9 @@ Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID a
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -820,8 +858,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -840,8 +879,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -885,8 +925,9 @@ Get User Group members by User Group ID(s).
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -901,8 +942,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -917,8 +959,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -952,8 +995,9 @@ Add new User Group member. Maximum 500 members allowed per User Group.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -968,8 +1012,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -984,8 +1029,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1028,8 +1074,9 @@ Delete User Group members entry.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1044,8 +1091,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1060,8 +1108,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1103,8 +1152,9 @@ Get User Group by ID(s).
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1119,8 +1169,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1135,8 +1186,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1172,8 +1224,9 @@ Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.create_user_groups(user_group_id="string",
@@ -1190,8 +1243,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.createUserGroups(user_group_id="string",
@@ -1208,8 +1262,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1251,8 +1306,9 @@ Delete User Group(s) by ID(s).
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1267,8 +1323,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1283,8 +1340,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1320,8 +1378,9 @@ Update existing User Group(s). User Group ID is expected for each User Group def
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.update_user_groups(user_group_id="string",
@@ -1338,8 +1397,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.updateUserGroups(user_group_id="string",
@@ -1356,8 +1416,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1401,8 +1462,9 @@ Query for customers linked as children
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_children(sort="string",
@@ -1418,8 +1480,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryChildren(sort="string",
@@ -1435,8 +1498,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryChildren",
@@ -1474,8 +1538,9 @@ Query a CID Groups members by associated CID.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_cid_group_members(cid="string",
@@ -1492,8 +1557,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryCIDGroupMembers(cid="string",
@@ -1510,8 +1576,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCIDGroupMembers",
@@ -1550,8 +1617,9 @@ Query CID Groups.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_cid_groups(name="string",
@@ -1568,8 +1636,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryCIDGroups(name="string",
@@ -1586,8 +1655,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCIDGroups",
@@ -1628,8 +1698,9 @@ Query MSSP Role assignment. At least one of CID Group ID or User Group ID should
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_roles(user_group_id="string",
@@ -1648,8 +1719,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryRoles(user_group_id="string",
@@ -1668,8 +1740,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryRoles",
@@ -1710,8 +1783,9 @@ Query User Group member by User UUID.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_user_group_members(user_uuid="string",
@@ -1728,8 +1802,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryUserGroupMembers(user_uuid="string",
@@ -1746,8 +1821,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryUserGroupMembers",
@@ -1786,8 +1862,9 @@ Query User Groups.
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.query_user_groups(name="string",
@@ -1804,8 +1881,9 @@ print(response)
 ```python
 from falconpy import FlightControl
 
-falcon = FlightControl(client_id="API_CLIENT_ID_HERE",
-                       client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
                        )
 
 response = falcon.queryUserGroups(name="string",
@@ -1822,8 +1900,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryUserGroups",

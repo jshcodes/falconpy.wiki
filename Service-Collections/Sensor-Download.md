@@ -19,6 +19,13 @@
 | <table><tr><td colspan='2'>__[GetSensorInstallersCCIDByQuery](#getsensorinstallersccidbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_installer_ccid](#getsensorinstallersccidbyquery)</td></tr></table> | Get CCID to use with sensor installers |
 | <table><tr><td colspan='2'>__[GetSensorInstallersByQuery](#getsensorinstallersbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_installers_by_query](#getsensorinstallersbyquery)</td></tr></table> | Get sensor installer IDs by provided query |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetCombinedSensorInstallersByQuery
 Get sensor installer details by provided query
@@ -47,8 +54,9 @@ Get sensor installer details by provided query
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_combined_sensor_installers_by_query(offset=integer,
@@ -65,8 +73,9 @@ print(response)
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetCombinedSensorInstallersByQuery(offset=integer,
@@ -83,8 +92,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetCombinedSensorInstallersByQuery",
@@ -122,8 +132,9 @@ Download sensor installer by SHA256 ID
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 # Also ask the service class to go ahead and download the file for us
@@ -139,8 +150,9 @@ print(response)
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 # Also ask the service class to go ahead and download the file for us
@@ -156,8 +168,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 filename = "cs_installer.exe"
@@ -191,8 +204,9 @@ Get sensor installer details by provided SHA256 IDs
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -207,8 +221,9 @@ print(response)
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -223,8 +238,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -254,8 +270,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_sensor_installer_ccid()
@@ -268,8 +285,9 @@ print(response)
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetSensorInstallersCCIDByQuery()
@@ -282,8 +300,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetSensorInstallersCCIDByQuery")
@@ -319,8 +338,9 @@ Get sensor installer IDs by provided query
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_sensor_installers_by_query(offset=integer,
@@ -337,8 +357,9 @@ print(response)
 ```python
 from falconpy import SensorDownload
 
-falcon = SensorDownload(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorDownload(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetSensorInstallersByQuery(offset=integer,
@@ -355,8 +376,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetSensorInstallersByQuery",

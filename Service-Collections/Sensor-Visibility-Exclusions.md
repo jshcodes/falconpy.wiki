@@ -16,6 +16,13 @@
 | <table><tr><td colspan='2'>__[updateSensorVisibilityExclusionsV1](#updatesensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#updatesensorvisibilityexclusionsv1)</td></tr></table> | Update a sensor visibility exclusion. |
 | <table><tr><td colspan='2'>__[querySensorVisibilityExclusionsV1](#querysensorvisibilityexclusionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_exclusions](#querysensorvisibilityexclusionsv1)</td></tr></table> | Search for sensor visibility exclusions. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### getSensorVisibilityExclusionsV1
 Get a set of Sensor Visibility Exclusions by specifying their IDs
@@ -39,8 +46,9 @@ Get a set of Sensor Visibility Exclusions by specifying their IDs
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -55,8 +63,9 @@ print(response)
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -71,8 +80,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -106,8 +116,9 @@ Create the sensor visibility exclusions
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 group_list = ['ID1', 'ID2', 'ID3']
 
@@ -124,8 +135,9 @@ print(response)
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -143,8 +155,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -185,8 +198,9 @@ Delete the sensor visibility exclusions by id
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -201,8 +215,9 @@ print(response)
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -217,8 +232,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -257,8 +273,9 @@ Update the sensor visibility exclusions
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -276,8 +293,9 @@ print(response)
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -295,8 +313,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 group_list = ['ID1', 'ID2', 'ID3']
@@ -337,8 +356,9 @@ Search for sensor visibility exclusions.
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 response = falcon.query_exclusions(filter="string",
@@ -355,8 +375,9 @@ print(response)
 ```python
 from falconpy import SensorVisibilityExclusions
 
-falcon = SensorVisibilityExclusions(client_id="API_CLIENT_ID_HERE",
-                                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = SensorVisibilityExclusions(client_id=CLIENT_ID,
+                                    client_secret=CLIENT_SECRET
                                     )
 
 response = falcon.querySensorVisibilityExclusionsV1(filter="string",
@@ -373,8 +394,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("querySensorVisibilityExclusionsV1",

@@ -18,6 +18,13 @@
 | <table><tr><td colspan='2'>__[ScanSamples](#scansamples)__</td></tr><tr><td>PEP 8</td><td>[scan_samples](#scansamples)</td></tr></table> | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <table><tr><td colspan='2'>__[QuerySubmissionsMixin0](#querysubmissionsmixin0)__</td></tr><tr><td>PEP 8</td><td>[query_submissions](#querysubmissionsmixin0)</td></tr></table> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetScansAggregates
 Get scans aggregations as specified via json in request body.
@@ -55,8 +62,9 @@ Get scans aggregations as specified via json in request body.
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 date_ranges = [
@@ -96,8 +104,9 @@ print(response)
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 date_ranges = [
@@ -137,8 +146,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 date_ranges = [
@@ -198,8 +208,9 @@ Check the status of a volume scan. Time required for analysis increases with the
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -214,8 +225,9 @@ print(response)
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -230,8 +242,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -263,8 +276,9 @@ Submit a volume of files for ml scanning. Time required for analysis increases w
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 sample_list = "SHA1,SHA2,SHA3"  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
@@ -279,8 +293,9 @@ print(response)
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 sample_list = "SHA1,SHA2,SHA3"  # Can also pass a list here: ['SHA1', 'SHA2', 'SHA3']
@@ -295,8 +310,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 sample_list = ['SHA1', 'SHA2', 'SHA3']
@@ -335,8 +351,9 @@ Find IDs for submitted scans by providing a FQL filter and paging details. Retur
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.query_submissions(filter="string",
@@ -353,8 +370,9 @@ print(response)
 ```python
 from falconpy import QuickScan
 
-falcon = QuickScan(client_id="API_CLIENT_ID_HERE",
-                   client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = QuickScan(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
                    )
 
 response = falcon.QuerySubmissionsMixin0(filter="string",
@@ -371,8 +389,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QuerySubmissionsMixin0",

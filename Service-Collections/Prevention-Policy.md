@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[queryPreventionPolicyMembers](#querypreventionpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querypreventionpolicymembers)</td></tr></table> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryPreventionPolicies](#querypreventionpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querypreventionpolicies)</td></tr></table> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedPreventionPolicyMembers
 Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -48,8 +55,9 @@ Search for members of a Prevention Policy in your environment by providing a FQL
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policy_members(id="string",
@@ -67,8 +75,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedPreventionPolicyMembers(id="string",
@@ -86,8 +95,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedPreventionPolicyMembers",
@@ -126,8 +136,9 @@ Search for Prevention Policies in your environment by providing a FQL filter and
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_combined_policies(filter="string",
@@ -144,8 +155,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryCombinedPreventionPolicies(filter="string",
@@ -162,8 +174,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryCombinedPreventionPolicies",
@@ -202,8 +215,9 @@ Perform the specified action on the Prevention Policies specified in the request
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.perform_policies_action(action_name="string",
@@ -219,8 +233,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 # Can also be provided as the keyword `group_id`
@@ -243,8 +258,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 PARAMS = {
@@ -290,8 +306,9 @@ Sets the precedence of Prevention Policies based on the order of IDs specified i
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -306,8 +323,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -322,8 +340,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -360,8 +379,9 @@ Retrieve a set of Prevention Policies by specifying their IDs
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -376,8 +396,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -392,8 +413,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -430,8 +452,9 @@ Create Prevention Policies by specifying details about the policy to create
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = [{
@@ -454,8 +477,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = [{
@@ -478,8 +502,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -526,8 +551,9 @@ Delete a set of Prevention Policies by specifying their IDs
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -542,8 +568,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -558,8 +585,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -594,8 +622,9 @@ Update Prevention Policies by specifying the ID of the policy and details to upd
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = [{
@@ -617,8 +646,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 policy_settings = [{
@@ -640,8 +670,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -690,8 +721,9 @@ Search for members of a Prevention Policy in your environment by providing a FQL
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policy_members(id="string",
@@ -709,8 +741,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryPreventionPolicyMembers(id="string",
@@ -728,8 +761,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryPreventionPolicyMembers",
@@ -768,8 +802,9 @@ Search for Prevention Policies in your environment by providing a FQL filter and
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.query_policies(filter="string",
@@ -786,8 +821,9 @@ print(response)
 ```python
 from falconpy import PreventionPolicy
 
-falcon = PreventionPolicy(client_id="API_CLIENT_ID_HERE",
-                          client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = PreventionPolicy(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
                           )
 
 response = falcon.queryPreventionPolicies(filter="string",
@@ -804,8 +840,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryPreventionPolicies",

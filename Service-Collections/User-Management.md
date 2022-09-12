@@ -36,6 +36,13 @@
 | <table><tr><td colspan='2'>__[RetrieveUserUUIDsByCID](#retrieveuseruuidsbycid)__</td></tr><tr><td>PEP 8</td><td>[retrieve_user_uuids_by_cid](#retrieveuseruuidsbycid)</td></tr></table> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to [RetrieveUser](#retrieveuser). |
 | <table><tr><td colspan='2'>__[RetrieveUserUUID](#retrieveuseruuid)__</td></tr><tr><td>PEP 8</td><td>[retrieve_user_uuid](#retrieveuseruuid)</td></tr></table> | Get a user's ID by providing a username (usually an email address) |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetRoles
 Get info about a role
@@ -60,8 +67,9 @@ Get info about a role
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -76,8 +84,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -92,8 +101,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -132,8 +142,9 @@ Get User Grant(s). This operation lists both direct as well as flight control gr
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_user_grants(cid="string",
@@ -152,8 +163,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.combinedUserRolesV1(cid="string",
@@ -172,8 +184,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("combinedUserRolesV1",
@@ -212,8 +225,9 @@ Show role IDs for all roles available in your customer account. Supports Flight 
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.query_roles(cid="string",
@@ -227,8 +241,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.queriesRolesV1(cid="string",
@@ -242,8 +257,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queriesRolesV1",
@@ -279,8 +295,9 @@ List user IDs for all users in your customer account.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.query_users(filter="string",
@@ -296,8 +313,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.queryUserV1(filter="string",
@@ -313,8 +331,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("queryUserV1",
@@ -350,8 +369,9 @@ Get information about a role, supports Flight Control.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -366,8 +386,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -382,8 +403,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -419,8 +441,9 @@ Apply actions to one or more users.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -438,8 +461,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -456,8 +480,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -504,8 +529,9 @@ Grant or Revoke one or more role(s) to a user against a CID.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -524,8 +550,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -543,8 +570,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -587,8 +615,9 @@ Assign one or more roles to a user
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -603,8 +632,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -619,8 +649,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -658,8 +689,9 @@ Revoke one or more roles from a user
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -674,8 +706,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -690,8 +723,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -721,8 +755,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_available_role_ids()
@@ -735,8 +770,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetAvailableRoleIds()
@@ -749,8 +785,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetAvailableRoleIds")
@@ -781,8 +818,9 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.get_user_role_ids(user_uuid="string")
@@ -795,8 +833,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.GetUserRoleIds(user_uuid="string")
@@ -809,8 +848,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("GetUserRoleIds", user_uuid="string")
@@ -841,8 +881,9 @@ Get info about a user
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -857,8 +898,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -873,8 +915,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -907,8 +950,9 @@ Get info about users including their name, UID and CID by providing user UUIDs.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -923,8 +967,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -939,8 +984,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = ['ID1', 'ID2', 'ID3']
@@ -980,8 +1026,9 @@ Create a new user. After creating a user, assign one or more roles with [GrantUs
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.create_user(first_name="string",
@@ -997,8 +1044,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.CreateUser(first_name="string",
@@ -1014,8 +1062,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1056,8 +1105,9 @@ Create a new user. Supports Flight Control. After creating a user, assign one or
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.create_user_mssp(first_name="string",
@@ -1072,8 +1122,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.createUserV1(first_name="string",
@@ -1088,8 +1139,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1126,8 +1178,9 @@ Delete a user permanently
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.delete_user(user_uuid="string")
@@ -1140,8 +1193,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.DeleteUser(user_uuid="string")
@@ -1154,8 +1208,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DeleteUser", user_uuid="string")
@@ -1186,8 +1241,9 @@ Delete a user permanently. Supports Flight Control.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.delete_user_mssp(user_uuid="string")
@@ -1200,8 +1256,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.deleteUserV1(user_uuid="string")
@@ -1214,8 +1271,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("deleteUserV1", user_uuid="string")
@@ -1249,8 +1307,9 @@ Modify an existing user's first or last name
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.update_user(user_uuid="string",
@@ -1265,8 +1324,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.UpdateUser(user_uuid="string",
@@ -1281,8 +1341,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1320,8 +1381,9 @@ Modify an existing user's first or last name. Supports Flight Control.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.update_user_mssp(user_uuid="string",
@@ -1337,8 +1399,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.updateUserV1(user_uuid="string",
@@ -1354,8 +1417,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 BODY = {
@@ -1387,8 +1451,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.retrieve_emails_by_cid()
@@ -1401,8 +1466,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.RetrieveEmailsByCID()
@@ -1415,8 +1481,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RetrieveEmailsByCID")
@@ -1444,8 +1511,9 @@ No keywords or arguments accepted.
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.retrieve_user_uuids_by_cid()
@@ -1458,8 +1526,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 response = falcon.RetrieveUserUUIDsByCID()
@@ -1472,8 +1541,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("RetrieveUserUUIDsByCID")
@@ -1504,8 +1574,9 @@ Get a user's ID by providing a username (usually an email address)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -1519,8 +1590,9 @@ print(response)
 ```python
 from falconpy import UserManagement
 
-falcon = UserManagement(client_id="API_CLIENT_ID_HERE",
-                        client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
                         )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -1535,8 +1607,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']

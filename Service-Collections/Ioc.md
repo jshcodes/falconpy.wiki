@@ -24,6 +24,13 @@
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
 | <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP 8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### indicator_combined_v1
 Get Combined for Indicators.
@@ -53,8 +60,9 @@ Get Combined for Indicators.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.indicator_combined(filter="string",
@@ -73,8 +81,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.indicator_combined_v1(filter="string",
@@ -93,8 +102,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("indicator_combined_v1",
@@ -132,8 +142,9 @@ Get Indicators by ids.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -148,8 +159,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -164,8 +176,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -215,8 +228,9 @@ Create Indicators.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 host_group_list = 'HG1,HG2,HG3'  # Can also pass a list here: ['HG1', 'HG2', 'HG3']
@@ -250,8 +264,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 host_group_list = 'HG1,HG2,HG3'  # Can also pass a list here: ['HG1', 'HG2', 'HG3']
@@ -285,8 +300,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 host_group_list = ['HG1', 'HG2', 'HG3']
@@ -351,8 +367,9 @@ Delete Indicators by ids or a filter.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -367,8 +384,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -383,8 +401,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -441,8 +460,9 @@ Update Indicators.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 host_group_list = 'HG1,HG2,HG3'  # Can also pass a list here: ['HG1', 'HG2', 'HG3']
@@ -477,8 +497,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 host_group_list = 'HG1,HG2,HG3'  # Can also pass a list here: ['HG1', 'HG2', 'HG3']
@@ -513,8 +534,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 host_group_list = ['HG1', 'HG2', 'HG3']
@@ -594,8 +616,9 @@ Search for Indicators.
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.indicator_search(filter="string",
@@ -613,8 +636,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.indicator_search_v1(filter="string",
@@ -632,8 +656,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("indicator_search_v1",
@@ -671,8 +696,9 @@ Number of hosts in your customer account that have observed a given custom IOC
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.devices_count(type="string", value="string")
@@ -685,8 +711,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.DevicesCount(type="string", value="string")
@@ -699,8 +726,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DevicesCount", type="string", value="string")
@@ -734,8 +762,9 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.devices_ran_on(type="string",
@@ -752,8 +781,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.DevicesRanOn(type="string",
@@ -770,8 +800,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("DevicesRanOn",
@@ -811,8 +842,9 @@ Search for processes associated with a custom IOC
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.processes_ran_on(type="string",
@@ -830,8 +862,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 response = falcon.ProcessesRanOn(type="string",
@@ -849,8 +882,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("ProcessesRanOn",
@@ -886,8 +920,9 @@ For the provided ProcessID retrieve the process details
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -902,8 +937,9 @@ print(response)
 ```python
 from falconpy import IOC
 
-falcon = IOC(client_id="API_CLIENT_ID_HERE",
-             client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
              )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -918,8 +954,9 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
