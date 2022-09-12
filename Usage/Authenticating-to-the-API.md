@@ -13,7 +13,7 @@ FalconPy is designed to make authentication and token management easy and suppor
 * [Object Authentication](#object-authentication)
 * [Legacy Authentication](#legacy-authentication)
 
-> :bangbang: **WARNING** :bangbang:
+> **WARNING**
 >
 > `client_id`, `client_secret` and `member_cid` are input variables that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (All values are ingested as strings.)
 >
