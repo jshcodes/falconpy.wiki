@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Authenticating to the API
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.2-19F?logo=gitbook&logoColor=white)
 
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
@@ -203,6 +203,24 @@ rtr_admin = RealTimeResponseAdmin(auth_object=rtr.auth_object)
 
 # And make use of our second class
 print(rtr_admin.list_scripts())
+```
+
+#### Easy Object Authentication
+Starting in [v1.2.2](https://github.com/CrowdStrike/falconpy/releases/tag/v1.2.2), you no longer need to specify the `auth_object` attribute of the Service Class instance you are using to share authentication.
+
+```python
+from falconpy import Hosts, HostGroup
+
+# We authenticate to our first Service Class using our preferred method (Direct / Credential)
+hosts = Hosts(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+# Then we can pass this newly created object
+host_group = HostGroup(auth_object=hosts)
+
+# And make use of our second class
+print(host_group.query_combined_host_groups())
 ```
 
 ## Legacy Authentication
