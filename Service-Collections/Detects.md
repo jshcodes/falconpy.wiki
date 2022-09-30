@@ -470,14 +470,6 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-PARAMS = {
-    "offset": integer,
-    "limit": integer,
-    "sort": "string",
-    "filter": "string",
-    "q": "string"
-}
-
 response = falcon.command("QueryDetects",
                           offset=integer,
                           limit=integer,
