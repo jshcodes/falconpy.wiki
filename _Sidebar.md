@@ -63,6 +63,7 @@
     + [Sensor Visibility Exclusions](Sensor-Visibility-Exclusions)
     + [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic)
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
+    + [Tailored Intelligence](Tailored-Intelligence)
     + [User Management](User-Management)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __Documentation Support__
