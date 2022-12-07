@@ -16,7 +16,7 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
 | [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`. |
 | [`renew_window`](#renew-window) | Integer | Amount of buffer time allotted before token expiration where a token is refreshed automatically.<BR/><BR/>Minimum: __120 seconds__<BR/>Maximum: __1,200 seconds__<BR/>Default: __120__ |
-| [`ext_headers`](#extended-headers) | String | Extended headers that are pre-pended to the default headers dictionary for the newly created Service Class.<BR/><BR/>**Service Classes only** |
+| [`ext_headers`](#extended-headers) | String | Extended headers that are prepended to the default headers dictionary for the newly created Service Class.<BR/><BR/>**Service Classes only** |
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.

@@ -1,0 +1,379 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+
+# Using the Tailored Intelligence service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page%20Updated-1.2.5-19F?logo=gitbook&logoColor=white)
+
+## Table of Contents
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[GetEventsBody](#geteventsbody)__</td></tr><tr><td>PEP8</td><td>[get_event_body](#geteventsbody)</td></tr></table> | Get event body for the provided event ID |
+| <table><tr><td colspan='2'>__[GetEventsEntities](#geteventsentities)__</td></tr><tr><td>PEP8</td><td>[get_event_entities](#geteventsentities)</td></tr></table> | Get events entities for specified ids. |
+| <table><tr><td colspan='2'>__[QueryEvents](#queryevents)__</td></tr><tr><td>PEP8</td><td>[query_events](#queryevents)</td></tr></table> | Get events ids that match the provided filter criteria. |
+| <table><tr><td colspan='2'>__[GetRulesEntities](#getrulesentities)__</td></tr><tr><td>PEP8</td><td>[get_rule_entities](#getrulesentities)</td></tr></table> | Get rules entities for specified ids. |
+| <table><tr><td colspan='2'>__[QueryRules](#queryrules)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queryrules)</td></tr></table> | Get rules ids that match the provided filter criteria. |
+
+
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
+### GetEventsBody
+Get event body for the provided event ID.
+
+#### PEP8 method name
+*get_event_body*
+
+#### Content-Type
+- Produces: _application/octet-stream_
+
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Return the event body for event ID. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+save_file = "some_file.ext"
+
+response = falcon.get_event_body(id="string")
+open(save_file, 'wb').write(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+save_file = "some_file.ext"
+
+response = falcon.GetEventsBody(id="string")
+open(save_file, 'wb').write(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+save_file = "some_file.ext"
+
+response = falcon.command("GetEventsBody", id="string")
+open(save_file, 'wb').write(response)
+```
+
+### GetEventsEntities
+Get events entities for specified ids.
+
+#### PEP8 method name
+*get_event_entities*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Return the event entities for specified ID. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required when using the `ids` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_event_entities(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetEventsEntities(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetEventsEntities", ids=id_list)
+print(response)
+
+```
+
+### QueryEvents
+Get events ids that match the provided filter criteria.
+
+#### PEP8 method name
+*query_events*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | FQL query specifying the filter parameters. Wildcard character '*' means to not filter on anything. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of IDs to return in this response. Use with the `offset` parameter to manage pagination of results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return IDs. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Match phrase_prefix query criteria |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort results using a FQL formatted string. <ul>Available options:<li>`source_type`</li><li>`created_date`</li><li>`updated_date`</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+response = falcon.query_events(offset="string",
+                               limit=integer,
+                               sort="string",
+                               filter="string",
+                               q="string"
+                               )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+response = falcon.QueryEvents(offset="string",
+                              limit=integer,
+                              sort="string",
+                              filter="string",
+                              q="string"
+                              )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("QueryEvents",
+                          offset="string",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
+print(response)
+
+```
+
+### GetRulesEntities
+Get rules entities for specified ids.
+
+#### PEP8 method name
+*get_rule_entities*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Return the rule entities for specified ID. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required when using the `ids` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_rule_entities(ids=id_list)
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetRulesEntities(ids=id_list)
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetRulesEntities", ids=id_list)
+print(response)
+
+```
+
+### QueryRules
+Get rules ids that match the provided filter criteria.
+
+#### PEP8 method name
+*query_rules*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | FQL query specifying the filter parameters. Wildcard character '*' means to not filter on anything. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of IDs to return in this response. Use with the `offset` parameter to manage pagination of results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return IDs. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="150"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Match phrase_prefix query criteria |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort results using a FQL formatted string. <ul>Available options:<li>`name`</li><li>`value`</li><li>`rule_type`</li><li>`customer_id`</li><li>`created_date`</li><li>`updated_date`</li></ul> |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+response = falcon.query_rules(offset="string",
+                              limit=integer,
+                              sort="string",
+                              filter="string",
+                              q="string"
+                              )
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import TailoredIntelligence
+
+falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
+                              client_secret="API_CLIENT_SECRET_HERE"
+                              )
+
+response = falcon.QueryRules(offset="string",
+                             limit=integer,
+                             sort="string",
+                             filter="string",
+                             q="string"
+                             )
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
+                    client_secret="API_CLIENT_SECRET_HERE"
+                    )
+
+response = falcon.command("QueryRules",
+                          offset="string",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
+print(response)
+
+```
+
