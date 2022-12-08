@@ -46,8 +46,8 @@ Get event body for the provided event ID.
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 save_file = "some_file.ext"
@@ -61,8 +61,8 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 save_file = "some_file.ext"
@@ -76,8 +76,8 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 save_file = "some_file.ext"
@@ -109,8 +109,8 @@ Get events entities for specified ids.
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -125,8 +125,8 @@ print(response)
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -141,8 +141,8 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -178,8 +178,8 @@ Get events ids that match the provided filter criteria.
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.query_events(offset="string",
@@ -197,8 +197,8 @@ print(response)
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.QueryEvents(offset="string",
@@ -216,8 +216,8 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryEvents",
@@ -254,8 +254,8 @@ Get rules entities for specified ids.
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -270,8 +270,8 @@ print(response)
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -286,8 +286,8 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -324,8 +324,8 @@ Get rules ids that match the provided filter criteria.
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.query_rules(offset="string",
@@ -343,8 +343,8 @@ print(response)
 ```python
 from falconpy import TailoredIntelligence
 
-falcon = TailoredIntelligence(client_id="API_CLIENT_ID_HERE",
-                              client_secret="API_CLIENT_SECRET_HERE"
+falcon = TailoredIntelligence(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
                               )
 
 response = falcon.QueryRules(offset="string",
@@ -362,8 +362,8 @@ print(response)
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_CLIENT_ID_HERE",
-                    client_secret="API_CLIENT_SECRET_HERE"
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
                     )
 
 response = falcon.command("QueryRules",
