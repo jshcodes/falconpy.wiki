@@ -1536,7 +1536,9 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 ### update_policy_container_v1
-Update an identified policy container. WARNING: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
+Update an identified policy container.
+
+> __PLEASE NOTE__: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
 
 #### PEP8 method name
 *update-policy-container-v1*
