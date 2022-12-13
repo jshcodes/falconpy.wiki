@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -268,5 +268,116 @@ falcon = APIHarness(client_id=CLIENT_ID,
 response = falcon.command("ImageMatchesPolicy", repository="string", tag="string")
 print(response)
 
+```
+
+### ReadImageVulnerabilities
+Check if an image matches a policy by specifying repository and tag.
+
+#### PEP8 method name
+*read_image_vulnerabilities*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __osversion__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Operating system version for the image to be read. |
+| __packages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of packages to review. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+package_list = [
+    {
+        "LayerHash": "string",
+        "LayerIndex": integer,
+        "MajorVersion": "string",
+        "PackageHash": "string",
+        "PackageProvider": "string",
+        "PackageSource": "string",
+        "Product": "string",
+        "SoftwareArchitecture": "string",
+        "Status": "string",
+        "Vendor": "string"
+    }
+]
+
+response = falcon.read_image_vulnerabilities(osversion="string", packages=package_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+package_list = [
+    {
+        "LayerHash": "string",
+        "LayerIndex": integer,
+        "MajorVersion": "string",
+        "PackageHash": "string",
+        "PackageProvider": "string",
+        "PackageSource": "string",
+        "Product": "string",
+        "SoftwareArchitecture": "string",
+        "Status": "string",
+        "Vendor": "string"
+    }
+]
+
+response = falcon.ReadImageVulnerabilities(osversion="string", packages=package_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "osversion": "string",
+    "packages": [
+        {
+            "LayerHash": "string",
+            "LayerIndex": integer,
+            "MajorVersion": "string",
+            "PackageHash": "string",
+            "PackageProvider": "string",
+            "PackageSource": "string",
+            "Product": "string",
+            "SoftwareArchitecture": "string",
+            "Status": "string",
+            "Vendor": "string"
+        }
+    ]
+}
+
+response = falcon.command("ReadImageVulnerabilities", body=BODY)
+
+print(response)
 ```
 
