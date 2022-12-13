@@ -107,6 +107,8 @@ print(response)
 ```
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDeviceDetailsV1
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
@@ -177,6 +179,8 @@ response = falcon.command("GetDeviceDetailsV1", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDeviceDetailsV2
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
 
@@ -244,6 +248,8 @@ response = falcon.command("GetDeviceDetailsV2", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PostDeviceDetailsV2
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
@@ -314,6 +320,8 @@ response = falcon.command("PostDeviceDetailsV2", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PerformActionV2
 Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host.
@@ -398,6 +406,8 @@ response = falcon.command("PerformActionV2", action_name="string", body=BODY)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_perform_action
 Performs the specified action on the provided prevention policy IDs.
@@ -492,6 +502,8 @@ response = falcon.command("entities_perform_action", action_name="string", body=
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryDevicesByFilter
 Search for hosts in your environment by platform, hostname, IP, and other criteria.
@@ -612,6 +624,8 @@ print(response)
 
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryDevicesByFilterScroll
 Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit)
 
@@ -729,6 +743,8 @@ response = falcon.command("QueryDevicesByFilterScroll",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryDeviceLoginHistory
 Retrieve details about recent login sessions for a set of devices.
 
@@ -804,6 +820,8 @@ response = falcon.command("QueryDeviceLoginHistory", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryGetNetworkAddressHistoryV1
 Retrieve history of IP and MAC addresses of devices.
 
@@ -878,6 +896,8 @@ print(response)
 ```
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetOnlineState_V1
 Get the online status for one or more hosts by specifying each host’s unique ID.
 
@@ -946,6 +966,8 @@ response = falcon.command("GetOnlineState_V1", ids=id_list)
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryHiddenDevices
 Retrieve hidden hosts that match the provided filter criteria.
@@ -1026,6 +1048,8 @@ response = falcon.command("QueryHiddenDevices",
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateDeviceTags
 Append or remove one or more Falcon Grouping Tags on one or more hosts.
@@ -1109,3 +1133,4 @@ response = falcon.command("UpdateDeviceTags", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
