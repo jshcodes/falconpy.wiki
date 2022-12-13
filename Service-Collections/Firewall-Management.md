@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -16,6 +16,14 @@
 | <table><tr><td colspan='2'>__[aggregate_rules](#aggregate_rules)__</td></tr><tr><td>PEP 8</td><td>[aggregate_rules](#aggregate_rules)</td></tr></table> | Aggregate rules for customer |
 | <table><tr><td colspan='2'>__[get_events](#get_events)__</td></tr><tr><td>PEP 8</td><td>[get_events](#get_events)</td></tr></table> | Get events entities by ID and optionally version |
 | <table><tr><td colspan='2'>__[get_firewall_fields](#get_firewall_fields)__</td></tr><tr><td>PEP 8</td><td>[get_firewall_fields](#get_firewall_fields)</td></tr></table> | Get the firewall field specifications by ID |
+| <table><tr><td colspan='2'>__[get_network_locations_details](#get_network_locations_details)__</td></tr><tr><td>PEP8</td><td>[get_network_locations_details](#get_network_locations_details)</td></tr></table> | Get network locations entities by ID |
+| <table><tr><td colspan='2'>__[update_network_locations_metadata](#update_network_locations_metadata)__</td></tr><tr><td>PEP8</td><td>[update_network_locations_metadata](#update_network_locations_metadata)</td></tr></table> | Updates the network locations metadata such as polling_intervals for the cid |
+| <table><tr><td colspan='2'>__[update_network_locations_precedence](#update_network_locations_precedence)__</td></tr><tr><td>PEP8</td><td>[update_network_locations_precedence](#update_network_locations_precedence)</td></tr></table> | Updates the network locations precedence according to the list of ids provided. |
+| <table><tr><td colspan='2'>__[get_network_locations](#get_network_locations)__</td></tr><tr><td>PEP8</td><td>[get_network_locations](#get_network_locations)</td></tr></table> | Get a summary of network locations entities by ID |
+| <table><tr><td colspan='2'>__[upsert_network_locations](#upsert_network_locations)__</td></tr><tr><td>PEP8</td><td>[upsert_network_locations](#upsert_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
+| <table><tr><td colspan='2'>__[create_network_locations](#create_network_locations)__</td></tr><tr><td>PEP8</td><td>[create_network_locations](#create_network_locations)</td></tr></table> | Create new network locations provided, and return the ID. |
+| <table><tr><td colspan='2'>__[delete_network_locations](#delete_network_locations)__</td></tr><tr><td>PEP8</td><td>[delete_network_locations](#delete_network_locations)</td></tr></table> | Delete network location entities by ID. |
+| <table><tr><td colspan='2'>__[update_network_locations](#update_network_locations)__</td></tr><tr><td>PEP8</td><td>[update_network_locations](#update_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
 | <table><tr><td colspan='2'>__[get_platforms](#get_platforms)__</td></tr><tr><td>PEP 8</td><td>[get_platforms](#get_platforms)</td></tr></table> | Get platforms by ID, e.g., windows or mac or droid |
 | <table><tr><td colspan='2'>__[get_policy_containers](#get_policy_containers)__</td></tr><tr><td>PEP 8</td><td>[get_policy_containers](#get_policy_containers)</td></tr></table> | Get policy container entities by policy ID |
 | <table><tr><td colspan='2'>__[update_policy_container](#update_policy_container)__</td></tr><tr><td>PEP 8</td><td>[update_policy_container](#update_policy_container)</td></tr></table> | Update an identified policy container |
@@ -23,9 +31,13 @@
 | <table><tr><td colspan='2'>__[create_rule_group](#create_rule_group)__</td></tr><tr><td>PEP 8</td><td>[create_rule_group](#create_rule_group)</td></tr></table> | Create new rule group on a platform for a customer with a name and description, and return the ID |
 | <table><tr><td colspan='2'>__[delete_rule_groups](#delete_rule_groups)__</td></tr><tr><td>PEP 8</td><td>[delete_rule_groups](#delete_rule_groups)</td></tr></table> | Delete rule group entities by ID |
 | <table><tr><td colspan='2'>__[update_rule_group](#update_rule_group)__</td></tr><tr><td>PEP 8</td><td>[update_rule_group](#update_rule_group)</td></tr></table> | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| <table><tr><td colspan='2'>__[create_rule_group_validation](#create_rule_group_validation)__</td></tr><tr><td>PEP8</td><td>[create_rule_group_validation](#create_rule_group_validation)</td></tr></table> | Validates the request of creating a new rule group on a platform for a customer with a name and description |
+| <table><tr><td colspan='2'>__[update_rule_group_validation](#update_rule_group_validation)__</td></tr><tr><td>PEP8</td><td>[update_rule_group_validation](#update_rule_group_validation)</td></tr></table> | Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <table><tr><td colspan='2'>__[get_rules](#get_rules)__</td></tr><tr><td>PEP 8</td><td>[get_rules](#get_rules)</td></tr></table> | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| <table><tr><td colspan='2'>__[validate_filepath_pattern](#validate_filepath_pattern)__</td></tr><tr><td>PEP8</td><td>[validate_filepath_pattern](#validate_filepath_pattern)</td></tr></table> | Validates that the test pattern matches the executable filepath glob pattern. |
 | <table><tr><td colspan='2'>__[query_events](#query_events)__</td></tr><tr><td>PEP 8</td><td>[query_events](#query_events)</td></tr></table> | Find all event IDs matching the query with filter |
 | <table><tr><td colspan='2'>__[query_firewall_fields](#query_firewall_fields)__</td></tr><tr><td>PEP 8</td><td>[query_firewall_fields](#query_firewall_fields)</td></tr></table> | Get the firewall field specification IDs for the provided platform |
+| <table><tr><td colspan='2'>__[query_network_locations](#query_network_locations)__</td></tr><tr><td>PEP8</td><td>[query_network_locations](#query_network_locations)</td></tr></table> | Get a list of network location IDs |
 | <table><tr><td colspan='2'>__[query_platforms](#query_platforms)__</td></tr><tr><td>PEP 8</td><td>[query_platforms](#query_platforms)</td></tr></table> | Get the list of platform names |
 | <table><tr><td colspan='2'>__[query_policy_rules](#query_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[query_policy_rules](#query_policy_rules)</td></tr></table> | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
 | <table><tr><td colspan='2'>__[query_rule_groups](#query_rule_groups)__</td></tr><tr><td>PEP 8</td><td>[query_rule_groups](#query_rule_groups)</td></tr></table> | Find all rule group IDs matching the query with filter |
@@ -621,6 +633,773 @@ print(response)
 
 ```
 
+### get_network_locations_details
+Get network locations entities by ID
+
+#### PEP8 method name
+*get_network_locations_details*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID of the network location to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using `ids` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_network_locations_details(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("get_network_locations_details", ids=id_list)
+
+print(response)
+```
+
+### update_network_locations_metadata
+Updates the network locations metadata such as polling_intervals for the cid
+
+#### PEP8 method name
+*update_network_locations_metadata*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID for the location. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __dns_resolution_targets_polling_interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Change the DNS resolution target polling interval. |
+| __https_reachable_hosts_polling_interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Change the HTTPS reachable hosts polling interval. |
+| __icmp_request_targets_polling_interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Change the ICMP request targets polling interval. |
+| __location_precedence__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | Reorder location precedence of network locations based upon the order of the list of network location IDs provided. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using the `comment` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+location_precedence = ["string", "string", "string"]
+
+response = falcon.update_network_locations_metadata(cid="string",
+                                                    comment="string",
+                                                    dns_resolution_targets_polling_interval=integer,
+                                                    https_reachable_hosts_polling_interval=integer,
+                                                    icmp_request_targets_polling_interval=integer,
+                                                    location_precedence=location_precedence
+                                                    )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "cid": "string",
+    "dns_resolution_targets_polling_interval": integer,
+    "https_reachable_hosts_polling_interval": integer,
+    "icmp_request_targets_polling_interval": integer,
+    "location_precedence": [
+        "string"
+    ]
+}
+
+response = falcon.command("update_network_locations_metadata", comment="string", body=BODY)
+
+print(response)
+```
+
+### update_network_locations_precedence
+Updates the network locations precedence according to the list of ids provided.
+
+#### PEP8 method name
+*update_network_locations_precedence*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | CID for the location. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __location_precedence__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | Reorder location precedence of network locations based upon the order of the list of network location IDs provided. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using the `comment` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+location_precedence = ["string", "string", "string"]
+
+response = falcon.update_network_locations_precedence(cid="string",
+                                                      comment="string",
+                                                      location_precedence=location_precedence
+                                                      )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "cid": "string",
+    "location_precedence": [
+        "string"
+    ]
+}
+
+response = falcon.command("update_network_locations_precedence", comment="string", body=BODY)
+
+print(response)
+```
+
+### get_network_locations
+Get a summary of network locations entities by ID
+
+#### PEP8 method name
+*get_network_locations*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID of the network location to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using `ids` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_network_locations(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("get_network_locations", ids=id_list)
+
+print(response)
+```
+
+### upsert_network_locations
+Updates the network locations provided, and return the ID.
+
+#### PEP8 method name
+*upsert_network_locations*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __connection_types__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Connections available at this location. |
+| __default_gateways__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available gateways at this location. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Description for the location. |
+| __dhcp_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DHCP servers at this location. |
+| __dns_resolution_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of DNS resolution targets for the location. |
+| __dns_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DNS servers at this location. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this location is enabled. |
+| __host_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available host address ranges for this location. |
+| __https_reachable_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of hostnames reachable via HTTPS at this location. |
+| __icmp_request_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing targets for ICMP monitoring requests at this location. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Network location ID to upsert. |
+| __modified_by__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User UUID performing this change. |
+| __modified_on__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string when this location was modified. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name for this location. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using the `comment` keyword. |
+
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+
+response = falcon.upsert_network_locations(comment="string",
+                                           connection_types=connection_types,
+                                           default_gateways=default_gateways,
+                                           description="string",
+                                           dhcp_servers=dhcp_servers,
+                                           dns_resolution_targets=dns_resolution_targets,
+                                           dns_servers=dns_servers,
+                                           enabled=boolean,
+                                           host_addresses=host_addresses,
+                                           https_reachable_hosts=https_reachable_hosts,
+                                           icmp_request_targets=icmp_request_targets,
+                                           name="string",
+                                           id="string",
+                                           modified_by="string",
+                                           modified_on="string"
+                                           )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+
+BODY = {
+    "connection_types": connection_types,
+    "default_gateways": default_gateways,
+    "description": "string",
+    "dhcp_servers": dhcp_servers,
+    "dns_resolution_targets": dns_resolution_targets,
+    "dns_servers": dns_servers,
+    "enabled": boolean,
+    "host_addresses": host_addresses,
+    "https_reachable_hosts": https_reachable_hosts,
+    "icmp_request_targets": icmp_request_targets,
+    "name": "string",
+    "id": "string",
+    "modified_by": "string",
+    "modified_on": "string"
+}
+
+response = falcon.command("upsert_network_locations", comment="string", body=BODY)
+
+print(response)
+```
+
+### create_network_locations
+Create new network locations provided, and return the ID.
+
+#### PEP8 method name
+*create_network_locations*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __add_fw_rules__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag to indicate that the cloned location needs to be added to the same firewall rules that encompass the original location. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __clone_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | A rule group ID from which to copy rules. If this keyword is provided then all other keywords excluding `add_fw_rules` and `comment` are ignored. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __connection_types__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Connections available at this location. |
+| __default_gateways__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available gateways at this location. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Description for the location. |
+| __dhcp_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DHCP servers at this location. |
+| __dns_resolution_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of DNS resolution targets for the location. |
+| __dns_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DNS servers at this location. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this location is enabled. |
+| __host_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available host address ranges for this location. |
+| __https_reachable_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of hostnames reachable via HTTPS at this location. |
+| __icmp_request_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing targets for ICMP monitoring requests at this location. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name for this location. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using the `add_fw_rules`, `clone_id` or `comment` keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+response = falcon.create_network_locations(add_fw_rules=boolean,
+                                           clone_id="string",
+                                           comment="string",
+                                           connection_types=connection_types,
+                                           default_gateways=default_gateways,
+                                           description="string",
+                                           dhcp_servers=dhcp_servers,
+                                           dns_resolution_targets=dns_resolution_targets,
+                                           dns_servers=dns_servers,
+                                           enabled=boolean,
+                                           host_addresses=host_addresses,
+                                           https_reachable_hosts=https_reachable_hosts,
+                                           icmp_request_targets=icmp_request_targets,
+                                           name="string",
+                                           )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+
+BODY = {
+    "connection_types": connection_types,
+    "default_gateways": default_gateways,
+    "description": "string",
+    "dhcp_servers": dhcp_servers,
+    "dns_resolution_targets": dns_resolution_targets,
+    "dns_servers": dns_servers,
+    "enabled": boolean,
+    "host_addresses": host_addresses,
+    "https_reachable_hosts": https_reachable_hosts,
+    "icmp_request_targets": icmp_request_targets,
+    "name": "string"
+}
+
+response = falcon.command("create_network_locations",
+                          add_fw_rules=boolean,
+                          clone_id="string",
+                          comment="string",
+                          body=BODY
+                          )
+
+print(response)
+```
+
+### delete_network_locations
+Delete network location entities by ID.
+
+#### PEP8 method name
+*delete_network_locations*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ID of the network location to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using `ids` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_network_locations(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("delete_network_locations", ids=id_list)
+
+print(response)
+```
+
+### update_network_locations
+Updates the network locations provided, and return the ID.
+
+#### PEP8 method name
+*update_network_locations*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __connection_types__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Connections available at this location. |
+| __default_gateways__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available gateways at this location. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Description for the location. |
+| __dhcp_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DHCP servers at this location. |
+| __dns_resolution_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of DNS resolution targets for the location. |
+| __dns_servers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available DNS servers at this location. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this location is enabled. |
+| __host_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | List of available host address ranges for this location. |
+| __https_reachable_hosts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing a list of hostnames reachable via HTTPS at this location. |
+| __icmp_request_targets__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing targets for ICMP monitoring requests at this location. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Network location ID to upsert. |
+| __modified_by__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | User UUID performing this change. |
+| __modified_on__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UTC formatted date string when this location was modified. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name for this location. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required if using the `comment` keyword. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+
+response = falcon.update_network_locations(comment="string",
+                                           connection_types=connection_types,
+                                           default_gateways=default_gateways,
+                                           description="string",
+                                           dhcp_servers=dhcp_servers,
+                                           dns_resolution_targets=dns_resolution_targets,
+                                           dns_servers=dns_servers,
+                                           enabled=boolean,
+                                           host_addresses=host_addresses,
+                                           https_reachable_hosts=https_reachable_hosts,
+                                           icmp_request_targets=icmp_request_targets,
+                                           name="string",
+                                           id="string",
+                                           modified_by="string",
+                                           modified_on="string"
+                                           )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+connection_types = {
+    "wired": boolean,
+    "wireless": {
+        "enabled": boolean,
+        "require_encryption": boolean,
+        "ssids": [
+            "string"
+        ]
+    }
+}
+default_gateways = ["string", "string"]
+dhcp_servers = ["string", "string"]
+dns_resolution_targets = {
+    "targets": [
+        {
+            "hostname": "string",
+            "ip_match": [
+                "string"
+            ]
+        }
+    ]
+}
+dns_servers = ["string", "string"]
+host_addresses = ["string", "string"]
+https_reachable_hosts = {
+    "hostnames": [
+        "string"
+    ]
+}
+icmp_request_targets = {
+    "targets": [
+        "string"
+    ]
+}
+
+BODY = {
+    "connection_types": connection_types,
+    "default_gateways": default_gateways,
+    "description": "string",
+    "dhcp_servers": dhcp_servers,
+    "dns_resolution_targets": dns_resolution_targets,
+    "dns_servers": dns_servers,
+    "enabled": boolean,
+    "host_addresses": host_addresses,
+    "https_reachable_hosts": https_reachable_hosts,
+    "icmp_request_targets": icmp_request_targets,
+    "name": "string",
+    "id": "string",
+    "modified_by": "string",
+    "modified_on": "string"
+}
+
+response = falcon.command("update_network_locations", comment="string", body=BODY)
+
+print(response)
+```
+
 ### get_platforms
 Get platforms by ID, e.g., windows or mac or droid
 
@@ -723,6 +1502,85 @@ print(response)
 
 ```
 
+### update_policy_container_v1
+Update an identified policy container. WARNING: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
+
+#### PEP8 method name
+*update-policy-container-v1*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __default_inbound__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Default inbound. |
+| __default_outbound__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Default outbound. |
+| __enforce__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Enforcement flag. |
+| __is_default_policy__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Default policy flag. |
+| __platform_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the platform this policy container. |
+| __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy ID to apply to this container. |
+| __rule_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Rule group IDs to include in this container. |
+| __test_mode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this container is in test mode. |
+| __tracking__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Tracking. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+rule_groups = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.update_policy_container_v1(default_inbound="string",
+                                             default_outbound="string",
+                                             enforce=boolean,
+                                             is_default_policy=boolean,
+                                             platform_id="string",
+                                             policy_id="string",
+                                             rule_group_ids=rule_groups,
+                                             test_mode=boolean,
+                                             tracking="string"
+                                             )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+rule_groups = ['ID1', 'ID2', 'ID3']
+
+BODY = {
+    "default_inbound": "string",
+    "default_outbound": "string",
+    "enforce": true,
+    "is_default_policy": true,
+    "platform_id": "string",
+    "policy_id": "string",
+    "rule_group_ids": rule_groups,
+    "test_mode": true,
+    "tracking": "string"
+}
+
+response = falcon.command("update_policy_container_v1", body=BODY)
+
+print(response)
+```
+
 ### update_policy_container
 Update an identified policy container
 
@@ -741,6 +1599,7 @@ Update an identified policy container
 | __default_outbound__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Default outbound. |
 | __enforce__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Enforcement flag. |
 | __is_default_policy__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Default policy flag. |
+| __local_logging__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Local logging flag. |
 | __platform_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the platform this policy container. |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Policy ID to apply to this container. |
 | __rule_group_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Rule group IDs to include in this container. |
@@ -766,6 +1625,7 @@ response = falcon.update_policy_container(default_inbound="string",
                                           default_outbound="string",
                                           enforce=boolean,
                                           is_default_policy=boolean,
+                                          local_logging=boolean,
                                           platform_id="string",
                                           policy_id="string",
                                           rule_group_ids=rule_groups,
@@ -791,12 +1651,13 @@ rule_groups = ['ID1', 'ID2', 'ID3']
 BODY = {
     "default_inbound": "string",
     "default_outbound": "string",
-    "enforce": true,
-    "is_default_policy": true,
+    "enforce": boolean,
+    "is_default_policy": boolean,
+    "local_logging": boolean,
     "platform_id": "string",
     "policy_id": "string",
     "rule_group_ids": rule_groups,
-    "test_mode": true,
+    "test_mode": boolean,
     "tracking": "string"
 }
 
@@ -1203,11 +2064,298 @@ BODY = {
 }
 
 response = falcon.command("update_rule_group",
-                          comments="string",
+                          comment="string",
                           body=BODY
                           )
 print(response)
 
+```
+
+### create_rule_group_validation
+Validates the request of creating a new rule group on a platform for a customer with a name and description
+
+#### PEP8 method name
+*create_rule_group_validation*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __clone_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ |  A rule group validation ID from which to copy rules. If this is provided then the 'rules' property of the body is ignored. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ |  Audit log comment for this action. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ |  Rule group validation description. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ |  Flag indicating if this validation is enabled. |
+| __library__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ |  If this flag is set to true then the rules will be cloned from the clone_id from the CrowdStrike Firewall Rule Groups Library. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ |  Name for this rule group validation. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ |  Full parameters payload in JSON format. Not required if using the `clone_id` and `comment` keywords. |
+| __platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ |  Name of the platform this rule group validation is associated with. |
+| __rules__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ |  JSON formatted list of rules to validate. |
+
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+rule_list = [
+    {
+        "action": "string",
+        "address_family": "string",
+        "description": "string",
+        "direction": "string",
+        "enabled": boolean,
+        "fields": [
+            {
+                "final_value": "string",
+                "label": "string",
+                "name": "string",
+                "type": "string",
+                "value": "string",
+                "values": [
+                    "string"
+                ]
+            }
+        ],
+        "icmp": {
+            "icmp_code": "string",
+            "icmp_type": "string"
+        },
+        "local_address": [
+            {
+                "address": "string",
+                "netmask": integer
+            }
+        ],
+        "local_port": [
+            {
+                "end": integer,
+                "start": integer
+            }
+        ],
+        "log": boolean,
+        "monitor": {
+            "count": "string",
+            "period_ms": "string"
+        },
+        "name": "string",
+        "protocol": "string",
+        "remote_address": [
+            {
+            "address": "string",
+            "netmask": integer
+            }
+        ],
+        "remote_port": [
+            {
+            "end": integer,
+            "start": integer
+            }
+        ],
+        "temp_id": "string"
+    }
+]
+
+response = falcon.create_rule_group_validation(clone_id="string",
+                                               comment="string",
+                                               description="string",
+                                               enabled=boolean,
+                                               library="string",
+                                               name="string",
+                                               platform="string",
+                                               rules=rule_list
+                                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+rule_list = [
+    {
+        "action": "string",
+        "address_family": "string",
+        "description": "string",
+        "direction": "string",
+        "enabled": boolean,
+        "fields": [
+            {
+                "final_value": "string",
+                "label": "string",
+                "name": "string",
+                "type": "string",
+                "value": "string",
+                "values": [
+                    "string"
+                ]
+            }
+        ],
+        "icmp": {
+            "icmp_code": "string",
+            "icmp_type": "string"
+        },
+        "local_address": [
+            {
+                "address": "string",
+                "netmask": integer
+            }
+        ],
+        "local_port": [
+            {
+                "end": integer,
+                "start": integer
+            }
+        ],
+        "log": boolean,
+        "monitor": {
+            "count": "string",
+            "period_ms": "string"
+        },
+        "name": "string",
+        "protocol": "string",
+        "remote_address": [
+            {
+            "address": "string",
+            "netmask": integer
+            }
+        ],
+        "remote_port": [
+            {
+            "end": integer,
+            "start": integer
+            }
+        ],
+        "temp_id": "string"
+    }
+]
+
+BODY = {
+    "description": "string",
+    "enabled": boolean,
+    "name": "string",
+    "platform": "string",
+    "rules": rule_list
+}
+
+response = falcon.command("create_rule_group_validation",
+                          clone_id="string",
+                          comment="string",
+                          library="string",
+                          body=BODY
+                          )
+
+print(response)
+```
+
+### update_rule_group_validation
+Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
+
+#### PEP8 method name
+*update_rule_group_validation*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="100"> | body | _dictionary_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Audit log comment for this action. |
+| __diff_from__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<BR/>_diff_operations_ | _string_ | From value for the diff.<BR/>Overridden if `diff_operations` keyword is provided. |
+| __diff_op__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<BR/>_diff_operations_ | _string_ | Operation for the diff.<BR/>Overridden if `diff_operations` keyword is provided. |
+| __diff_operations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ or _list of dictionaries_ | Differential operations to perform against the rule group. |
+| __diff_path__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<BR/>_diff_operations_ | _string_ | Path for the diff.<BR/>Overridden if `diff_operations` keyword is provided. |
+| __diff_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Type of diff to apply. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the rule group to update. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __rule_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of strings_ | Rule ID(s) to add to the rule group. |
+| __rule_versions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of integers_ | Rule group versions. |
+| __tracking__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Tracking. |
+
+
+| | __comment__ | query | _string_ | Audit log comment for this action |
+| :white_check_mark: | __body__ | body | _string_ 
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+rules = ['ID1', 'ID2', 'ID3']
+versions = [1, 2, 3]
+diffs = {
+    "from": "string",
+    "op": "string",
+    "path": "string"
+}
+
+response = falcon.update_rule_group_validation(comment="string",
+                                               diff_operations=diffs,
+                                               diff_type="string",
+                                               id="string",
+                                               rule_ids=rules,
+                                               rule_versions=versions,
+                                               tracking="string"
+                                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+rules = ['ID1', 'ID2', 'ID3']
+versions = [1, 2, 3]
+diffs = {
+    "from": "string",
+    "op": "string",
+    "path": "string"
+}
+
+BODY = {
+    "diff_operations": [diffs],
+    "diff_type": "string",
+    "id": "string",
+    "rule_ids": rules,
+    "rule_versions": versions,
+    "tracking": "string"
+}
+
+response = falcon.command("update_rule_group_validation",
+                          comment="string",
+                          body=BODY
+                          )
+
+print(response)
 ```
 
 ### get_rules
@@ -1259,6 +2407,60 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("get_rules", ids=id_list)
 print(response)
 
+```
+
+### validate_filepath_pattern
+Validates that the test pattern matches the executable filepath glob pattern.
+
+#### PEP8 method name
+*validate_filepath_pattern*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="100"> | body | _dictionary_ | Full body payload in JSON format. |
+| __filepath_pattern__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Pattern to test against. |
+| __filepath_test_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | File path string to be tested. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+response = falcon.validate_filepath_pattern(filepath_pattern="string",
+                                            filepath_test_string="string"
+                                            )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "filepath_pattern": "string",
+    "filepath_test_string": "string"
+}
+
+response = falcon.command("validate_filepath_pattern", body=BODY)
+
+print(response)
 ```
 
 ### query_events
@@ -1380,6 +2582,69 @@ response = falcon.command("query_firewall_fields",
                           )
 print(response)
 
+```
+
+### query_network_locations
+Get a list of network location IDs
+
+#### PEP8 method name
+*query_network_locations*
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | A pagination token used with the `limit` parameter to manage pagination of results. On your first request, don't provide an `after` token. On subsequent requests, provide the `after` token from the previous response to continue from that place in the results. To access more than 10k indicators, use the `after` parameter instead of `offset`. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted filter that should be used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. Offset and After params are mutually exclusive. If none provided then scrolling will be used by default. To access more than 10k iocs, use the `after` parameter instead of `offset`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted sort filter. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy.firewall_management import FirewallManagement
+
+falcon = FirewallManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+response = falcon.query_network_locations(sort="string",
+                                          filter="string",
+                                          q="string",
+                                          offset="string",
+                                          after="string",
+                                          limit=integer
+                                          )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("query_network_locations",
+                          sort="string",
+                          filter="string",
+                          q="string",
+                          offset="string",
+                          after="string",
+                          limit=integer
+                          )
+
+print(response)
 ```
 
 ### query_platforms
