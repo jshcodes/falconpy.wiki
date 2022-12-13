@@ -82,6 +82,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetImageAssessmentReport
 Retrieve an assessment report for an image by specifying repository and tag.
 
@@ -145,6 +147,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteImageDetails
 Delete image details from the CrowdStrike registry.
 
@@ -206,6 +210,8 @@ print(response)
 
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ImageMatchesPolicy
 Check if an image matches a policy by specifying repository and tag.
@@ -269,6 +275,8 @@ response = falcon.command("ImageMatchesPolicy", repository="string", tag="string
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadImageVulnerabilities
 Check if an image matches a policy by specifying repository and tag.
@@ -381,3 +389,5 @@ response = falcon.command("ReadImageVulnerabilities", body=BODY)
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
