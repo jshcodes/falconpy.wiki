@@ -4,7 +4,7 @@
 # Using the Tailored Intelligence service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page%20Updated-1.2.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page%20Updated-1.2.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -86,6 +86,8 @@ response = falcon.command("GetEventsBody", id="string")
 open(save_file, 'wb').write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetEventsEntities
 Get events entities for specified ids.
 
@@ -151,6 +153,8 @@ response = falcon.command("GetEventsEntities", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryEvents
 Get events ids that match the provided filter criteria.
@@ -231,6 +235,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetRulesEntities
 Get rules entities for specified ids.
 
@@ -296,6 +302,8 @@ response = falcon.command("GetRulesEntities", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryRules
 Get rules ids that match the provided filter criteria.
@@ -377,3 +385,5 @@ print(response)
 
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
