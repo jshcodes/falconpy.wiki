@@ -13,12 +13,19 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[indicator_aggregate_v1](#indicator_aggregate_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_aggregate](#indicator_aggregate_v1)</td></tr></table> | Get Indicators aggregates as specified via json in the request body. |
 | <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
+| <table><tr><td colspan='2'>__[action_get_v1](#action_get_v1)__</td></tr><tr><td>PEP8</td><td>[action_get](#action_get_v1)</td></tr></table> | Get Actions by ids. |
+| <table><tr><td colspan='2'>__[GetIndicatorsReport](#getindicatorsreport)__</td></tr><tr><td>PEP8</td><td>[get_indicators_report](#getindicatorsreport)</td></tr></table> | Launch an indicators report creation job |
 | <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
 | <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
 | <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
 | <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
+| <table><tr><td colspan='2'>__[action_query_v1](#action_query_v1)__</td></tr><tr><td>PEP8</td><td>[action_query](#action_query_v1)</td></tr></table> | Query Actions. |
 | <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
+| <table><tr><td colspan='2'>__[ioc_type_query_v1](#ioc_type_query_v1)__</td></tr><tr><td>PEP8</td><td>[ioc_type_query](#ioc_type_query_v1)</td></tr></table> | Query IOC Types. |
+| <table><tr><td colspan='2'>__[platform_query_v1](#platform_query_v1)__</td></tr><tr><td>PEP8</td><td>[platform_query](#platform_query_v1)</td></tr></table> | Query Platforms. |
+| <table><tr><td colspan='2'>__[severity_query_v1](#severity_query_v1)__</td></tr><tr><td>PEP8</td><td>[severity_query](#severity_query_v1)</td></tr></table> | Query Severities. |
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescount)__</td></tr><tr><td>PEP 8</td><td>[devices_count](#devicescount)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranon)__</td></tr><tr><td>PEP 8</td><td>[devices_ran_on](#devicesranon)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranon)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on](#processesranon)</td></tr></table> | Search for processes associated with a custom IOC |
@@ -31,6 +38,157 @@
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
+
+### indicator_aggregate_v1
+Get Indicators aggregates as specified via json in the request body.
+
+#### PEP8 method name
+*indicator_aggregate*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The field on which to compute the aggregation. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | [FQL syntax](Falcon-Query-Language) formatted string to use to filter the results. |
+| __from_parent__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if IOCs should originate from the parent. |
+| __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Time interval for date histogram aggregations. Valid values include:<ul><li>`year`</li><li>`month`</li><li>`week`</li><li>`day`</li><li>`hour`</li><li>`minute`</li></ul> |
+| __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Only return buckets if values are greater than or equal to the value here. |
+| __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Missing is the value to be used when the aggregation field is missing from the object. In other words, the missing parameter defines how documents that are missing a value should be treated. By default they will be ignored, but it is also possible to treat them as if they had a value. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the aggregate query, as chosen by the user. Used to identify the results returned to you. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full text search across all metadata fields. |
+| __ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Applies to range aggregations. Ranges values will depend on field.<BR/><BR/>For example, if `max_severity` is used, ranges might look like: <BR/>[<BR/>&nbsp;&nbsp;{<br/>&nbsp;&nbsp;&nbsp;&nbsp;"From": 0,<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"To": 70<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"From": 70,<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"To": 100<BR/>&nbsp;&nbsp;}<BR/>] |
+| __size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | The max number of term buckets to be returned. |
+| __sub_aggregates__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | A nested aggregation, such as: <BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"name": "max_first_behavior",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"type": "max",<br/>&nbsp;&nbsp;&nbsp;&nbsp;"field": "first_behavior"<br/>&nbsp;&nbsp;}<BR/>]<BR/><BR/>There is a maximum of 3 nested aggregations per request. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) string to sort bucket results.<ul><li>`_count` - sort by document count</li><li>`_term` - sort by the string value alphabetically</li></ul>Supports `asc` and `desc` using `\|` format. <BR/><BR/>Example: `_count\|desc` |
+| __time_zone__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Time zone for bucket results. |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Type of aggregation. Valid values include:<ul><li>`date_histogram` - Aggregates counts on a specified time interval. Requires use of “interval” field.</li><li>`date_range` - Aggregates counts on custom defined date range buckets. Can include multiple ranges. (Similar to time series, but the bucket sizes are variable). Date formats to follow ISO 8601.</li><li>`terms` - Buckets detections by the value of a specified field. For example, if field used is scenario, then detections will be bucketed by the various detection scenario names.</li><li>`range` - Buckets detections by specified (numeric) ranges of a specified field. For example, if doing a range aggregation on the max_severity field, the detects will be counted by the specified ranges of severity.</li><li>`cardinality` - Returns the count of distinct values in a specified field.</li><li>`max` - Returns the maximum value of a specified field.</li><li>`min` - Returns the minimum value of a specified field.</li><li>`avg` - Returns the average value of the specified field.</li><li>`sum` - Returns the total sum of all values for the specified field.</li><li>`percentiles` - Returns the following percentiles for the specified field: `1`, `5`, `25`, `50`, `75`, `95`, `99`.</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+date_range = {
+    "from": "string",
+    "to": "string"
+}
+search_range = {
+    "From": integer,
+    "To": integer
+}
+
+response = falcon.indicator_aggregate(date_ranges=[date_range],
+                                      field="string",
+                                      filter="string",
+                                      from_parent=boolean,
+                                      interval="string",
+                                      min_doc_count=integer,
+                                      missing="string",
+                                      name="string",
+                                      q="string",
+                                      ranges=[search_range],
+                                      size=integer,
+                                      sort="string",
+                                      time_zone="string",
+                                      type="string"
+                                      )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+date_range = {
+    "from": "string",
+    "to": "string"
+}
+search_range = {
+    "From": integer,
+    "To": integer
+}
+
+response = falcon.indicator_aggregate_v1(date_ranges=[date_range],
+                                         field="string",
+                                         filter="string",
+                                         from_parent=boolean,
+                                         interval="string",
+                                         min_doc_count=integer,
+                                         missing="string",
+                                         name="string",
+                                         q="string",
+                                         ranges=[search_range],
+                                         size=integer,
+                                         sort="string",
+                                         time_zone="string",
+                                         type="string"
+                                         )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+        "date_ranges": [
+        {
+            "from": "string",
+            "to": "string"
+        }
+        ],
+        "field": "string",
+        "filter": "string",
+        "interval": "string",
+        "min_doc_count": integer,
+        "missing": "string",
+        "name": "string",
+        "q": "string",
+        "ranges": [
+        {
+            "From": integer,
+            "To": integer
+        }
+        ],
+        "size": integer,
+        "sort": "string",
+        "time_zone": "string",
+        "type": "string"
+    }
+
+response = falcon.command("indicator_aggregate_v1",
+                          filter="string",
+                          from_parent=boolean,
+                          body=BODY
+                          )
+
+print(response)
+```
 
 ### indicator_combined_v1
 Get Combined for Indicators.
@@ -72,8 +230,8 @@ response = falcon.indicator_combined(filter="string",
                                      after="string",
                                      from_parent=boolean
                                      )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -93,8 +251,8 @@ response = falcon.indicator_combined_v1(filter="string",
                                         after="string",
                                         from_parent=boolean
                                         )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -115,8 +273,156 @@ response = falcon.command("indicator_combined_v1",
                           after="string",
                           from_parent=boolean
                           )
-print(response)
 
+print(response)
+```
+
+### action_get_v1
+Get Actions by ids.
+
+#### PEP8 method name
+*action_get*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The ids of the actions to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.action_get(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.action_get_v1(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("action_get_v1", ids=id_list)
+
+print(response)
+```
+
+### GetIndicatorsReport
+Launch an indicators report creation job
+
+#### PEP8 method name
+*get_indicators_report*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | FQL formatted string specifying the search filter. Overridden if `search` keyword is provided. |
+| __query__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | FQL formatted string specifying the search query. Overridden if `search` keyword is provided. |
+| __report_format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Format of the report. |
+| __search__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Search parameters provided as a dictionary. Overrides values provided in the `filter`, `query` and `sort` keywords. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | FQL formatted string specifying the sort. Overridden if `search` keyword is provided. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.get_indicators_report(filter="string",
+                                        query="string",
+                                        report_format="string",
+                                        sort="string"
+                                        )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.GetIndicatorsReport(filter="string",
+                                      query="string",
+                                      report_format="string",
+                                      sort="string"
+                                      )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+  "report_format": "string",
+  "search": {
+    "filter": "string",
+    "query": "string",
+    "sort": "string"
+  }
+}
+
+response = falcon.command("GetIndicatorsReport", body=BODY)
+
+print(response)
 ```
 
 ### indicator_get_v1
@@ -150,8 +456,8 @@ falcon = IOC(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.indicator_get(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -167,8 +473,8 @@ falcon = IOC(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.indicator_get_v1(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -184,8 +490,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("indicator_get_v1", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### indicator_create_v1
@@ -255,8 +561,8 @@ response = falcon.indicator_create(action="string",
                                    type="string"
                                    value="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -291,8 +597,8 @@ response = falcon.indicator_create_v1(action="string",
                                       type="string"
                                       value="string"
                                       )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -339,8 +645,8 @@ response = falcon.command("indicator_create_v1",
                           ignore_warnings=boolean,
                           body=BODY
                           )
-print(response)
 
+print(response)
 ```
 
 ### indicator_delete_v1
@@ -423,8 +729,8 @@ response = falcon.command("indicator_delete_v1",
                           comment="string",
                           ids=id_list
                           )
-print(response)
 
+print(response)
 ```
 
 ### indicator_update_v1
@@ -498,8 +804,8 @@ response = falcon.indicator_update(action="string",
                                    type="string"
                                    value="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -535,8 +841,8 @@ response = falcon.indicator_update_v1(action="string",
                                       type="string"
                                       value="string"
                                       )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -595,8 +901,70 @@ response = falcon.command("indicator_update_v1",
                           retrodetects=boolean,
                           body=BODY
                           )
-print(response)
 
+print(response)
+```
+
+### action_query_v1
+Query Actions.
+
+#### PEP8 method name
+*action_query*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.action_query(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.action_query_v1(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("action_query_v1", offset="string", limit=integer)
+
+print(response)
 ```
 
 ### indicator_search_v1
@@ -637,8 +1005,8 @@ response = falcon.indicator_search(filter="string",
                                    sort="string",
                                    after="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -657,8 +1025,8 @@ response = falcon.indicator_search_v1(filter="string",
                                       sort="string",
                                       after="string"
                                       )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -678,8 +1046,193 @@ response = falcon.command("indicator_search_v1",
                           sort="string",
                           after="string"
                           )
-print(response)
 
+print(response)
+```
+
+### ioc_type_query_v1
+Query IOC Types.
+
+#### PEP8 method name
+*ioc_type_query*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.ioc_type_query(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.ioc_type_query_v1(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("ioc_type_query_v1", offset="string", limit=integer)
+
+print(response)
+```
+
+### platform_query_v1
+Query Platforms.
+
+#### PEP8 method name
+*platform_query*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.platform_query(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.platform_query_v1(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("platform_query_v1", offset="string", limit=integer)
+
+print(response)
+```
+
+### severity_query_v1
+Query Severities.
+
+#### PEP8 method name
+*severity_query*
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Parameters
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to start retrieving records from. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.ioc import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.severity_query(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IOC
+
+falcon = IOC(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+response = falcon.severity_query_v1(offset="string", limit=integer)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("severity_query_v1", offset="string", limit=integer)
+
+print(response)
 ```
 
 ### DevicesCount
@@ -712,8 +1265,8 @@ falcon = IOC(client_id=CLIENT_ID,
              )
 
 response = falcon.devices_count(type="string", value="string")
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -727,8 +1280,8 @@ falcon = IOC(client_id=CLIENT_ID,
              )
 
 response = falcon.DevicesCount(type="string", value="string")
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -742,8 +1295,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("DevicesCount", type="string", value="string")
-print(response)
 
+print(response)
 ```
 
 ### DevicesRanOn
@@ -782,8 +1335,8 @@ response = falcon.devices_ran_on(type="string",
                                  limit="string",
                                  offset="string"
                                  )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -801,8 +1354,8 @@ response = falcon.DevicesRanOn(type="string",
                                limit="string",
                                offset="string"
                                )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -821,8 +1374,8 @@ response = falcon.command("DevicesRanOn",
                           limit="string",
                           offset="string"
                           )
-print(response)
 
+print(response)
 ```
 
 ### ProcessesRanOn
@@ -863,8 +1416,8 @@ response = falcon.processes_ran_on(type="string",
                                    limit="string",
                                    offset="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -883,8 +1436,8 @@ response = falcon.ProcessesRanOn(type="string",
                                  limit="string",
                                  offset="string"
                                  )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -904,8 +1457,8 @@ response = falcon.command("ProcessesRanOn",
                           limit="string",
                           offset="string"
                           )
-print(response)
 
+print(response)
 ```
 
 ### entities_processes
@@ -938,8 +1491,8 @@ falcon = IOC(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.entities_processes(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -955,8 +1508,8 @@ falcon = IOC(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.entities_processes(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -972,6 +1525,6 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("entities_processes", ids=id_list)
-print(response)
 
+print(response)
 ```
