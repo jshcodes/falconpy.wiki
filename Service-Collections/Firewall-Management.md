@@ -167,9 +167,11 @@ BODY = [{
 }]
 
 response = falcon.command("aggregate_events", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregate_policy_rules
 Aggregate rules within a policy for customer
@@ -287,9 +289,11 @@ BODY = [{
 }]
 
 response = falcon.command("aggregate_policy_rules", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregate_rule_groups
 Aggregate rule groups for customer
@@ -407,9 +411,11 @@ BODY = [{
 }]
 
 response = falcon.command("aggregate_rule_groups", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregate_rules
 Aggregate rules for customer
@@ -527,9 +533,11 @@ BODY = [{
 }]
 
 response = falcon.command("aggregate_rules", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_events
 Get events entities by ID and optionally version
@@ -561,8 +569,8 @@ falcon = FirewallManagement(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_events(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -578,9 +586,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_events", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_firewall_fields
 Get the firewall field specifications by ID
@@ -629,9 +639,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_firewall_fields", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_network_locations_details
 Get network locations entities by ID
@@ -681,6 +693,8 @@ response = falcon.command("get_network_locations_details", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_network_locations_metadata
 Updates the network locations metadata such as polling_intervals for the cid
@@ -752,6 +766,8 @@ response = falcon.command("update_network_locations_metadata", comment="string",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### update_network_locations_precedence
 Updates the network locations precedence according to the list of ids provided.
 
@@ -813,6 +829,8 @@ response = falcon.command("update_network_locations_precedence", comment="string
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_network_locations
 Get a summary of network locations entities by ID
 
@@ -861,6 +879,8 @@ response = falcon.command("get_network_locations", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### upsert_network_locations
 Updates the network locations provided, and return the ID.
@@ -1026,6 +1046,8 @@ response = falcon.command("upsert_network_locations", comment="string", body=BOD
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### create_network_locations
 Create new network locations provided, and return the ID.
 
@@ -1188,6 +1210,8 @@ response = falcon.command("create_network_locations",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### delete_network_locations
 Delete network location entities by ID.
 
@@ -1236,6 +1260,8 @@ response = falcon.command("delete_network_locations", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_network_locations
 Updates the network locations provided, and return the ID.
@@ -1400,6 +1426,8 @@ response = falcon.command("update_network_locations", comment="string", body=BOD
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_platforms
 Get platforms by ID, e.g., windows or mac or droid
 
@@ -1447,9 +1475,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_platforms", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_policy_containers
 Get policy container entities by policy ID
@@ -1498,9 +1528,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_policy_containers", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_policy_container_v1
 Update an identified policy container. WARNING: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
@@ -1581,6 +1613,8 @@ response = falcon.command("update_policy_container_v1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### update_policy_container
 Update an identified policy container
 
@@ -1632,8 +1666,8 @@ response = falcon.update_policy_container(default_inbound="string",
                                           test_mode=boolean,
                                           tracking="string"
                                           )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1662,9 +1696,11 @@ BODY = {
 }
 
 response = falcon.command("update_policy_container", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_rule_groups
 Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order.
@@ -1713,9 +1749,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_rule_groups", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### create_rule_group
 Create new rule group on a platform for a customer with a name and description, and return the ID
@@ -1922,9 +1960,11 @@ response = falcon.command("create_rule_group",
                           library="string",
                           comment="string"
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### delete_rule_groups
 Delete rule group entities by ID
@@ -1974,9 +2014,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("delete_rule_groups", comment="string", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_rule_group
 Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
@@ -2067,9 +2109,11 @@ response = falcon.command("update_rule_group",
                           comment="string",
                           body=BODY
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### create_rule_group_validation
 Validates the request of creating a new rule group on a platform for a customer with a name and description
@@ -2263,6 +2307,8 @@ response = falcon.command("create_rule_group_validation",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### update_rule_group_validation
 Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules
 
@@ -2358,6 +2404,8 @@ response = falcon.command("update_rule_group_validation",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_rules
 Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string)
 
@@ -2405,9 +2453,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("get_rules", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### validate_filepath_pattern
 Validates that the test pattern matches the executable filepath glob pattern.
@@ -2462,6 +2512,8 @@ response = falcon.command("validate_filepath_pattern", body=BODY)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_events
 Find all event IDs matching the query with filter
@@ -2524,9 +2576,11 @@ response = falcon.command("query_events",
                           after="string",
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_firewall_fields
 Get the firewall field specification IDs for the provided platform
@@ -2580,9 +2634,11 @@ response = falcon.command("query_firewall_fields",
                           limit=integer,
                           offset=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_network_locations
 Get a list of network location IDs
@@ -2647,6 +2703,8 @@ response = falcon.command("query_network_locations",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_platforms
 Get the list of platform names
 
@@ -2691,9 +2749,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("query_platforms", limit=integer, offset=integer)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_policy_rules
 Find all firewall rule IDs matching the query with filter, and return them in precedence order
@@ -2760,9 +2820,11 @@ response = falcon.command("query_policy_rules",
                           limit=integer,
                           after="string"
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_rule_groups
 Find all rule group IDs matching the query with filter
@@ -2826,9 +2888,11 @@ response = falcon.command("query_rule_groups",
                           after="string",
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_rules
 Find all rule IDs matching the query with filter
@@ -2891,7 +2955,8 @@ response = falcon.command("query_rules",
                           after="string",
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
