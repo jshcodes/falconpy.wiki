@@ -29,6 +29,11 @@ Gets the registry credentials
 #### PEP8 method name
 *get_credentials*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/entities/image-registry-credentials/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -89,6 +94,11 @@ Retrieve an assessment report for an image by specifying repository and tag.
 
 #### PEP8 method name
 *get_assessment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/reports` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -155,6 +165,11 @@ Delete image details from the CrowdStrike registry.
 #### PEP8 method name
 *delete_image_details*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/images/{}` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -218,6 +233,11 @@ Check if an image matches a policy by specifying repository and tag.
 
 #### PEP8 method name
 *image_matches_policy*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy-checks` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -283,6 +303,11 @@ Check if an image matches a policy by specifying repository and tag.
 
 #### PEP8 method name
 *read_image_vulnerabilities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/image-assessment/combined/vulnerability-lookups/v1` |
 
 #### Content-Type
 - Produces: _application/json_

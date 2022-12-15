@@ -30,6 +30,11 @@ Get event body for the provided event ID.
 #### PEP8 method name
 *get_event_body*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ti/events/entities/events-full-body/v2` |
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -93,6 +98,11 @@ Get events entities for specified ids.
 
 #### PEP8 method name
 *get_event_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ti/events/entities/events/GET/v2` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -161,6 +171,11 @@ Get events ids that match the provided filter criteria.
 
 #### PEP8 method name
 *query_events*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ti/events/queries/events/v2` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -243,6 +258,11 @@ Get rules entities for specified ids.
 #### PEP8 method name
 *get_rule_entities*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ti/rules/entities/rules/GET/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -310,6 +330,11 @@ Get rules ids that match the provided filter criteria.
 
 #### PEP8 method name
 *query_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ti/rules/queries/rules/v2` |
 
 #### Content-Type
 - Produces: _application/json_

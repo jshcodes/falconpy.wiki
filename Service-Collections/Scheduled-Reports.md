@@ -28,6 +28,11 @@ Launch scheduled report executions for the provided ID(s).
 #### PEP8 method name
 *launch*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/reports/entities/scheduled-reports/execution/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -108,6 +113,11 @@ Retrieve scheduled reports for the provided report IDs.
 #### PEP8 method name
 *get_reports*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/reports/entities/scheduled-reports/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -176,6 +186,11 @@ Find all report IDs matching the query with filter
 
 #### PEP8 method name
 *query_reports*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/reports/queries/scheduled-reports/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

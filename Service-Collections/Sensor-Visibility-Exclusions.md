@@ -30,6 +30,11 @@ Get a set of Sensor Visibility Exclusions by specifying their IDs
 #### PEP8 method name
 *get_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/sv-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -97,6 +102,11 @@ Create the sensor visibility exclusions
 
 #### PEP8 method name
 *create_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/sv-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -181,6 +191,11 @@ Delete the sensor visibility exclusions by id
 #### PEP8 method name
 *delete_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/sv-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -253,6 +268,11 @@ Update the sensor visibility exclusions
 
 #### PEP8 method name
 *update_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/sv-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -336,6 +356,11 @@ Search for sensor visibility exclusions.
 
 #### PEP8 method name
 *query_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/sv-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_

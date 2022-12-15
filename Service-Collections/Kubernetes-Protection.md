@@ -34,6 +34,11 @@ Provides a list of AWS accounts.
 #### PEP8 method name
 *get_aws_accounts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/accounts/aws/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -120,6 +125,11 @@ Creates a new AWS account in our system for a customer and generates the install
 #### PEP8 method name
 *create_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/kubernetes-protection/entities/accounts/aws/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -194,6 +204,11 @@ Delete AWS accounts.
 #### PEP8 method name
 *delete_aws_accounts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/kubernetes-protection/entities/accounts/aws/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -263,6 +278,11 @@ Updates the AWS account per the query parameters provided
 
 #### PEP8 method name
 *update_aws_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/kubernetes-protection/entities/accounts/aws/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -334,6 +354,11 @@ Provides the cloud locations acknowledged by the Kubernetes Protection service
 #### PEP8 method name
 *get_locations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/cloud-locations/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -403,6 +428,11 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 #### PEP8 method name
 *get_helm_values_yaml*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/integration/agent/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/yaml_
@@ -466,6 +496,11 @@ Regenerate API key for docker registry integrations.
 #### PEP8 method name
 *regenerate*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/kubernetes-protection/entities/integration/api-key/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -525,6 +560,11 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 
 #### PEP8 method name
 *get_clusters*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/kubernetes/clusters/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -630,6 +670,11 @@ Triggers a dry run or a full scan of a customer's kubernetes footprint.
 
 #### PEP8 method name
 *trigger_scan*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/kubernetes-protection/entities/scan/trigger/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

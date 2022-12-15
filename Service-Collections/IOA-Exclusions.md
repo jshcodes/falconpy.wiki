@@ -30,6 +30,11 @@ Get a set of IOA Exclusions by specifying their IDs
 #### PEP8 method name
 *get_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/ioa-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -97,6 +102,11 @@ Create the IOA exclusions
 
 #### PEP8 method name
 *create_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/ioa-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -202,6 +212,11 @@ Delete the IOA exclusions by id
 #### PEP8 method name
 *delete_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/ioa-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -270,6 +285,11 @@ Update the IOA exclusions
 
 #### PEP8 method name
 *update_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/ioa-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -375,6 +395,11 @@ Search for IOA exclusions.
 
 #### PEP8 method name
 *query_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/ioa-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_

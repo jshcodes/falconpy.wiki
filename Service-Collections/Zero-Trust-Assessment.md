@@ -27,6 +27,11 @@ Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID
 #### PEP8 method name
 *get_assessment*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/zero-trust-assessment/entities/assessments/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -95,6 +100,11 @@ Get the Zero Trust Assessment compliance report for one customer ID (CID).
 
 #### PEP8 method name
 *get_compliance*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/zero-trust-assessment/entities/audit/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

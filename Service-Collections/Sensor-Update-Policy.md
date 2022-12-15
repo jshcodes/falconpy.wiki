@@ -46,6 +46,11 @@ Reveals an uninstall token for a specific device or the bulk maintenace token.
 To retrieve the bulk maintenance token pass the value __MAINTENANCE__ as the value for `device_id`.
 
 #### PEP8 method name
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/combined/reveal-uninstall-token/v1` |
+
 *reveal_uninstall_token*
 
 #### Content-Type
@@ -120,6 +125,11 @@ Retrieve available builds for use with Sensor Update Policies
 #### PEP8 method name
 *query_combined_builds*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/sensor-update-builds/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -182,6 +192,11 @@ Retrieve kernel compatibility info for Sensor Update Builds
 
 #### PEP8 method name
 *query_combined_kernels*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/sensor-update-kernels/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -256,6 +271,11 @@ Search for members of a Sensor Update Policy in your environment by providing a 
 
 #### PEP8 method name
 *query_combined_policy_members*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/sensor-update-members/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -355,6 +375,11 @@ Search for Sensor Update Policies in your environment by providing a FQL filter 
 #### PEP8 method name
 *query_combined_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/sensor-update/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -449,6 +474,11 @@ Search for Sensor Update Policies with additional support for uninstall protecti
 #### PEP8 method name
 *query_combined_policies_v2*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/sensor-update/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -542,6 +572,11 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 
 #### PEP8 method name
 *perform_policies_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/sensor-update-actions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -640,6 +675,11 @@ Sets the precedence of Sensor Update Policies based on the order of IDs specifie
 #### PEP8 method name
 *set_policies_precedence*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/sensor-update-precedence/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -714,6 +754,11 @@ Retrieve a set of Sensor Update Policies by specifying their IDs
 #### PEP8 method name
 *get_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/sensor-update/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -781,6 +826,11 @@ Create Sensor Update Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/sensor-update/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -869,6 +919,11 @@ Delete a set of Sensor Update Policies by specifying their IDs
 #### PEP8 method name
 *delete_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/sensor-update/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -936,6 +991,11 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 #### PEP8 method name
 *update_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/sensor-update/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1028,6 +1088,11 @@ Retrieve a set of Sensor Update Policies with additional support for uninstall p
 #### PEP8 method name
 *get_policies_v2*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/sensor-update/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1095,6 +1160,11 @@ Create Sensor Update Policies by specifying details about the policy to create w
 
 #### PEP8 method name
 *create_policies_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/sensor-update/v2` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1186,6 +1256,11 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 
 #### PEP8 method name
 *update_policies_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/sensor-update/v2` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1282,6 +1357,11 @@ Retrieve kernel compatibility info for Sensor Update Builds
 #### PEP8 method name
 *query_kernels*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/sensor-update-kernels/{}/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1359,6 +1439,11 @@ Search for members of a Sensor Update Policy in your environment by providing a 
 
 #### PEP8 method name
 *query_policy_members*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/sensor-update-members/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1457,6 +1542,11 @@ Search for Sensor Update Policies in your environment by providing a FQL filter 
 
 #### PEP8 method name
 *query_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/sensor-update/v1` |
 
 #### Content-Type
 - Produces: _application/json_

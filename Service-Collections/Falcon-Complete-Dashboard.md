@@ -39,6 +39,11 @@ Retrieve aggregate allowlist ticket values based on the matched filter
 #### PEP8 method name
 *aggregate_allow_list*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/allowlist/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -201,6 +206,11 @@ Retrieve aggregate blocklist ticket values based on the matched filter
 
 #### PEP8 method name
 *aggregate_block_list*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/blocklist/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -365,6 +375,11 @@ Retrieve aggregate detection values based on the matched filter
 #### PEP8 method name
 *aggregate_detections*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/detects/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -527,6 +542,11 @@ Retrieve aggregate host/devices count based on the matched filter
 
 #### PEP8 method name
 *aggregate_device_count_collection*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/devicecount-collections/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -691,6 +711,11 @@ Retrieve aggregate escalation ticket values based on the matched filter
 #### PEP8 method name
 *aggregate_escalations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/escalations/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -853,6 +878,11 @@ Retrieve aggregate incident values based on the matched filter
 
 #### PEP8 method name
 *aggregate_fc_incidents*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/incidents/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1017,6 +1047,11 @@ Retrieve aggregate remediation ticket values based on the matched filter
 #### PEP8 method name
 *aggregate_remediations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/falcon-complete-dashboards/aggregates/remediations/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1180,6 +1215,11 @@ Retrieve allowlist tickets that match the provided filter criteria with scrollin
 #### PEP8 method name
 *query_allow_list_filter*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/allowlist/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1258,6 +1298,11 @@ Retrieve block listtickets that match the provided filter criteria with scrollin
 
 #### PEP8 method name
 *query_block_list_filter*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/blocklist/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1338,6 +1383,11 @@ Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolli
 #### PEP8 method name
 *query_detection_ids_by_filter*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/detects/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1416,6 +1466,11 @@ Retrieve device count collection Ids that match the provided FQL filter, criteri
 
 #### PEP8 method name
 *get_device_count_collection_queries_by_filter*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/devicecount-collections/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1496,6 +1551,11 @@ Retrieve escalation tickets that match the provided filter criteria with scrolli
 #### PEP8 method name
 *query_escalations_filter*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/escalations/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1575,6 +1635,11 @@ Retrieve incidents that match the provided filter criteria with scrolling enable
 #### PEP8 method name
 *query_incident_ids_by_filter*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/incidents/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1653,6 +1718,11 @@ Retrieve remediation tickets that match the provided filter criteria with scroll
 
 #### PEP8 method name
 *query_remediations_filter*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falcon-complete-dashboards/queries/remediations/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

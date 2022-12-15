@@ -31,6 +31,11 @@ Returns count of potentially affected quarantined files for each action.
 #### PEP8 method name
 *action_update_count*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/quarantine/aggregates/action-update-count/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -93,6 +98,11 @@ Get quarantine file aggregates as specified via json in request body.
 
 #### PEP8 method name
 *get_aggregate_files*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/quarantine/aggregates/quarantined-files/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -253,6 +263,11 @@ Get quarantine file metadata for specified ids.
 #### PEP8 method name
 *get_quarantine_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/quarantine/entities/quarantined-files/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -325,6 +340,11 @@ Apply action by quarantine file ids
 
 #### PEP8 method name
 *update_quarantined_detects_by_id*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/quarantine/entities/quarantined-files/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -409,6 +429,11 @@ Get quarantine file ids that match the provided filter criteria.
 #### PEP8 method name
 *query_quarantine_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/quarantine/queries/quarantined-files/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -490,6 +515,11 @@ Apply quarantine file actions by query.
 
 #### PEP8 method name
 *update_quarantined_detects_by_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/quarantine/queries/quarantined-files/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

@@ -58,6 +58,11 @@ Aggregate events for customer
 #### PEP8 method name
 *aggregate_events*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/aggregates/events/GET/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -179,6 +184,11 @@ Aggregate rules within a policy for customer
 
 #### PEP8 method name
 *aggregate_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/aggregates/policy-rules/GET/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -302,6 +312,11 @@ Aggregate rule groups for customer
 #### PEP8 method name
 *aggregate_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/aggregates/rule-groups/GET/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -423,6 +438,11 @@ Aggregate rules for customer
 
 #### PEP8 method name
 *aggregate_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/aggregates/rules/GET/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -546,6 +566,11 @@ Get events entities by ID and optionally version
 #### PEP8 method name
 *get_events*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/events/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -598,6 +623,11 @@ Get the firewall field specifications by ID
 
 #### PEP8 method name
 *get_firewall_fields*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/firewall-fields/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -652,6 +682,11 @@ Get network locations entities by ID
 #### PEP8 method name
 *get_network_locations_details*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/network-locations-details/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -702,6 +737,11 @@ Updates the network locations metadata such as polling_intervals for the cid
 
 #### PEP8 method name
 *update_network_locations_metadata*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/network-locations-metadata/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -775,6 +815,11 @@ Updates the network locations precedence according to the list of ids provided.
 #### PEP8 method name
 *update_network_locations_precedence*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/network-locations-precedence/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -838,6 +883,11 @@ Get a summary of network locations entities by ID
 #### PEP8 method name
 *get_network_locations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/network-locations/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -888,6 +938,11 @@ Updates the network locations provided, and return the ID.
 
 #### PEP8 method name
 *upsert_network_locations*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PUT](https://img.shields.io/badge/-PUT-orange) | `/fwmgr/entities/network-locations/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1055,6 +1110,11 @@ Create new network locations provided, and return the ID.
 #### PEP8 method name
 *create_network_locations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/network-locations/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1219,6 +1279,11 @@ Delete network location entities by ID.
 #### PEP8 method name
 *delete_network_locations*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/fwmgr/entities/network-locations/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1269,6 +1334,11 @@ Updates the network locations provided, and return the ID.
 
 #### PEP8 method name
 *update_network_locations*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/fwmgr/entities/network-locations/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1435,6 +1505,11 @@ Get platforms by ID, e.g., windows or mac or droid
 #### PEP8 method name
 *get_platforms*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/platforms/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1487,6 +1562,11 @@ Get policy container entities by policy ID
 
 #### PEP8 method name
 *get_policy_containers*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/policies/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1541,6 +1621,11 @@ Update an identified policy container.
 > __PLEASE NOTE__: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
 
 #### PEP8 method name
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PUT](https://img.shields.io/badge/-PUT-orange) | `/fwmgr/entities/policies/v1` |
+
 *update-policy-container-v1*
 
 #### Content-Type
@@ -1623,6 +1708,11 @@ Update an identified policy container
 
 #### PEP8 method name
 *update_policy_container*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PUT](https://img.shields.io/badge/-PUT-orange) | `/fwmgr/entities/policies/v2` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1711,6 +1801,11 @@ Get rule group entities by ID. These groups do not contain their rule entites, j
 #### PEP8 method name
 *get_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1763,6 +1858,11 @@ Create new rule group on a platform for a customer with a name and description, 
 
 #### PEP8 method name
 *create_rule_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/rule-groups/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1975,6 +2075,11 @@ Delete rule group entities by ID
 #### PEP8 method name
 *delete_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/fwmgr/entities/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -2028,6 +2133,11 @@ Update name, description, or enabled status of a rule group, or create, edit, de
 
 #### PEP8 method name
 *update_rule_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/fwmgr/entities/rule-groups/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -2123,6 +2233,11 @@ Validates the request of creating a new rule group on a platform for a customer 
 
 #### PEP8 method name
 *create_rule_group_validation*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/rule-groups/validation/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -2318,6 +2433,11 @@ Validates the request of updating name, description, or enabled status of a rule
 #### PEP8 method name
 *update_rule_group_validation*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/fwmgr/entities/rule-groups/validation/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -2415,6 +2535,11 @@ Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32
 #### PEP8 method name
 *get_rules*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/entities/rules/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -2467,6 +2592,11 @@ Validates that the test pattern matches the executable filepath glob pattern.
 
 #### PEP8 method name
 *validate_filepath_pattern*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/fwmgr/entities/rules/validate-filepath/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -2523,6 +2653,11 @@ Find all event IDs matching the query with filter
 
 #### PEP8 method name
 *query_events*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/events/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -2591,6 +2726,11 @@ Get the firewall field specification IDs for the provided platform
 #### PEP8 method name
 *query_firewall_fields*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/firewall-fields/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -2648,6 +2788,11 @@ Get a list of network location IDs
 
 #### PEP8 method name
 *query_network_locations*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/network-locations/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -2714,6 +2859,11 @@ Get the list of platform names
 #### PEP8 method name
 *query_platforms*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/platforms/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -2763,6 +2913,11 @@ Find all firewall rule IDs matching the query with filter, and return them in pr
 
 #### PEP8 method name
 *query_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/policy-rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -2835,6 +2990,11 @@ Find all rule group IDs matching the query with filter
 #### PEP8 method name
 *query_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -2902,6 +3062,11 @@ Find all rule IDs matching the query with filter
 
 #### PEP8 method name
 *query_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fwmgr/queries/rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_

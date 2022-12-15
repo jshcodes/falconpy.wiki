@@ -35,6 +35,11 @@ Retrieve aggregate case values based on the matched filter
 #### PEP8 method name
 *aggregate_cases*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/aggregates/cases/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -198,6 +203,11 @@ Retrieve activities for given id's
 #### PEP8 method name
 *get_case_activity*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/case-activities/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -270,6 +280,11 @@ Add an activity to case. Only activities of type comment are allowed via API
 
 #### PEP8 method name
 *add_case_activity*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/case-activity/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -351,6 +366,11 @@ retrieves an attachment for the case, given the attachment id
 #### PEP8 method name
 *download_case_attachment*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/message-center/entities/case-attachment/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -410,6 +430,11 @@ Upload an attachment for the case.
 
 #### PEP8 method name
 *add_case_attachment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/case-attachment/v1` |
 
 #### Content-Type
 - Consumes: _multipart/form-data_
@@ -496,6 +521,11 @@ create a new case
 
 #### PEP8 method name
 *create_case*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/case/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -627,6 +657,11 @@ update an existing case
 #### PEP8 method name
 *update_case*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/message-center/entities/case/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -751,6 +786,11 @@ Retrieve message center cases
 #### PEP8 method name
 *get_cases*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/cases/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -823,6 +863,11 @@ Retrieve activities id's for a case
 
 #### PEP8 method name
 *query_activities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/message-center/queries/case-activities/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -903,6 +948,11 @@ Retrieve case id's that match the provided filter criteria
 
 #### PEP8 method name
 *query_cases*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/message-center/queries/cases/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

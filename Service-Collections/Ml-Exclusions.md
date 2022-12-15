@@ -30,6 +30,11 @@ Get a set of ML Exclusions by specifying their IDs
 #### PEP8 method name
 *get_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/ml-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -97,6 +102,11 @@ Create the ML exclusions
 
 #### PEP8 method name
 *create_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/ml-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -183,6 +193,11 @@ Delete the ML exclusions by id
 #### PEP8 method name
 *delete_exclusions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/ml-exclusions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -251,6 +266,11 @@ Update the ML exclusions
 
 #### PEP8 method name
 *update_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/ml-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -334,6 +354,11 @@ Search for ML exclusions.
 
 #### PEP8 method name
 *query_exclusions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/ml-exclusions/v1` |
 
 #### Content-Type
 - Produces: _application/json_

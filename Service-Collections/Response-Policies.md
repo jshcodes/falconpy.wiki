@@ -35,6 +35,11 @@ Search for members of a Response policy in your environment by providing a FQL f
 #### PEP8 method name
 *query_combined_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/response-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -116,6 +121,11 @@ Search for Response Policies in your environment by providing a FQL filter and p
 
 #### PEP8 method name
 *query_combined_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/response/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -201,6 +211,11 @@ Perform the specified action on the Response Policies specified in the request
 
 #### PEP8 method name
 *perform_policies_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/response-actions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -295,6 +310,11 @@ Sets the precedence of Response Policies based on the order of IDs specified in 
 #### PEP8 method name
 *set_policies_precedence*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/response-precedence/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -369,6 +389,11 @@ Retrieve a set of Response Policies by specifying their IDs
 #### PEP8 method name
 *get_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/response/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -436,6 +461,11 @@ Create Response Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/response/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -540,6 +570,11 @@ Delete a set of Response Policies by specifying their IDs
 #### PEP8 method name
 *delete_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/response/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -607,6 +642,11 @@ Update Response Policies by specifying the ID of the policy and details to updat
 
 #### PEP8 method name
 *update_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/response/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -707,6 +747,11 @@ Search for members of a Response policy in your environment by providing a FQL f
 #### PEP8 method name
 *query_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/response-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -788,6 +833,11 @@ Search for Response Policies in your environment by providing a FQL filter with 
 
 #### PEP8 method name
 *query_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/response/v1` |
 
 #### Content-Type
 - Produces: _application/json_

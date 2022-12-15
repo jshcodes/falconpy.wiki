@@ -50,6 +50,11 @@ Returns information about the current status of an AWS account.
 #### PEP8 method name
 *get_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-aws/entities/account/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -153,6 +158,11 @@ Creates a new account in our system for a customer and generates a script for th
 #### PEP8 method name
 *create_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-cspm-aws/entities/account/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -234,6 +244,11 @@ Deletes an existing AWS account or organization in our system.
 
 #### PEP8 method name
 *delete_aws_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-connect-cspm-aws/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -318,6 +333,11 @@ Patches a existing account in our system for a customer.
 #### PEP8 method name
 *update_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-cspm-aws/entities/account/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -391,6 +411,11 @@ Return a URL for customer to visit in their cloud environment to grant us access
 #### PEP8 method name
 *get_aws_console_setup_urls*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-aws/entities/console-setup-urls/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -451,6 +476,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### PEP8 method name
 *get_aws_account_scripts_attachment*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-aws/entities/user-scripts-download/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -509,6 +539,11 @@ Return information about Azure account registration
 
 #### PEP8 method name
 *get_azure_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -599,6 +634,11 @@ Creates a new account in our system for a customer and generates a script for th
 #### PEP8 method name
 *create_azure_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-azure/entities/account/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -672,6 +712,11 @@ Deletes an Azure subscription from the system.
 #### PEP8 method name
 *delete_azure_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-connect-cspm-azure/entities/account/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -741,6 +786,11 @@ Update an Azure service account in our system by with the user-created client_id
 #### PEP8 method name
 *update_azure_account_client_id*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-azure/entities/client-id/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -805,6 +855,11 @@ Update an Azure default subscription_id in our system for given tenant_id
 
 #### PEP8 method name
 *update_azure_tenant_default_subscription_id*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-cspm-azure/entities/default-subscription-id/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -877,6 +932,11 @@ Returns JSON object(s) that contain the base64 encoded certificate for a service
 #### PEP8 method name
 *azure_download_certificate*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-azure/entities/download-certificate/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -940,6 +1000,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/user-scripts-download/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1005,6 +1070,11 @@ Retrieve list of detected behaviors.
 
 #### PEP8 method name
 *get_behavior_detections*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/detects/entities/ioa/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1145,6 +1215,11 @@ Retrieve list of detected behaviors.
 #### PEP8 method name
 *get_configuration_detections*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/detects/entities/iom/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1284,6 +1359,11 @@ For CSPM IOA events, gets list of IOA events.
 #### PEP8 method name
 *get_ioa_events*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioa/entities/events/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1393,6 +1473,11 @@ For CSPM IOA users, gets list of IOA users.
 #### PEP8 method name
 *get_ioa_users*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioa/entities/users/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1484,6 +1569,11 @@ Given a policy ID, returns detailed policy information.
 #### PEP8 method name
 *get_policy*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/settings/entities/policy-details/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1552,6 +1642,11 @@ Returns information about current policy settings.
 
 #### PEP8 method name
 *get_policy_settings*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/settings/entities/policy/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1627,6 +1722,11 @@ Updates a policy setting - can be used to override policy severity or to disable
 
 #### PEP8 method name
 *update_policy_settings*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/settings/entities/policy/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1727,6 +1827,11 @@ Returns scan schedule configuration for one or more cloud platforms.
 #### PEP8 method name
 *get_scan_schedule*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/settings/scan-schedule/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1795,6 +1900,11 @@ Updates scan schedule configuration for one or more cloud platforms.
 
 #### PEP8 method name
 *update_scan_schedule*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/settings/scan-schedule/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

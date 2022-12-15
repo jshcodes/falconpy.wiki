@@ -23,6 +23,11 @@ Trigger on-boarding process for a mobile device.
 #### PEP8 method name
 *device_enroll*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/enrollments/entities/details/v3` |
+
 #### Content-Type
 - Produces: _application/json_
 

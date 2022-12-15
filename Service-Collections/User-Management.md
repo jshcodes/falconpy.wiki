@@ -50,6 +50,11 @@ Get info about a role
 #### PEP8 method name
 *get_roles*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-roles/entities/user-roles/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -118,6 +123,11 @@ Get User Grant(s). This operation lists both direct as well as flight control gr
 
 #### PEP8 method name
 *get_user_grants*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-management/combined/user-roles/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -207,6 +217,11 @@ Show role IDs for all roles available in your customer account. Supports Flight 
 #### PEP8 method name
 *query_roles*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-management/queries/roles/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -274,6 +289,11 @@ List user IDs for all users in your customer account.
 
 #### PEP8 method name
 *query_users*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-management/queries/users/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -351,6 +371,11 @@ Get information about a role, supports Flight Control.
 #### PEP8 method name
 *get_roles_mssp*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-management/entities/roles/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -421,6 +446,11 @@ Apply actions to one or more users.
 
 #### PEP8 method name
 *user_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/user-management/entities/user-actions/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -507,6 +537,11 @@ Grant or Revoke one or more role(s) to a user against a CID.
 
 #### PEP8 method name
 *user_roles_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/user-management/entities/user-role-actions/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -595,6 +630,11 @@ Assign one or more roles to a user
 #### PEP8 method name
 *grant_user_role_ids*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/user-roles/entities/user-roles/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -671,6 +711,11 @@ Revoke one or more roles from a user
 #### PEP8 method name
 *revoke_user_role_ids*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/user-roles/entities/user-roles/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -741,6 +786,11 @@ Show role IDs for all roles available in your customer account. For more informa
 #### PEP8 method name
 *get_available_role_ids*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-roles/queries/user-role-ids-by-cid/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -800,6 +850,11 @@ Show role IDs of roles assigned to a user. For more information on each role, pr
 
 #### PEP8 method name
 *get_user_role_ids*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-roles/queries/user-role-ids-by-user-uuid/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -863,6 +918,11 @@ Get info about a user
 
 #### PEP8 method name
 *retrieve_user*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/users/entities/users/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -932,6 +992,11 @@ Get info about users including their name, UID and CID by providing user UUIDs.
 
 #### PEP8 method name
 *retrieve_users*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/user-management/entities/users/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1005,6 +1070,11 @@ Create a new user. After creating a user, assign one or more roles with [GrantUs
 
 #### PEP8 method name
 *create_user*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/users/entities/users/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1085,6 +1155,11 @@ Create a new user. Supports Flight Control. After creating a user, assign one or
 #### PEP8 method name
 *create_user_mssp*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/user-management/entities/users/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1161,6 +1236,11 @@ Delete a user permanently
 #### PEP8 method name
 *delete_user*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/users/entities/users/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1224,6 +1304,11 @@ Delete a user permanently. Supports Flight Control.
 #### PEP8 method name
 *delete_user_mssp*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/user-management/entities/users/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1286,6 +1371,11 @@ Modify an existing user's first or last name
 
 #### PEP8 method name
 *update_user*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/users/entities/users/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1360,6 +1450,11 @@ Modify an existing user's first or last name. Supports Flight Control.
 
 #### PEP8 method name
 *update_user_mssp*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/user-management/entities/users/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1437,6 +1532,11 @@ List the usernames (usually an email address) for all users in your customer acc
 #### PEP8 method name
 *retrieve_emails_by_cid*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/users/queries/emails-by-cid/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1497,6 +1597,11 @@ List user IDs for all users in your customer account. For more information on ea
 #### PEP8 method name
 *retrieve_user_uuids_by_cid*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/users/queries/user-uuids-by-cid/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1556,6 +1661,11 @@ Get a user's ID by providing a username (usually an email address)
 
 #### PEP8 method name
 *retrieve_user_uuid*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/users/queries/user-uuids-by-email/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

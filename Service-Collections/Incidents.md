@@ -34,6 +34,11 @@ Query environment wide CrowdScore and return the entity data
 #### PEP8 method name
 *crowdscore*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/incidents/combined/crowdscores/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -113,6 +118,11 @@ Get details on behaviors by providing behavior IDs
 #### PEP8 method name
 *get_behaviors*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/incidents/entities/behaviors/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -185,6 +195,11 @@ Perform a set of actions on one or more incidents, such as adding tags or commen
 
 #### PEP8 method name
 *perform_incident_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/incidents/entities/incident-actions/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -286,6 +301,11 @@ Get details on incidents by providing incident IDs
 #### PEP8 method name
 *get_incidents*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/incidents/entities/incidents/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -358,6 +378,11 @@ Search for behaviors by providing a FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_behaviors*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/incidents/queries/behaviors/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -437,6 +462,11 @@ Search for incidents by providing a FQL filter, sorting, and paging details
 
 #### PEP8 method name
 *query_incidents*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/incidents/queries/incidents/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

@@ -31,6 +31,11 @@ Retrieves the file associated with the given ID (SHA256)
 #### PEP8 method name
 *get_sample*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/samples/entities/samples/v3` |
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -102,6 +107,11 @@ Upload a file for further cloud analysis. After uploading, call the specific ana
 
 #### PEP8 method name
 *upload_sample*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/samples/entities/samples/v3` |
 
 #### Content-Type
 - Consumes: _multipart/form-data_
@@ -193,6 +203,11 @@ Removes a sample, including file, meta and submissions from the collection
 
 #### PEP8 method name
 *delete_sample*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/samples/entities/samples/v3` |
 
 #### Content-Type
 - Produces: _application/json_

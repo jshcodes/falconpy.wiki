@@ -37,6 +37,11 @@ Get information about search and download quotas in your environment
 #### PEP8 method name
 *get_quotas*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/malquery/aggregates/quotas/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -95,6 +100,11 @@ Search Falcon MalQuery quickly, but with more potential for false positives. Sea
 
 #### PEP8 method name
 *fuzzy_search*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/malquery/combined/fuzzy-search/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -196,6 +206,11 @@ Download a file indexed by MalQuery. Specify the file using its SHA256. Only one
 #### PEP8 method name
 *get_download*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/malquery/entities/download-files/v1` |
+
 #### Content-Type
 - Produces: _application/octet-stream_
 
@@ -267,6 +282,11 @@ Retrieve indexed files metadata by their hash
 #### PEP8 method name
 *get_metadata*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/malquery/entities/metadata/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -335,6 +355,11 @@ Check the status and results of an asynchronous request, such as hunt or exact-s
 #### PEP8 method name
 *get_request*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/malquery/entities/requests/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -396,6 +421,11 @@ Fetch a zip archive with password 'infected' containing the samples. Call this o
 
 #### PEP8 method name
 *get_samples*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/malquery/entities/samples-fetch/v1` |
 
 #### Content-Type
 - Produces: _application/zip_
@@ -467,6 +497,11 @@ Schedule samples for download. Use the result id with the /request endpoint to c
 
 #### PEP8 method name
 *samples_multidownload*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/malquery/entities/samples-multidownload/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -540,6 +575,11 @@ Search Falcon MalQuery for a combination of hex patterns and strings in order to
 
 #### PEP8 method name
 *exact_search*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/malquery/queries/exact-search/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -663,6 +703,11 @@ Schedule a YARA-based search for execution. Returns a request id which can be us
 
 #### PEP8 method name
 *hunt*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/malquery/queries/hunt/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

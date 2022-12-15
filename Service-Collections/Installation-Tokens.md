@@ -33,6 +33,11 @@ Gets the details of one or more audit events by id.
 #### PEP8 method name
 *audit_events_read*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/installation-tokens/entities/audit-events/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -85,6 +90,11 @@ Check current installation token settings.
 #### PEP8 method name
 *customer_settings_read*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/installation-tokens/entities/customer-settings/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -129,6 +139,11 @@ Gets the details of one or more tokens by id.
 
 #### PEP8 method name
 *tokens_read*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/installation-tokens/entities/tokens/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -181,6 +196,11 @@ Creates a token.
 
 #### PEP8 method name
 *tokens_create*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/installation-tokens/entities/tokens/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -241,6 +261,11 @@ Deletes a token immediately. To revoke a token, use [`tokens_update`](#tokens_up
 #### PEP8 method name
 *tokens_delete*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/installation-tokens/entities/tokens/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -291,6 +316,11 @@ Updates one or more tokens. Use this endpoint to edit labels, change expiration,
 
 #### PEP8 method name
 *tokens_update*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/installation-tokens/entities/tokens/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -358,6 +388,11 @@ Search for audit events by providing a FQL filter and paging details.
 #### PEP8 method name
 *audit_events_query*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/installation-tokens/queries/audit-events/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -417,6 +452,11 @@ Search for tokens by providing a FQL filter and paging details.
 
 #### PEP8 method name
 *tokens_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/installation-tokens/queries/tokens/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

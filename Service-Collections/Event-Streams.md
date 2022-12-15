@@ -30,6 +30,11 @@ Refresh an active event stream. Use the URL shown in a [listAvailableStreamsOAut
 #### PEP8 method name
 *refresh_active_stream*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/sensors/entities/datafeed-actions/v1/{}` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -110,6 +115,11 @@ Discover all event streams in your environment
 
 #### PEP8 method name
 *list_available_streams*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/entities/datafeed/v2` |
 
 #### Content-Type
 - Consumes: _application/json_

@@ -34,6 +34,11 @@ Get details on assets by providing one or more IDs.
 #### PEP8 method name
 *get_accounts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/entities/accounts/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -84,6 +89,11 @@ Get details on assets by providing one or more IDs.
 
 #### PEP8 method name
 *get_hosts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/entities/hosts/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -136,6 +146,11 @@ Get details on assets by providing one or more IDs.
 #### PEP8 method name
 *get_logins*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/entities/logins/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -186,6 +201,11 @@ Search for accounts in your environment by providing an FQL (Falcon Query Langua
 
 #### PEP8 method name
 *query_accounts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/queries/accounts/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -267,6 +287,11 @@ Search for assets in your environment by providing an FQL (Falcon Query Language
 
 #### PEP8 method name
 *query_hosts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/queries/hosts/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -354,6 +379,11 @@ Search for accounts in your environment by providing an FQL (Falcon Query Langua
 
 #### PEP8 method name
 *query_logins*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/queries/logins/v1` |
 
 #### Content-Type
 - Produces: _application/json_

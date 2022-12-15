@@ -35,6 +35,11 @@ Search for members of a Device Control Policy in your environment by providing a
 #### PEP8 method name
 *query_combined_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/device-control-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -117,6 +122,11 @@ Search for Device Control Policies in your environment by providing a FQL filter
 #### PEP8 method name
 *query_combined_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/device-control/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -194,6 +204,11 @@ Perform the specified action on the Device Control Policies specified in the req
 
 #### PEP8 method name
 *perform_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/device-control-actions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -287,6 +302,11 @@ Sets the precedence of Device Control Policies based on the order of IDs specifi
 #### PEP8 method name
 *set_precedence*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/device-control-precedence/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -361,6 +381,11 @@ Retrieve a set of Device Control Policies by specifying their IDs
 #### PEP8 method name
 *get_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/device-control/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -428,6 +453,11 @@ Create Device Control Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/device-control/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -600,6 +630,11 @@ Delete a set of Device Control Policies by specifying their IDs
 #### PEP8 method name
 *delete_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/device-control/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -667,6 +702,11 @@ Update Device Control Policies by specifying the ID of the policy and details to
 
 #### PEP8 method name
 *update_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/device-control/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -779,6 +819,11 @@ Search for members of a Device Control Policy in your environment by providing a
 #### PEP8 method name
 *query_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/device-control-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -860,6 +905,11 @@ Search for Device Control Policies in your environment by providing a FQL filter
 
 #### PEP8 method name
 *query_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/device-control/v1` |
 
 #### Content-Type
 - Produces: _application/json_

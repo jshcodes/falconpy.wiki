@@ -45,6 +45,11 @@ Get Indicators aggregates as specified via json in the request body.
 #### PEP8 method name
 *indicator_aggregate*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/iocs/aggregates/indicators/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -198,6 +203,11 @@ Get Combined for Indicators.
 #### PEP8 method name
 *indicator_combined*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/combined/indicator/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -287,6 +297,11 @@ Get Actions by ids.
 #### PEP8 method name
 *action_get*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/entities/actions/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -354,6 +369,11 @@ Launch an indicators report creation job
 
 #### PEP8 method name
 *get_indicators_report*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/iocs/entities/indicators-reports/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -439,6 +459,11 @@ Get Indicators by ids.
 #### PEP8 method name
 *indicator_get*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/entities/indicators/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -509,6 +534,11 @@ Create Indicators.
 
 #### PEP8 method name
 *indicator_create*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/iocs/entities/indicators/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -667,6 +697,11 @@ Delete Indicators by ids or a filter.
 #### PEP8 method name
 *indicator_delete*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/iocs/entities/indicators/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -752,6 +787,11 @@ Update Indicators.
 
 #### PEP8 method name
 *indicator_update*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/iocs/entities/indicators/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -927,6 +967,11 @@ Query Actions.
 #### PEP8 method name
 *action_query*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/queries/actions/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -990,6 +1035,11 @@ Search for Indicators.
 
 #### PEP8 method name
 *indicator_search*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/queries/indicators/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1076,6 +1126,11 @@ Query IOC Types.
 #### PEP8 method name
 *ioc_type_query*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/queries/ioc-types/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1139,6 +1194,11 @@ Query Platforms.
 
 #### PEP8 method name
 *platform_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/queries/platforms/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1204,6 +1264,11 @@ Query Severities.
 #### PEP8 method name
 *severity_query*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/iocs/queries/severities/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1266,6 +1331,11 @@ Number of hosts in your customer account that have observed a given custom IOC
 
 #### PEP8 method name
 *devices_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/indicators/aggregates/devices-count/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1332,6 +1402,11 @@ Find hosts that have observed a given custom IOC. For details about those hosts,
 
 #### PEP8 method name
 *devices_ran_on*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/indicators/queries/devices/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1413,6 +1488,11 @@ Search for processes associated with a custom IOC
 
 #### PEP8 method name
 *processes_ran_on*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/indicators/queries/processes/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1498,6 +1578,11 @@ For the provided ProcessID retrieve the process details
 
 #### PEP8 method name
 *entities_processes*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/processes/entities/processes/v1` |
 
 #### Content-Type
 - Produces: _application/json_

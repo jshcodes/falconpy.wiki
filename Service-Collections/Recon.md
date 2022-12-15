@@ -44,6 +44,11 @@ Get notification aggregates as specified via JSON in request body.
 #### PEP8 method name
 *aggregate_notifications*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/recon/aggregates/notifications/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -204,6 +209,11 @@ Preview rules notification count and distribution. This will return aggregations
 #### PEP8 method name
 *preview_rule*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/recon/aggregates/rules-preview/GET/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -272,6 +282,11 @@ Get actions based on their IDs. IDs can be retrieved using the GET /queries/acti
 #### PEP8 method name
 *get_actions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/actions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -339,6 +354,11 @@ Create actions for a monitoring rule. Accepts a list of actions that will be att
 
 #### PEP8 method name
 *create_actions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/recon/entities/actions/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -432,6 +452,11 @@ Delete an action from a monitoring rule based on the action ID.
 #### PEP8 method name
 *delete_action*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/recon/entities/actions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -493,6 +518,11 @@ Update an action for a monitoring rule.
 
 #### PEP8 method name
 *update_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/recon/entities/actions/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -581,6 +611,11 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 #### PEP8 method name
 *get_notifications_detailed_translated*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/notifications-detailed-translated/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -648,6 +683,11 @@ Get detailed notifications based on their IDs. These include the raw intelligenc
 
 #### PEP8 method name
 *get_notifications_detailed*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/notifications-detailed/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -717,6 +757,11 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 #### PEP8 method name
 *get_notifications_translated*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/notifications-translated/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -784,6 +829,11 @@ Get notifications based on their IDs. IDs can be retrieved using the GET /querie
 
 #### PEP8 method name
 *get_notifications*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/notifications/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -853,6 +903,11 @@ Delete notifications based on IDs. Notifications cannot be recovered after they 
 #### PEP8 method name
 *delete_notifications*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/recon/entities/notifications/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -920,6 +975,11 @@ Update notification status or assignee. Accepts bulk requests
 
 #### PEP8 method name
 *update_notifications*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/recon/entities/notifications/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1000,6 +1060,11 @@ Get monitoring rules rules by provided IDs.
 #### PEP8 method name
 *get_rules*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/entities/rules/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1067,6 +1132,11 @@ Create monitoring rules.
 
 #### PEP8 method name
 *create_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/recon/entities/rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1154,6 +1224,11 @@ Delete monitoring rules.
 #### PEP8 method name
 *delete_rules*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/recon/entities/rules/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1221,6 +1296,11 @@ Update monitoring rules.
 
 #### PEP8 method name
 *update_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/recon/entities/rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1312,6 +1392,11 @@ Query actions based on provided criteria. Use the IDs from this response to get 
 #### PEP8 method name
 *query_actions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/queries/actions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1395,6 +1480,11 @@ Query notifications based on provided criteria. Use the IDs from this response t
 #### PEP8 method name
 *query_notifications*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/queries/notifications/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1477,6 +1567,11 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 
 #### PEP8 method name
 *query_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/recon/queries/rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_

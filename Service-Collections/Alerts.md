@@ -23,11 +23,16 @@
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 
-### PostAggregateAlertsV1
+### PostAggregatesAlertsV1
 Get alert aggregates as specified via json in request body.
 
 #### PEP8 method name
 *get_aggregate_alerts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/alerts/aggregates/alerts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -177,6 +182,11 @@ Perform actions on alerts identified by alert ID(s) in request.
 #### PEP8 method name
 *update_alerts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/alerts/entities/alerts/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -294,6 +304,11 @@ Retrieve all Alerts given their IDs.
 #### PEP8 method name
 *get_alerts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/alerts/entities/alerts/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -363,6 +378,11 @@ Search for alert IDs that match a given query.
 
 #### PEP8 method name
 *query_alerts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/alerts/queries/alerts/v1` |
 
 #### Content-Type
 - Produces: _application/json_

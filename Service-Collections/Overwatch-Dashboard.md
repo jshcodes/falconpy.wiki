@@ -30,6 +30,11 @@ Get the total number of detections pushed across all customers
 #### PEP8 method name
 *aggregates_detections_global_counts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/overwatch-dashboards/aggregates/detections-global-counts/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -96,6 +101,11 @@ Get OverWatch detection event collection info by providing an aggregate query
 
 #### PEP8 method name
 *aggregates_events_collections*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/overwatch-dashboards/aggregates/events-collections/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -260,6 +270,11 @@ Get aggregate OverWatch detection event info by providing an aggregate query
 #### PEP8 method name
 *aggregates_events*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/overwatch-dashboards/aggregates/events/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -423,6 +438,11 @@ Get the total number of incidents pushed across all customers
 #### PEP8 method name
 *aggregates_incidents_global_counts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/overwatch-dashboards/aggregates/incidents-global-counts/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -485,6 +505,11 @@ Get the total number of OverWatch events across all customers
 
 #### PEP8 method name
 *aggregates_events_global_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/overwatch-dashboards/aggregates/ow-events-global-counts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

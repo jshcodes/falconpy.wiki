@@ -34,6 +34,11 @@ Search for members of a Host Group in your environment by providing a FQL filter
 #### PEP8 method name
 *query_combined_group_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/devices/combined/host-group-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -116,6 +121,11 @@ Search for Host Groups in your environment by providing a FQL filter and paging 
 #### PEP8 method name
 *query_combined_host_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/devices/combined/host-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -193,6 +203,11 @@ Perform the specified action on the Host Groups specified in the request
 
 #### PEP8 method name
 *perform_group_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/devices/entities/host-group-actions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -287,6 +302,11 @@ Retrieve a set of Host Groups by specifying their IDs
 #### PEP8 method name
 *get_host_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/devices/entities/host-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -354,6 +374,11 @@ Create Host Groups by specifying details about the group to create
 
 #### PEP8 method name
 *create_host_groups*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/devices/entities/host-groups/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -439,6 +464,11 @@ Delete a set of Host Groups by specifying their IDs
 #### PEP8 method name
 *delete_host_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/devices/entities/host-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -506,6 +536,11 @@ Update Host Groups by specifying the ID of the group and details to update
 
 #### PEP8 method name
 *update_host_groups*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/devices/entities/host-groups/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -591,6 +626,11 @@ Search for members of a Host Group in your environment by providing a FQL filter
 #### PEP8 method name
 *query_group_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/devices/queries/host-group-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -672,6 +712,11 @@ Search for Host Groups in your environment by providing a FQL filter and paging 
 
 #### PEP8 method name
 *query_host_groups*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/devices/queries/host-groups/v1` |
 
 #### Content-Type
 - Produces: _application/json_

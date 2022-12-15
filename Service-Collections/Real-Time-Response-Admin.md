@@ -43,6 +43,11 @@ Batch executes a RTR administrator command across the hosts mapped to the given 
 #### PEP8 method name
 *batch_admin_command*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-admin-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -188,6 +193,11 @@ Get status of an executed RTR administrator command on a single host.
 #### PEP8 method name
 *check_admin_command_status*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/admin-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -253,6 +263,11 @@ Execute a RTR administrator command on a single host.
 
 #### PEP8 method name
 *execute_admin_command*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/admin-command/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -378,6 +393,11 @@ Get put-files based on the ID's given. These are used for the RTR `put` command.
 #### PEP8 method name
 *get_put_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/put-files/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -441,11 +461,16 @@ print(response)
 
 ```
 
-### RTR_GetPut_Files_v2
+### RTR_GetPut_FilesV2
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
 #### PEP8 method name
 *get_put_files_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/put-files/v2` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -515,6 +540,11 @@ Upload a new put-file to use for the RTR `put` command.
 
 #### PEP8 method name
 *create_put_files*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/put-files/v1` |
 
 #### Content-Type
 - Consumes: _multipart/form-data_
@@ -602,6 +632,11 @@ Delete a put-file based on the ID given.  Can only delete one file at a time.
 #### PEP8 method name
 *delete_put_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/put-files/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -670,6 +705,11 @@ Get custom-scripts based on the ID's given. These are used for the RTR `runscrip
 #### PEP8 method name
 *get_scripts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/scripts/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -732,11 +772,16 @@ print(response)
 
 ```
 
-### RTR_GetScripts_v2
+### RTR_GetScriptsV2
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
 #### PEP8 method name
 *get_scripts_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/scripts/v2` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -805,6 +850,11 @@ Upload a new custom-script to use for the RTR `runscript` command.
 
 #### PEP8 method name
 *create_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/scripts/v1` |
 
 #### Content-Type
 - Consumes: _multipart/form-data_
@@ -908,6 +958,11 @@ Delete a custom-script based on the ID given.  Can only delete one script at a t
 #### PEP8 method name
 *delete_scripts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/scripts/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -975,6 +1030,11 @@ Upload a new scripts to replace an existing one.
 
 #### PEP8 method name
 *update_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/real-time-response/entities/scripts/v1` |
 
 #### Content-Type
 - Consumes: _multipart/form-data_
@@ -1081,6 +1141,11 @@ Get a list of put-file ID's that are available to the user for the `put` command
 #### PEP8 method name
 *list_put_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/queries/put-files/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1158,6 +1223,11 @@ Get a list of custom-script ID's that are available to the user for the `runscri
 
 #### PEP8 method name
 *list_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/queries/scripts/v1` |
 
 #### Content-Type
 - Produces: _application/json_

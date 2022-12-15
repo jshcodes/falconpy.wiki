@@ -47,6 +47,11 @@ Get pattern severities by ID.
 #### PEP8 method name
 *get_patterns*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/entities/pattern-severities/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -114,6 +119,11 @@ Get platforms by ID.
 
 #### PEP8 method name
 *get_platforms*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/entities/platforms/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -183,6 +193,11 @@ Get rule groups by ID.
 #### PEP8 method name
 *get_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/entities/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -250,6 +265,11 @@ Create a rule group for a platform with a name and an optional description. Retu
 
 #### PEP8 method name
 *create_rule_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ioarules/entities/rule-groups/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -332,6 +352,11 @@ Delete rule groups by ID.
 #### PEP8 method name
 *delete_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ioarules/entities/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -400,6 +425,11 @@ Update a rule group. The following properties can be modified: name, description
 
 #### PEP8 method name
 *update_rule_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/ioarules/entities/rule-groups/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -491,6 +521,11 @@ Get rule types by ID.
 #### PEP8 method name
 *get_rule_types*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/entities/rule-types/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -558,6 +593,11 @@ Get rules by ID and optionally version in the following format: `ID[:version]`.
 
 #### PEP8 method name
 *get_rules_get*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ioarules/entities/rules/GET/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -632,6 +672,11 @@ Get rules by ID and optionally version in the following format: `ID[:version]`. 
 #### PEP8 method name
 *get_rules*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/entities/rules/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -699,6 +744,11 @@ Create a rule within a rule group. Returns the rule.
 
 #### PEP8 method name
 *create_rule*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ioarules/entities/rules/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -839,6 +889,11 @@ Delete rules from a rule group by ID.
 #### PEP8 method name
 *delete_rules*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ioarules/entities/rules/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -912,6 +967,11 @@ Update rules within a rule group. Return the updated rules.
 
 #### PEP8 method name
 *update_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/ioarules/entities/rules/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1069,6 +1129,11 @@ Validates field values and checks for matches if a test string is provided.
 #### PEP8 method name
 *validate*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ioarules/entities/rules/validate/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -1172,6 +1237,11 @@ Get all pattern severity IDs.
 #### PEP8 method name
 *query_patterns*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/pattern-severities/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1235,6 +1305,11 @@ Get all platform IDs.
 #### PEP8 method name
 *query_platforms*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/platforms/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1297,6 +1372,11 @@ Find all rule groups matching the query with optional filter.
 
 #### PEP8 method name
 *query_rule_groups_full*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/rule-groups-full/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1380,6 +1460,11 @@ Finds all rule group IDs matching the query with optional filter.
 #### PEP8 method name
 *query_rule_groups*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/rule-groups/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1462,6 +1547,11 @@ Get all rule type IDs.
 #### PEP8 method name
 *query_rule_types*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/rule-types/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1524,6 +1614,11 @@ Finds all rule IDs matching the query with optional filter.
 
 #### PEP8 method name
 *query_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ioarules/queries/rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_

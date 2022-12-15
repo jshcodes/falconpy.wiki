@@ -35,6 +35,11 @@ Search for members of a Prevention Policy in your environment by providing a FQL
 #### PEP8 method name
 *query_combined_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/prevention-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -117,6 +122,11 @@ Search for Prevention Policies in your environment by providing a FQL filter and
 #### PEP8 method name
 *query_combined_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/combined/prevention/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -194,6 +204,11 @@ Perform the specified action on the Prevention Policies specified in the request
 
 #### PEP8 method name
 *perform_policies_action*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/prevention-actions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -289,6 +304,11 @@ Sets the precedence of Prevention Policies based on the order of IDs specified i
 #### PEP8 method name
 *set_policies_precedence*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/prevention-precedence/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -363,6 +383,11 @@ Retrieve a set of Prevention Policies by specifying their IDs
 #### PEP8 method name
 *get_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/prevention/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -430,6 +455,11 @@ Create Prevention Policies by specifying details about the policy to create
 
 #### PEP8 method name
 *create_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/entities/prevention/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -535,6 +565,11 @@ Delete a set of Prevention Policies by specifying their IDs
 #### PEP8 method name
 *delete_policies*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/policy/entities/prevention/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -602,6 +637,11 @@ Update Prevention Policies by specifying the ID of the policy and details to upd
 
 #### PEP8 method name
 *update_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/prevention/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -701,6 +741,11 @@ Search for members of a Prevention Policy in your environment by providing a FQL
 #### PEP8 method name
 *query_policy_members*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/prevention-members/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -782,6 +827,11 @@ Search for Prevention Policies in your environment by providing a FQL filter and
 
 #### PEP8 method name
 *query_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/queries/prevention/v1` |
 
 #### Content-Type
 - Produces: _application/json_

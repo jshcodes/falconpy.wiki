@@ -33,6 +33,11 @@ Get sensor installer details by provided query
 #### PEP8 method name
 *get_combined_sensor_installers_by_query*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/combined/installers/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -113,6 +118,11 @@ Download sensor installer by SHA256 ID
 #### PEP8 method name
 *download_sensor_installer*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/entities/download-installer/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/octet-stream_
@@ -187,6 +197,11 @@ Get sensor installer details by provided SHA256 IDs
 #### PEP8 method name
 *get_sensor_installer_entities*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/entities/installers/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -256,6 +271,11 @@ Get CCID to use with sensor installers
 #### PEP8 method name
 *get_sensor_installer_ccid*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/queries/installers/ccid/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -315,6 +335,11 @@ Get sensor installer IDs by provided query
 
 #### PEP8 method name
 *get_sensor_installers_by_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/sensors/queries/installers/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

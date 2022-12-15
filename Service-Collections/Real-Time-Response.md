@@ -51,6 +51,11 @@ Get aggregates on session data.
 #### PEP8 method name
 *aggregate_sessions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/aggregates/sessions/GET/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -209,6 +214,11 @@ Batch executes a RTR active-responder command across the hosts mapped to the giv
 #### PEP8 method name
 *batch_active_responder_command*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-active-responder-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -347,6 +357,11 @@ Batch executes a RTR read-only command across the hosts mapped to the given batc
 #### PEP8 method name
 *batch_command*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -469,6 +484,11 @@ Retrieves the status of the specified batch get command.  Will return successful
 #### PEP8 method name
 *batch_get_command_status*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/combined/batch-get-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -542,6 +562,11 @@ Batch executes a `get` command across hosts to retrieve files. After this call i
 
 #### PEP8 method name
 *batch_get_command*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-get-command/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -637,6 +662,11 @@ Batch initialize a RTR session on multiple hosts.  Before any RTR commands can b
 #### PEP8 method name
 *batch_init_sessions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-init-session/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -731,6 +761,11 @@ Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10
 #### PEP8 method name
 *batch_refresh_sessions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/combined/batch-refresh-session/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -820,6 +855,11 @@ Get status of an executed active-responder command on a single host.
 #### PEP8 method name
 *check_active_responder_command_status*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/active-responder-command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -889,6 +929,11 @@ Execute an active responder command on a single host.
 
 #### PEP8 method name
 *execute_active_responder_command*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/active-responder-command/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1014,6 +1059,11 @@ Get status of an executed command on a single host.
 #### PEP8 method name
 *check_command_status*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1079,6 +1129,11 @@ Execute a command on a single host.
 
 #### PEP8 method name
 *execute_command*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/command/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1181,6 +1236,11 @@ Get RTR extracted file contents for specified session and sha256.
 #### PEP8 method name
 *get_extracted_file_contents*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/extracted-file-contents/v1` |
+
 #### Content-Type
 - Produces: _application/x-7z-compressed_
 
@@ -1259,6 +1319,11 @@ Get a list of files for the specified RTR session.
 #### PEP8 method name
 *list_files*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/file/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1322,6 +1387,11 @@ Get a list of files for the specified RTR session.
 #### PEP8 method name
 *list_files_v2*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/entities/file/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1384,6 +1454,11 @@ Delete a RTR session file.
 
 #### PEP8 method name
 *delete_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/file/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1449,6 +1524,11 @@ Delete a RTR session file.
 #### PEP8 method name
 *delete_file_v2*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/file/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1511,6 +1591,11 @@ Get queued session metadata by session ID.
 
 #### PEP8 method name
 *list_queued_sessions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/queued-sessions/GET/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1584,6 +1669,11 @@ Delete a queued session command
 #### PEP8 method name
 *delete_queued_session*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/queued-sessions/command/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1649,6 +1739,11 @@ Refresh a session timeout on a single host.
 
 #### PEP8 method name
 *pulse_session*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/refresh-session/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1726,6 +1821,11 @@ Get session metadata by session id.
 #### PEP8 method name
 *list_sessions*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/sessions/GET/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1797,6 +1897,11 @@ Initialize a new session with the RTR cloud.
 
 #### PEP8 method name
 *init_session*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/sessions/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1882,6 +1987,11 @@ Delete a session.
 #### PEP8 method name
 *delete_session*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/real-time-response/entities/sessions/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1944,6 +2054,11 @@ Get a list of session_ids.
 > You will only be able to retrieve sessions that were created using the same API credentials.
 
 #### PEP8 method name
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/real-time-response/queries/sessions/v1` |
+
 *list_all_sessions*
 
 #### Content-Type

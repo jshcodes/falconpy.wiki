@@ -24,6 +24,11 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 #### PEP8 method name
 *revoke*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/oauth2/revoke` |
+
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_
 - Produces: _application/json_
@@ -90,6 +95,11 @@ Generate an OAuth2 access token
 
 #### PEP8 method name
 *token*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/oauth2/token` |
 
 #### Content-Type
 - Consumes: _application/x-www-form-urlencoded_

@@ -41,6 +41,11 @@ Returns information about the current status of an AWS account.
 #### PEP8 method name
 *get_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/entities/account/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -135,6 +140,11 @@ Creates a new account in our system for a customer and generates a script for th
 #### PEP8 method name
 *create_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/account/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -222,6 +232,11 @@ Deletes an existing AWS account or organization in our system.
 #### PEP8 method name
 *delete_aws_account*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-connect-aws/entities/account/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -300,6 +315,11 @@ Return a URL for customer to visit in their cloud environment to grant us access
 #### PEP8 method name
 *get_aws_console_setup*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/entities/console-setup-urls/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -360,6 +380,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_aws_account_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/entities/user-scripts-download/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -425,6 +450,11 @@ Return information about Azure account registration
 
 #### PEP8 method name
 *get_azure_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -495,6 +525,11 @@ Creates a new account in our system for a customer and generates a script for th
 
 #### PEP8 method name
 *create_azure_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-azure/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -570,6 +605,11 @@ Update an Azure service account in our system by with the user-created client_id
 #### PEP8 method name
 *update_azure_account_client_id*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-azure/entities/client-id/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -633,6 +673,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/user-scripts-download/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -691,6 +736,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_azure_user_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/user-scripts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -751,6 +801,11 @@ Returns information about the current status of an GCP account.
 
 #### PEP8 method name
 *get_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-gcp/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -821,6 +876,11 @@ Creates a new account in our system for a customer and generates a new service a
 
 #### PEP8 method name
 *create_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-gcp/entities/account/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -894,6 +954,11 @@ Returns JSON object(s) that contain the base64 encoded certificate for a service
 #### PEP8 method name
 *azure_download_certificate*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-azure/entities/download-certificate/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -958,6 +1023,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### PEP8 method name
 *get_gcp_user_scripts_attachment*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-gcp/entities/user-scripts-download/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -1016,6 +1086,11 @@ Return a script for customer to run in their cloud environment to grant us acces
 
 #### PEP8 method name
 *get_gcp_user_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-gcp/entities/user-scripts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -1076,6 +1151,11 @@ Returns static install scripts for Horizon.
 
 #### PEP8 method name
 *get_aws_horizon_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/settings-discover/entities/gen/scripts/v1` |
 
 #### Content-Type
 - Produces: _application/json_

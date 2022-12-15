@@ -26,6 +26,11 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 #### PEP8 method name
 *graphql*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/identity-protection/combined/graphql/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_

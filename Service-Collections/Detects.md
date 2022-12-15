@@ -32,6 +32,11 @@ Get detect aggregates as specified via json in request body.
 #### PEP8 method name
 *get_aggregate_detects*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/detects/aggregates/detects/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -180,6 +185,11 @@ Modify the state, assignee, and visibility of detections. You can update one or 
 #### PEP8 method name
 *update_detects_by_ids*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/detects/entities/detects/v2` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -270,6 +280,11 @@ View information about detections
 #### PEP8 method name
 *get_detect_summaries*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/detects/entities/summaries/GET/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -343,6 +358,11 @@ Search for detection IDs that match a given query
 
 #### PEP8 method name
 *query_detects*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/detects/queries/detects/v1` |
 
 #### Content-Type
 - Produces: _application/json_

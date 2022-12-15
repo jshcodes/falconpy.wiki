@@ -27,6 +27,11 @@ Retrieve information on changes
 #### PEP8 method name
 *get_changes*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/filevantage/entities/changes/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -92,6 +97,11 @@ Returns one or more change IDs
 
 #### PEP8 method name
 *query_changes*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/filevantage/queries/changes/v2` |
 
 #### Content-Type
 - Produces: _application/json_

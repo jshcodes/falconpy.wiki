@@ -32,6 +32,11 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 #### PEP8 method name
 *query_vulnerabilities_combined*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/combined/vulnerabilities/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -136,6 +141,11 @@ Get details on remediation by providing one or more IDs
 #### PEP8 method name
 *get_remediations_v2*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/entities/remediations/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -204,6 +214,11 @@ Get details on vulnerabilities by providing one or more IDs
 #### PEP8 method name
 *get_vulnerabilities*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/entities/vulnerabilities/v2` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -271,6 +286,11 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 
 #### PEP8 method name
 *query_vulnerabilities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/queries/vulnerabilities/v1` |
 
 #### Content-Type
 - Produces: _application/json_

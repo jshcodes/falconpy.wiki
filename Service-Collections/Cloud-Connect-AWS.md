@@ -37,6 +37,11 @@ Search for provisioned AWS Accounts by providing a FQL filter and paging details
 #### PEP8 method name
 *query_aws_accounts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/combined/accounts/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -116,6 +121,11 @@ Retrieve a set of Global Settings which are applicable to all provisioned AWS ac
 #### PEP8 method name
 *get_aws_settings*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/combined/settings/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -175,6 +185,11 @@ Retrieve a set of AWS Accounts by specifying their IDs
 
 #### PEP8 method name
 *get_aws_accounts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/entities/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -244,6 +259,11 @@ Provision AWS Accounts by specifying details about the accounts to provision
 
 #### PEP8 method name
 *provision_aws_accounts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -344,6 +364,11 @@ Delete a set of AWS Accounts by specifying their IDs
 #### PEP8 method name
 *delete_aws_accounts*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-connect-aws/entities/accounts/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -412,6 +437,11 @@ Update AWS Accounts by specifying the ID of the account and details to update
 
 #### PEP8 method name
 *update_aws_accounts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-aws/entities/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -510,6 +540,11 @@ Create or update Global Settings which are applicable to all provisioned AWS acc
 #### PEP8 method name
 *create_or_update_aws_settings*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/settings/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -587,6 +622,11 @@ Performs an Access Verification check on the specified AWS Account IDs
 #### PEP8 method name
 *verify_aws_account_access*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/verify-account-access/v1` |
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -655,6 +695,11 @@ Search for provisioned AWS Accounts by providing a FQL filter and paging details
 
 #### PEP8 method name
 *query_aws_accounts_for_ids*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/queries/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_

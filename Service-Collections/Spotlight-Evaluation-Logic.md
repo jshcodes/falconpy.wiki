@@ -28,6 +28,11 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 #### PEP8 method name
 *query_evaluation_logic_combined*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/combined/evaluation-logic/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -103,6 +108,11 @@ Get details on evaluation logic items by providing one or more IDs.
 #### PEP8 method name
 *get_evaluation_logic*
 
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/entities/evaluation-logic/v1` |
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -167,6 +177,11 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 
 #### PEP8 method name
 *query_evaluation_logic*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/queries/evaluation-logic/v1` |
 
 #### Content-Type
 - Produces: _application/json_
