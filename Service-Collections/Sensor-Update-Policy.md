@@ -46,12 +46,12 @@ Reveals an uninstall token for a specific device or the bulk maintenace token.
 To retrieve the bulk maintenance token pass the value __MAINTENANCE__ as the value for `device_id`.
 
 #### PEP8 method name
+*reveal_uninstall_token*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/combined/reveal-uninstall-token/v1` |
-
-*reveal_uninstall_token*
 
 #### Content-Type
 - Produces: _application/json_

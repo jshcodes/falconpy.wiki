@@ -1621,12 +1621,12 @@ Update an identified policy container.
 > __PLEASE NOTE__: This endpoint is deprecated in favor of [`update_policy_container`](#update_policy_container) (also known as `update_policy_container_v2`). Using this legacy endpoint could potentially disable your local logging setting.
 
 #### PEP8 method name
+*update-policy-container-v1*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![PUT](https://img.shields.io/badge/-PUT-orange) | `/fwmgr/entities/policies/v1` |
-
-*update-policy-container-v1*
 
 #### Content-Type
 - Consumes: _application/json_

@@ -105,14 +105,14 @@ print(response)
 This method is deprecated.
 
 This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) operation and is no longer used.
+
+#### PEP8 method name
+*get_ioc*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![GET](https://img.shields.io/badge/-GET-green) | `/indicators/entities/iocs/v1` |
-
-
-#### PEP8 method name
-*get_ioc*
 
 #### Content-Type
 - Consumes: _application/json_
@@ -130,14 +130,14 @@ This method and the corresponding endpoint are deprecated.
 This method is deprecated.
 
 This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used.
+
+#### PEP8 method name
+*create_ioc*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `/indicators/entities/iocs/v1` |
-
-
-#### PEP8 method name
-*create_ioc*
 
 #### Content-Type
 - Consumes: _application/json_
@@ -155,14 +155,14 @@ This method and the corresponding endpoint are deprecated.
 This method is deprecated.
 
 This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used.
+
+#### PEP8 method name
+*delete_ioc*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/indicators/entities/iocs/v1` |
-
-
-#### PEP8 method name
-*delete_ioc*
 
 #### Content-Type
 - Consumes: _application/json_
@@ -180,14 +180,14 @@ This method and the corresponding endpoint are deprecated.
 This method is deprecated.
 
 This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used.
+
+#### PEP8 method name
+*update_ioc*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/indicators/entities/iocs/v1` |
-
-
-#### PEP8 method name
-*update_ioc*
 
 #### Content-Type
 - Consumes: _application/json_
@@ -289,14 +289,14 @@ print(response)
 This method is deprecated.
 
 This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used.
+
+#### PEP8 method name
+*query_iocs*
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![GET](https://img.shields.io/badge/-GET-green) | `/indicators/queries/iocs/v1` |
-
-
-#### PEP8 method name
-*query_iocs*
 
 #### Content-Type
 - Consumes: _application/json_
