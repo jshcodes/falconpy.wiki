@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/flight_control)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/flight_control) posted to the repository.
@@ -15,28 +15,34 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[getChildrenV2](#getchildrenv2)__</td></tr><tr><td>PEP8</td><td>[get_children_v2](#getchildrenv2)</td></tr></table> | Get link to child customer by child CID(s) |
 | <table><tr><td colspan='2'>__[getChildren](#getchildren)__</td></tr><tr><td>PEP 8</td><td>[get_children](#getchildren)</td></tr></table> | Get link to child customer by child CID(s) |
-| <table><tr><td colspan='2'>__[getCIDGroupMembersBy](#getcidgroupmembersby)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_members_by](#getcidgroupmembersby)</td></tr></table> | Get CID Group members by CID Group IDs. |
+| <table><tr><td colspan='2'>__[getCIDGroupMembersByV1](#getcidgroupmembersbyv1)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_members_by_v1](#getcidgroupmembersbyv1)</td></tr></table> | Get CID Group members by CID Group IDs. |
 | <table><tr><td colspan='2'>__[addCIDGroupMembers](#addcidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[add_cid_group_members](#addcidgroupmembers)</td></tr></table> | Add new CID Group member. |
 | <table><tr><td colspan='2'>__[deleteCIDGroupMembers](#deletecidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[delete_cid_group_members](#deletecidgroupmembers)</td></tr></table> | Delete CID Group members entry. |
-| <table><tr><td colspan='2'>__[getCIDGroupById](#getcidgroupbyid)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_by_id](#getcidgroupbyid)</td></tr></table> | Get CID Group(s) by ID(s). |
+| <table><tr><td colspan='2'>__[getCIDGroupMembersBy](#getcidgroupmembersby)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_members_by](#getcidgroupmembersby)</td></tr></table> | Get CID group members by CID Group ID. |
+| <table><tr><td colspan='2'>__[getCIDGroupByIdV1](#getcidgroupbyidv1)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_by_id_v1](#getcidgroupbyidv1)</td></tr></table> | Get CID Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[createCIDGroups](#createcidgroups)__</td></tr><tr><td>PEP 8</td><td>[create_cid_groups](#createcidgroups)</td></tr></table> | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <table><tr><td colspan='2'>__[deleteCIDGroups](#deletecidgroups)__</td></tr><tr><td>PEP 8</td><td>[delete_cid_groups](#deletecidgroups)</td></tr></table> | Delete CID Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[updateCIDGroups](#updatecidgroups)__</td></tr><tr><td>PEP 8</td><td>[update_cid_groups](#updatecidgroups)</td></tr></table> | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
+| <table><tr><td colspan='2'>__[getCIDGroupById](#getcidgroupbyid)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_by_id](#getcidgroupbyid)</td></tr></table> | Get CID Groups by ID. |
 | <table><tr><td colspan='2'>__[getRolesByID](#getrolesbyid)__</td></tr><tr><td>PEP 8</td><td>[get_roles_by_id](#getrolesbyid)</td></tr></table> | Get MSSP Role assignment(s). MSSP Role assignment is of the format: <user_group_id>.<cid_group_id>. |
 | <table><tr><td colspan='2'>__[addRole](#addrole)__</td></tr><tr><td>PEP 8</td><td>[add_role](#addrole)</td></tr></table> | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
 | <table><tr><td colspan='2'>__[deletedRoles](#deletedroles)__</td></tr><tr><td>PEP 8</td><td>[delete_roles](#deletedroles)</td></tr></table> | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
+| <table><tr><td colspan='2'>__[getUserGroupMembersByIDV1](#getusergroupmembersbyidv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_group_members_by_id_v1](#getusergroupmembersbyidv1)</td></tr></table> | Get User Group members by User Group ID(s). |
 | <table><tr><td colspan='2'>__[getUserGroupMembersByID](#getusergroupmembersbyid)__</td></tr><tr><td>PEP 8</td><td>[get_user_group_members_by_id](#getusergroupmembersbyid)</td></tr></table> | Get User Group members by User Group ID(s). |
 | <table><tr><td colspan='2'>__[addUserGroupMembers](#addusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[add_user_group_members](#addusergroupmembers)</td></tr></table> | Add new User Group member. Maximum 500 members allowed per User Group. |
 | <table><tr><td colspan='2'>__[deleteUserGroupMembers](#deleteusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[delete_user_group_members](#deleteusergroupmembers)</td></tr></table> | Delete User Group members entry. |
 | <table><tr><td colspan='2'>__[getUserGroupsByID](#getusergroupsbyid)__</td></tr><tr><td>PEP 8</td><td>[get_user_groups_by_id](#getusergroupsbyid)</td></tr></table> | Get User Group by ID(s). |
+| <table><tr><td colspan='2'>__[getUserGroupsByIDV1](#getusergroupsbyidv1)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id_v1](#getusergroupsbyidv1)</td></tr></table> | Deprecated : Please use GET /entities/user-groups/v2. Get user groups by ID. |
 | <table><tr><td colspan='2'>__[createUserGroups](#createusergroups)__</td></tr><tr><td>PEP 8</td><td>[create_user_groups](#createusergroups)</td></tr></table> | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <table><tr><td colspan='2'>__[deleteUserGroups](#deleteusergroups)__</td></tr><tr><td>PEP 8</td><td>[delete_user_groups](#deleteusergroups)</td></tr></table> | Delete User Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[updateUserGroups](#updateusergroups)__</td></tr><tr><td>PEP 8</td><td>[update_user_groups](#updateusergroups)</td></tr></table> | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
+| <table><tr><td colspan='2'>__[getUserGroupsByID](#getusergroupsbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id](#getusergroupsbyid)</td></tr></table> | Get user groups by ID. |
 | <table><tr><td colspan='2'>__[queryChildren](#querychildren)__</td></tr><tr><td>PEP 8</td><td>[query_children](#querychildren)</td></tr></table> | Query for customers linked as children |
 | <table><tr><td colspan='2'>__[queryCIDGroupMembers](#querycidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_cid_group_members](#querycidgroupmembers)</td></tr></table> | Query a CID Groups members by associated CID. |
 | <table><tr><td colspan='2'>__[queryCIDGroups](#querycidgroups)__</td></tr><tr><td>PEP 8</td><td>[query_cid_groups](#querycidgroups)</td></tr></table> | Query CID Groups. |
-| <table><tr><td colspan='2'>__[queryRoles](#queryroles)__</td></tr><tr><td>PEP 8</td><td>[query_roles](#queryroles)</td></tr></table> | Query MSSP Role assignment. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional. |
+| <table><tr><td colspan='2'>__[queryRoles](#queryroles)__</td></tr><tr><td>PEP 8</td><td>[query_roles](#queryroles)</td></tr></table> | Query links between user groups and CID groups. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional. |
 | <table><tr><td colspan='2'>__[queryUserGroupMembers](#queryusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_user_group_members](#queryusergroupmembers)</td></tr></table> | Query User Group member by User UUID. |
 | <table><tr><td colspan='2'>__[queryUserGroups](#queryusergroups)__</td></tr><tr><td>PEP 8</td><td>[query_user_groups](#queryusergroups)</td></tr></table> | Query User Groups. |
 
@@ -47,6 +53,79 @@
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
+
+### getChildrenV2
+Get link to child customer by child CID(s)
+
+#### PEP8 method name
+*get_children_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/mssp/entities/children/GET/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | CID of a child customer. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.mssp import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_children_v2(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getChildrenV2(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getChildrenV2", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getChildren
 Get link to child customer by child CID(s)
@@ -84,8 +163,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_children(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -101,8 +180,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.getChildren(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -118,15 +197,17 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getChildren", ids=id_list)
-print(response)
 
+print(response)
 ```
 
-### getCIDGroupMembersBy
-Get CID Group members by CID Group IDs.
+> Back to [Table of Contents](#table-of-contents)
+
+### getCIDGroupMembersByV1
+Get CID Group members by CID Group IDs. ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
 
 #### PEP8 method name
-*get_cid_group_members_by*
+*get_cid_group_members_by_v1*
 
 #### Endpoint
 | Method | Route |
@@ -157,9 +238,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_cid_group_members_by(cid_group_ids=id_list)
-print(response)
+response = falcon.get_cid_group_members_by_v1(cid_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -174,9 +255,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.getCIDGroupMembersBy(cid_group_ids=id_list)
-print(response)
+response = falcon.getCIDGroupMembersByV1(cid_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -191,10 +272,12 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getCIDGroupMembersBy", cid_group_ids=id_list)
-print(response)
+response = falcon.command("getCIDGroupMembersByV1", cid_group_ids=id_list)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### addCIDGroupMembers
 Add new CID Group member.
@@ -233,8 +316,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.add_cid_group_members(cid_group_id="string", cids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -250,8 +333,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.addCIDGroupMembers(cid_group_id="string", cids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -276,9 +359,11 @@ BODY = {
 }
 
 response = falcon.command("addCIDGroupMembers", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deleteCIDGroupMembers
 Delete CID Group members entry.
@@ -317,8 +402,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.delete_cid_group_members(cid_group_id="string", cids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -333,8 +418,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.deleteCIDGroupMembers(body=BODY)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -359,15 +444,90 @@ BODY = {
 }
 
 response = falcon.command("deleteCIDGroupMembers", cid_group_id="string", cids=id_list)
-print(response)
 
+print(response)
 ```
 
-### getCIDGroupById
-Get CID Group(s) by ID(s).
+> Back to [Table of Contents](#table-of-contents)
+
+### getCIDGroupMembersBy
+Get CID group members by CID Group ID.
 
 #### PEP8 method name
-*get_cid_group_by_id*
+*get_cid_group_members_by* or *get_cid_group_members_by_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/mssp/entities/cid-group-members/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID Group IDs to search for members of. The keyword `cid_group_ids` will also be accepted for this argument. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.mssp import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_cid_group_members_by(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getCIDGroupMembersBy(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getCIDGroupMembersBy", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### getCIDGroupByIdV1
+Get CID groups by ID(s). ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+
+#### PEP8 method name
+*get_cid_group_by_id_v1*
 
 #### Endpoint
 | Method | Route |
@@ -398,9 +558,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_cid_group_by_id(cid_group_ids=id_list)
-print(response)
+response = falcon.get_cid_group_by_id_v1(cid_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -415,9 +575,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.getCIDGroupById(cid_group_ids=id_list)
-print(response)
+response = falcon.getCIDGroupByIdV1(cid_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -432,10 +592,12 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getCIDGroupById", cid_group_ids=id_list)
-print(response)
+response = falcon.command("getCIDGroupByIdV1", cid_group_ids=id_list)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createCIDGroups
 Create new CID Group(s). Maximum 500 CID Group(s) allowed.
@@ -478,8 +640,8 @@ response = falcon.create_cid_groups(cid_group_id="string",
                                     description="string",
                                     name="string"
                                     )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -497,8 +659,8 @@ response = falcon.createCIDGroups(cid_group_id="string",
                                   description="string",
                                   name="string"
                                   )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -523,9 +685,11 @@ BODY = {
 }
 
 response = falcon.command("createCIDGroups", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deleteCIDGroups
 Delete CID Group(s) by ID(s).
@@ -563,8 +727,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.delete_cid_groups(cid_group_ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -580,8 +744,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.deleteCIDGroups(cid_group_ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -597,9 +761,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteCIDGroups", cid_group_ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateCIDGroups
 Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected.
@@ -642,8 +808,8 @@ response = falcon.update_cid_groups(cid_group_id="string",
                                     description="string",
                                     name="string"
                                     )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -661,8 +827,8 @@ response = falcon.updateCIDGroups(cid_group_id="string",
                                   description="string",
                                   name="string"
                                   )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -687,9 +853,84 @@ BODY = {
 }
 
 response = falcon.command("updateCIDGroups", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### getCIDGroupById
+Get CID Groups by ID.
+
+#### PEP8 method name
+*get_cid_group_by_id* or *get_cid_group_by_id_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/mssp/entities/cid-groups/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID Group IDs to search for. The keyword `cid_group_ids` will also be accepted for this argument. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.mssp import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_cid_group_by_id(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getCIDGroupById(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getCIDGroupById", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getRolesByID
 Get MSSP Role assignment(s). MSSP Role assignment is of the format: <user_group_id>.<cid_group_id>.
@@ -727,8 +968,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_roles_by_id(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -744,8 +985,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.getRolesByID(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -761,9 +1002,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getRolesByID", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### addRole
 Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. 
@@ -808,8 +1051,8 @@ response = falcon.add_role(cid_group_id="string",
                            id="string",
                            role_ids=id_list
                            )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -829,8 +1072,8 @@ response = falcon.addRole(cid_group_id="string",
                           id="string",
                           role_ids=id_list
                           )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -857,9 +1100,11 @@ BODY = {
 }
 
 response = falcon.command("addRole", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deletedRoles
 Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified).
@@ -904,8 +1149,8 @@ response = falcon.delete_roles(cid_group_id="string",
                                id="string",
                                role_ids=id_list
                                )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -925,8 +1170,8 @@ response = falcon.deletedRoles(cid_group_id="string",
                                id="string",
                                role_ids=id_list
                                )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -953,15 +1198,17 @@ BODY = {
 }
 
 response = falcon.command("deletedRoles", body=BODY)
-print(response)
 
+print(response)
 ```
 
-### getUserGroupMembersByID
-Get User Group members by User Group ID(s).
+> Back to [Table of Contents](#table-of-contents)
+
+### getUserGroupMembersByIDV1
+Get user group members by user group ID(s). ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
 
 #### PEP8 method name
-*get_user_group_members_by_id*
+*get_user_group_members_by_id_v1*
 
 #### Endpoint
 | Method | Route |
@@ -992,9 +1239,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_user_group_members_by_id(user_group_ids=id_list)
-print(response)
+response = falcon.get_user_group_members_by_id_v1(user_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1009,9 +1256,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.getUserGroupMembersByID(user_group_ids=id_list)
-print(response)
+response = falcon.getUserGroupMembersByIDV1(user_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1026,10 +1273,12 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getUserGroupMembersByID", user_group_ids=id_list)
-print(response)
+response = falcon.command("getUserGroupMembersByIDV1", user_group_ids=id_list)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### addUserGroupMembers
 Add new User Group member. Maximum 500 members allowed per User Group.
@@ -1068,8 +1317,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.add_user_group_members(user_group_id="string", user_uuids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1085,8 +1334,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.addUserGroupMembers(user_group_id="string", user_uuids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1111,9 +1360,11 @@ BODY = {
 }
 
 response = falcon.command("addUserGroupMembers", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deleteUserGroupMembers
 Delete User Group members entry.
@@ -1152,8 +1403,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.delete_user_group_members(user_group_id="string", user_uuids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1169,8 +1420,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.deleteUserGroupMembers(user_group_id="string", user_uuids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1195,15 +1446,90 @@ BODY = {
 }
 
 response = falcon.command("deleteUserGroupMembers", body=BODY)
-print(response)
 
+print(response)
 ```
 
-### getUserGroupsByID
-Get User Group by ID(s).
+> Back to [Table of Contents](#table-of-contents)
+
+### getUserGroupMembersByID
+Get user group members by user group ID.
 
 #### PEP8 method name
-*get_user_groups_by_id*
+*get_user_group_members_by_id* or *get_user_group_members_by_id_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/mssp/entities/user-group-members/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User Group IDs to search for. The keyword `user_group_ids` will also be accepted for this argument. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.mssp import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_user_group_members_by_id(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getUserGroupMembersByID(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getUserGroupMembersByID", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### getUserGroupsByIDV1
+Get user groups by ID(s). ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+
+#### PEP8 method name
+*get_user_groups_by_id_v1*
 
 #### Endpoint
 | Method | Route |
@@ -1234,9 +1560,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_user_groups_by_id(user_group_ids=id_list)
-print(response)
+response = falcon.get_user_groups_by_id_v1(user_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1251,9 +1577,9 @@ falcon = FlightControl(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.getUserGroupsByID(user_group_ids=id_list)
-print(response)
+response = falcon.getUserGroupsByIDV1(user_group_ids=id_list)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1268,10 +1594,12 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("getUserGroupsByID", user_group_ids=id_list)
-print(response)
+response = falcon.command("getUserGroupsByIDV1", user_group_ids=id_list)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createUserGroups
 Create new User Group(s). Maximum 500 User Group(s) allowed per customer.
@@ -1314,8 +1642,8 @@ response = falcon.create_user_groups(user_group_id="string",
                                      description="string",
                                      name="string"
                                      )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1333,8 +1661,8 @@ response = falcon.createUserGroups(user_group_id="string",
                                    description="string",
                                    name="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1359,9 +1687,11 @@ BODY = {
 }
 
 response = falcon.command("createUserGroups", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deleteUserGroups
 Delete User Group(s) by ID(s).
@@ -1399,8 +1729,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.delete_user_groups(user_group_ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1416,8 +1746,8 @@ falcon = FlightControl(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.deleteUserGroups(user_group_ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1433,9 +1763,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deleteUserGroups", user_group_ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateUserGroups
 Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected.
@@ -1478,8 +1810,8 @@ response = falcon.update_user_groups(user_group_id="string",
                                      description="string",
                                      name="string"
                                      )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1497,8 +1829,8 @@ response = falcon.updateUserGroups(user_group_id="string",
                                    description="string",
                                    name="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1523,9 +1855,84 @@ BODY = {
 }
 
 response = falcon.command("updateUserGroups", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### getUserGroupsByID
+Get user groups by ID.
+
+#### PEP8 method name
+*get_user_groups_by_id* or *get_user_groups_by_id_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/mssp/entities/user-groups/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | User Group IDs to search for. The keyword `user_group_ids` will also be accepted for this argument. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.mssp import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_user_groups_by_id(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FlightControl
+
+falcon = FlightControl(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getUserGroupsByIDV2(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getUserGroupsByIDV2", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryChildren
 Query for customers linked as children
@@ -1566,8 +1973,8 @@ response = falcon.query_children(sort="string",
                                  offset=integer,
                                  limit=integer
                                  )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1584,8 +1991,8 @@ response = falcon.queryChildren(sort="string",
                                 offset=integer,
                                 limit=integer
                                 )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1603,9 +2010,11 @@ response = falcon.command("queryChildren",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryCIDGroupMembers
 Query a CID Groups members by associated CID.
@@ -1648,8 +2057,8 @@ response = falcon.query_cid_group_members(cid="string",
                                           offset=integer,
                                           limit=integer
                                           )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1667,8 +2076,8 @@ response = falcon.queryCIDGroupMembers(cid="string",
                                        offset=integer,
                                        limit=integer
                                        )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1687,9 +2096,11 @@ response = falcon.command("queryCIDGroupMembers",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryCIDGroups
 Query CID Groups.
@@ -1732,8 +2143,8 @@ response = falcon.query_cid_groups(name="string",
                                    offset=integer,
                                    limit=integer
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1751,8 +2162,8 @@ response = falcon.queryCIDGroups(name="string",
                                  offset=integer,
                                  limit=integer
                                  )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1771,9 +2182,11 @@ response = falcon.command("queryCIDGroups",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryRoles
 Query MSSP Role assignment. At least one of CID Group ID or User Group ID should also be provided. Role ID is optional.
@@ -1820,8 +2233,8 @@ response = falcon.query_roles(user_group_id="string",
                               offset=integer,
                               limit=integer
                               )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1841,8 +2254,8 @@ response = falcon.queryRoles(user_group_id="string",
                              offset=integer,
                              limit=integer
                              )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1863,9 +2276,11 @@ response = falcon.command("queryRoles",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryUserGroupMembers
 Query User Group member by User UUID.
@@ -1908,8 +2323,8 @@ response = falcon.query_user_group_members(user_uuid="string",
                                            offset=integer,
                                            limit=integer
                                            )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1927,8 +2342,8 @@ response = falcon.queryUserGroupMembers(user_uuid="string",
                                         offset=integer,
                                         limit=integer
                                         )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1947,9 +2362,11 @@ response = falcon.command("queryUserGroupMembers",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryUserGroups
 Query User Groups.
@@ -1992,8 +2409,8 @@ response = falcon.query_user_groups(name="string",
                                     offset=integer,
                                     limit=integer
                                     )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -2011,8 +2428,8 @@ response = falcon.queryUserGroups(name="string",
                                   offset=integer,
                                   limit=integer
                                   )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -2031,7 +2448,9 @@ response = falcon.command("queryUserGroups",
                           offset=integer,
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
