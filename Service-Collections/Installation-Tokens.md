@@ -5,13 +5,14 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[audit_events_read](#audit_events_read)__</td></tr><tr><td>PEP 8</td><td>[audit_events_read](#audit_events_read)</td></tr></table> | Gets the details of one or more audit events by id. |
 | <table><tr><td colspan='2'>__[customer_settings_read](#customer_settings_read)__</td></tr><tr><td>PEP 8</td><td>[customer_settings_read](#customer_settings_read)</td></tr></table> | Check current installation token settings. |
+| <table><tr><td colspan='2'>__[customer_settings_update](#customer_settings_update)__</td></tr><tr><td>PEP8</td><td>[customer_settings_update](#customer_settings_update)</td></tr></table> | Update installation token settings. |
 | <table><tr><td colspan='2'>__[tokens_read](#tokens_read)__</td></tr><tr><td>PEP 8</td><td>[tokens_read](#tokens_read)</td></tr></table> | Gets the details of one or more tokens by id. |
 | <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP 8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
 | <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP 8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use [tokens_update](#tokens_update) instead. |
@@ -63,8 +64,8 @@ falcon = InstallationTokens(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.audit_events_read(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -80,8 +81,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("audit_events_read", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### customer_settings_read
@@ -115,8 +116,8 @@ falcon = InstallationTokens(client_id=CLIENT_ID,
                             )
 
 response = falcon.customer_settings_read()
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -130,8 +131,68 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("customer_settings_read")
-print(response)
 
+print(response)
+```
+
+### customer_settings_update
+Update installation token settings.
+
+#### PEP8 method name
+*customer-settings-update*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/installation-tokens/entities/customer-settings/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
+| __max_active_tokens__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Maximum number of active tokens. |
+| __tokens_required__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if tokens are required. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import InstallationTokens
+
+# Do not hardcode API credentials!
+falcon = InstallationTokens(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+response = falcon.customer_settings_update(max_active_tokens=integer,
+                                           tokens_required=boolean
+                                           )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "max_active_tokens": integer,
+    "tokens_required": boolean
+}
+
+response = falcon.command("customer_settings_update", body=BODY)
+
+print(response)
 ```
 
 ### tokens_read
@@ -170,8 +231,8 @@ falcon = InstallationTokens(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.tokens_read(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -187,8 +248,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_read", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### tokens_create
@@ -230,8 +291,8 @@ response = falcon.tokens_create(expires_timestamp="string",
                                 label="string",
                                 revoked=boolean
                                 )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -251,8 +312,8 @@ BODY = {
 }
 
 response = falcon.command("tokens_create", body=BODY)
-print(response)
 
+print(response)
 ```
 
 ### tokens_delete
@@ -290,8 +351,8 @@ falcon = InstallationTokens(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.tokens_delete(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -307,8 +368,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_delete", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### tokens_update
@@ -355,8 +416,8 @@ response = falcon.tokens_update(expires_timestamp="string",
                                 ids=id_list,
                                 revoked=boolean
                                 )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -378,8 +439,8 @@ BODY = {
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("tokens_update", body=BODY, ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### audit_events_query
@@ -423,8 +484,8 @@ response = falcon.audit_events_query(offset=integer,
                                      sort="string",
                                      filter="string"
                                      )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -443,8 +504,8 @@ response = falcon.command("audit_events_query",
                           sort="string",
                           filter="string"
                           )
-print(response)
 
+print(response)
 ```
 
 ### tokens_query
@@ -488,8 +549,8 @@ response = falcon.tokens_query(offset=integer,
                                sort="string",
                                filter="string"
                                )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -508,7 +569,7 @@ response = falcon.command("tokens_query",
                           sort="string",
                           filter="string"
                           )
-print(response)
 
+print(response)
 ```
 
