@@ -27,7 +27,7 @@
     + [Event Streams](Event-Streams)
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
-    + [FalconX Sandbox](FalconX-Sandbox)
+    + [Falcon Intelligence Sandbox](FalconX-Sandbox)
     + [FileVantage](FileVantage)
     + [Firewall Management](Firewall-Management)
     + [Firewall Policies](Firewall-Policies)
