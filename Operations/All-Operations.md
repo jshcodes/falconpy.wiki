@@ -20,8 +20,8 @@
 | <a href='Firewall-Management#aggregate_policy_rules' title='aggregate_policy_rules'>aggregate_policy_rules</a> | [Firewall Management](Firewall-Management) | Aggregate rules within a policy for customer |
 | <a href='Firewall-Management#aggregate_rule_groups' title='aggregate_rule_groups'>aggregate_rule_groups</a> | [Firewall Management](Firewall-Management) | Aggregate rule groups for customer |
 | <a href='Firewall-Management#aggregate_rules' title='aggregate_rules'>aggregate_rules</a> | [Firewall Management](Firewall-Management) | Aggregate rules for customer |
-| <a href='Ods#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | [Ods](Ods) | Get aggregates on ODS scan data. |
-| <a href='Ods#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | [Ods](Ods) | Get aggregates on ODS scheduled-scan data. |
+| <a href='ODS#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | [ODS](ODS) | Get aggregates on ODS scan data. |
+| <a href='ODS#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | [ODS](ODS) | Get aggregates on ODS scheduled-scan data. |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve aggregate blocklist ticket values based on the matched filter |
 | <a href='Message-Center#aggregatecases' title='AggregateCases'>AggregateCases</a> | [Message Center](Message-Center) | Retrieve aggregate case values based on the matched filter |
@@ -54,7 +54,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Real-Time-Response#batchgetcmdstatus' title='BatchGetCmdStatus'>BatchGetCmdStatus</a> | [Real Time Response](Real-Time-Response) | Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing. |
 | <a href='Real-Time-Response#batchinitsessions' title='BatchInitSessions'>BatchInitSessions</a> | [Real Time Response](Real-Time-Response) | Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host. |
 | <a href='Real-Time-Response#batchrefreshsessions' title='BatchRefreshSessions'>BatchRefreshSessions</a> | [Real Time Response](Real-Time-Response) | Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 10 minutes unless refreshed. |
-| <a href='Ods#cancel_scans' title='cancel_scans'>cancel_scans</a> | [Ods](Ods) | Cancel ODS scans for the given scan ids. |
+| <a href='ODS#cancel_scans' title='cancel_scans'>cancel_scans</a> | [ODS](ODS) | Cancel ODS scans for the given scan ids. |
 | <a href='Message-Center#caseaddactivity' title='CaseAddActivity'>CaseAddActivity</a> | [Message Center](Message-Center) | Add an activity to case. Only activities of type comment are allowed via API |
 | <a href='Message-Center#caseaddattachment' title='CaseAddAttachment'>CaseAddAttachment</a> | [Message Center](Message-Center) | Upload an attachment for the case. |
 | <a href='Message-Center#casedownloadattachment' title='CaseDownloadAttachment'>CaseDownloadAttachment</a> | [Message Center](Message-Center) | retrieves an attachment for the case, given the attachment id |
@@ -67,7 +67,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Firewall-Management#create_rule_group' title='create_rule_group'>create_rule_group</a> | [Firewall Management](Firewall-Management) | Create new rule group on a platform for a customer with a name and description, and return the ID |
 | <a href='Firewall-Management#create_rule_group_validation' title='create_rule_group_validation'>create_rule_group_validation</a> | [Firewall Management](Firewall-Management) | Validates the request of creating a new rule group on a platform for a customer with a name and description |
 | <a href='Custom-IOA#create_rule_groupmixin0' title='create_rule_groupMixin0'>create_rule_groupMixin0</a> | [Custom IOA](Custom-IOA) | Create a rule group for a platform with a name and an optional description. Returns the rule group. |
-| <a href='Ods#create_scan' title='create_scan'>create_scan</a> | [Ods](Ods) | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS#create_scan' title='create_scan'>create_scan</a> | [ODS](ODS) | Create ODS scan and start or schedule scan for the given scan request. |
 | <a href='Recon#createactionsv1' title='CreateActionsV1'>CreateActionsV1</a> | [Recon](Recon) | Create actions for a monitoring rule. Accepts a list of actions that will be attached to the monitoring rule. |
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | [Kubernetes Protection](Kubernetes-Protection) | Creates a new AWS account in our system for a customer and generates the installation script |
 | <a href='Kubernetes-Protection#createazuresubscription' title='CreateAzureSubscription'>CreateAzureSubscription</a> | [Kubernetes Protection](Kubernetes-Protection) | Creates a new Azure Subscription in our system |
@@ -102,7 +102,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Firewall-Management#delete_rule_groups' title='delete_rule_groups'>delete_rule_groups</a> | [Firewall Management](Firewall-Management) | Delete rule group entities by ID |
 | <a href='Custom-IOA#delete_rule_groupsmixin0' title='delete_rule_groupsMixin0'>delete_rule_groupsMixin0</a> | [Custom IOA](Custom-IOA) | Delete rule groups by ID. |
 | <a href='Custom-IOA#delete_rules' title='delete_rules'>delete_rules</a> | [Custom IOA](Custom-IOA) | Delete rules from a rule group by ID. |
-| <a href='Ods#delete_scheduled_scans' title='delete_scheduled_scans'>delete_scheduled_scans</a> | [Ods](Ods) | Delete ODS scheduled-scans for the given scheduled-scan ids. |
+| <a href='ODS#delete_scheduled_scans' title='delete_scheduled_scans'>delete_scheduled_scans</a> | [ODS](ODS) | Delete ODS scheduled-scans for the given scheduled-scan ids. |
 | <a href='Recon#deleteactionv1' title='DeleteActionV1'>DeleteActionV1</a> | [Recon](Recon) | Delete an action from a monitoring rule based on the action ID. |
 | <a href='Cloud-Connect-AWS#deleteawsaccounts' title='DeleteAWSAccounts'>DeleteAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Delete a set of AWS Accounts by specifying their IDs |
 | <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | [Kubernetes Protection](Kubernetes-Protection) | Delete AWS accounts. |
@@ -150,7 +150,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specifications by ID |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | [Discover](Discover) | Get details on assets by providing one or more IDs. |
 | <a href='Discover#get_logins' title='get_logins'>get_logins</a> | [Discover](Discover) | Get details on logins by providing one or more IDs. |
-| <a href='Ods#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | [Ods](Ods) | Get malicious files by ids. |
+| <a href='ODS#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | [ODS](ODS) | Get malicious files by ids. |
 | <a href='Firewall-Management#get_network_locations' title='get_network_locations'>get_network_locations</a> | [Firewall Management](Firewall-Management) | Get a summary of network locations entities by ID |
 | <a href='Firewall-Management#get_network_locations_details' title='get_network_locations_details'>get_network_locations_details</a> | [Firewall Management](Firewall-Management) | Get network locations entities by ID |
 | <a href='Custom-IOA#get_patterns' title='get_patterns'>get_patterns</a> | [Custom IOA](Custom-IOA) | Get pattern severities by ID. |
@@ -163,9 +163,9 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Firewall-Management#get_rules' title='get_rules'>get_rules</a> | [Firewall Management](Firewall-Management) | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
 | <a href='Custom-IOA#get_rules_get' title='get_rules_get'>get_rules_get</a> | [Custom IOA](Custom-IOA) | Get rules by ID and optionally version in the following format: `ID[:version]`. |
 | <a href='Custom-IOA#get_rulesmixin0' title='get_rulesMixin0'>get_rulesMixin0</a> | [Custom IOA](Custom-IOA) | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
-| <a href='Ods#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | [Ods](Ods) | Get scan hosts by ids. |
-| <a href='Ods#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | [Ods](Ods) | Get Scans by IDs. |
-| <a href='Ods#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | [Ods](Ods) | Get ScheduledScans by IDs. |
+| <a href='ODS#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | [ODS](ODS) | Get scan hosts by ids. |
+| <a href='ODS#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | [ODS](ODS) | Get Scans by IDs. |
+| <a href='ODS#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | [ODS](ODS) | Get ScheduledScans by IDs. |
 | <a href='Recon#getactionsv1' title='GetActionsV1'>GetActionsV1</a> | [Recon](Recon) | Get actions based on their IDs. IDs can be retrieved using the GET /queries/actions/v1 endpoint. |
 | <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a> | [Detects](Detects) | Get detect aggregates as specified via json in request body. |
 | <a href='Quarantine#getaggregatefiles' title='GetAggregateFiles'>GetAggregateFiles</a> | [Quarantine](Quarantine) | Get quarantine file aggregates as specified via json in request body. |
@@ -321,7 +321,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | [Discover](Discover) | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_logins' title='query_logins'>query_logins</a> | [Discover](Discover) | Search for logins in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <a href='Ods#query_malicious_files' title='query_malicious_files'>query_malicious_files</a> | [Ods](Ods) | Query malicious files. |
+| <a href='ODS#query_malicious_files' title='query_malicious_files'>query_malicious_files</a> | [ODS](ODS) | Query malicious files. |
 | <a href='Firewall-Management#query_network_locations' title='query_network_locations'>query_network_locations</a> | [Firewall Management](Firewall-Management) | Get a list of network location IDs |
 | <a href='Custom-IOA#query_patterns' title='query_patterns'>query_patterns</a> | [Custom IOA](Custom-IOA) | Get all pattern severity IDs. |
 | <a href='Firewall-Management#query_platforms' title='query_platforms'>query_platforms</a> | [Firewall Management](Firewall-Management) | Get the list of platform names |
@@ -333,9 +333,9 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Custom-IOA#query_rule_types' title='query_rule_types'>query_rule_types</a> | [Custom IOA](Custom-IOA) | Get all rule type IDs. |
 | <a href='Firewall-Management#query_rules' title='query_rules'>query_rules</a> | [Firewall Management](Firewall-Management) | Find all rule IDs matching the query with filter |
 | <a href='Custom-IOA#query_rulesmixin0' title='query_rulesMixin0'>query_rulesMixin0</a> | [Custom IOA](Custom-IOA) | Finds all rule IDs matching the query with optional filter. |
-| <a href='Ods#query_scan_host_metadata' title='query_scan_host_metadata'>query_scan_host_metadata</a> | [Ods](Ods) | Query scan hosts. |
-| <a href='Ods#query_scans' title='query_scans'>query_scans</a> | [Ods](Ods) | Query Scans. |
-| <a href='Ods#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | [Ods](Ods) | Query ScheduledScans. |
+| <a href='ODS#query_scan_host_metadata' title='query_scan_host_metadata'>query_scan_host_metadata</a> | [ODS](ODS) | Query scan hosts. |
+| <a href='ODS#query_scans' title='query_scans'>query_scans</a> | [ODS](ODS) | Query Scans. |
+| <a href='ODS#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | [ODS](ODS) | Query ScheduledScans. |
 | <a href='Recon#queryactionsv1' title='QueryActionsV1'>QueryActionsV1</a> | [Recon](Recon) | Query actions based on provided criteria. Use the IDs from this response to get the action entities on GET /entities/actions/v1. |
 | <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | [Message Center](Message-Center) | Retrieve activities id's for a case |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
@@ -461,9 +461,9 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Real-Time-Response#rtr_listsessions' title='RTR_ListSessions'>RTR_ListSessions</a> | [Real Time Response](Real-Time-Response) | Get session metadata by session id. |
 | <a href='Real-Time-Response#rtr_pulsesession' title='RTR_PulseSession'>RTR_PulseSession</a> | [Real Time Response](Real-Time-Response) | Refresh a session timeout on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new scripts to replace an existing one. |
-| <a href='Ods#scans_report' title='scans_report'>scans_report</a> | [Ods](Ods) | Launch a scans report creation job |
+| <a href='ODS#scans_report' title='scans_report'>scans_report</a> | [ODS](ODS) | Launch a scans report creation job |
 | <a href='Quick-Scan#scansamples' title='ScanSamples'>ScanSamples</a> | [Quick Scan](Quick-Scan) | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
-| <a href='Ods#schedule_scan' title='schedule_scan'>schedule_scan</a> | [Ods](Ods) | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS#schedule_scan' title='schedule_scan'>schedule_scan</a> | [ODS](ODS) | Create ODS scan and start or schedule scan for the given scan request. |
 | <a href='Scheduled-Reports#scheduled_reports_get' title='scheduled_reports_get'>scheduled_reports_get</a> | [Scheduled Reports](Scheduled-Reports) | Retrieve scheduled reports for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_launch' title='scheduled_reports_launch'>scheduled_reports_launch</a> | [Scheduled Reports](Scheduled-Reports) | Launch scheduled reports executions for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_query' title='scheduled_reports_query'>scheduled_reports_query</a> | [Scheduled Reports](Scheduled-Reports) | Find all report IDs matching the query with filter |
