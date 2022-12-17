@@ -34,7 +34,7 @@
 #### Passing credentials
 > **WARNING**
 >
-> `client_id` and `client_secret` are input variables that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 

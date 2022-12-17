@@ -16,7 +16,7 @@ FalconPy is designed to make authentication and token management easy and suppor
 #### Passing credentials
 > **WARNING**
 >
-> `client_id`, `client_secret` and `member_cid` are input variables that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+> `client_id`, `client_secret` and `member_cid` are keyword arguments that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
