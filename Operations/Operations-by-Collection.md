@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- |
 | [Alerts](#Alerts) | [Cloud Connect AWS](#Cloud-Connect-AWS) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) |
 | [D4C Registration](#D4C-Registration) | [Detects](#Detects) | [Device Control Policies](#Device-Control-Policies) | [Discover](#Discover) |
-| [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falcon Container](#Falcon-Container) | [Falconx Sandbox](#Falconx-Sandbox) |
+| [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falcon Container](#Falcon-Container) | [Falcon Intelligence Sandbox](#Falcon-Intelligence-Sandbox) |
 | [Filevantage](#Filevantage) | [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) | [Host Group](#Host-Group) |
 | [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) | [Installation Tokens](#Installation-Tokens) |
 | [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [IOC](#Ioc) | [IOCs](#IOCs) |
@@ -202,7 +202,7 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
-## FalconX Sandbox
+## Falcon Intelligence Sandbox
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Falconx-Sandbox#getartifacts' title='GetArtifacts'>GetArtifacts</a> | Download IOC packs, PCAP files, and other analysis artifacts. |
