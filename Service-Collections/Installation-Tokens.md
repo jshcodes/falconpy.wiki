@@ -85,6 +85,8 @@ response = falcon.command("audit_events_read", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### customer_settings_read
 Check current installation token settings.
 
@@ -134,6 +136,8 @@ response = falcon.command("customer_settings_read")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### customer_settings_update
 Update installation token settings.
@@ -195,6 +199,8 @@ response = falcon.command("customer_settings_update", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### tokens_read
 Gets the details of one or more tokens by id.
 
@@ -251,6 +257,8 @@ response = falcon.command("tokens_read", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### tokens_create
 Creates a token.
@@ -316,6 +324,8 @@ response = falcon.command("tokens_create", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### tokens_delete
 Deletes a token immediately. To revoke a token, use [`tokens_update`](#tokens_update) instead.
 
@@ -371,6 +381,8 @@ response = falcon.command("tokens_delete", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### tokens_update
 Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore.
@@ -443,6 +455,8 @@ response = falcon.command("tokens_update", body=BODY, ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### audit_events_query
 Search for audit events by providing a FQL filter and paging details.
 
@@ -507,6 +521,8 @@ response = falcon.command("audit_events_query",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### tokens_query
 Search for tokens by providing a FQL filter and paging details.
@@ -573,3 +589,5 @@ response = falcon.command("tokens_query",
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
