@@ -35,6 +35,8 @@
 | <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Cloud Connect AWS
 | Operation ID | Description |
 | :--- | :--- |
@@ -47,6 +49,8 @@
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | Performs an Access Verification check on the specified AWS Account IDs |
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## CSPM Registration
 | Operation ID | Description |
@@ -74,6 +78,8 @@
 | <a href='CSPM-Registration#getcspmscanschedule' title='GetCSPMScanSchedule'>GetCSPMScanSchedule</a> | Returns scan schedule configuration for one or more cloud platforms. |
 | <a href='CSPM-Registration#updatecspmscanschedule' title='UpdateCSPMScanSchedule'>UpdateCSPMScanSchedule</a> | Updates scan schedule configuration for one or more cloud platforms. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Custom IOA
 | Operation ID | Description |
 | :--- | :--- |
@@ -97,6 +103,8 @@
 | <a href='Custom-IOA#query_rule_types' title='query_rule_types'>query_rule_types</a> | Get all rule type IDs. |
 | <a href='Custom-IOA#query_rulesmixin0' title='query_rulesMixin0'>query_rulesMixin0</a> | Finds all rule IDs matching the query with optional filter. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## D4C Registration
 | Operation ID | Description |
 | :--- | :--- |
@@ -116,6 +124,8 @@
 | <a href='D4C-Registration#getcspmgcpuserscriptsattachment' title='GetCSPMGCPUserScriptsAttachment'>GetCSPMGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <a href='D4C-Registration#getcspmgcpuserscripts' title='GetCSPMGCPUserScripts'>GetCSPMGCPUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Detects
 | Operation ID | Description |
 | :--- | :--- |
@@ -123,6 +133,8 @@
 | <a href='Detects#updatedetectsbyidsv2' title='UpdateDetectsByIdsV2'>UpdateDetectsByIdsV2</a> | Modify the state, assignee, and visibility of detections |
 | <a href='Detects#getdetectsummaries' title='GetDetectSummaries'>GetDetectSummaries</a> | View information about detections |
 | <a href='Detects#querydetects' title='QueryDetects'>QueryDetects</a> | Search for detection IDs that match a given query |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Device Control Policies
 | Operation ID | Description |
@@ -138,6 +150,8 @@
 | <a href='Device-Control-Policies#querydevicecontrolpolicymembers' title='queryDeviceControlPolicyMembers'>queryDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Device-Control-Policies#querydevicecontrolpolicies' title='queryDeviceControlPolicies'>queryDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Discover
 | Operation ID | Description |
 | :--- | :--- |
@@ -148,11 +162,15 @@
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_logins' title='query_logins'>query_logins</a> | Search for logins in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Event Streams
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Event-Streams#refreshactivestreamsession' title='refreshActiveStreamSession'>refreshActiveStreamSession</a> | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
 | <a href='Event-Streams#listavailablestreamsoauth2' title='listAvailableStreamsOAuth2'>listAvailableStreamsOAuth2</a> | Discover all event streams in your environment |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Falcon Container
 | Operation ID | Description |
@@ -161,6 +179,8 @@
 | <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <a href='Falcon-Container#deleteimagedetails' title='DeleteImageDetails'>DeleteImageDetails</a> | Delete image details from the CrowdStrike registry. |
 | <a href='Falcon-Container#imagematchespolicy' title='ImageMatchesPolicy'>ImageMatchesPolicy</a> | Check if an image matches a policy by specifying repository and tag. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Falcon Complete Dashboard
 | Operation ID | Description |
@@ -180,6 +200,8 @@
 | <a href='Falcon-Complete-Dashboard#queryincidentidsbyfilter' title='QueryIncidentIdsByFilter'>QueryIncidentIdsByFilter</a> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryremediationsfilter' title='QueryRemediationsFilter'>QueryRemediationsFilter</a> | Retrieve remediation tickets that match the provided filter criteria with scrolling enabled |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## FalconX Sandbox
 | Operation ID | Description |
 | :--- | :--- |
@@ -196,11 +218,15 @@
 | <a href='Falconx-Sandbox#deletesamplev2' title='DeleteSampleV2'>DeleteSampleV2</a> | Removes a sample, including file, meta and submissions from the collection |
 | <a href='Falconx-Sandbox#querysamplev1' title='QuerySampleV1'>QuerySampleV1</a> | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## FileVantage
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='FileVantage#getchanges' title='getChanges'>getChanges</a> | Retrieve information on changes |
 | <a href='FileVantage#querychanges' title='queryChanges'>queryChanges</a> | Returns one or more change IDs |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Firewall Management
 | Operation ID | Description |
@@ -239,6 +265,8 @@
 | <a href='Firewall-Management#query_rule_groups' title='query_rule_groups'>query_rule_groups</a> | Find all rule group IDs matching the query with filter |
 | <a href='Firewall-Management#query_rules' title='query_rules'>query_rules</a> | Find all rule IDs matching the query with filter |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Firewall Policies
 | Operation ID | Description |
 | :--- | :--- |
@@ -253,6 +281,8 @@
 | <a href='Firewall-Policies#queryfirewallpolicymembers' title='queryFirewallPolicyMembers'>queryFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Host Group
 | Operation ID | Description |
 | :--- | :--- |
@@ -265,6 +295,8 @@
 | <a href='Host-Group#updatehostgroups' title='updateHostGroups'>updateHostGroups</a> | Update Host Groups by specifying the ID of the group and details to update |
 | <a href='Host-Group#querygroupmembers' title='queryGroupMembers'>queryGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Host-Group#queryhostgroups' title='queryHostGroups'>queryHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Hosts
 | Operation ID | Description |
@@ -283,10 +315,14 @@
 | <a href='Hosts#querydevicesbyfilterscroll' title='QueryDevicesByFilterScroll'>QueryDevicesByFilterScroll</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
 | <a href='Hosts#querydevicesbyfilter' title='QueryDevicesByFilter'>QueryDevicesByFilter</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Identity Protection
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Identity-Protection#api_preempt_proxy_post_graphql' title='api_preempt_proxy_post_graphql'>api_preempt_proxy_post_graphql</a> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Incidents
 | Operation ID | Description |
@@ -297,6 +333,8 @@
 | <a href='Incidents#getincidents' title='GetIncidents'>GetIncidents</a> | Get details on incidents by providing incident IDs |
 | <a href='Incidents#querybehaviors' title='QueryBehaviors'>QueryBehaviors</a> | Search for behaviors by providing a FQL filter, sorting, and paging details |
 | <a href='Incidents#queryincidents' title='QueryIncidents'>QueryIncidents</a> | Search for incidents by providing a FQL filter, sorting, and paging details |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Installation Tokens
 | Operation ID | Description |
@@ -310,6 +348,8 @@
 | <a href='Installation-Tokens#tokens_update' title='tokens_update'>tokens_update</a> | Updates one or more tokens. Use this endpoint to edit labels, change expiration, revoke, or restore. |
 | <a href='Installation-Tokens#audit_events_query' title='audit_events_query'>audit_events_query</a> | Search for audit events by providing a FQL filter and paging details. |
 | <a href='Installation-Tokens#tokens_query' title='tokens_query'>tokens_query</a> | Search for tokens by providing a FQL filter and paging details. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Intel
 | Operation ID | Description |
@@ -331,6 +371,8 @@
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | Search for rule IDs that match provided filter criteria. |
 | <a href='Intel#queryvulnerabilities' title='QueryVulnerabilities'>QueryVulnerabilities</a> | Get vulnerabilities IDs |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## IOA Exclusions
 | Operation ID | Description |
 | :--- | :--- |
@@ -339,6 +381,8 @@
 | <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | Delete the IOA exclusions by id |
 | <a href='IOA-Exclusions#updateioaexclusionsv1' title='updateIOAExclusionsV1'>updateIOAExclusionsV1</a> | Update the IOA exclusions |
 | <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | Search for IOA exclusions. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## IOC
 | Operation ID | Description |
@@ -362,6 +406,8 @@
 | <a href='IOC#severity_query_v1' title='severity_query_v1'>severity_query_v1</a> | Query Severities. |
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## IOCs
 This class has been deprecated and will ultimately be dropped. Developers should move all existing code over to use the updated [IOC](#ioc) Service Class.
 
@@ -376,6 +422,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='IOCs#queryiocs' title='QueryIOCs'>QueryIOCs</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <a href='IOCs#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Kubernetes Protection
 | Operation ID | Description |
@@ -394,6 +442,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Kubernetes-Protection#triggerscan' title='TriggerScan'>TriggerScan</a> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
 | <a href='Kubernetes-Protection#patchazureserviceprincipal' title='PatchAzureServicePrincipal'>PatchAzureServicePrincipal</a> | Adds the client ID for the given tenant ID to our system |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## MalQuery
 | Operation ID | Description |
 | :--- | :--- |
@@ -406,6 +456,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Malquery#postmalqueryentitiessamplesmultidownloadv1' title='PostMalQueryEntitiesSamplesMultidownloadV1'>PostMalQueryEntitiesSamplesMultidownloadV1</a> | Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip |
 | <a href='Malquery#postmalqueryexactsearchv1' title='PostMalQueryExactSearchV1'>PostMalQueryExactSearchV1</a> | Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint |
 | <a href='Malquery#postmalqueryhuntv1' title='PostMalQueryHuntV1'>PostMalQueryHuntV1</a> | Schedule a YARA-based search for execution. Returns a request id which can be used with the /request endpoint |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Message Center
 | Operation ID | Description |
@@ -421,6 +473,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | Retrieve activities id's for a case |
 | <a href='Message-Center#querycasesidsbyfilter' title='QueryCasesIdsByFilter'>QueryCasesIdsByFilter</a> | Retrieve case id's that match the provided filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## ML Exclusions
 | Operation ID | Description |
 | :--- | :--- |
@@ -430,10 +484,14 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
 | <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Mobile Enrollment
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Mobile-Enrollment#requestdeviceenrollmentv3' title='RequestDeviceEnrollmentV3'>RequestDeviceEnrollmentV3</a> | Trigger on-boarding process for a mobile device. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## MSSP (Flight Control)
 | Operation ID | Description |
@@ -469,11 +527,15 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='MSSP#queryusergroupmembers' title='queryUserGroupMembers'>queryUserGroupMembers</a> | Query User Group member by User UUID. |
 | <a href='MSSP#queryusergroups' title='queryUserGroups'>queryUserGroups</a> | Query User Groups. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## OAuth2
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='OAuth2#oauth2revoketoken' title='oauth2RevokeToken'>oauth2RevokeToken</a> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
 | <a href='OAuth2#oauth2accesstoken' title='oauth2AccessToken'>oauth2AccessToken</a> | Generate an OAuth2 access token |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## ODS (On Demand Scan)
 | Operation ID | Description |
@@ -495,6 +557,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='ODS-(On-Demand-Scan)#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Overwatch Dashboard
 | Operation ID | Description |
 | :--- | :--- |
@@ -503,6 +567,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Overwatch-Dashboard#aggregatesevents' title='AggregatesEvents'>AggregatesEvents</a> | Get aggregate OverWatch detection event info by providing an aggregate query |
 | <a href='Overwatch-Dashboard#aggregatesincidentsglobalcounts' title='AggregatesIncidentsGlobalCounts'>AggregatesIncidentsGlobalCounts</a> | Get the total number of incidents pushed across all customers |
 | <a href='Overwatch-Dashboard#aggregatesoweventsglobalcounts' title='AggregatesOWEventsGlobalCounts'>AggregatesOWEventsGlobalCounts</a> | Get the total number of OverWatch events across all customers |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Prevention Policies
 | Operation ID | Description |
@@ -518,6 +584,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Quarantine
 | Operation ID | Description |
 | :--- | :--- |
@@ -528,6 +596,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Quarantine#queryquarantinefiles' title='QueryQuarantineFiles'>QueryQuarantineFiles</a> | Get quarantine file ids that match the provided filter criteria. |
 | <a href='Quarantine#updateqfbyquery' title='UpdateQfByQuery'>UpdateQfByQuery</a> | Apply quarantine file actions by query. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Quick Scan
 | Operation ID | Description |
 | :--- | :--- |
@@ -535,6 +605,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#scansamples' title='ScanSamples'>ScanSamples</a> | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Real Time Response
 | Operation ID | Description |
@@ -563,6 +635,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Real-Time-Response#rtr_deletesession' title='RTR_DeleteSession'>RTR_DeleteSession</a> | Delete a session. |
 | <a href='Real-Time-Response#rtr_listallsessions' title='RTR_ListAllSessions'>RTR_ListAllSessions</a> | Get a list of session_ids. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Real Time Response Admin
 | Operation ID | Description |
 | :--- | :--- |
@@ -580,6 +654,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | Upload a new scripts to replace an existing one. |
 | <a href='Real-Time-Response-Admin#rtr_listput_files' title='RTR_ListPut_Files'>RTR_ListPut_Files</a> | Get a list of put-file ID's that are available to the user for the `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_listscripts' title='RTR_ListScripts'>RTR_ListScripts</a> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Recon
 | Operation ID | Description |
@@ -611,6 +687,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Recon#querynotificationsv1' title='QueryNotificationsV1'>QueryNotificationsV1</a> | Query notifications based on provided criteria. Use the IDs from this response to get the notification entities on GET /entities/notifications/v1 or GET /entities/notifications-detailed/v1. |
 | <a href='Recon#queryrulesv1' title='QueryRulesV1'>QueryRulesV1</a> | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Report Executions
 | Operation ID | Description |
 | :--- | :--- |
@@ -618,6 +696,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Report-Executions#report_executions_retry' title='report_executions_retry'>report_executions_retry</a> | This endpoint will be used to retry report executions |
 | <a href='Report-Executions#report_executions_get' title='report_executions_get'>report_executions_get</a> | Retrieve report details for the provided report IDs. |
 | <a href='Report-Executions#report_executions_query' title='report_executions_query'>report_executions_query</a> | Find all report execution IDs matching the query with filter |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Response Policies
 | Operation ID | Description |
@@ -632,6 +712,8 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | Update Response Policies by specifying the ID of the policy and details to update |
 | <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Sample Uploads
 | Operation ID | Description |
@@ -649,12 +731,16 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <a href='Sample-Uploads#deletesamplev3' title='DeleteSampleV3'>DeleteSampleV3</a> | Removes a sample, including file, meta and submissions from the collection |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Scheduled Reports
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Scheduled-Reports#scheduled_reports_launch' title='scheduled_reports_launch'>scheduled_reports_launch</a> | Launch scheduled reports executions for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_get' title='scheduled_reports_get'>scheduled_reports_get</a> | Retrieve scheduled reports for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_query' title='scheduled_reports_query'>scheduled_reports_query</a> | Find all report IDs matching the query with filter |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Sensor Download
 | Operation ID | Description |
@@ -664,6 +750,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Sensor-Download#getsensorinstallersentities' title='GetSensorInstallersEntities'>GetSensorInstallersEntities</a> | Get sensor installer details by provided SHA256 IDs |
 | <a href='Sensor-Download#getsensorinstallersccidbyquery' title='GetSensorInstallersCCIDByQuery'>GetSensorInstallersCCIDByQuery</a> | Get CCID to use with sensor installers |
 | <a href='Sensor-Download#getsensorinstallersbyquery' title='GetSensorInstallersByQuery'>GetSensorInstallersByQuery</a> | Get sensor installer IDs by provided query |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Sensor Update Policies
 | Operation ID | Description |
@@ -687,6 +775,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Sensor-Update-Policy#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Sensor-Update-Policy#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Sensor Visibility Exclusions
 | Operation ID | Description |
 | :--- | :--- |
@@ -696,6 +786,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Sensor-Visibility-Exclusions#updatesensorvisibilityexclusionsv1' title='updateSensorVisibilityExclusionsV1'>updateSensorVisibilityExclusionsV1</a> | Update the sensor visibility exclusions |
 | <a href='Sensor-Visibility-Exclusions#querysensorvisibilityexclusionsv1' title='querySensorVisibilityExclusionsV1'>querySensorVisibilityExclusionsV1</a> | Search for sensor visibility exclusions. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Spotlight Evaluation Logic
 | Operation ID | Description |
 | :--- | :--- |
@@ -703,6 +795,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | [getEvaluationLogic](Spotlight-Evaluation-Logic#getevaluationlogic) | Get details on evaluation logic items by providing one or more IDs. |
 | [queryEvaluationLogic](Spotlight-Evaluation-Logic#queryevaluationlogic) | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
 
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Spotlight Vulnerabilities
 | Operation ID | Description |
@@ -712,6 +806,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Tailored Intelligence
 | Operation ID | Description |
 | :--- | :--- |
@@ -720,6 +816,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='Tailored-Intelligence#queryevents' title='QueryEvents'>QueryEvents</a> | Get events ids that match the provided filter criteria. |
 | <a href='Tailored-Intelligence#getrulesentities' title='GetRulesEntities'>GetRulesEntities</a> | Get rules entities for specified ids. |
 | <a href='Tailored-Intelligence#queryrules' title='QueryRules'>QueryRules</a> | Get rules ids that match the provided filter criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## User Management
 | Operation ID | Description |
@@ -747,9 +845,13 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='User-Management#deleteuserv1' title='deleteUserV1'>deleteUserV1</a> | Delete a user permanently. Supports Flight Control. |
 | <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | Modify an existing user's first or last name. Supports Flight Control. |
 
+> Back to [Table of Contents](#table-of-contents)
+
 ## Zero Trust Assessment
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Zero-Trust-Assessment#getassessmentv1' title='getAssessmentV1'>getAssessmentV1</a> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
 | <a href='Zero-Trust-Assessment#getcompliancev1' title='getComplianceV1'>getComplianceV1</a> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
 
+
+> Back to [Table of Contents](#table-of-contents)
