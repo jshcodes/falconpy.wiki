@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel) posted to the repository.
@@ -23,10 +23,12 @@
 | <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
 | <table><tr><td colspan='2'>__[GetLatestIntelRuleFile](#getlatestintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_latest_rule_file](#getlatestintelrulefile)</td></tr></table> | Download the latest rule set. |
 | <table><tr><td colspan='2'>__[GetIntelRuleEntities](#getintelruleentities)__</td></tr><tr><td>PEP 8</td><td>[get_rule_entities](#getintelruleentities)</td></tr></table> | Retrieve details for rule sets for the specified ids. |
+| <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
 | <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP 8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
+| <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
 
 #### Passing credentials
 > **WARNING**
@@ -80,8 +82,8 @@ response = falcon.query_actor_entities(offset=integer,
                                        q="string",
                                        fields=["string", "string"]
                                        )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -101,8 +103,8 @@ response = falcon.QueryIntelActorEntities(offset=integer,
                                           q="string",
                                           fields=["string", "string"]
                                           )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -123,9 +125,11 @@ response = falcon.command("QueryIntelActorEntities",
                           q="string",
                           fields=["string", "string"]
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelIndicatorEntities
 Get info about indicators that match provided FQL filters.
@@ -173,8 +177,8 @@ response = falcon.query_indicator_entities(offset=integer,
                                            q="string",
                                            include_deleted=boolean
                                            )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -194,8 +198,8 @@ response = falcon.QueryIntelIndicatorEntities(offset=integer,
                                               q="string",
                                               include_deleted=boolean
                                               )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -216,9 +220,11 @@ response = falcon.command("QueryIntelIndicatorEntities",
                           q="string",
                           include_deleted=boolean
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelReportEntities
 Get info about reports that match provided FQL filters.
@@ -266,8 +272,8 @@ response = falcon.query_report_entities(offset=integer,
                                         q="string",
                                         fields=["string", "string"]
                                         )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -287,8 +293,8 @@ response = falcon.QueryIntelReportEntities(offset=integer,
                                            q="string",
                                            fields=["string", "string"]
                                            )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -309,9 +315,11 @@ response = falcon.command("QueryIntelReportEntities",
                           q="string",
                           fields=["string", "string"]
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntelActorEntities
 Retrieve specific actors using their actor IDs.
@@ -349,8 +357,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_actor_entities(fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -366,8 +374,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetIntelActorEntities(fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -383,9 +391,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelActorEntities", fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntelIndicatorEntities
 Retrieve specific indicators using their indicator IDs.
@@ -425,8 +435,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_indicator_entities(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -442,8 +452,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetIntelIndicatorEntities(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -463,9 +473,11 @@ BODY = {
 }
 
 response = falcon.command("GetIntelIndicatorEntities", body=BODY)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntelReportPDF
 Return a Report PDF attachment
@@ -538,6 +550,8 @@ response = falcon.command("GetIntelReportPDF", id="string")
 open(save_file, 'wb').write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetIntelReportEntities
 Retrieve specific reports using their report IDs.
 
@@ -574,8 +588,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_report_entities(fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -591,8 +605,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetIntelReportEntities(fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -608,9 +622,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelReportEntities", fields=["string", "string"], ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntelRuleFile
 Download earlier rule sets.
@@ -683,6 +699,8 @@ response = falcon.command("GetIntelRuleFile", format="string", id=integer)
 open(save_file, 'wb').write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetLatestIntelRuleFile
 Download the latest rule set.
 
@@ -754,6 +772,8 @@ response = falcon.command("GetLatestIntelRuleFile", type="string", format="strin
 open(save_file, 'wb').write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetIntelRuleEntities
 Retrieve details for rule sets for the specified ids.
 
@@ -789,8 +809,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_rule_entities(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -806,8 +826,8 @@ falcon = Intel(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetIntelRuleEntities(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -823,9 +843,84 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("GetIntelRuleEntities", ids=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetVulnerabilities
+Get vulnerabilities by ID(s).
+
+#### PEP8 method name
+*get_vulnerabilities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/intel/entities/vulnerabilities/GET/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Vulnerability IDs to retrieve. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.intel import Intel
+
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_vulnerabilities(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Intel
+
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetVulnerabilities(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetVulnerabilities", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelActorIds
 Get actor IDs that match provided FQL filters.
@@ -869,8 +964,8 @@ response = falcon.query_actor_ids(offset=integer,
                                   filter="string",
                                   q="string"
                                   )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -889,8 +984,8 @@ response = falcon.QueryIntelActorIds(offset=integer,
                                      filter="string",
                                      q="string"
                                      )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -910,9 +1005,11 @@ response = falcon.command("QueryIntelActorIds",
                           filter="string",
                           q="string"
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelIndicatorIds
 Get indicators IDs that match provided FQL filters.
@@ -959,8 +1056,8 @@ response = falcon.query_indicator_ids(offset=integer,
                                       q="string",
                                       include_deleted=boolean
                                       )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -980,8 +1077,8 @@ response = falcon.QueryIntelIndicatorIds(offset=integer,
                                          q="string",
                                          include_deleted=boolean
                                          )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1002,9 +1099,11 @@ response = falcon.command("QueryIntelIndicatorIds",
                           q="string",
                           include_deleted=boolean
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelReportIds
 Get report IDs that match provided FQL filters.
@@ -1049,8 +1148,8 @@ response = falcon.query_report_ids(offset=integer,
                                    filter="string",
                                    q="string"
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1069,8 +1168,8 @@ response = falcon.QueryIntelReportIds(offset=integer,
                                       filter="string",
                                       q="string"
                                       )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1090,9 +1189,11 @@ response = falcon.command("QueryIntelReportIds",
                           filter="string",
                           q="string"
                           )
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIntelRuleIds
 Search for rule IDs that match provided filter criteria.
@@ -1146,8 +1247,8 @@ response = falcon.query_rule_ids(offset=integer,
                                  max_created_date="string",
                                  q="string"
                                  )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -1171,8 +1272,8 @@ response = falcon.QueryIntelRuleIds(offset=integer,
                                     max_created_date="string",
                                     q="string"
                                     )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -1197,7 +1298,94 @@ response = falcon.command("QueryIntelRuleIds",
                           max_created_date="string",
                           q="string"
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+### QueryVulnerabilities
+Query for vulnerabilities IDs.
+
+#### PEP8 method name
+*query_vulnerabilities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/intel/queries/vulnerabilities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_date\|desc) |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.intel import Intel
+
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.query_vulnerabilities(offset="string",
+                                        limit=integer,
+                                        sort="string",
+                                        filter="string",
+                                        q="string"
+                                        )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Intel
+
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.QueryVulnerabilities(offset="string",
+                                       limit=integer,
+                                       sort="string",
+                                       filter="string",
+                                       q="string"
+                                       )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("QueryVulnerabilities",
+                          offset="string",
+                          limit=integer,
+                          sort="string",
+                          filter="string",
+                          q="string"
+                          )
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
