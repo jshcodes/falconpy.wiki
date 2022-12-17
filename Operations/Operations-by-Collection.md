@@ -16,7 +16,7 @@
 | [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falcon Container](#Falcon-Container) | [Falconx Sandbox](#Falconx-Sandbox) |
 | [Filevantage](#Filevantage) | [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) | [Host Group](#Host-Group) |
 | [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) | [Installation Tokens](#Installation-Tokens) |
-| [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [Ioc](#Ioc) | [IOCs](#IOCs) |
+| [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [IOC](#Ioc) | [IOCs](#IOCs) |
 | [Kubernetes Protection](#Kubernetes-Protection) | [Malquery](#Malquery) | [Message Center](#Message-Center) | [ML Exclusions](#ML-Exclusions) |
 | [Mobile Enrollment](#Mobile-Enrollment) | [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [ODS (On Demand Scan)](#ODS) |
 | [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policies](#Prevention-Policies) | [Quarantine](#Quarantine) | [Quick Scan](#Quick-Scan) |
