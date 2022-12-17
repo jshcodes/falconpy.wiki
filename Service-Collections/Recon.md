@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateNotificationsExposedDataRecordsV1](#aggregatenotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_notifications_exposed_data_records](#aggregatenotificationsexposeddatarecordsv1)</td></tr></table> | Get notification exposed data record aggregates as specified via JSON in request body. The valid aggregation fields are: [notification_id created_date rule.id rule.name rule.topic source_category site author] |
+| <table><tr><td colspan='2'>__[AggregateNotificationsExposedDataRecordsV1](#aggregatenotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_notifications_exposed_data_records](#aggregatenotificationsexposeddatarecordsv1)</td></tr></table> | Get notification exposed data record aggregates as specified via JSON in request body. |
 | <table><tr><td colspan='2'>__[AggregateNotificationsV1](#aggregatenotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_notifications](#aggregatenotificationsv1)</td></tr></table> | Get notification aggregates as specified via JSON in request body. |
 | <table><tr><td colspan='2'>__[PreviewRuleV1](#previewrulev1)__</td></tr><tr><td>PEP 8</td><td>[preview_rule](#previewrulev1)</td></tr></table> | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <table><tr><td colspan='2'>__[GetActionsV1](#getactionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_actions](#getactionsv1)</td></tr></table> | Get actions based on their IDs. IDs can be retrieved using the [QueryActionsV1](#queryactionsv1) operation. |
@@ -46,7 +46,7 @@
 
 
 ### AggregateNotificationsExposedDataRecordsV1
-Get notification exposed data record aggregates as specified via JSON in request body. The valid aggregation fields are: [notification_id created_date rule.id rule.name rule.topic source_category site author]
+Get notification exposed data record aggregates as specified via JSON in request body.
 
 #### PEP8 method name
 *aggregate_notifications_exposed_data_records*
@@ -65,7 +65,7 @@ Get notification exposed data record aggregates as specified via JSON in request
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
 | __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
-| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The field on which to compute the aggregation. |
+| __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The field on which to compute the aggregation. Valid fields:<ul><li>`notification_id`</li><li>`created_date`</li><li>`rule.id`</li><li>`rule.name`</li><li>`rule.topic`</li><li>`source_category`</li><li>`site`</li><li>`author`</li></ul> |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) formatted string to use to filter the results. |
 | __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Time interval for date histogram aggregations. Valid values include:<ul><li>`year`</li><li>`month`</li><li>`week`</li><li>`day`</li><li>`hour`</li><li>`minute`</li></ul> |
 | __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Only return buckets if values are greater than or equal to the value here. |
