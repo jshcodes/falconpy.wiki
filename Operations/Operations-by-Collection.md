@@ -3,36 +3,36 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-49-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-431-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-51-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-509-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws)  | [CSPM Registration](#cspm-registration)  | [Custom IOA](#custom-ioa)  |
-| [D4C Registration](#d4c-registration) | [Detects](#detects)  | [Device Control Policies](#device-control-policies)  | [Discover](#discover) | 
-| [Event Streams](#event-streams) | [Falcon Container](#falcon-container)  | [Hosts](#hosts)  | [Host Group](#host-group)  |
-| [Falcon Complete Dashboard](#falcon-complete-dashboard) | [FalconX Sandbox](#falconx-sandbox)  | [FileVantage](#filevantage)   | [Firewall Management](#firewall-management)  |
-| [Firewall Policies](#firewall-policies) | [Identity Protection](#identity-protection)  | [Incidents](#incidents)  | [Installation Tokens](#installation-tokens)  |
-| [Intel](#intel) | [IOC](#ioc)  | [IOCs](#iocs) ![Deprecated](https://img.shields.io/badge/-deprecated-red)  | [Kubernetes Protection](#kubernetes-protection) |
-| [MalQuery](#malquery) | [Message Center](#message-center)  | [ML Exclusions](#ml-exclusions)  | [Mobile Enrollment](#mobile-enrollment) |
-| [MSSP (Flight Control)](#mssp-flight-control)  | [OAuth2](#oauth2)  | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
-| [Response Policies](#response-policies)  | [Sensor Update Policies](#sensor-update-policies)  | [IOA Exclusions](#ioa-exclusions) | [Quarantine](#quarantine)  |
-| [Quick Scan](#quick-scan)  | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin)  | [Recon](#recon)  |
-| [Report Executions](#report-executions)  | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports)  | [Sensor Download](#sensor-download)  |
-| [Sensor Visibility Exclusions](#sensor-visibility-exclusions)  | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities)  | [User Management](#user-management)  |
-| [Zero Trust Assessment](#zero-trust-assessment) |  &nbsp;  |  &nbsp; |  &nbsp; |
+| [Alerts](#Alerts) | [Cloud Connect AWS](#Cloud-Connect-AWS) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) |
+| [D4C Registration](#D4C-Registration) | [Detects](#Detects) | [Device Control Policies](#Device-Control-Policies) | [Discover](#Discover) |
+| [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falcon Container](#Falcon-Container) | [Falconx Sandbox](#Falconx-Sandbox) |
+| [Filevantage](#Filevantage) | [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) | [Host Group](#Host-Group) |
+| [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) | [Installation Tokens](#Installation-Tokens) |
+| [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [Ioc](#Ioc) | [IOCs](#IOCs) |
+| [Kubernetes Protection](#Kubernetes-Protection) | [Malquery](#Malquery) | [Message Center](#Message-Center) | [ML Exclusions](#ML-Exclusions) |
+| [Mobile Enrollment](#Mobile-Enrollment) | [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [ODS (On Demand Scan)](#ODS) |
+| [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policies](#Prevention-Policies) | [Quarantine](#Quarantine) | [Quick Scan](#Quick-Scan) |
+| [Real Time Response](#Real-Time-Response) | [Real Time Response Admin](#Real-Time-Response-Admin) | [Recon](#Recon) | [Report Executions](#Report-Executions) |
+| [Response Policies](#Response-Policies) | [Sample Uploads](#Sample-Uploads) | [Scheduled Reports](#Scheduled-Reports) | [Sensor Download](#Sensor-Download) |
+| [Sensor Update Policies](#Sensor-Update-Policies) | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) | [Spotlight Evaluation Logic](#Spotlight-Evaluation-Logic) | [Spotlight Vulnerabilities](#Spotlight-Vulnerabilities) |
+| [Tailored Intelligence](#Tailored-Intelligence) | [User Management](#User-Management) | [Zero Trust Assessment](#Zero-Trust-Assessment)  | &nbsp; |
 
 
 ## Alerts
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Alerts#postaggregatealertsv1' title='PostAggregateAlertsV1'>PostAggregateAlertsV1</a> | Retrieve aggregates for Alerts across all CIDs. |
-| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on alerts identified by alert ID(s) in request. |
-| <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | Retrieve all Alerts given their IDs. |
-| <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | Search for alert IDs that match a given query. |
+| <a href='Alerts#postaggregatesalertsv1' title='PostAggregatesAlertsV1'>PostAggregatesAlertsV1</a> | retrieves aggregates for Alerts across all CIDs |
+| <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | retrieves all Alerts given their ids |
+| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. |
+| <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
 
 
 ## Cloud Connect AWS
@@ -100,6 +100,11 @@
 ## D4C Registration
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='D4C-Registration#getd4cawsaccount' title='GetD4CAwsAccount'>GetD4CAwsAccount</a> | Returns information about the current status of an AWS account. |
+| <a href='D4C-Registration#created4cawsaccount' title='CreateD4CAwsAccount'>CreateD4CAwsAccount</a> | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| <a href='D4C-Registration#deleted4cawsaccount' title='DeleteD4CAwsAccount'>DeleteD4CAwsAccount</a> | Deletes an existing AWS account or organization in our system. |
+| <a href='D4C-Registration#getd4cawsconsolesetupurls' title='GetD4CAwsConsoleSetupURLs'>GetD4CAwsConsoleSetupURLs</a> | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| <a href='D4C-Registration#getd4cawsaccountscriptsattachment' title='GetD4CAWSAccountScriptsAttachment'>GetD4CAWSAccountScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
 | <a href='D4C-Registration#getcspmazureaccount' title='GetCSPMAzureAccount'>GetCSPMAzureAccount</a> | Return information about Azure account registration |
 | <a href='D4C-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <a href='D4C-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
@@ -157,35 +162,6 @@
 | <a href='Falcon-Container#deleteimagedetails' title='DeleteImageDetails'>DeleteImageDetails</a> | Delete image details from the CrowdStrike registry. |
 | <a href='Falcon-Container#imagematchespolicy' title='ImageMatchesPolicy'>ImageMatchesPolicy</a> | Check if an image matches a policy by specifying repository and tag. |
 
-## Hosts
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Hosts#querydeviceloginhistory' title='QueryDeviceLoginHistory'>QueryDeviceLoginHistory</a> | Retrieve details about recent login sessions for a set of devices. |
-| <a href='Hosts#querygetnetworkaddresshistoryv1' title='QueryGetNetworkAddressHistoryV1'>QueryGetNetworkAddressHistoryV1</a> | Retrieve history of IP and MAC addresses of devices. |
-| <a href='Hosts#performactionv2' title='PerformActionV2'>PerformActionV2</a> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
-| <a href='Hosts#updatedevicetags' title='UpdateDeviceTags'>UpdateDeviceTags</a> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
-| <a href='Hosts#getdevicedetails' title='GetDeviceDetails'>GetDeviceDetails</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
-| <a href='Hosts#getdevicedetailsv1' title='GetDeviceDetailsV1'>GetDeviceDetailsV1</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __500__) |
-| <a href='Hosts#getdevicedetailsv2' title='GetDeviceDetailsV2'>GetDeviceDetailsV2</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __100__) |
-| <a href='Hosts#postdevicedetailsv2' title='PostDeviceDetailsV2'>PostDeviceDetailsV2</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __5000__) |
-| <a href='Hosts#getonlinestate_v1' title='GetOnlineState_V1'>GetOnlineState_V1</a> | Get the online status for one or more hosts by specifying each host’s unique ID. |
-| <a href='Hosts#queryhiddendevices' title='QueryHiddenDevices'>QueryHiddenDevices</a> | Retrieve hidden hosts that match the provided filter criteria. |
-| <a href='Hosts#querydevicesbyfilterscroll' title='QueryDevicesByFilterScroll'>QueryDevicesByFilterScroll</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
-| <a href='Hosts#querydevicesbyfilter' title='QueryDevicesByFilter'>QueryDevicesByFilter</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
-
-## Host Group
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Host-Group#querycombinedgroupmembers' title='queryCombinedGroupMembers'>queryCombinedGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Host-Group#querycombinedhostgroups' title='queryCombinedHostGroups'>queryCombinedHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Groups which match the filter criteria |
-| <a href='Host-Group#performgroupaction' title='performGroupAction'>performGroupAction</a> | Perform the specified action on the Host Groups specified in the request |
-| <a href='Host-Group#gethostgroups' title='getHostGroups'>getHostGroups</a> | Retrieve a set of Host Groups by specifying their IDs |
-| <a href='Host-Group#createhostgroups' title='createHostGroups'>createHostGroups</a> | Create Host Groups by specifying details about the group to create |
-| <a href='Host-Group#deletehostgroups' title='deleteHostGroups'>deleteHostGroups</a> | Delete a set of Host Groups by specifying their IDs |
-| <a href='Host-Group#updatehostgroups' title='updateHostGroups'>updateHostGroups</a> | Update Host Groups by specifying the ID of the group and details to update |
-| <a href='Host-Group#querygroupmembers' title='queryGroupMembers'>queryGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Host-Group#queryhostgroups' title='queryHostGroups'>queryHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
-
 ## Falcon Complete Dashboard
 | Operation ID | Description |
 | :--- | :--- |
@@ -235,16 +211,29 @@
 | <a href='Firewall-Management#aggregate_rules' title='aggregate_rules'>aggregate_rules</a> | Aggregate rules for customer |
 | <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | Get events entities by ID and optionally version |
 | <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | Get the firewall field specifications by ID |
+| <a href='Firewall-Management#get_network_locations_details' title='get_network_locations_details'>get_network_locations_details</a> | Get network locations entities by ID |
+| <a href='Firewall-Management#update_network_locations_metadata' title='update_network_locations_metadata'>update_network_locations_metadata</a> | Updates the network locations metadata such as polling_intervals for the cid |
+| <a href='Firewall-Management#update_network_locations_precedence' title='update_network_locations_precedence'>update_network_locations_precedence</a> | Updates the network locations precedence according to the list of ids provided. |
+| <a href='Firewall-Management#get_network_locations' title='get_network_locations'>get_network_locations</a> | Get a summary of network locations entities by ID |
+| <a href='Firewall-Management#upsert_network_locations' title='upsert_network_locations'>upsert_network_locations</a> | Updates the network locations provided, and return the ID. |
+| <a href='Firewall-Management#create_network_locations' title='create_network_locations'>create_network_locations</a> | Create new network locations provided, and return the ID. |
+| <a href='Firewall-Management#delete_network_locations' title='delete_network_locations'>delete_network_locations</a> | Delete network location entities by ID. |
+| <a href='Firewall-Management#update_network_locations' title='update_network_locations'>update_network_locations</a> | Updates the network locations provided, and return the ID. |
 | <a href='Firewall-Management#get_platforms' title='get_platforms'>get_platforms</a> | Get platforms by ID, e.g., windows or mac or droid |
 | <a href='Firewall-Management#get_policy_containers' title='get_policy_containers'>get_policy_containers</a> | Get policy container entities by policy ID |
-| <a href='Firewall-Management#update_policy_container' title='update_policy_container'>update_policy_container</a> | Update an identified policy container |
+| <a href='Firewall-Management#update_policy_container_v1' title='update_policy_container_v1'>update_policy_container_v1</a> | Update an identified policy container. WARNING: This endpoint is deprecated in favor of v2, using this endpoint could disable your local logging setting. |
+| <a href='Firewall-Management#update_policy_container' title='update_policy_container'>update_policy_container</a> | Update an identified policy container, including local logging functionality. |
 | <a href='Firewall-Management#get_rule_groups' title='get_rule_groups'>get_rule_groups</a> | Get rule group entities by ID. These groups do not contain their rule entites, just the rule IDs in precedence order. |
 | <a href='Firewall-Management#create_rule_group' title='create_rule_group'>create_rule_group</a> | Create new rule group on a platform for a customer with a name and description, and return the ID |
 | <a href='Firewall-Management#delete_rule_groups' title='delete_rule_groups'>delete_rule_groups</a> | Delete rule group entities by ID |
 | <a href='Firewall-Management#update_rule_group' title='update_rule_group'>update_rule_group</a> | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| <a href='Firewall-Management#create_rule_group_validation' title='create_rule_group_validation'>create_rule_group_validation</a> | Validates the request of creating a new rule group on a platform for a customer with a name and description |
+| <a href='Firewall-Management#update_rule_group_validation' title='update_rule_group_validation'>update_rule_group_validation</a> | Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <a href='Firewall-Management#get_rules' title='get_rules'>get_rules</a> | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
+| <a href='Firewall-Management#validate_filepath_pattern' title='validate_filepath_pattern'>validate_filepath_pattern</a> | Validates that the test pattern matches the executable filepath glob pattern. |
 | <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | Find all event IDs matching the query with filter |
 | <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | Get the firewall field specification IDs for the provided platform |
+| <a href='Firewall-Management#query_network_locations' title='query_network_locations'>query_network_locations</a> | Get a list of network location IDs |
 | <a href='Firewall-Management#query_platforms' title='query_platforms'>query_platforms</a> | Get the list of platform names |
 | <a href='Firewall-Management#query_policy_rules' title='query_policy_rules'>query_policy_rules</a> | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
 | <a href='Firewall-Management#query_rule_groups' title='query_rule_groups'>query_rule_groups</a> | Find all rule group IDs matching the query with filter |
@@ -263,6 +252,36 @@
 | <a href='Firewall-Policies#updatefirewallpolicies' title='updateFirewallPolicies'>updateFirewallPolicies</a> | Update Firewall Policies by specifying the ID of the policy and details to update |
 | <a href='Firewall-Policies#queryfirewallpolicymembers' title='queryFirewallPolicyMembers'>queryFirewallPolicyMembers</a> | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
+
+## Host Group
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Host-Group#querycombinedgroupmembers' title='queryCombinedGroupMembers'>queryCombinedGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Host-Group#querycombinedhostgroups' title='queryCombinedHostGroups'>queryCombinedHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Groups which match the filter criteria |
+| <a href='Host-Group#performgroupaction' title='performGroupAction'>performGroupAction</a> | Perform the specified action on the Host Groups specified in the request |
+| <a href='Host-Group#gethostgroups' title='getHostGroups'>getHostGroups</a> | Retrieve a set of Host Groups by specifying their IDs |
+| <a href='Host-Group#createhostgroups' title='createHostGroups'>createHostGroups</a> | Create Host Groups by specifying details about the group to create |
+| <a href='Host-Group#deletehostgroups' title='deleteHostGroups'>deleteHostGroups</a> | Delete a set of Host Groups by specifying their IDs |
+| <a href='Host-Group#updatehostgroups' title='updateHostGroups'>updateHostGroups</a> | Update Host Groups by specifying the ID of the group and details to update |
+| <a href='Host-Group#querygroupmembers' title='queryGroupMembers'>queryGroupMembers</a> | Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Host-Group#queryhostgroups' title='queryHostGroups'>queryHostGroups</a> | Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria |
+
+## Hosts
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Hosts#querydeviceloginhistory' title='QueryDeviceLoginHistory'>QueryDeviceLoginHistory</a> | Retrieve details about recent login sessions for a set of devices. |
+| <a href='Hosts#querygetnetworkaddresshistoryv1' title='QueryGetNetworkAddressHistoryV1'>QueryGetNetworkAddressHistoryV1</a> | Retrieve history of IP and MAC addresses of devices. |
+| <a href='Hosts#performactionv2' title='PerformActionV2'>PerformActionV2</a> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
+| <a href='Hosts#updatedevicetags' title='UpdateDeviceTags'>UpdateDeviceTags</a> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
+| <a href='Hosts#getdevicedetails' title='GetDeviceDetails'>GetDeviceDetails</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
+| <a href='Hosts#getdevicedetailsv1' title='GetDeviceDetailsV1'>GetDeviceDetailsV1</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __500__) |
+| <a href='Hosts#getdevicedetailsv2' title='GetDeviceDetailsV2'>GetDeviceDetailsV2</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __100__) |
+| <a href='Hosts#postdevicedetailsv2' title='PostDeviceDetailsV2'>PostDeviceDetailsV2</a> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __5000__) |
+| <a href='Hosts#entities_perform_action' title='entities_perform_action'>entities_perform_action</a> | Performs the specified action on the provided prevention policy IDs. |
+| <a href='Hosts#getonlinestate_v1' title='GetOnlineState_V1'>GetOnlineState_V1</a> | Get the online status for one or more hosts by specifying each host’s unique ID. |
+| <a href='Hosts#queryhiddendevices' title='QueryHiddenDevices'>QueryHiddenDevices</a> | Retrieve hidden hosts that match the provided filter criteria. |
+| <a href='Hosts#querydevicesbyfilterscroll' title='QueryDevicesByFilterScroll'>QueryDevicesByFilterScroll</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
+| <a href='Hosts#querydevicesbyfilter' title='QueryDevicesByFilter'>QueryDevicesByFilter</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
 
 ## Identity Protection
 | Operation ID | Description |
@@ -284,6 +303,7 @@
 | :--- | :--- |
 | <a href='Installation-Tokens#audit_events_read' title='audit_events_read'>audit_events_read</a> | Gets the details of one or more audit events by id. |
 | <a href='Installation-Tokens#customer_settings_read' title='customer_settings_read'>customer_settings_read</a> | Check current installation token settings. |
+| <a href='Installation-Tokens-Settings#customer_settings_update' title='customer_settings_update'>customer_settings_update</a> | Update installation token settings. |
 | <a href='Installation-Tokens#tokens_read' title='tokens_read'>tokens_read</a> | Gets the details of one or more tokens by id. |
 | <a href='Installation-Tokens#tokens_create' title='tokens_create'>tokens_create</a> | Creates a token. |
 | <a href='Installation-Tokens#tokens_delete' title='tokens_delete'>tokens_delete</a> | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
@@ -304,24 +324,43 @@
 | <a href='Intel#getintelrulefile' title='GetIntelRuleFile'>GetIntelRuleFile</a> | Download earlier rule sets. |
 | <a href='Intel#getlatestintelrulefile' title='GetLatestIntelRuleFile'>GetLatestIntelRuleFile</a> | Download the latest rule set. |
 | <a href='Intel#getintelruleentities' title='GetIntelRuleEntities'>GetIntelRuleEntities</a> | Retrieve details for rule sets for the specified ids. |
+| <a href='Intel#getvulnerabilities' title='GetVulnerabilities'>GetVulnerabilities</a> | Get vulnerabilities |
 | <a href='Intel#queryintelactorids' title='QueryIntelActorIds'>QueryIntelActorIds</a> | Get actor IDs that match provided FQL filters. |
 | <a href='Intel#queryintelindicatorids' title='QueryIntelIndicatorIds'>QueryIntelIndicatorIds</a> | Get indicators IDs that match provided FQL filters. |
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | Get report IDs that match provided FQL filters. |
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | Search for rule IDs that match provided filter criteria. |
+| <a href='Intel#queryvulnerabilities' title='QueryVulnerabilities'>QueryVulnerabilities</a> | Get vulnerabilities IDs |
+
+## IOA Exclusions
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='IOA-Exclusions#getioaexclusionsv1' title='getIOAExclusionsV1'>getIOAExclusionsV1</a> | Get a set of IOA Exclusions by specifying their IDs |
+| <a href='IOA-Exclusions#createioaexclusionsv1' title='createIOAExclusionsV1'>createIOAExclusionsV1</a> | Create the IOA exclusions |
+| <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | Delete the IOA exclusions by id |
+| <a href='IOA-Exclusions#updateioaexclusionsv1' title='updateIOAExclusionsV1'>updateIOAExclusionsV1</a> | Update the IOA exclusions |
+| <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | Search for IOA exclusions. |
 
 ## IOC
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Ioc#indicator_aggregate_v1' title='indicator_aggregate_v1'>indicator_aggregate_v1</a> | Get Indicators aggregates as specified via json in the request body. |
 | <a href='IOC#indicator_combined_v1' title='indicator_combined_v1'>indicator_combined_v1</a> | Get Combined for Indicators. |
+| <a href='IOC#action_get_v1' title='action_get_v1'>action_get_v1</a> | Get Actions by ids. |
+| <a href='IOC#getindicatorsreport' title='GetIndicatorsReport'>GetIndicatorsReport</a> | Launch an indicators report creation job |
 | <a href='IOC#indicator_get_v1' title='indicator_get_v1'>indicator_get_v1</a> | Get Indicators by ids. |
 | <a href='IOC#indicator_create_v1' title='indicator_create_v1'>indicator_create_v1</a> | Create Indicators. |
 | <a href='IOC#indicator_delete_v1' title='indicator_delete_v1'>indicator_delete_v1</a> | Delete Indicators by ids. |
 | <a href='IOC#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | Update Indicators. |
+| <a href='IOC#action_query_v1' title='action_query_v1'>action_query_v1</a> | Query Actions. |
 | <a href='IOC#indicator_search_v1' title='indicator_search_v1'>indicator_search_v1</a> | Search for Indicators. |
 | <a href='IOCs#devicescount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
 | <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use [GetDeviceDetails](#hosts) |
 | <a href='IOCs#processesranon' title='ProcessesRanOn'>ProcessesRanOn</a> | Search for processes associated with a custom IOC |
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
+| <a href='IOC#ioc_type_query_v1' title='ioc_type_query_v1'>ioc_type_query_v1</a> | Query IOC Types. |
+| <a href='IOC#platform_query_v1' title='platform_query_v1'>platform_query_v1</a> | Query Platforms. |
+| <a href='IOC#severity_query_v1' title='severity_query_v1'>severity_query_v1</a> | Query Severities. |
+
 
 ## IOCs
 This class has been deprecated and will ultimately be dropped. Developers should move all existing code over to use the updated [IOC](#ioc) Service Class.
@@ -345,11 +384,15 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | Creates a new AWS account in our system for a customer and generates the installation script |
 | <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | Delete AWS accounts. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | Updates the AWS account per the query parameters provided |
+| <a href='Kubernetes-Protection#listazureaccounts' title='ListAzureAccounts'>ListAzureAccounts</a> | Provides the azure subscriptions registered to Kubernetes Protection |
+| <a href='Kubernetes-Protection#createazuresubscription' title='CreateAzureSubscription'>CreateAzureSubscription</a> | Creates a new Azure Subscription in our system |
+| <a href='Kubernetes-Protection#deleteazuresubscription' title='DeleteAzureSubscription'>DeleteAzureSubscription</a> | Deletes a new Azure Subscription in our system |
 | <a href='Kubernetes-Protection#getlocations' title='GetLocations'>GetLocations</a> | Provides the cloud locations acknowledged by the Kubernetes Protection service |
 | <a href='Kubernetes-Protection#gethelmvaluesyaml' title='GetHelmValuesYaml'>GetHelmValuesYaml</a> | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart |
 | <a href='Kubernetes-Protection#regenerateapikey' title='RegenerateAPIKey'>RegenerateAPIKey</a> | Regenerate API key for docker registry integrations |
 | <a href='Kubernetes-Protection#getclusters' title='GetClusters'>GetClusters</a> | Provides the clusters acknowledged by the Kubernetes Protection service |
 | <a href='Kubernetes-Protection#triggerscan' title='TriggerScan'>TriggerScan</a> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
+| <a href='Kubernetes-Protection#patchazureserviceprincipal' title='PatchAzureServicePrincipal'>PatchAzureServicePrincipal</a> | Adds the client ID for the given tenant ID to our system |
 
 ## MalQuery
 | Operation ID | Description |
@@ -378,24 +421,44 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | Retrieve activities id's for a case |
 | <a href='Message-Center#querycasesidsbyfilter' title='QueryCasesIdsByFilter'>QueryCasesIdsByFilter</a> | Retrieve case id's that match the provided filter criteria |
 
+## ML Exclusions
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='ML-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
+| <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
+| <a href='ML-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
+| <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
+| <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
+
+## Mobile Enrollment
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Mobile-Enrollment#requestdeviceenrollmentv3' title='RequestDeviceEnrollmentV3'>RequestDeviceEnrollmentV3</a> | Trigger on-boarding process for a mobile device. |
+
 ## MSSP (Flight Control)
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='MSSP#getchildrenv2' title='getChildrenV2'>getChildrenV2</a> | Get link to child customer by child CID(s) |
 | <a href='MSSP#getchildren' title='getChildren'>getChildren</a> | Get link to child customer by child CID(s) |
 | <a href='MSSP#getcidgroupmembersby' title='getCIDGroupMembersBy'>getCIDGroupMembersBy</a> | Get CID group members by CID group ID. |
+| <a href='MSSP#getcidgroupmembersbyv2' title='getCIDGroupMembersByV2'>getCIDGroupMembersByV2</a> | Get CID group members by CID Group ID. |
 | <a href='MSSP#addcidgroupmembers' title='addCIDGroupMembers'>addCIDGroupMembers</a> | Add new CID Group member. |
 | <a href='MSSP#deletecidgroupmembers' title='deleteCIDGroupMembers'>deleteCIDGroupMembers</a> | Delete CID Group members entry. |
 | <a href='MSSP#getcidgroupbyid' title='getCIDGroupById'>getCIDGroupById</a> | Get CID groups by ID. |
+| <a href='MSSP#getcidgroupmembersbyv2' title='getCIDGroupMembersByV2'>getCIDGroupMembersByV2</a> | Get CID group members by CID Group ID. |
 | <a href='MSSP#createcidgroups' title='createCIDGroups'>createCIDGroups</a> | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <a href='MSSP#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | Delete CID groups by ID. |
 | <a href='MSSP#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | Update existing CID Group(s). CID Group ID is expected for each CID Group definition provided in request body. CID Group member(s) remain unaffected. |
+| <a href='MSSP#getcidgroupbyidv2' title='getCIDGroupByIdV2'>getCIDGroupByIdV2</a> | Get CID Groups by ID. |
 | <a href='MSSP#getrolesbyid' title='getRolesByID'>getRolesByID</a> | Get MSSP Role assignment(s). MSSP Role assignment is of the format :. |
 | <a href='MSSP#addrole' title='addRole'>addRole</a> | Assign new MSSP Role(s) between User Group and CID Group. It does not revoke existing role(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request.  |
 | <a href='MSSP#deletedroles' title='deletedRoles'>deletedRoles</a> | Delete MSSP Role assignment(s) between User Group and CID Group. User Group ID and CID Group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID Group is dissolved completely (if no roles specified). |
 | <a href='MSSP#getusergroupmembersbyid' title='getUserGroupMembersByID'>getUserGroupMembersByID</a> | Get user group members by user group ID. |
 | <a href='MSSP#addusergroupmembers' title='addUserGroupMembers'>addUserGroupMembers</a> | Add new User Group member. Maximum 500 members allowed per User Group. |
 | <a href='MSSP#deleteusergroupmembers' title='deleteUserGroupMembers'>deleteUserGroupMembers</a> | Delete User Group members entry. |
+| <a href='MSSP#getusergroupmembersbyidv2' title='getUserGroupMembersByIDV2'>getUserGroupMembersByIDV2</a> | Get user group members by user group ID. |
 | <a href='MSSP#getusergroupsbyid' title='getUserGroupsByID'>getUserGroupsByID</a> | Get user groups by ID. |
+| <a href='MSSP#getusergroupsbyidv2' title='getUserGroupsByIDV2'>getUserGroupsByIDV2</a> | Get user groups by ID. |
 | <a href='MSSP#createusergroups' title='createUserGroups'>createUserGroups</a> | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <a href='MSSP#deleteusergroups' title='deleteUserGroups'>deleteUserGroups</a> | Delete user groups by ID. |
 | <a href='MSSP#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
@@ -411,6 +474,26 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | :--- | :--- |
 | <a href='OAuth2#oauth2revoketoken' title='oauth2RevokeToken'>oauth2RevokeToken</a> | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
 | <a href='OAuth2#oauth2accesstoken' title='oauth2AccessToken'>oauth2AccessToken</a> | Generate an OAuth2 access token |
+
+## ODS (On Demand Scan)
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='ODS-(On-Demand-Scan)#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | Get aggregates on ODS scan data. |
+| <a href='ODS-(On-Demand-Scan)#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | Get aggregates on ODS scheduled-scan data. |
+| <a href='ODS-(On-Demand-Scan)#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | Get malicious files by ids. |
+| <a href='ODS-(On-Demand-Scan)#cancel_scans' title='cancel_scans'>cancel_scans</a> | Cancel ODS scans for the given scan ids. |
+| <a href='ODS-(On-Demand-Scan)#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | Get scan hosts by ids. |
+| <a href='ODS-(On-Demand-Scan)#scans_report' title='scans_report'>scans_report</a> | Launch a scans report creation job |
+| <a href='ODS-(On-Demand-Scan)#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | Get Scans by IDs. |
+| <a href='ODS-(On-Demand-Scan)#create_scan' title='create_scan'>create_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS-(On-Demand-Scan)#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | Get ScheduledScans by IDs. |
+| <a href='ODS-(On-Demand-Scan)#schedule_scan' title='schedule_scan'>schedule_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS-(On-Demand-Scan)#delete_scheduled_scans' title='delete_scheduled_scans'>delete_scheduled_scans</a> | Delete ODS scheduled-scans for the given scheduled-scan ids. |
+| <a href='ODS-(On-Demand-Scan)#query_malicious_files' title='query_malicious_files'>query_malicious_files</a> | Query malicious files. |
+| <a href='ODS-(On-Demand-Scan)#query_scan_host_metadata' title='query_scan_host_metadata'>query_scan_host_metadata</a> | Query scan hosts. |
+| <a href='ODS-(On-Demand-Scan)#query_scans' title='query_scans'>query_scans</a> | Query Scans. |
+| <a href='ODS-(On-Demand-Scan)#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
+
 
 ## Overwatch Dashboard
 | Operation ID | Description |
@@ -434,74 +517,6 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Prevention-Policies#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
 | <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
-
-## Response Policies
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Response-Policies#querycombinedrtresponsepolicymembers' title='queryCombinedRTResponsePolicyMembers'>queryCombinedRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Response-Policies#querycombinedrtresponsepolicies' title='queryCombinedRTResponsePolicies'>queryCombinedRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
-| <a href='Response-Policies#performrtresponsepoliciesaction' title='performRTResponsePoliciesAction'>performRTResponsePoliciesAction</a> | Perform the specified action on the Response Policies specified in the request |
-| <a href='Response-Policies#setrtresponsepoliciesprecedence' title='setRTResponsePoliciesPrecedence'>setRTResponsePoliciesPrecedence</a> | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| <a href='Response-Policies#getrtresponsepolicies' title='getRTResponsePolicies'>getRTResponsePolicies</a> | Retrieve a set of Response Policies by specifying their IDs |
-| <a href='Response-Policies#creatertresponsepolicies' title='createRTResponsePolicies'>createRTResponsePolicies</a> | Create Response Policies by specifying details about the policy to create |
-| <a href='Response-Policies#deletertresponsepolicies' title='deleteRTResponsePolicies'>deleteRTResponsePolicies</a> | Delete a set of Response Policies by specifying their IDs |
-| <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | Update Response Policies by specifying the ID of the policy and details to update |
-| <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
-
-## Sensor Update Policies
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Sensor-Update-Policy#revealuninstalltoken' title='revealUninstallToken'>revealUninstallToken</a> | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
-| <a href='Sensor-Update-Policy#querycombinedsensorupdatebuilds' title='queryCombinedSensorUpdateBuilds'>queryCombinedSensorUpdateBuilds</a> | Retrieve available builds for use with Sensor Update Policies |
-| <a href='Sensor-Update-Policy#querycombinedsensorupdatekernels' title='queryCombinedSensorUpdateKernels'>queryCombinedSensorUpdateKernels</a> | Retrieve kernel compatibility info for Sensor Update Builds |
-| <a href='Sensor-Update-Policy#querycombinedsensorupdatepolicymembers' title='queryCombinedSensorUpdatePolicyMembers'>queryCombinedSensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Sensor-Update-Policy#querycombinedsensorupdatepolicies' title='queryCombinedSensorUpdatePolicies'>queryCombinedSensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| <a href='Sensor-Update-Policy#querycombinedsensorupdatepoliciesv2' title='queryCombinedSensorUpdatePoliciesV2'>queryCombinedSensorUpdatePoliciesV2</a> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
-| <a href='Sensor-Update-Policy#performsensorupdatepoliciesaction' title='performSensorUpdatePoliciesAction'>performSensorUpdatePoliciesAction</a> | Perform the specified action on the Sensor Update Policies specified in the request |
-| <a href='Sensor-Update-Policy#setsensorupdatepoliciesprecedence' title='setSensorUpdatePoliciesPrecedence'>setSensorUpdatePoliciesPrecedence</a> | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| <a href='Sensor-Update-Policy#getsensorupdatepolicies' title='getSensorUpdatePolicies'>getSensorUpdatePolicies</a> | Retrieve a set of Sensor Update Policies by specifying their IDs |
-| <a href='Sensor-Update-Policy#createsensorupdatepolicies' title='createSensorUpdatePolicies'>createSensorUpdatePolicies</a> | Create Sensor Update Policies by specifying details about the policy to create |
-| <a href='Sensor-Update-Policy#deletesensorupdatepolicies' title='deleteSensorUpdatePolicies'>deleteSensorUpdatePolicies</a> | Delete a set of Sensor Update Policies by specifying their IDs |
-| <a href='Sensor-Update-Policy#updatesensorupdatepolicies' title='updateSensorUpdatePolicies'>updateSensorUpdatePolicies</a> | Update Sensor Update Policies by specifying the ID of the policy and details to update |
-| <a href='Sensor-Update-Policy#getsensorupdatepoliciesv2' title='getSensorUpdatePoliciesV2'>getSensorUpdatePoliciesV2</a> | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
-| <a href='Sensor-Update-Policy#createsensorupdatepoliciesv2' title='createSensorUpdatePoliciesV2'>createSensorUpdatePoliciesV2</a> | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
-| <a href='Sensor-Update-Policy#updatesensorupdatepoliciesv2' title='updateSensorUpdatePoliciesV2'>updateSensorUpdatePoliciesV2</a> | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
-| <a href='Sensor-Update-Policy#querysensorupdatekernelsdistinct' title='querySensorUpdateKernelsDistinct'>querySensorUpdateKernelsDistinct</a> | Retrieve kernel compatibility info for Sensor Update Builds |
-| <a href='Sensor-Update-Policy#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Sensor-Update-Policy#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
-
-## IOA Exclusions
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='IOA-Exclusions#getioaexclusionsv1' title='getIOAExclusionsV1'>getIOAExclusionsV1</a> | Get a set of IOA Exclusions by specifying their IDs |
-| <a href='IOA-Exclusions#createioaexclusionsv1' title='createIOAExclusionsV1'>createIOAExclusionsV1</a> | Create the IOA exclusions |
-| <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | Delete the IOA exclusions by id |
-| <a href='IOA-Exclusions#updateioaexclusionsv1' title='updateIOAExclusionsV1'>updateIOAExclusionsV1</a> | Update the IOA exclusions |
-| <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | Search for IOA exclusions. |
-
-## ML Exclusions
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='ML-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
-| <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
-| <a href='ML-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
-| <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
-| <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
-
-## Mobile Enrollment
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Mobile-Enrollment#requestdeviceenrollmentv3' title='RequestDeviceEnrollmentV3'>RequestDeviceEnrollmentV3</a> | Trigger on-boarding process for a mobile device. |
-
-## Sensor Visibility Exclusions
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Sensor-Visibility-Exclusions#getsensorvisibilityexclusionsv1' title='getSensorVisibilityExclusionsV1'>getSensorVisibilityExclusionsV1</a> | Get a set of Sensor Visibility Exclusions by specifying their IDs |
-| <a href='Sensor-Visibility-Exclusions#createsvexclusionsv1' title='createSVExclusionsV1'>createSVExclusionsV1</a> | Create the sensor visibility exclusions |
-| <a href='Sensor-Visibility-Exclusions#deletesensorvisibilityexclusionsv1' title='deleteSensorVisibilityExclusionsV1'>deleteSensorVisibilityExclusionsV1</a> | Delete the sensor visibility exclusions by id |
-| <a href='Sensor-Visibility-Exclusions#updatesensorvisibilityexclusionsv1' title='updateSensorVisibilityExclusionsV1'>updateSensorVisibilityExclusionsV1</a> | Update the sensor visibility exclusions |
-| <a href='Sensor-Visibility-Exclusions#querysensorvisibilityexclusionsv1' title='querySensorVisibilityExclusionsV1'>querySensorVisibilityExclusionsV1</a> | Search for sensor visibility exclusions. |
 
 ## Quarantine
 | Operation ID | Description |
@@ -569,14 +584,20 @@ This class has been deprecated and will ultimately be dropped. Developers should
 ## Recon
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Recon#aggregatenotificationsexposeddatarecordsv1' title='AggregateNotificationsExposedDataRecordsV1'>AggregateNotificationsExposedDataRecordsV1</a> | Get notification exposed data record aggregates as specified via JSON in request body. The valid aggregation fields are: [notification_id created_date rule.id rule.name rule.topic source_category site author] |
 | <a href='Recon#aggregatenotificationsv1' title='AggregateNotificationsV1'>AggregateNotificationsV1</a> | Get notification aggregates as specified via JSON in request body. |
 | <a href='Recon#previewrulev1' title='PreviewRuleV1'>PreviewRuleV1</a> | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <a href='Recon#getactionsv1' title='GetActionsV1'>GetActionsV1</a> | Get actions based on their IDs. IDs can be retrieved using the GET /queries/actions/v1 endpoint. |
 | <a href='Recon#createactionsv1' title='CreateActionsV1'>CreateActionsV1</a> | Create actions for a monitoring rule. Accepts a list of actions that will be attached to the monitoring rule. |
 | <a href='Recon#deleteactionv1' title='DeleteActionV1'>DeleteActionV1</a> | Delete an action from a monitoring rule based on the action ID. |
 | <a href='Recon#updateactionv1' title='UpdateActionV1'>UpdateActionV1</a> | Update an action for a monitoring rule. |
+| <a href='Recon#getfilecontentforexportjobsv1' title='GetFileContentForExportJobsV1'>GetFileContentForExportJobsV1</a> | Download the file associated with a job ID. |
+| <a href='Recon#getexportjobsv1' title='GetExportJobsV1'>GetExportJobsV1</a> | Get the status of export jobs based on their IDs. Export jobs can be launched by calling POST /entities/exports/v1. When a job is complete, use the job ID to download the file(s) associated with it using GET entities/export-files/v1. |
+| <a href='Recon#createexportjobsv1' title='CreateExportJobsV1'>CreateExportJobsV1</a> | Launch asynchronous export job. Use the job ID to poll the status of the job using GET /entities/exports/v1. |
+| <a href='Recon#deleteexportjobsv1' title='DeleteExportJobsV1'>DeleteExportJobsV1</a> | Delete export jobs (and their associated file(s)) based on their IDs. |
 | <a href='Recon#getnotificationsdetailedtranslatedv1' title='GetNotificationsDetailedTranslatedV1'>GetNotificationsDetailedTranslatedV1</a> | Get detailed notifications based on their IDs. These include the raw intelligence content that generated the match.This endpoint will return translated notification content. The only target language available is English. A single notification can be translated per request |
 | <a href='Recon#getnotificationsdetailedv1' title='GetNotificationsDetailedV1'>GetNotificationsDetailedV1</a> | Get detailed notifications based on their IDs. These include the raw intelligence content that generated the match. |
+| <a href='Recon#getnotificationsexposeddatarecordsv1' title='GetNotificationsExposedDataRecordsV1'>GetNotificationsExposedDataRecordsV1</a> | Get notifications exposed data records based on their IDs. IDs can be retrieved using the GET /queries/notifications-exposed-data-records/v1 endpoint. The associate notification can be fetched using the /entities/notifications/v* endpoints |
 | <a href='Recon#getnotificationstranslatedv1' title='GetNotificationsTranslatedV1'>GetNotificationsTranslatedV1</a> | Get notifications based on their IDs. IDs can be retrieved using the GET /queries/notifications/v1 endpoint. This endpoint will return translated notification content. The only target language available is English. |
 | <a href='Recon#getnotificationsv1' title='GetNotificationsV1'>GetNotificationsV1</a> | Get notifications based on their IDs. IDs can be retrieved using the GET /queries/notifications/v1 endpoint. |
 | <a href='Recon#deletenotificationsv1' title='DeleteNotificationsV1'>DeleteNotificationsV1</a> | Delete notifications based on IDs. Notifications cannot be recovered after they are deleted. |
@@ -586,6 +607,7 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Recon#deleterulesv1' title='DeleteRulesV1'>DeleteRulesV1</a> | Delete monitoring rules. |
 | <a href='Recon#updaterulesv1' title='UpdateRulesV1'>UpdateRulesV1</a> | Update monitoring rules. |
 | <a href='Recon#queryactionsv1' title='QueryActionsV1'>QueryActionsV1</a> | Query actions based on provided criteria. Use the IDs from this response to get the action entities on GET /entities/actions/v1. |
+| <a href='Recon#querynotificationsexposeddatarecordsv1' title='QueryNotificationsExposedDataRecordsV1'>QueryNotificationsExposedDataRecordsV1</a> | Query notifications exposed data records based on provided criteria. Use the IDs from this response to get the notification +entities on GET /entities/notifications-exposed-data-records/v1 |
 | <a href='Recon#querynotificationsv1' title='QueryNotificationsV1'>QueryNotificationsV1</a> | Query notifications based on provided criteria. Use the IDs from this response to get the notification entities on GET /entities/notifications/v1 or GET /entities/notifications-detailed/v1. |
 | <a href='Recon#queryrulesv1' title='QueryRulesV1'>QueryRulesV1</a> | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
 
@@ -597,19 +619,42 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Report-Executions#report_executions_get' title='report_executions_get'>report_executions_get</a> | Retrieve report details for the provided report IDs. |
 | <a href='Report-Executions#report_executions_query' title='report_executions_query'>report_executions_query</a> | Find all report execution IDs matching the query with filter |
 
+## Response Policies
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Response-Policies#querycombinedrtresponsepolicymembers' title='queryCombinedRTResponsePolicyMembers'>queryCombinedRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Response-Policies#querycombinedrtresponsepolicies' title='queryCombinedRTResponsePolicies'>queryCombinedRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter and paging details. Returns a set of Response Policies which match the filter criteria |
+| <a href='Response-Policies#performrtresponsepoliciesaction' title='performRTResponsePoliciesAction'>performRTResponsePoliciesAction</a> | Perform the specified action on the Response Policies specified in the request |
+| <a href='Response-Policies#setrtresponsepoliciesprecedence' title='setRTResponsePoliciesPrecedence'>setRTResponsePoliciesPrecedence</a> | Sets the precedence of Response Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| <a href='Response-Policies#getrtresponsepolicies' title='getRTResponsePolicies'>getRTResponsePolicies</a> | Retrieve a set of Response Policies by specifying their IDs |
+| <a href='Response-Policies#creatertresponsepolicies' title='createRTResponsePolicies'>createRTResponsePolicies</a> | Create Response Policies by specifying details about the policy to create |
+| <a href='Response-Policies#deletertresponsepolicies' title='deleteRTResponsePolicies'>deleteRTResponsePolicies</a> | Delete a set of Response Policies by specifying their IDs |
+| <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | Update Response Policies by specifying the ID of the policy and details to update |
+| <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
+
+## Sample Uploads
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Sample-Uploads#archivelistv1' title='ArchiveListV1'>ArchiveListV1</a> | Retrieves the archives files in chunks. |
+| <a href='Sample-Uploads#archivegetv1' title='ArchiveGetV1'>ArchiveGetV1</a> | Retrieves the archives upload operation statuses. Status `done` means that archive was processed successfully. Status `error` means that archive was not processed successfully. |
+| <a href='Sample-Uploads#archiveuploadv1' title='ArchiveUploadV1'>ArchiveUploadV1</a> | Uploads an archive and extracts files list from it. Operation is asynchronous use `/archives/entities/archives/v1` to check the status. After uploading, use `/archives/entities/extractions/v1` to copy the file to internal storage making it available for content analysis.
+This method is deprecated in favor of `/archives/entities/archives/v2` |
+| <a href='Sample-Uploads#archivedeletev1' title='ArchiveDeleteV1'>ArchiveDeleteV1</a> | Delete an archive that was uploaded previously |
+| <a href='Sample-Uploads#archiveuploadv2' title='ArchiveUploadV2'>ArchiveUploadV2</a> | Uploads an archive and extracts files list from it. Operation is asynchronous use `/archives/entities/archives/v1` to check the status. After uploading, use `/archives/entities/extractions/v1` to copy the file to internal storage making it available for content analysis. |
+| <a href='Sample-Uploads#extractionlistv1' title='ExtractionListV1'>ExtractionListV1</a> | Retrieves the files extractions in chunks. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
+| <a href='Sample-Uploads#extractiongetv1' title='ExtractionGetV1'>ExtractionGetV1</a> | Retrieves the files extraction operation statuses. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
+| <a href='Sample-Uploads#extractioncreatev1' title='ExtractionCreateV1'>ExtractionCreateV1</a> | Extracts files from an uploaded archive and copies them to internal storage making it available for content analysis. |
+| <a href='Sample-Uploads#getsamplev3' title='GetSampleV3'>GetSampleV3</a> | Retrieves the file associated with the given ID (SHA256) |
+| <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
+| <a href='Sample-Uploads#deletesamplev3' title='DeleteSampleV3'>DeleteSampleV3</a> | Removes a sample, including file, meta and submissions from the collection |
+
 ## Scheduled Reports
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Scheduled-Reports#scheduled_reports_launch' title='scheduled_reports_launch'>scheduled_reports_launch</a> | Launch scheduled reports executions for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_get' title='scheduled_reports_get'>scheduled_reports_get</a> | Retrieve scheduled reports for the provided report IDs. |
 | <a href='Scheduled-Reports#scheduled_reports_query' title='scheduled_reports_query'>scheduled_reports_query</a> | Find all report IDs matching the query with filter |
-
-## Sample Uploads
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Sample-Uploads#getsamplev3' title='GetSampleV3'>GetSampleV3</a> | Retrieves the file associated with the given ID (SHA256) |
-| <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
-| <a href='Sample-Uploads#deletesamplev3' title='DeleteSampleV3'>DeleteSampleV3</a> | Removes a sample, including file, meta and submissions from the collection |
 
 ## Sensor Download
 | Operation ID | Description |
@@ -619,6 +664,37 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Sensor-Download#getsensorinstallersentities' title='GetSensorInstallersEntities'>GetSensorInstallersEntities</a> | Get sensor installer details by provided SHA256 IDs |
 | <a href='Sensor-Download#getsensorinstallersccidbyquery' title='GetSensorInstallersCCIDByQuery'>GetSensorInstallersCCIDByQuery</a> | Get CCID to use with sensor installers |
 | <a href='Sensor-Download#getsensorinstallersbyquery' title='GetSensorInstallersByQuery'>GetSensorInstallersByQuery</a> | Get sensor installer IDs by provided query |
+
+## Sensor Update Policies
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Sensor-Update-Policy#revealuninstalltoken' title='revealUninstallToken'>revealUninstallToken</a> | Reveals an uninstall token for a specific device. To retrieve the bulk maintenance token pass the value 'MAINTENANCE' as the value for 'device_id' |
+| <a href='Sensor-Update-Policy#querycombinedsensorupdatebuilds' title='queryCombinedSensorUpdateBuilds'>queryCombinedSensorUpdateBuilds</a> | Retrieve available builds for use with Sensor Update Policies |
+| <a href='Sensor-Update-Policy#querycombinedsensorupdatekernels' title='queryCombinedSensorUpdateKernels'>queryCombinedSensorUpdateKernels</a> | Retrieve kernel compatibility info for Sensor Update Builds |
+| <a href='Sensor-Update-Policy#querycombinedsensorupdatepolicymembers' title='queryCombinedSensorUpdatePolicyMembers'>queryCombinedSensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Sensor-Update-Policy#querycombinedsensorupdatepolicies' title='queryCombinedSensorUpdatePolicies'>queryCombinedSensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <a href='Sensor-Update-Policy#querycombinedsensorupdatepoliciesv2' title='queryCombinedSensorUpdatePoliciesV2'>queryCombinedSensorUpdatePoliciesV2</a> | Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria |
+| <a href='Sensor-Update-Policy#performsensorupdatepoliciesaction' title='performSensorUpdatePoliciesAction'>performSensorUpdatePoliciesAction</a> | Perform the specified action on the Sensor Update Policies specified in the request |
+| <a href='Sensor-Update-Policy#setsensorupdatepoliciesprecedence' title='setSensorUpdatePoliciesPrecedence'>setSensorUpdatePoliciesPrecedence</a> | Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| <a href='Sensor-Update-Policy#getsensorupdatepolicies' title='getSensorUpdatePolicies'>getSensorUpdatePolicies</a> | Retrieve a set of Sensor Update Policies by specifying their IDs |
+| <a href='Sensor-Update-Policy#createsensorupdatepolicies' title='createSensorUpdatePolicies'>createSensorUpdatePolicies</a> | Create Sensor Update Policies by specifying details about the policy to create |
+| <a href='Sensor-Update-Policy#deletesensorupdatepolicies' title='deleteSensorUpdatePolicies'>deleteSensorUpdatePolicies</a> | Delete a set of Sensor Update Policies by specifying their IDs |
+| <a href='Sensor-Update-Policy#updatesensorupdatepolicies' title='updateSensorUpdatePolicies'>updateSensorUpdatePolicies</a> | Update Sensor Update Policies by specifying the ID of the policy and details to update |
+| <a href='Sensor-Update-Policy#getsensorupdatepoliciesv2' title='getSensorUpdatePoliciesV2'>getSensorUpdatePoliciesV2</a> | Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs |
+| <a href='Sensor-Update-Policy#createsensorupdatepoliciesv2' title='createSensorUpdatePoliciesV2'>createSensorUpdatePoliciesV2</a> | Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection |
+| <a href='Sensor-Update-Policy#updatesensorupdatepoliciesv2' title='updateSensorUpdatePoliciesV2'>updateSensorUpdatePoliciesV2</a> | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
+| <a href='Sensor-Update-Policy#querysensorupdatekernelsdistinct' title='querySensorUpdateKernelsDistinct'>querySensorUpdateKernelsDistinct</a> | Retrieve kernel compatibility info for Sensor Update Builds |
+| <a href='Sensor-Update-Policy#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Sensor-Update-Policy#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+
+## Sensor Visibility Exclusions
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Sensor-Visibility-Exclusions#getsensorvisibilityexclusionsv1' title='getSensorVisibilityExclusionsV1'>getSensorVisibilityExclusionsV1</a> | Get a set of Sensor Visibility Exclusions by specifying their IDs |
+| <a href='Sensor-Visibility-Exclusions#createsvexclusionsv1' title='createSVExclusionsV1'>createSVExclusionsV1</a> | Create the sensor visibility exclusions |
+| <a href='Sensor-Visibility-Exclusions#deletesensorvisibilityexclusionsv1' title='deleteSensorVisibilityExclusionsV1'>deleteSensorVisibilityExclusionsV1</a> | Delete the sensor visibility exclusions by id |
+| <a href='Sensor-Visibility-Exclusions#updatesensorvisibilityexclusionsv1' title='updateSensorVisibilityExclusionsV1'>updateSensorVisibilityExclusionsV1</a> | Update the sensor visibility exclusions |
+| <a href='Sensor-Visibility-Exclusions#querysensorvisibilityexclusionsv1' title='querySensorVisibilityExclusionsV1'>querySensorVisibilityExclusionsV1</a> | Search for sensor visibility exclusions. |
 
 ## Spotlight Evaluation Logic
 | Operation ID | Description |
@@ -635,6 +711,15 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Get details on remediation by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+
+## Tailored Intelligence
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Tailored-Intelligence#geteventsbody' title='GetEventsBody'>GetEventsBody</a> | Get event body for the provided event ID |
+| <a href='Tailored-Intelligence#geteventsentities' title='GetEventsEntities'>GetEventsEntities</a> | Get events entities for specified ids. |
+| <a href='Tailored-Intelligence#queryevents' title='QueryEvents'>QueryEvents</a> | Get events ids that match the provided filter criteria. |
+| <a href='Tailored-Intelligence#getrulesentities' title='GetRulesEntities'>GetRulesEntities</a> | Get rules entities for specified ids. |
+| <a href='Tailored-Intelligence#queryrules' title='QueryRules'>QueryRules</a> | Get rules ids that match the provided filter criteria. |
 
 ## User Management
 | Operation ID | Description |
