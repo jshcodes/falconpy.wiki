@@ -5,20 +5,24 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.7-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
-| <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script |
+| <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script. |
 | <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
-| <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP 8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided |
-| <table><tr><td colspan='2'>__[GetLocations](#getlocations)__</td></tr><tr><td>PEP 8</td><td>[get_locations](#getlocations)</td></tr></table> | Provides the cloud locations acknowledged by the Kubernetes Protection service |
-| <table><tr><td colspan='2'>__[GetHelmValuesYaml](#gethelmvaluesyaml)__</td></tr><tr><td>PEP 8</td><td>[get_helm_values_yaml](#gethelmvaluesyaml)</td></tr></table> | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart |
-| <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP 8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations |
-| <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service |
-| <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP 8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
+| <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP 8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided. |
+| <table><tr><td colspan='2'>__[ListAzureAccounts](#listazureaccounts)__</td></tr><tr><td>PEP 8</td><td>[list_azure_accounts](#listazureaccounts)</td></tr></table> | Provides the azure subscriptions registered to Kubernetes Protection. |
+| <table><tr><td colspan='2'>__[CreateAzureSubscription](#createazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[create_azure_subscription](#createazuresubscription)</td></tr></table> | Create Azure Subscriptions. |
+| <table><tr><td colspan='2'>__[DeleteAzureSubscription](#deleteazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[delete_azure_subscription](#deleteazuresubscription)</td></tr></table> | Delete Azure Subscriptions. |
+| <table><tr><td colspan='2'>__[GetLocations](#getlocations)__</td></tr><tr><td>PEP 8</td><td>[get_locations](#getlocations)</td></tr></table> | Provides the cloud locations acknowledged by the Kubernetes Protection service. |
+| <table><tr><td colspan='2'>__[GetHelmValuesYaml](#gethelmvaluesyaml)__</td></tr><tr><td>PEP 8</td><td>[get_helm_values_yaml](#gethelmvaluesyaml)</td></tr></table> | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart. |
+| <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP 8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations. |
+| <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service. |
+| <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP 8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint. |
+| <table><tr><td colspan='2'>__[PatchAzureServicePrincipal](#patchazureserviceprincipal)__</td></tr><tr><td>PEP 8</td><td>[update_azure_service_principal](#patchazureserviceprincipal)</td></tr></table> | Adds the client ID for the given tenant ID to our system. |
 
 #### Passing credentials
 > **WARNING**
@@ -71,8 +75,8 @@ response = falcon.get_aws_accounts(status="string",
                                    offset=integer,
                                    ids=id_list
                                    )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -92,8 +96,8 @@ response = falcon.GetAWSAccountsMixin0(status="string",
                                        offset=integer,
                                        ids=id_list
                                        )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -115,8 +119,8 @@ response = falcon.command("GetAWSAccountsMixin0",
                           ids=id_list
                           )
 
-print(response)
 
+print(response)
 ```
 
 ### CreateAWSAccount
@@ -155,8 +159,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.create_aws_account(account_id="string", region="string")
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -170,8 +174,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.CreateAWSAccount(account_id="string", region="string")
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -194,8 +198,8 @@ BODY = {
 }
 
 response = falcon.command("CreateAWSAccount", body=BODY)
-print(response)
 
+print(response)
 ```
 
 ### DeleteAWSAccountsMixin0
@@ -235,8 +239,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.delete_aws_accounts(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -252,8 +256,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.DeleteAWSAccountsMixin0(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -269,8 +273,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("DeleteAWSAccountsMixin0", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### UpdateAWSAccount
@@ -310,8 +314,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.update_aws_account(region="string", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -327,8 +331,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.UpdateAWSAccount(region="string", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -344,8 +348,267 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("UpdateAWSAccount", region="string", ids=id_list)
-print(response)
 
+print(response)
+```
+
+
+### ListAzureAccounts
+Provides the azure subscriptions registered to Kubernetes Protection.
+
+#### PEP8 method name
+*list_azure_accounts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/accounts/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Tenant ID(s). |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Subscription ID(s). |
+| __is_horizon_account__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if we should filter by accounts originating from Horizon. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by account status (`operational` or `provisioned`). |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+sub_list = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 'SUB3']
+
+response = falcon.list_azure_accounts(status="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      ids=id_list,
+                                      subscription_id=sub_list,
+                                      is_horizon_account=boolean
+                                      )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+sub_list = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 'SUB3']
+
+response = falcon.ListAzureAccounts(status="string",
+                                    limit=integer,
+                                    offset=integer,
+                                    ids=id_list,
+                                    subscription_id=sub_list,
+                                    is_horizon_account=boolean
+                                    )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+sub_list = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 'SUB3']
+
+response = falcon.command("ListAzureAccounts",
+                          status="string",
+                          limit=integer,
+                          offset=integer,
+                          ids=id_list,
+                          subscription_id=sub_list,
+                          is_horizon_account=boolean
+                          )
+
+print(response)
+```
+
+### CreateAzureSubscription
+Creates a new Azure Subscription in our system
+
+#### PEP8 method name
+*create_azure_subscription*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/kubernetes-protection/entities/accounts/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Subscription ID. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Tenant ID. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.create_azure_subscription(subscription_id="string", tenant_id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.CreateAzureSubscription(subscription_id="string", tenant_id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+BODY = {
+    "resources": [
+        {
+            "subscription_id": "string",
+            "tenant_id": "string"
+        }
+    ]
+}
+
+response = falcon.command("CreateAzureSubscription", body=BODY)
+
+print(response)
+```
+
+### DeleteAzureSubscription
+Delete an Azure Subscription from the system.
+
+#### PEP8 method name
+*delete_azure_subscription*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/kubernetes-protection/entities/accounts/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Subscription ID(s) to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_azure_subscription(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteAzureSubscription(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("DeleteAzureSubscription", ids=id_list)
+
+print(response)
 ```
 
 ### GetLocations
@@ -384,8 +647,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
 
 response = falcon.get_locations(clouds=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -401,8 +664,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
 
 response = falcon.GetLocations(clouds=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -418,8 +681,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
 id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
 
 response = falcon.command("GetLocations", clouds=id_list)
-print(response)
 
+print(response)
 ```
 
 ### GetHelmValuesYaml
@@ -456,8 +719,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.get_helm_values_yaml(cluster_name="string")
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -471,8 +734,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.GetHelmValuesYaml(cluster_name="string")
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -486,8 +749,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("GetHelmValuesYaml", cluster_name="string")
-print(response)
 
+print(response)
 ```
 
 ### RegenerateAPIKey
@@ -521,8 +784,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.regenerate()
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -536,8 +799,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.RegenerateAPIKey()
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -551,8 +814,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("RegenerateAPIKey")
-print(response)
 
+print(response)
 ```
 
 ### GetClusters
@@ -606,8 +869,8 @@ response = falcon.get_clusters(cluster_names=clusters,
                                limit=integer,
                                offset=integer
                                )
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -633,8 +896,8 @@ response = falcon.GetClusters(cluster_names=clusters,
                               limit=integer,
                               offset=integer
                               )
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -661,8 +924,8 @@ response = falcon.command("GetClusters",
                           limit=integer,
                           offset=integer
                           )
-print(response)
 
+print(response)
 ```
 
 ### TriggerScan
@@ -699,8 +962,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.trigger_scan(scan_type="string")
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -714,8 +977,8 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               )
 
 response = falcon.TriggerScan(scan_type="string")
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -729,7 +992,77 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("TriggerScan", scan_type="string")
-print(response)
 
+print(response)
 ```
 
+
+
+### PatchAzureServicePrincipal
+Adds the client ID for the given tenant ID to our system.
+
+#### PEP8 method name
+*update_azure_service_principal* or *patch_azure_service_principal*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-POST-af0) | `/kubernetes-protection/entities/service-principal/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Client ID. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.update_azure_service_principal(id="string", client_id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.PatchAzureServicePrincipal(id="string", client_id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("PatchAzureServicePrincipal", id="string", client_id="string")
+
+print(response)
+```
