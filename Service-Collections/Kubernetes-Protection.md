@@ -123,6 +123,8 @@ response = falcon.command("GetAWSAccountsMixin0",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateAWSAccount
 Creates a new AWS account in our system for a customer and generates the installation script
 
@@ -202,6 +204,8 @@ response = falcon.command("CreateAWSAccount", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteAWSAccountsMixin0
 Delete AWS accounts.
 
@@ -276,6 +280,8 @@ response = falcon.command("DeleteAWSAccountsMixin0", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateAWSAccount
 Updates the AWS account per the query parameters provided
@@ -352,6 +358,8 @@ response = falcon.command("UpdateAWSAccount", region="string", ids=id_list)
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListAzureAccounts
 Provides the azure subscriptions registered to Kubernetes Protection.
@@ -457,6 +465,8 @@ response = falcon.command("ListAzureAccounts",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateAzureSubscription
 Creates a new Azure Subscription in our system
 
@@ -536,6 +546,8 @@ response = falcon.command("CreateAzureSubscription", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteAzureSubscription
 Delete an Azure Subscription from the system.
 
@@ -611,6 +623,8 @@ response = falcon.command("DeleteAzureSubscription", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetLocations
 Provides the cloud locations acknowledged by the Kubernetes Protection service
 
@@ -685,6 +699,8 @@ response = falcon.command("GetLocations", clouds=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetHelmValuesYaml
 Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart
 
@@ -753,6 +769,8 @@ response = falcon.command("GetHelmValuesYaml", cluster_name="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RegenerateAPIKey
 Regenerate API key for docker registry integrations.
 
@@ -817,6 +835,8 @@ response = falcon.command("RegenerateAPIKey")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetClusters
 Provides the clusters acknowledged by the Kubernetes Protection service
@@ -928,6 +948,8 @@ response = falcon.command("GetClusters",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### TriggerScan
 Triggers a dry run or a full scan of a customer's kubernetes footprint.
 
@@ -998,6 +1020,8 @@ print(response)
 
 
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PatchAzureServicePrincipal
 Adds the client ID for the given tenant ID to our system.
 
@@ -1066,3 +1090,6 @@ response = falcon.command("PatchAzureServicePrincipal", id="string", client_id="
 
 print(response)
 ```
+
+
+> Back to [Table of Contents](#table-of-contents)
