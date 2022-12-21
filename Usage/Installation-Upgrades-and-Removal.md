@@ -6,7 +6,7 @@
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/crowdstrike-falconpy) 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/crowdstrike-falconpy)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.7-19F?logo=gitbook&logoColor=white)
 
 FalconPy leverages the Python Package Index for distribution, making installation and maintenance easy. There are two packages for FalconPy, the production package `crowdstrike-falconpy` (also referred to as the 'stable release'), and the development package `crowdstrike-falconpy-dev`.
 
@@ -221,7 +221,7 @@ pip3 uninstall crowdstrike-falconpy
 ## Development package
 The FalconPy development package (crowdstrike-falconpy-dev) is released from the `dev` branch as part of the [code review](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#code-quality-and-style-linting) and [testing](https://github.com/CrowdStrike/falconpy/blob/main/CONTRIBUTING.md#unit-testing-and-code-coverage) process. New library functionality and changes will be released to the development package prior to the production package and are available for pre-release testing.
 
-> **NOTE**: Developers should [uninstall](#uninstalling-and-removing-the-package) the production package before installing the development package in an environment.
+> **NOTE**: The development package uses a different module name, `falconpydev`. You will need to update your import to match.
 
 - [Development release](#installing-the-development-release)
     - [Poetry](#virtual-environment-installation-using-poetry-1)
