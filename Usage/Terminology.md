@@ -107,7 +107,7 @@ The percentage of code which is covered by automated [unit testing](#unit-testin
 ---
 
 ### Endpoint 
-A URL target used to perform a specific API operation.
+A combination of [HTTP method](#http-method) and [route](#route) that is used to perform a specific API operation.
 
 [Back to top](#glossary-of-terms)
 
@@ -191,7 +191,7 @@ A _function_ defined within a library class or module that executes a discrete s
 
 _**Examples**: query_detects, query_devices_by_filter_
 
-The term `method` is also used to refer to the [_HTTP method_](#http-method) used to communicate with a specific endpoint route.
+The term `method` is also used to refer to the [_HTTP method_](#http-method) used to communicate with a specific [endpoint](#endpoint) [route](#route).
 
 [Back to top](#glossary-of-terms)
 
