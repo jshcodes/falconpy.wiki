@@ -187,7 +187,7 @@ We want to hear from you! Please let us know of any [issues](https://github.com/
 ---
 
 ### Method 
-A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API operation.
+A _function_ defined within a library class or module that executes a discrete sequence of steps. Typically this is in reference to a method that performs a specific API [operation](#operation).
 
 _**Examples**: query_detects, query_devices_by_filter_
 
