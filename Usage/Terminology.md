@@ -2,7 +2,8 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Glossary of Terms
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.0.10-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.8-19F?logo=gitbook&logoColor=white)
 
 
 ## Table of contents
@@ -11,15 +12,15 @@ The following terms have specific definitions for usage within this documentatio
 | | | | |
 | :--- | :--- | :--- | :--- |
 | [Action](#action) | [FQL / FQL Syntax](#fql--fql-syntax) | [Operation ID](#operation-id) | [Release](#release) |
-| [Base URL](#base-url) | [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [RTR](#rtr) |
-| [Body Payload Abstraction](#body-payload-abstraction) | [IDP](#idp) | [Package](#package) | [Service Class](#service-class) |
-| [Bleeding Edge](#bleeding-edge) | [IOA](#ioa) | [Package Index](#package-index) | [Service Collection](#service-collection) |
-| [Class](#class) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Swagger](#swagger) |
-| [Cloud Region Autodiscovery](#cloud-region-autodiscovery) | [Instance](#instance) | [Payload](#payload) | [Uber Class](#uber-class) |
-| [Code Coverage](#code-coverage) | [Issue](#issue) | [Payload Module](#payload-module) | [Unit test](#unit-test) |
-| [Endpoint](#endpoint) | [Method](#method) | [PEP 8](#pep-8) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
-| [Endpoint Module](#endpoint-module) | [ML](#ml) | [PEP 257](#pep-257) | [ZTA](#zta) |
-| [FalconDebug](#falcondebug) | [Operation](#operation) | [PR](#pr) | &nbsp; |
+| [Base URL](#base-url) | [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [Route](#route)|
+| [Body Payload Abstraction](#body-payload-abstraction) | [IDP](#idp) | [Package](#package) | [RTR](#rtr) |
+| [Bleeding Edge](#bleeding-edge) | [IOA](#ioa) | [Package Index](#package-index) | [Service Class](#service-class) |
+| [Class](#class) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Service Collection](#service-collection) |
+| [Cloud Region Autodiscovery](#cloud-region-autodiscovery) | [Instance](#instance) | [Payload](#payload) | [Swagger](#swagger) |
+| [Code Coverage](#code-coverage) | [Issue](#issue) | [Payload Module](#payload-module) | [Uber Class](#uber-class) |
+| [Endpoint](#endpoint) | [Method](#method) | [PEP 8](#pep-8) | [Unit test](#unit-test) |
+| [Endpoint Module](#endpoint-module) | [ML](#ml) | [PEP 257](#pep-257) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
+| [FalconDebug](#falcondebug) | [Operation](#operation) | [PR](#pr) | [ZTA](#zta) |
 
 
 ## Definitions
@@ -190,6 +191,8 @@ A _function_ defined within a library class or module that executes a discrete s
 
 _**Examples**: query_detects, query_devices_by_filter_
 
+The term `method` is also used to refer to the [_HTTP method_](#http-method) used to communicate with a specific endpoint route.
+
 [Back to top](#glossary-of-terms)
 
 ---
@@ -294,6 +297,13 @@ Shorthand abbreviation for _Pull Request_.
 
 ### Release 
 A formally distributed version of FalconPy, available on the [production package index](https://www.pypi.org/project/crowdstrike-falconpy/).
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Route
+The URL address of an endpoint, without the [Base URL](#base-url), that identifies the location of a specific [Operation](#operation).
 
 [Back to top](#glossary-of-terms)
 
