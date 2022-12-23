@@ -58,7 +58,7 @@ You may specify the short name or the base URL (with or without `https://`) when
 ---
 
 ### Body Payload Abstraction 
-Programmatic logic used to _abstract_ body payload parameters into keywords for use within FalconPy library methods.
+Programmatic logic used to _abstract_ body [payload](#payload) parameters into keywords for use within FalconPy library methods.
 
 More detail about body payload abstraction can be found in the [Payload Handling](Payload-Handling#body-payload-abstraction) documentation.
 
@@ -107,21 +107,21 @@ The percentage of code which is covered by automated [unit testing](#unit-testin
 ---
 
 ### Endpoint 
-A combination of [HTTP method](#http-method) and [route](#route) that is used to perform a specific API operation.
+A combination of [HTTP method](#http-method) and [route](#route) that is used to perform a specific API [operation](#operation).
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### Endpoint Module 
-The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_endpoint) within FalconPy that contains definitions for every endpoint within the CrowdStrike API.
+The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_endpoint) within FalconPy that contains definitions for every [endpoint](#endpoint) within the CrowdStrike API.
 
 [Back to top](#glossary-of-terms)
 
 ---
 
 ### FalconDebug 
-A [helper-class](https://github.com/CrowdStrike/falconpy/blob/main/src/falconpy/debug.py) within FalconPy that facilitates payload and module debugging.
+A [helper-class](https://github.com/CrowdStrike/falconpy/blob/main/src/falconpy/debug.py) within FalconPy that facilitates [payload](#payload) and module debugging.
 
 [Back to top](#glossary-of-terms)
 
@@ -137,9 +137,9 @@ More information about FQL can be found [here](Falcon-Query-Language).
 ---
 
 ### HTTP Method 
-HTTP operation to perform against an endpoint. (GET, POST, PATCH, PUT, DELETE, UPDATE)
+HTTP operation (GET, POST, PATCH, PUT, DELETE, UPDATE) to use when sending a request to a specific [endpoint](#endpoint) [route](#route).
 
-The combination of Endpoint and HTTP Method define a specific API operation.
+The combination of [Route](#route) and HTTP Method define a specific API [operation](#operation).
 
 [Back to top](#glossary-of-terms)
 
@@ -205,7 +205,7 @@ Shorthand abbreviation for _Machine Learning_.
 ---
 
 ### Operation 
-Performing a request against a specific endpoint within the CrowdStrike API using one of the allowed HTTP methods to accomplish a specific task. 
+Performing a request against a specific [endpoint](#endpoint) [route](#route) within the CrowdStrike API using one of the allowed [HTTP methods](#http-method) to accomplish a specific task. 
 
 More detail regarding Operations can be found [here](Operations-Overview).
 
@@ -214,7 +214,7 @@ More detail regarding Operations can be found [here](Operations-Overview).
 ---
 
 ### Operation ID 
-Unique string used to identify an operation from among all available operations within all CrowdStrike API service collections. 
+Unique string used to identify an [operation](#operation) from among all available operations within all CrowdStrike API service collections. 
 
 More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).
 
@@ -223,7 +223,7 @@ More detail regarding Operation IDs can be found [here](Operations#Operation-Ids
 ---
 
 ### Operation ID syntax 
-FalconPy-specific term for using Operation IDs as the method names within Service Classes for calls that interact with the CrowdStrike API.
+FalconPy-specific term for using [Operation IDs](#operation-id) as the [method](#method) names within [Service Classes](#service-class) for calls that interact with the CrowdStrike API.
 
 [Back to top](#glossary-of-terms)
 
@@ -244,7 +244,7 @@ Generic reference to [PyPI](https://www.pypi.org/project/crowdstrike-falconpy/),
 ---
 
 ### Parameter Abstraction 
-Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library methods.
+Programmatic logic used to _abstract_ query string payload parameters into keywords for use within FalconPy library [methods](#method).
 
 More detail about parameter abstraction can be found in the [Payload Handling](Payload-Handling#parameter-abstraction) documentation.
 
@@ -264,7 +264,7 @@ More detail regarding payload types and how they are handled can be found [here]
 ---
 
 ### Payload Module 
-The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_payload) within FalconPy that contains helpers for creating and managing `body` payloads used for API requests.
+The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_payload) within FalconPy that contains helpers for creating and managing `body` [payloads](#payload) used for API requests.
 
 [Back to top](#glossary-of-terms)
 
@@ -317,7 +317,7 @@ Shorthand abbreviation for _Real Time Response_.
 ---
 
 ### Service Class 
-A FalconPy class that represents a single CrowdStrike API service collection, with methods defined for every operation within that service collection. 
+A FalconPy class that represents a single CrowdStrike API service collection, with [methods](#method) defined for every [operation](#operation) within that [service collection](#service-collection). 
 
 More detail regarding basic Service Class usage can be found [here](Basic-Service-Class-usage).
 
@@ -326,7 +326,7 @@ More detail regarding basic Service Class usage can be found [here](Basic-Servic
 ---
 
 ### Service Collection 
-Collection of API endpoints that comprise a specific CrowdStrike offering.
+Collection of API [endpoints](#endpoint) that comprise a specific CrowdStrike offering.
 
 _**Examples**: Detects, Hosts, Real Time Response_
 
@@ -344,7 +344,7 @@ More detail regarding Swagger / OpenAPI Specification can be found [here](https:
 ---
 
 ### Uber Class 
-A standalone FalconPy class that provides a singular harness to every operation within every service collection of the CrowdStrike API. 
+A standalone FalconPy class that provides a singular harness to every [operation](#operation) within every [service collection](#service-collection) of the CrowdStrike API. 
 
 More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Class-usage).
 
@@ -353,7 +353,7 @@ More detail regarding basic Uber Class usage can be found [here](Basic-Uber-Clas
 ---
 
 ### Unit test 
-A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm programmatic logic executes as intended. One unit test may be comprised of multiple real or simulated API operations.
+A single [test](https://github.com/CrowdStrike/falconpy/tree/main/tests) performed using the FalconPy library to confirm programmatic logic executes as intended. One unit test may be comprised of multiple real or simulated API [operations](#operation).
 
 [Back to top](#glossary-of-terms)
 
