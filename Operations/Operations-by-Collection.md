@@ -11,19 +11,19 @@
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#Alerts) | [Cloud Connect AWS](#Cloud-Connect-AWS) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) |
-| [D4C Registration](#D4C-Registration) | [Detects](#Detects) | [Device Control Policies](#Device-Control-Policies) | [Discover](#Discover) |
-| [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) | [Falcon Container](#Falcon-Container) | [Falcon Intelligence Sandbox](#Falcon-Intelligence-Sandbox) |
-| [Filevantage](#Filevantage) | [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) | [Host Group](#Host-Group) |
-| [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) | [Installation Tokens](#Installation-Tokens) |
-| [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [IOC](#Ioc) | [IOCs](#IOCs) |
-| [Kubernetes Protection](#Kubernetes-Protection) | [Malquery](#Malquery) | [Message Center](#Message-Center) | [ML Exclusions](#ML-Exclusions) |
-| [Mobile Enrollment](#Mobile-Enrollment) | [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [ODS (On Demand Scan)](#ODS-On-Demand-Scan) |
-| [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policies](#Prevention-Policies) | [Quarantine](#Quarantine) | [Quick Scan](#Quick-Scan) |
-| [Real Time Response](#Real-Time-Response) | [Real Time Response Admin](#Real-Time-Response-Admin) | [Recon](#Recon) | [Report Executions](#Report-Executions) |
-| [Response Policies](#Response-Policies) | [Sample Uploads](#Sample-Uploads) | [Scheduled Reports](#Scheduled-Reports) | [Sensor Download](#Sensor-Download) |
-| [Sensor Update Policies](#Sensor-Update-Policies) | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) | [Spotlight Evaluation Logic](#Spotlight-Evaluation-Logic) | [Spotlight Vulnerabilities](#Spotlight-Vulnerabilities) |
-| [Tailored Intelligence](#Tailored-Intelligence) | [User Management](#User-Management) | [Zero Trust Assessment](#Zero-Trust-Assessment)  | &nbsp; |
+| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
+| [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
+| [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
+| [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Host Group](#host-group) |
+| [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
+| [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) | [IOCs](#iocs) |
+| [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
+| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) |
+| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) |
+| [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) | [Report Executions](#report-executions) |
+| [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
+| [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) |
+| [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment)  | &nbsp; |
 
 
 ## Alerts
