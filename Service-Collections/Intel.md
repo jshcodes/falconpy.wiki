@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.10-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel) posted to the repository.
@@ -18,6 +18,8 @@
 | <table><tr><td colspan='2'>__[QueryIntelReportEntities](#queryintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[query_report_entities](#queryintelreportentities)</td></tr></table> | Get info about reports that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[GetIntelActorEntities](#getintelactorentities)__</td></tr><tr><td>PEP 8</td><td>[get_actor_entities](#getintelactorentities)</td></tr></table> | Retrieve specific actors using their actor IDs. |
 | <table><tr><td colspan='2'>__[GetIntelIndicatorEntities](#getintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[get_indicator_entities](#getintelindicatorentities)</td></tr></table> | Retrieve specific indicators using their indicator IDs. |
+| <table><tr><td colspan='2'>__[GetMitreReport](#getmitrereport)__</td></tr><tr><td>PEP 8</td><td>[get_mitre_report](#getmitrereport)</td></tr></table> | Export Mitre ATT&CK information for a given actor. |
+| <table><tr><td colspan='2'>__[PostMitreAttacks](#postmitreattacks)__</td></tr><tr><td>PEP 8</td><td>[mitre_attacks](#postmitreattacks)</td></tr></table> | Retrieve report and observable IDs associated with the given actor and attacks. |
 | <table><tr><td colspan='2'>__[GetIntelReportPDF](#getintelreportpdf)__</td></tr><tr><td>PEP 8</td><td>[get_report_pdf](#getintelreportpdf)</td></tr></table> | Return a Report PDF attachment |
 | <table><tr><td colspan='2'>__[GetIntelReportEntities](#getintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[get_report_entities](#getintelreportentities)</td></tr></table> | Retrieve specific reports using their report IDs. |
 | <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
@@ -26,6 +28,7 @@
 | <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
 | <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP 8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
+| <table><tr><td colspan='2'>__[QueryMitreAttacks](#querymitreattacks)__</td></tr><tr><td>PEP 8</td><td>[query_mitre_attacks](#querymitreattacks)</td></tr></table> | Gets MITRE tactics and techniques for the given actor. |
 | <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
 | <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
@@ -473,6 +476,151 @@ BODY = {
 }
 
 response = falcon.command("GetIntelIndicatorEntities", body=BODY)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetMitreReport
+Export Mitre ATT&CK information for a given actor.
+
+#### PEP8 method name
+*get_mitre_report*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/intel/entities/mitre-reports/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __actor_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Actor IDs (derived from actor name). |
+| __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Report format (`json` or `csv`). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.get_mitre_report(actor_id="string", format="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.GetMitreReport(actor_id="string", format="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("GetMitreReport", actor_id="string", format="string")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### PostMitreAttacks
+Retrieves report and observable IDs associated with the given actor and attacks.
+
+#### PEP8 method name
+*mitre_attacks*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/intel/entities/mitre/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The actor / attack IDs to retrieve. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.mitre_attacks(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.PostMitreAttacks(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("PostMitreAttacks", ids=id_list)
 
 print(response)
 ```
@@ -1099,6 +1247,75 @@ response = falcon.command("QueryIntelIndicatorIds",
                           q="string",
                           include_deleted=boolean
                           )
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### QueryMitreAttacks
+Gets MITRE tactics and techniques for the given actor.
+
+#### PEP8 method name
+*query_mitre_attacks*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/intel/queries/mitre/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Actor ID for which to retrieve a list of attacks. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.query_mitre_attacks(id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Intel
+
+# Do not hardcode API credentials!
+falcon = Intel(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.QueryMitreAttacks(id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("QueryMitreAttacks", id="string")
 
 print(response)
 ```

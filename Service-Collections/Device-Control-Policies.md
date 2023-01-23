@@ -5,13 +5,15 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.10-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicyMembers](#querycombineddevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policy_members](#querycombineddevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
 | <table><tr><td colspan='2'>__[queryCombinedDeviceControlPolicies](#querycombineddevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[query_combined_policies](#querycombineddevicecontrolpolicies)</td></tr></table> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
+| <table><tr><td colspan='2'>__[getDefaultDeviceControlPolicies](#getdefaultdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_default_policies](#getdefaultdevicecontrolpolicies)</td></tr></table> | Retrieve the configuration for the Default Device Control Policy. |
+| <table><tr><td colspan='2'>__[updateDefaultDeviceControlPolicies](#updatedefaultdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[update_default_policies](#updatedefaultdevicecontrolpolicies)</td></tr></table> | Update the configuration for the Default Device Control Policy. |
 | <table><tr><td colspan='2'>__[performDeviceControlPoliciesAction](#performdevicecontrolpoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_action](#performdevicecontrolpoliciesaction)</td></tr></table> | Perform the specified action on the Device Control Policies specified in the request |
 | <table><tr><td colspan='2'>__[setDeviceControlPoliciesPrecedence](#setdevicecontrolpoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_precedence](#setdevicecontrolpoliciesprecedence)</td></tr></table> | Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <table><tr><td colspan='2'>__[getDeviceControlPolicies](#getdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getdevicecontrolpolicies)</td></tr></table> | Retrieve a set of Device Control Policies by specifying their IDs |
@@ -198,6 +200,178 @@ response = falcon.command("queryCombinedDeviceControlPolicies",
 print(response)
 
 ```
+
+### getDefaultDeviceControlPolicies
+Retrieve the configuration for the Default Device Control Policy.
+
+#### PEP8 method name
+*get_default_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/policy/entities/default-device-control/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+No keywords or arguments accepted.
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DeviceControlPolicies
+
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.get_default_policies()
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DeviceControlPolicies
+
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.getDefaultDeviceControlPolicies()
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("getDefaultDeviceControlPolicies")
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### updateDefaultDeviceControlPolicies
+Retrieve the configuration for the Default Device Control Policy.
+
+#### PEP8 method name
+*update_default_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/policy/entities/default-device-control/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __blocked_custom_message__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | String containing the blocked notification custom message. When this keyword is provided, you do not need to provide the `blocked_notification` or `body` keywords. |
+| __blocked_notification__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing the blocked notification message.<BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"custom_message": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"use_custom": true<BR/>} |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _dictionary_ | Full body payload in JSON format. |
+| __restricted_custom_message__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | String containing the restricted notification custom message. When this keyword is provided, you do not need to provide the `restricted_notification` or `body` keywords. |
+| __restricted_notification__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing the restricted notification message.<BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"custom_message": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"use_custom": true<BR/>} |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DeviceControlPolicies
+
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+blocked = {
+    "custom_message": "string",
+    "use_custom": True
+}
+restricted = {
+    "custom_message": "string",
+    "use_custom": True
+}
+
+response = falcon.update_default_policies(blocked_custom_message="string",
+                                          blocked_notification=blocked,
+                                          restricted_custom_message="string",
+                                          restricted_notification=restricted
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DeviceControlPolicies
+
+# Do not hardcode API credentials!
+falcon = DeviceControlPolicies(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+blocked = {
+    "custom_message": "string",
+    "use_custom": True
+}
+restricted = {
+    "custom_message": "string",
+    "use_custom": True
+}
+
+response = falcon.updateDefaultDeviceControlPolicies(blocked_custom_message="string",
+                                                     blocked_notification=blocked,
+                                                     restricted_custom_message="string",
+                                                     restricted_notification=restricted
+                                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+blocked = {
+    "custom_message": "string",
+    "use_custom": True
+}
+restricted = {
+    "custom_message": "string",
+    "use_custom": True
+}
+
+response = falcon.command("updateDefaultDeviceControlPolicies",
+                          blocked_custom_message="string",
+                          blocked_notification=blocked,
+                          restricted_custom_message="string",
+                          restricted_notification=restricted
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### performDeviceControlPoliciesAction
 Perform the specified action on the Device Control Policies specified in the request
