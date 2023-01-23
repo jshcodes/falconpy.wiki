@@ -15,7 +15,6 @@
 | <table><tr><td colspan='2'>__[get_malicious_files_by_ids](#get_malicious_files_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_malicious_files](#get_malicious_files_by_ids)</td></tr></table> | Get malicious files by ids. |
 | <table><tr><td colspan='2'>__[cancel_scans](#cancel_scans)__</td></tr><tr><td>PEP8</td><td>[cancel_scans](#cancel_scans)</td></tr></table> | Cancel ODS scans for the given scan ids. |
 | <table><tr><td colspan='2'>__[get_scan_host_metadata_by_ids](#get_scan_host_metadata_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_scan_hosts](#get_scan_host_metadata_by_ids)</td></tr></table> | Get scan hosts by ids. |
-| <table><tr><td colspan='2'>__[scans_report](#scans_report)__</td></tr><tr><td>PEP8</td><td>[scans_report](#scans_report)</td></tr></table> | Launch a scans report creation job |
 | <table><tr><td colspan='2'>__[get_scans_by_scan_ids](#get_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scans](#get_scans_by_scan_ids)</td></tr></table> | Get Scans by IDs. |
 | <table><tr><td colspan='2'>__[create_scan](#create_scan)__</td></tr><tr><td>PEP8</td><td>[create_scan](#create_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
 | <table><tr><td colspan='2'>__[get_scheduled_scans_by_scan_ids](#get_scheduled_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_scans](#get_scheduled_scans_by_scan_ids)</td></tr></table> | Get ScheduledScans by IDs. |
@@ -450,76 +449,6 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### scans_report
-Launch a scans report creation job
-
-#### PEP8 method name
-*scans_report*
-
-#### Endpoint
-| Method | Route |
-| :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/ods/entities/scans-reports/v1`|
-
-#### Content-Type
-- Consumes: _application/json_
-- Produces: _application/json_
-
-#### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Data type | Description |
-| :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
-| __is_schedule__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ |  Flag indicating if this scan is a scheduled scan. |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL](Falcon-Query-Language) formatted filter to limit results. Ignored if the `search` keyword is provided. |
-| __report_format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ |  Format for the resulting report. |
-| __search__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing the `filter` (string) and `sort` (string) keys. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL](Falcon-Query-Language) formatted sort to order results. Ignored if the `search` keyword is provided. |
-
-#### Usage
-
-##### Service class example (PEP8 / Operation ID syntax)
-
-```python
-from falconpy import ODS
-
-# Do not hardcode API credentials!
-falcon = ODS(client_id=CLIENT_ID,
-             client_secret=CLIENT_SECRET
-             )
-
-response = falcon.scans_report(is_schedule=boolean,
-                               filter="string",
-                               report_format="string",
-                               sort="string"    
-                               )
-
-print(response)
-```
-
-##### Uber class example
-
-```python
-from falconpy import APIHarness
-
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
-
-BODY = {
-  "is_schedule": boolean,
-  "report_format": "string",
-  "search": {
-    "filter": "string",
-    "sort": "string"
-  }
-}
-
-response = falcon.command("scans_report", body=BODY)
-
-print(response)
-```
-
-> Back to [Table of Contents](#table-of-contents)
 
 ### get_scans_by_scan_ids
 Get Scans by IDs.
