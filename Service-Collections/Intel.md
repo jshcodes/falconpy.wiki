@@ -515,9 +515,8 @@ falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
 
-response = falcon.get_mitre_report(actor_id="string", format="string")
-
-print(response)
+with open("filename.ext", "wb") as output_file:
+    output_file.write(falcon.get_mitre_report(actor_id="string", format="string"))
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -530,7 +529,8 @@ falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
 
-response = falcon.GetMitreReport(actor_id="string", format="string")
+with open("filename.ext", "wb") as output_file:
+    output_file.write(falcon.GetMitreReport(actor_id="string", format="string"))
 
 print(response)
 ```
@@ -545,7 +545,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("GetMitreReport", actor_id="string", format="string")
+with open("filename.ext", "wb") as output_file:
+    output_file.write(falcon.command("GetMitreReport", actor_id="string", format="string"))
 
 print(response)
 ```
