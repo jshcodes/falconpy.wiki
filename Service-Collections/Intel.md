@@ -494,7 +494,7 @@ Export Mitre ATT&CK information for a given actor.
 | ![GET](https://img.shields.io/badge/-GET-green) | `/intel/entities/mitre-reports/v1` |
 
 #### Content-Type
-- Produces: _application/json_
+- Produces: _application/octet-stream_
 
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
