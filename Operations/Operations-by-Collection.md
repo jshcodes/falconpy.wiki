@@ -141,6 +141,8 @@
 | :--- | :--- |
 | <a href='Device-Control-Policies#querycombineddevicecontrolpolicymembers' title='queryCombinedDeviceControlPolicyMembers'>queryCombinedDeviceControlPolicyMembers</a> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
 | <a href='Device-Control-Policies#querycombineddevicecontrolpolicies' title='queryCombinedDeviceControlPolicies'>queryCombinedDeviceControlPolicies</a> | Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria |
+| <a href='Device-Control-Policies#getdefaultdevicecontrolpolicies' title='getDefaultDeviceControlPolicies'>getDefaultDeviceControlPolicies</a> | Retrieve the configuration for the Default Device Control Policy. |
+| <a href='Device-Control-Policies#updatedefaultdevicecontrolpolicies' title='updateDefaultDeviceControlPolicies'>updateDefaultDeviceControlPolicies</a> | Update the configuration for the Default Device Control Policy. |
 | <a href='Device-Control-Policies#performdevicecontrolpoliciesaction' title='performDeviceControlPoliciesAction'>performDeviceControlPoliciesAction</a> | Perform the specified action on the Device Control Policies specified in the request |
 | <a href='Device-Control-Policies#setdevicecontrolpoliciesprecedence' title='setDeviceControlPoliciesPrecedence'>setDeviceControlPoliciesPrecedence</a> | Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
 | <a href='Device-Control-Policies#getdevicecontrolpolicies' title='getDeviceControlPolicies'>getDeviceControlPolicies</a> | Retrieve a set of Device Control Policies by specifying their IDs |
@@ -176,6 +178,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Falcon-Container#getcredentials' title='GetCredentials'>GetCredentials</a> | Gets the registry credentials. |
+| <a href='Falcon-Container#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | Retrieve vulnerabilities for a specified image. |
 | <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <a href='Falcon-Container#deleteimagedetails' title='DeleteImageDetails'>DeleteImageDetails</a> | Delete image details from the CrowdStrike registry. |
 | <a href='Falcon-Container#imagematchespolicy' title='ImageMatchesPolicy'>ImageMatchesPolicy</a> | Check if an image matches a policy by specifying repository and tag. |
@@ -359,6 +362,8 @@
 | <a href='Intel#queryintelreportentities' title='QueryIntelReportEntities'>QueryIntelReportEntities</a> | Get info about reports that match provided FQL filters. |
 | <a href='Intel#getintelactorentities' title='GetIntelActorEntities'>GetIntelActorEntities</a> | Retrieve specific actors using their actor IDs. |
 | <a href='Intel#getintelindicatorentities' title='GetIntelIndicatorEntities'>GetIntelIndicatorEntities</a> | Retrieve specific indicators using their indicator IDs. |
+| <a href='Intel#getmitrereport' title='GetMitreReport'>GetMitreReport</a> | Export Mitre ATT&CK information for a given actor. |
+| <a href='Intel#postmitreattacks' title='PostMitreAttacks'>PostMitreAttacks</a> | Retrieves report and observable IDs associated with the given actor and attacks. |
 | <a href='Intel#getintelreportpdf' title='GetIntelReportPDF'>GetIntelReportPDF</a> | Return a Report PDF attachment |
 | <a href='Intel#getintelreportentities' title='GetIntelReportEntities'>GetIntelReportEntities</a> | Retrieve specific reports using their report IDs. |
 | <a href='Intel#getintelrulefile' title='GetIntelRuleFile'>GetIntelRuleFile</a> | Download earlier rule sets. |
@@ -366,6 +371,7 @@
 | <a href='Intel#getintelruleentities' title='GetIntelRuleEntities'>GetIntelRuleEntities</a> | Retrieve details for rule sets for the specified ids. |
 | <a href='Intel#getvulnerabilities' title='GetVulnerabilities'>GetVulnerabilities</a> | Get vulnerabilities |
 | <a href='Intel#queryintelactorids' title='QueryIntelActorIds'>QueryIntelActorIds</a> | Get actor IDs that match provided FQL filters. |
+| <a href='Intel#querymitreattacks' title='QueryMitreAttacks'>QueryMitreAttacks</a> | Gets MITRE tactics and techniques for the given actor. |
 | <a href='Intel#queryintelindicatorids' title='QueryIntelIndicatorIds'>QueryIntelIndicatorIds</a> | Get indicators IDs that match provided FQL filters. |
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | Get report IDs that match provided FQL filters. |
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | Search for rule IDs that match provided filter criteria. |
@@ -545,7 +551,6 @@ This class has been deprecated and will ultimately be dropped. Developers should
 | <a href='ODS-(On-Demand-Scan)#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | Get malicious files by ids. |
 | <a href='ODS-(On-Demand-Scan)#cancel_scans' title='cancel_scans'>cancel_scans</a> | Cancel ODS scans for the given scan ids. |
 | <a href='ODS-(On-Demand-Scan)#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | Get scan hosts by ids. |
-| <a href='ODS-(On-Demand-Scan)#scans_report' title='scans_report'>scans_report</a> | Launch a scans report creation job |
 | <a href='ODS-(On-Demand-Scan)#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | Get Scans by IDs. |
 | <a href='ODS-(On-Demand-Scan)#create_scan' title='create_scan'>create_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
 | <a href='ODS-(On-Demand-Scan)#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | Get ScheduledScans by IDs. |
