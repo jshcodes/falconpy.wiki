@@ -232,7 +232,7 @@ This method authenticates by providing the token directly to the Service Class a
 + This method of authentication __cannot__ automatically authenticate your first request.
 + Developers _can_ authenticate to multiple Service Classes using the same token utilizing this method.
 
-### Example (FalconX Sandbox)
+### Example (Falcon Intelligence Sandbox)
 ```python
 from falconpy import OAuth2
 from falconpy import FalconXSandbox
