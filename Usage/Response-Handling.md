@@ -3,7 +3,7 @@
 
 # Consuming responses from the CrowdStrike API
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
 
 ## Response types
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
@@ -286,4 +286,153 @@ while total > 0:
 
 # Display the grand total of indicators retrieved
 print(f"Total indicators retrieved: {len(indicators_list)}")
+```
+
+##### Paginating GraphQL operations
+API responses from GraphQL will follow the same general JSON format detailed above, with differences starting to appear within the `body` branch of the response. 
+
+###### Example GraphQL operation response
+
+```json
+{
+    "status_code": 200,
+    "headers": {
+        "Server": "nginx",
+        "Date": "Sat, 04 Feb 2023 17:52:51 GMT",
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "348",
+        "Connection": "keep-alive",
+        "Cache-Control": "no-cache",
+        "Content-Encoding": "gzip",
+        "Etag": "REDACTED",
+        "Expires": "Sat, 04 Feb 2023 17:52:50 GMT",
+        "Pragma": "no-cache",
+        "Strict-Transport-Security": "max-age=15724800; includeSubDomains, max-age=31536000; includeSubDomains",
+        "X-Appliance-Date": "2023-02-04T17:52:51+00:00",
+        "X-Appliance-Id": "REDACTED",
+        "X-Content-Type-Options": "nosniff",
+        "X-Cs-Region": "us-1",
+        "X-Cs-Traceid": "REDACTED",
+        "X-Dns-Prefetch-Control": "off",
+        "X-Download-Options": "noopen",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Powered-By": "Express",
+        "X-Preempt-Version": "5.40.43656",
+        "X-Ratelimit-Limit": "6000",
+        "X-Ratelimit-Remaining": "5980, 5995",
+        "X-Xss-Protection": "1; mode=block"
+    },
+    "body": {
+        "data": {
+            "entities": {
+                "nodes": [
+                    {
+                        "primaryDisplayName": "example-host1",
+                        "secondaryDisplayName": "example.com\\example-host1",
+                        "accounts": [
+                            {
+                                "domain": "example.com"
+                            }
+                        ]
+                    },
+                    {
+                        "primaryDisplayName": "example-host2",
+                        "secondaryDisplayName": "example.com\\example-host2",
+                        "accounts": [
+                            {
+                                "domain": "example.com"
+                            }
+                        ]
+                    }
+                ],
+                "pageInfo": {
+                    "hasNextPage": true,
+                    "endCursor": "eyJfaWQiOiIwODc4OTdlZi0xYTExLTQ3MjUtYjVkZi0yM2NlMDU5Y2ZmM2MifQ=="
+                }
+            }
+        },
+        "extensions": {
+            "runTime": 57,
+            "remainingPoints": 499995,
+            "reset": 9997,
+            "consumedPoints": 2
+        }
+    }
+}
+```
+
+###### GraphQL pagination example
+Pagination details will be found in the `pageInfo` branch (nested within the `entities` branch of the main `data` branch).
+
+```python
+# Import the IdentityProtection Service Class
+from falconpy import IdentityProtection
+
+# Create a constant that contains our base query
+IDP_QUERY = """
+query ($after: Cursor) {
+  entities(types: [USER], archived: false, learned: false, first: 5, after: $after) {
+    nodes {
+      primaryDisplayName
+      secondaryDisplayName
+      accounts {
+        ... on ActiveDirectoryAccountDescriptor {
+          domain
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}
+"""
+# Create an instance of the IdentityProtection Service Class, providing our
+# credentials in the process. Do NOT hard code credentials.
+idp = IdentityProtection(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+# Boolean to handle the processing of our loop
+running = True
+# List containing our returned results
+returned_nodes = []
+# Our variables dictionary that will store our pagination token
+variables = None
+# Start our loop
+while running:
+    # Provide a status update to the user
+    print("Requesting a page of results")
+    # Query for a batch of results, providing the variables dictionary.
+    # For the first call, this value will be null.
+    result = idp.graphql(query=IDP_QUERY, variables=variables)
+    # Check for successful API response
+    if result["status_code"] != 200:
+        # Bad response, quit the process
+        raise SystemExit("API error, check query contents.")
+    # If results were returned
+    if result["body"]["data"].get("entities"):
+        # No nodes were returned for this iteration
+        if "nodes" in result["body"]["data"]["entities"]:
+            # Extend our list of returned results with the contents of this batch
+            returned_nodes.extend(result["body"]["data"]["entities"]["nodes"])
+            # Grab the page info branch so we can retrieve our pagination detail
+            page_info = result["body"]["data"]["entities"]["pageInfo"]
+            # If the token is present
+            if page_info["hasNextPage"]:
+                # Add this value to our variables dictionary for the next iteration
+                variables = {
+                    "after": page_info["endCursor"]
+                }
+            else:
+                # Break the loop
+                running = False
+        else:
+            # Break the loop
+            running = False
+    else:
+        # No results were found
+        raise SystemExit("No results returned.")
+
+# Inform the user of our returned results
+for node in returned_nodes:
+    print(node["primaryDisplayName"])
 ```
