@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -40,6 +40,8 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
 | __query__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | JSON-similar formatted query to perform. |
+| __variables__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary of variables to provide to the query. |
+
 
 #### Usage
 
@@ -53,9 +55,31 @@ falcon = IdentityProtection(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
+idp_query = """
+query ($after: Cursor) {
+  entities(types: [USER], archived: false, learned: false, first: 5, after: $after) {
+    nodes {
+      primaryDisplayName
+      secondaryDisplayName
+      accounts {
+        ... on ActiveDirectoryAccountDescriptor {
+          domain
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}
+"""
 
-response = falcon.graphql(query=idp_query)
+variables = {
+    "string": "string, int, float"
+}
+
+response = falcon.graphql(query=idp_query, variables=variables)
 print(response)
 
 ```
@@ -70,9 +94,31 @@ falcon = IdentityProtection(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-idp_query = "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
+idp_query = """
+query ($after: Cursor) {
+  entities(types: [USER], archived: false, learned: false, first: 5, after: $after) {
+    nodes {
+      primaryDisplayName
+      secondaryDisplayName
+      accounts {
+        ... on ActiveDirectoryAccountDescriptor {
+          domain
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}
+"""
 
-response = falcon.api_preempt_proxy_post_graphql(query=idp_query)
+variables = {
+    "string": "string, int, float"
+}
+
+response = falcon.api_preempt_proxy_post_graphql(query=idp_query, variables=variables)
 print(response)
 
 ```
@@ -86,8 +132,34 @@ from falconpy import APIHarness
 falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
+
+idp_query = """
+query ($after: Cursor) {
+  entities(types: [USER], archived: false, learned: false, first: 5, after: $after) {
+    nodes {
+      primaryDisplayName
+      secondaryDisplayName
+      accounts {
+        ... on ActiveDirectoryAccountDescriptor {
+          domain
+        }
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}
+"""
+
+variables = {
+    "string": "string, int, float"
+}
+
 BODY = {
-    "query": "{\n  entities(first: 1)\n  {\n    nodes {\n      entityId    \n    }\n  }\n}"
+    "query": idp_query,
+    "variables" variables
 }
 
 response = falcon.command("api_preempt_proxy_post_graphql", body=BODY)
