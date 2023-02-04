@@ -347,7 +347,7 @@ API responses from GraphQL will follow the same general JSON format detailed abo
                 ],
                 "pageInfo": {
                     "hasNextPage": true,
-                    "endCursor": "eyJfaWQiOiIwODc4OTdlZi0xYTExLTQ3MjUtYjVkZi0yM2NlMDU5Y2ZmM2MifQ=="
+                    "endCursor": "PAGINATION_TOKEN_STRING"
                 }
             }
         },
