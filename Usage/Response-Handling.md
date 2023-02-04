@@ -362,7 +362,7 @@ API responses from GraphQL will follow the same general JSON format detailed abo
 ```
 
 ###### GraphQL pagination example
-Pagination details will be found in the `pageInfo` branch (nested within the `entities` branch of the main `data` branch).
+For this example, pagination details will be found in the `pageInfo` branch (nested within the `entities` branch of the main `data` branch).
 
 ```python
 # Import the IdentityProtection Service Class
