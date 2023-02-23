@@ -2,7 +2,8 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Environment Configuration
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -12,7 +13,7 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | :--- | :--- | :--- |
 | [`base_url`](#base-url) | String | The CrowdStrike base address target for API operations performed using this class.<BR/><BR/>Defaults to **_https://api.crowdstrike.com_**. |
 | [`proxy`](#proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
-| [`ssl_verify`](#ssl-verify) | Boolean | Boolean flag used to specify SSL verification configuration.<BR/><BR/>Defaults to _**True**_ |
+| [`ssl_verify`](#ssl-verify) | Boolean or String | Boolean flag used to specify SSL verification configuration, or a string representing the path to a CA_BUNDLE file or directory with certificates of trusted CAs.<BR/><BR/>When set to _**False**_, API requests will accept any TLS certificate presented, and will ignore hostname mismatches and/or expired certificates.<BR/><BR/>Defaults to _**True**_ |
 | [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
 | [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`. |
 | [`renew_window`](#renew-window) | Integer | Amount of buffer time allotted before token expiration where a token is refreshed automatically.<BR/><BR/>Minimum: __120 seconds__<BR/>Maximum: __1,200 seconds__<BR/>Default: __120__ |
@@ -171,6 +172,28 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 result = falcon.command("QueryDevicesByFilter")
 print(result)
+```
+
+##### Setting the path to a CA_BUNDLE file
+
+###### Service Class example
+```python
+from falconpy import Hosts
+
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET,
+               ssl_verify="/path/to/CA_BUNDLE"
+               )
+```
+
+###### Uber Class example
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET,
+                    ssl_verify="/path/to/CA_BUNDLE"
+                    )
 ```
 
 ### Timeout
