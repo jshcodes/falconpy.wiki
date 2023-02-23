@@ -713,7 +713,7 @@ Retrieves the file associated with the given ID (SHA256)
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The file SHA256. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __password_protected__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Flag whether the sample should be zipped and password protected with password of `infected`. |
+| __password_protected__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag whether the sample should be zipped and password protected with password of `infected`. |
 
 #### Usage
 
@@ -727,12 +727,13 @@ falcon = FalconXSandbox(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.get_sample(password_protected=boolean, ids=id_list)
-open(save_file, 'wb').write(response)
+response = falcon.get_sample(password_protected=boolean, ids=file_sha)
+with open(save_file, 'wb') as file_download:
+    file_download.write(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -745,12 +746,13 @@ falcon = FalconXSandbox(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.GetSampleV2(password_protected=boolean, ids=id_list)
-open(save_file, 'wb').write(response)
+response = falcon.GetSampleV2(password_protected=boolean, ids=file_sha)
+with open(save_file, 'wb') as file_download:
+    file_download.write(response)
 ```
 
 ##### Uber class example
@@ -763,12 +765,13 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
 
 save_file = "some_file.ext"
 
-response = falcon.command("GetSampleV2", password_protected=boolean, ids=id_list)
-open(save_file, 'wb').write(response)
+response = falcon.command("GetSampleV2", password_protected=boolean, ids=file_sha)
+with open(save_file, 'wb') as file_download:
+    file_download.write(response)
 ```
 
 ### UploadSampleV2
