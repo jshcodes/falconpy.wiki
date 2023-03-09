@@ -899,7 +899,7 @@ Get static bash scripts that are used during registration.
 
 #### Content-Type
 - Consumes: _application/json_
-- Produces: _binary/octet-stream_
+- Produces: _application/octet-stream_
 
 #### Keyword Arguments
 No keywords or arguments accepted.
