@@ -200,24 +200,16 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-PAYLOAD = {
-    "description": "string",
-    "name": "string",
-    "comments_for_audit_log": "string",
-    "permission_type": "string",
-    "content": "string",
-    "platform": [
-       "string",
-       "string"
-    ]
-}
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyPutFile', upload_file.read(), 'application/octet-stream'))]
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
-
-response = falcon.create_scripts(data=PAYLOAD, files=file_upload)
+response = falcon.create_put_files(comments_for_audit_log="string",
+                                   description="string",
+                                   name="string",
+                                   files=file_upload
+                                   )
 print(response)
-
-
 ```
 
 ## Customizing headers

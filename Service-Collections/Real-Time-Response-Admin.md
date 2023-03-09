@@ -6,7 +6,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.12-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr) posted to the repository.
@@ -187,6 +187,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_CheckAdminCommandStatus
 Get status of an executed RTR administrator command on a single host.
 
@@ -257,6 +260,9 @@ response = falcon.command("RTR_CheckAdminCommandStatus",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### RTR_ExecuteAdminCommand
 Execute a RTR administrator command on a single host.
@@ -387,6 +393,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_GetPut_Files
 Get put-files based on the ID's given. These are used for the RTR `put` command.
 
@@ -460,6 +469,9 @@ response = falcon.command("RTR_GetPut_Files", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### RTR_GetPut_FilesV2
 Get put-files based on the ID's given. These are used for the RTR `put` command.
@@ -535,6 +547,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_CreatePut_Files
 Upload a new put-file to use for the RTR `put` command.
 
@@ -571,7 +586,9 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyPutFile', upload_file.read(), 'application/octet-stream'))]
 
 response = falcon.create_put_files(comments_for_audit_log="string",
                                    description="string",
@@ -592,7 +609,9 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyPutFile', upload_file.read(), 'application/octet-stream'))]
 
 response = falcon.RTR_CreatePut_Files(comments_for_audit_log="string",
                                       description="string",
@@ -619,12 +638,16 @@ PAYLOAD = {
     "comments_for_audit_log": "string"
 }
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyPutFile', upload_file.read(), 'application/octet-stream'))]
 
 response = falcon.command("RTR_CreatePut_Files", data=PAYLOAD, files=file_upload)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_DeletePut_Files
 Delete a put-file based on the ID given.  Can only delete one file at a time.
@@ -699,6 +722,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_GetScripts
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
 
@@ -771,6 +797,9 @@ response = falcon.command("RTR_GetScripts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### RTR_GetScriptsV2
 Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command.
@@ -845,6 +874,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_CreateScripts
 Upload a new custom-script to use for the RTR `runscript` command.
 
@@ -885,7 +917,9 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript', upload_file.read(), 'application/script'))]
 
 response = falcon.create_scripts(comments_for_audit_log="string",
                                  description="string",
@@ -896,7 +930,6 @@ response = falcon.create_scripts(comments_for_audit_log="string",
                                  content="string"
                                  )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -909,7 +942,9 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript', upload_file.read(), 'application/script'))]
 
 response = falcon.RTR_CreateScripts(comments_for_audit_log="string",
                                     description="string",
@@ -920,7 +955,6 @@ response = falcon.RTR_CreateScripts(comments_for_audit_log="string",
                                     content="string"
                                     )
 print(response)
-
 ```
 
 ##### Uber class example
@@ -945,12 +979,16 @@ PAYLOAD = {
     ]
 }
 
-file_upload = [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]
+filename = "somefile.ext"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript', upload_file.read(), 'application/script'))]
 
 response = falcon.command("RTR_CreateScripts", data=PAYLOAD, files=file_upload)
 print(response)
-
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### RTR_DeleteScripts
 Delete a custom-script based on the ID given.  Can only delete one script at a time.
@@ -1024,6 +1062,9 @@ response = falcon.command("RTR_DeleteScripts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### RTR_UpdateScripts
 Upload a new scripts to replace an existing one.
@@ -1135,6 +1176,9 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### RTR_ListPut_Files
 Get a list of put-file ID's that are available to the user for the `put` command.
 
@@ -1217,6 +1261,8 @@ response = falcon.command("RTR_ListPut_Files",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ListScripts
 Get a list of custom-script ID's that are available to the user for the `runscript` command.
@@ -1301,3 +1347,4 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.7-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.12-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -18,6 +18,11 @@
 | <table><tr><td colspan='2'>__[CreateAzureSubscription](#createazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[create_azure_subscription](#createazuresubscription)</td></tr></table> | Create Azure Subscriptions. |
 | <table><tr><td colspan='2'>__[DeleteAzureSubscription](#deleteazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[delete_azure_subscription](#deleteazuresubscription)</td></tr></table> | Delete Azure Subscriptions. |
 | <table><tr><td colspan='2'>__[GetLocations](#getlocations)__</td></tr><tr><td>PEP 8</td><td>[get_locations](#getlocations)</td></tr></table> | Provides the cloud locations acknowledged by the Kubernetes Protection service. |
+| <table><tr><td colspan='2'>__[GetCombinedCloudClusters](#getcombinedcloudclusters)__</td></tr><tr><td>PEP 8</td><td>[get_cloud_clusters](#getcombinedcloudclusters)</td></tr></table> | Returns a combined list of provisioned cloud accounts and known kubernetes clusters. |
+| <table><tr><td colspan='2'>__[GetAzureTenantConfig](#getazuretenantconfig)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_config](#getazuretenantconfig)</td></tr></table> | Returns the Azure tenant config. |
+| <table><tr><td colspan='2'>__[GetStaticScripts](#getstaticscripts)__</td></tr><tr><td>PEP 8</td><td>[get_static_scripts](#getstaticscripts)</td></tr></table> | Gets static bash scripts that are used during registration. |
+| <table><tr><td colspan='2'>__[GetAzureTenantIDs](#getazuretenantids)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_ids](#getazuretenantids)</td></tr></table> | Provides all the azure subscriptions and tenants. |
+| <table><tr><td colspan='2'>__[GetAzureInstallScript](#getazureinstallscript)__</td></tr><tr><td>PEP 8</td><td>[get_azure_install_script](#getazureinstallscript)</td></tr></table> | Provides the script to run for a given tenant id and subscription IDs. |
 | <table><tr><td colspan='2'>__[GetHelmValuesYaml](#gethelmvaluesyaml)__</td></tr><tr><td>PEP 8</td><td>[get_helm_values_yaml](#gethelmvaluesyaml)</td></tr></table> | Provides a sample Helm values.yaml file for a customer to install alongside the agent Helm chart. |
 | <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP 8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations. |
 | <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service. |
@@ -696,6 +701,422 @@ id_list = 'aws,azure,gcp'  # Can also pass a list here: ['aws', 'azure', 'gcp']
 
 response = falcon.command("GetLocations", clouds=id_list)
 
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetCombinedCloudClusters
+Returns a combined list of provisioned cloud accounts and known kubernetes clusters.
+
+#### PEP8 method name
+*get_cloud_clusters*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/cloud_cluster/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cluster_service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster Service. |
+| __cluster_status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster Status. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud Account IDs. |
+| __locations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud location. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Limit returned results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Pagination offset. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+
+# You may provide the string lists as a string, a comma delimited string, or a list
+response = falcon.get_cloud_clusters(cluster_service="string or list of strings",
+                                     cluster_status="string or list of strings",
+                                     ids="string or list of strings",
+                                     locations="string or list of strings",
+                                     limit=integer,
+                                     offset=integer
+                                     )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+# You may provide the string lists as a string, a comma delimited string, or a list
+response = falcon.GetCombinedCloudClusters(cluster_service="string or list of strings",
+                                           cluster_status="string or list of strings",
+                                           ids="string or list of strings",
+                                           locations="string or list of strings",
+                                           limit=integer,
+                                           offset=integer
+                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+# You may provide the string lists as a string, a comma delimited string, or a list
+response = falcon.command("GetCombinedCloudClusters", 
+                          cluster_service="string or list of strings",
+                          cluster_status="string or list of strings",
+                          ids="string or list of strings",
+                          locations="string or list of strings",
+                          limit=integer,
+                          offset=integer
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetAzureTenantConfig
+Returns the Azure tenant config.
+
+#### PEP8 method name
+*get_azure_tenant_config*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/config/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud Account IDs. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Limit returned results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Pagination offset. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_azure_tenant_config(ids=id_list,
+                                          limit=integer,
+                                          offset=integer
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetAzureTenantConfig(ids=id_list,
+                                       limit=integer,
+                                       offset=integer
+                                       )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetAzureTenantConfig", 
+                          ids=id_list,
+                          limit=integer,
+                          offset=integer
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetStaticScripts
+Get static bash scripts that are used during registration.
+
+#### PEP8 method name
+*get_static_scripts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/gen/scripts/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _binary/octet-stream_
+
+#### Keyword Arguments
+No keywords or arguments accepted.
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.get_static_scripts()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.GetStaticScripts()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("GetStaticScripts")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetAzureTenantIDs
+Provides all the azure subscriptions and tenants IDs.
+
+#### PEP8 method name
+*get_azure_tenant_ids*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/tenants/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud Account IDs. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster status. (`Not Installed`, `Running`, `Stopped`) |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Limit returned results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Pagination offset. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_azure_tenant_ids(ids=id_list,
+                                       status="string",
+                                       limit=integer,
+                                       offset=integer
+                                       )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetAzureTenantIDs(ids=id_list,
+                                    status="string",
+                                    limit=integer,
+                                    offset=integer
+                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetAzureTenantIDs", 
+                          ids=id_list,
+                          status="string",
+                          limit=integer,
+                          offset=integer
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetAzureInstallScript
+Provide the script to run for a given tenant id and subscription IDs.
+
+#### PEP8 method name
+*get_azure_install_script*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/kubernetes-protection/entities/user-script/azure/v1` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/octet-stream_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Azure Tenant ID. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Subscription IDs. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_azure_install_script(id="string",
+                                           subscription_id=id_list,
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetAzureInstallScript(id="string",
+                                        subscription_id=id_list
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetAzureInstallScript", 
+                          id="string",
+                          subscription_id=id_list
+                          )
 print(response)
 ```
 
