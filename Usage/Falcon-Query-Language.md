@@ -3,7 +3,7 @@
 
 # Falcon Query Language (FQL)
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.12-19F?logo=gitbook&logoColor=white)
 
 Many of the CrowdStrike Falcon API endpoints support the use of Falcon Query Language (FQL) syntax to select and sort records or filter results.
 
@@ -112,6 +112,8 @@ If we had wanted to force an exact match to our search string, we could achieve 
 ```python
 property_name:['STRING_VALUE']
 ```
+
+> Please note: Exact match searches are __*case sensitive*__.
 
 ### Date syntax
 Date values should be in UTC format and encapsulated in single quotes exactly like strings.
