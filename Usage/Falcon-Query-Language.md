@@ -113,7 +113,7 @@ If we had wanted to force an exact match to our search string, we could achieve 
 property_name:['STRING_VALUE']
 ```
 
-> Please note: Exact match searches are __*case sensitive*__.
+> Note: Exact match searches are __*case sensitive*__.
 
 ### Date syntax
 Date values should be in UTC format and encapsulated in single quotes exactly like strings.
