@@ -11,7 +11,7 @@ Standard FQL expression syntax follows the pattern: `<property>:[operator]<value
 
 Standard syntax for a FQL sort expression is: `sort:<property>.<direction>`.
 
-> Please note: Available FQL filters and their syntax may vary between API service collection.
+> Note: Available FQL filters and their syntax may vary between API service collection.
 
 + [Properties](#properties)
 + [Data types and restrictions](#data-types-and-restrictions)
