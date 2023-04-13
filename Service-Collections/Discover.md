@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.13-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/discover)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/discover) posted to the repository.
@@ -16,10 +16,12 @@
 | <table><tr><td colspan='2'>__[get_accounts](#get_accounts)__</td></tr><tr><td>PEP8</td><td>[get_accounts](#get_accounts)</td></tr></table> | Get details on accounts by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[get_applications](#get_applications)__</td></tr><tr><td>PEP8</td><td>[get_applications](#get_applications)</td></tr></table> | Get details on applications by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[get_hosts](#get_hosts)__</td></tr><tr><td>PEP8</td><td>[get_hosts](#get_hosts)</td></tr></table> | Get details on assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_iot_hosts](#get_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[get_iot_hosts](#get_iot_hosts)</td></tr></table> | Get details on IoT assets by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[get_logins](#get_logins)__</td></tr><tr><td>PEP8</td><td>[get_logins](#get_logins)</td></tr></table> | Get details on logins by providing one or more IDs. |
 | <table><tr><td colspan='2'>__[query_accounts](#query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#query_accounts)</td></tr></table> | Search for accounts in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 #### Passing credentials
@@ -196,6 +198,62 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("get_hosts", ids=id_list)
 print(response)
 
+```
+
+### get_iot_hosts
+Get details on assets by providing one or more IDs.
+
+#### PEP8 method name
+*get_iot_hosts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/entities/iot-hosts/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more IoT asset IDs. (Max: __100__)<BR/><BR/>Find asset IDs with [`query_iot_hosts`](#query_iot_hosts). |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import Discover
+
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
+                  )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_iot_hosts(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("get_iot_hosts", ids=id_list)
+
+print(response)
 ```
 
 ### get_logins
@@ -492,6 +550,106 @@ response = falcon.command("query_hosts",
                           )
 print(response)
 
+```
+
+### query_iot_hosts
+Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
+
+#### PEP8 method name
+*query_iot_hosts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/queries/iot-hosts/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Filter assets using a [FQL query](Falcon-Query-Language). <BR/><BR/>A complete list of available filters can be found [here](#available-fql-filters-2). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The number of IoT asset IDs to return in this response (Max: __100__, Default: __100__).<BR/><BR/> Use with the `offset` parameter to manage pagination of results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | An offset used with the `limit` parameter to manage pagination of results. On your first request, don’t provide an `offset`. On subsequent requests, provide the `offset` from the previous response to continue from that place in the results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Sort IoT assets by their properties. A single sort field is allowed. Common sort options include:  <ul><li>hostname\|asc</li><li>product_type_desc\|desc</li></ul> |
+
+##### Available FQL Filters
+The following table lists acceptable values for the filter keyword described above.
+
+| | |
+| :---- | :---- |
+| agent_version | local_ips_count |
+| aid | mac_addresses |
+| bios_manufacturer | machine_domain |
+| bios_version | network_id |
+| business_criticality | network_interfaces |
+| cid | network_interfaces.interface_alias |
+| city | network_interfaces.interface_description |
+| claroty_id | network_interfaces.local_ip |
+| confidence | network_interfaces.mac_address |
+| country | network_interfaces.network_prefix |
+| current_local_ip | number_of_disk_drives |
+| data_providers | os_is_eol |
+| data_providers_count | os_version |
+| device_class | ou |
+| device_family | physical_core_count |
+| device_type | platform_name |
+| discoverer_count | processor_package_count |
+| discoverer_product_type_descs | product_type_desc |
+| discoverer_tags | protocols |
+| entity_type | purdue_level |
+| external_ip | reduced_functionality_mode |
+| first_seen_timestamp | site_name |
+| groups | subnet |
+| hostname | system_manufacturer |
+| ics_id | system_product_name |
+| id | system_serial_number |
+| internet_exposure | tags |
+| kernel_version | virtual_zone |
+| last_seen_timestamp | vlan |
+| local_ip_addresses | &nbsp; |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import Discover
+
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
+                  )
+
+response = falcon.query_iot_hosts(offset=integer,
+                                  limit=integer,
+                                  sort="string",
+                                  filter="string"
+                                  )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("query_iot_hosts",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string"
+                          )
+
+print(response)
 ```
 
 ### query_logins

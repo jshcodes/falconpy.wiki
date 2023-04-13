@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.13-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -16,6 +16,7 @@
 | <table><tr><td colspan='2'>__[CaseDownloadAttachment](#casedownloadattachment)__</td></tr><tr><td>PEP8</td><td>[download_case_attachment](#casedownloadattachment)</td></tr></table> | retrieves an attachment for the case, given the attachment id |
 | <table><tr><td colspan='2'>__[CaseAddAttachment](#caseaddattachment)__</td></tr><tr><td>PEP8</td><td>[add_case_attachment](#caseaddattachment)</td></tr></table> | Upload an attachment for the case. |
 | <table><tr><td colspan='2'>__[CreateCase](#createcase)__</td></tr><tr><td>PEP8</td><td>[create_case](#createcase)</td></tr></table> | create a new case |
+| <table><tr><td colspan='2'>__[CreateCaseV2](#createcasev2)__</td></tr><tr><td>PEP8</td><td>[create_case_v2](#createcasev2)</td></tr></table> | create a new case |
 | <table><tr><td colspan='2'>__[UpdateCase](#updatecase)__</td></tr><tr><td>PEP8</td><td>[update_case](#updatecase)</td></tr></table> | update an existing case |
 | <table><tr><td colspan='2'>__[GetCaseEntitiesByIDs](#getcaseentitiesbyids)__</td></tr><tr><td>PEP8</td><td>[get_cases](#getcaseentitiesbyids)</td></tr></table> | Retrieve message center cases |
 | <table><tr><td colspan='2'>__[QueryActivityByCaseID](#queryactivitybycaseid)__</td></tr><tr><td>PEP8</td><td>[query_activities](#queryactivitybycaseid)</td></tr></table> | Retrieve activities id's for a case |
@@ -649,6 +650,144 @@ BODY = {
 response = falcon.command("CreateCase", body=BODY)
 print(response)
 
+```
+
+### CreateCaseV2
+create a new case
+
+#### PEP8 method name
+*create_case_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/message-center/entities/case/v2` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Datatype | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="80"> | body | _dictionary_ | Full body payload in JSON format. |
+| __content__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Case content. Used for the `body` key within the BODY payload. |
+| __detections__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of detections to attach to the case.<BR/><BR/>Dictionary format:<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"id": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"url": "string"<BR/>} |
+| __incidents__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of incidents to attach to the case.<BR/><BR/>Dictionary format:<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"id": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"url": "string"<BR/>} |
+| __title__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Case title. |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Case type. |
+| __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | UUID of the user attached to the case. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import MessageCenter
+
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+detect_list = [
+    {
+        "id": "string",
+        "product": "string",
+        "url": "string"
+    }
+]
+
+incident_list = [
+    {
+        "id": "string",
+        "url": "string"
+    }
+]
+
+response = falcon.create_case_v2(content="string",
+                                 detections=detect_list,
+                                 incidents=incident_list,
+                                 title="string",
+                                 type="string",
+                                 user_uuid="string"
+                                 )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import MessageCenter
+
+# Do not hardcode API credentials!
+falcon = MessageCenter(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+detect_list = [
+    {
+        "id": "string",
+        "product": "string",
+        "url": "string"
+    }
+]
+
+incident_list = [
+    {
+        "id": "string",
+        "url": "string"
+    }
+]
+
+response = falcon.CreateCaseV2(content="string",
+                               detections=detect_list,
+                               incidents=incident_list,
+                               title="string",
+                               type="string",
+                               user_uuid="string"
+                               )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+detect_list = [
+    {
+        "id": "string",
+        "product": "string",
+        "url": "string"
+    }
+]
+
+incident_list = [
+    {
+        "id": "string",
+        "url": "string"
+    }
+]
+
+# Raw BODY payload uses the key `body` not `content`
+BODY = {
+    "body": "string",
+    "detections": detect_list,
+    "incidents": incident_list,
+    "title": "string",
+    "type": "string",
+    "user_uuid": "string"
+}
+
+response = falcon.command("CreateCaseV2", body=BODY)
+
+print(response)
 ```
 
 ### UpdateCase
