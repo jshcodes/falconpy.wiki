@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.13-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.14-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -15,6 +15,11 @@
 | <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
 | <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP 8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
 | <table><tr><td colspan='2'>__[ReadImageVulnerabilities](#readimagevulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_image_vulnerabilities](#readimagevulnerabilities)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
+| <table><tr><td colspan='2'>__[ReadRegistryEntities](#readregistryentities)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities](#readregistryentities)</td></tr></table> | Retrieve registry entities associated with the client ID. |
+| <table><tr><td colspan='2'>__[ReadRegistryEntitiesByUUID](#readregistryentitiesbyuuid)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities_by_uuid](#readregistryentitiesbyuuid)</td></tr></table> | Retrieve registry entities associated with a specific UUID. |
+| <table><tr><td colspan='2'>__[DeleteRegistryEntities](#deleteregistryentities)__</td></tr><tr><td>PEP 8</td><td>[delete_registry_entities](#deleteregistryentities)</td></tr></table> | Delete registry entities by UUID. |
+| <table><tr><td colspan='2'>__[CreateRegistryEntities](#createregistryentities)__</td></tr><tr><td>PEP 8</td><td>[create_registry_entities](#createregistryentities)</td></tr></table> | Create registry entities using the provided detail. |
+| <table><tr><td colspan='2'>__[UpdateRegistryEntities](#updateregistryentities)__</td></tr><tr><td>PEP 8</td><td>[update_registry_entities](#updateregistryentities)</td></tr></table> | Update the registry entity, as identified by the entity UUID, using the provided details. |
 
 #### Passing credentials
 > **WARNING**
@@ -107,9 +112,13 @@ Retrieve an assessment report for an image by specifying repository and tag.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __image_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Image ID of the image assessed. Must be provided in conjuction with `digest`. |
+| __digest__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Hash digest of the image assessed. Must be provided in conjuction with `image_id`. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __repository__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Repository where the image resides. |
-| __tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Tag used for the image assessed. |
+| __repository__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Repository where the image resides. Must be provided in conjuction with `tag`.|
+| __tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Tag used for the image assessed. Must be provided in conjuction with `repository`. |
+
+> If both sets of parameters are provided within the same request, `image_id` and `digest` take precedence.
 
 #### Usage
 
@@ -415,5 +424,633 @@ response = falcon.command("ReadImageVulnerabilities", body=BODY)
 print(response)
 ```
 
+
+> Back to [Table of Contents](#table-of-contents)
+
+
+### ReadRegistryEntities
+Retrieve registry entities associated with the client ID.
+
+#### PEP8 method name
+*read_registry_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/queries/registries/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Total number of records to return in the response. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting position within the overall recordset to return results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL](Falcon-Query-Language) formatted string to use to sort returned results. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.read_registry_entities(limit=integer, offset=integer, sort="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.ReadRegistryEntities(limit=integer, offset=integer, sort="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+response = falcon.command("ReadRegistryEntities", limit=integer, offset=integer, sort="string")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+
+### ReadRegistryEntitiesByUUID
+Retrieve registry entities associated with a specific UUID.
+
+#### PEP8 method name
+*read_registry_entities_by_uuid*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/entities/registries/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Registry entity UUIDs to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.read_registry_entities_by_uuid(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.ReadRegistryEntitiesByUUID(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("ReadRegistryEntitiesByUUID", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### DeleteRegistryEntities
+Delete registry entities by UUID.
+
+#### PEP8 method name
+*delete_registry_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/container-security/entities/registries/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Registry entity UUIDs to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_registry_entities(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteRegistryEntities(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("DeleteRegistryEntities", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### CreateRegistryEntities
+Create registry entities using the provided detail.
+
+#### PEP8 method name
+*create_registry_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/entities/registries/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
+| __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
+| __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
+| __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
+| __password__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password. |
+| __project_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Cloud Project ID (GAR, GCR (Google)). |
+| __scope_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Scope name (GAR, GCR (Google), OCR (Oracle)). |
+| __service_account_json__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _dictionary_ | GAR / GCR credential dictionary.<BR/><BR/>Keys:<ul><li>`client_email`</li><li>`client_id`</li><li>`private_key`</li><li>`private_key_id`</li><li>`project_id`</li><li>`type`</li></ul> |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The type of registry you want to connect (such as Amazon ECR).<BR/><BR/>Available values:<ul><li>acr</li><li>artifactory</li><li>docker</li><li>dockerhub</li><li>ecr</li><li>gar</li><li>gcr</li><li>github</li><li>gitlab</li><li>harbor</li><li>icr</li><li>nexus</li><li>openshift</li><li>oracle</li><li>quay.io</li></ul>__This argument is required and must be provided as a keyword or as part of the `body` payload.__<BR/><BR/>Review the [Required Credential Values](#required-credential-values-by-registry) table for more detail regarding specific registry requirements. |
+| __url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The URL used to log in to the registry. Note: If your registry URL contains an alias, provide just the base URL as the value.<BR/><BR/>_Example: https://docker.io/_<alias><BR/><BR/>__This argument is required and must be provided as a keyword or as part of the `body` payload.__|
+| __url_uniqueness_key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The registry URL alias.<BR/><BR/>_Example: https://docker.io/<alias>_<BR/><BR/>Available with<ul><li>Docker Hub</li><li>Google Artifact Registry</li><li>Google Container Registry</li><li>IBM Cloud</li><li>Oracle</li></ul> |
+| __user_defined_alias__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | A user-friendly name for the registry. This appears as the Registry name on the Registry connections page in the Falcon console.  |
+| __username__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username. |
+
+##### Required Credential Values by Registry
+| Registry | Type | Required credential values |
+| :-- | :-- | :-- |
+| Amazon Elastic Container Registry | `ecr` | <ul><li>`aws_iam_role`</li><li>`aws_external_id`</li></ul> |
+| Docker Hub | `dockerhub` | <ul><li>`password` (access token)</li><li>`username`</li></ul> |
+| Docker Registry v2 | `docker` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| GitHub | `github` | <ul><li>`credential_type`</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul>__Note:__ _Only classic tokens are supported_ |
+| GitLab Cloud| `gitlab` | <ul><li>`credential_type`</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul> |
+| GitLab On-prem| `gitlab` | <ul><li>`credential_type` (set to `PAT`)</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul> |
+| Google Artifact Registry | `gar` | <ul><li>`project_id`</li><li>`scope_name`</li><li>`service_account_json`</li></ul> |
+| Google Container Registry | `gcr` | <ul><li>`project_id`</li><li>`service_account_json`</li></ul> |
+| IBM Cloud | `icr` | <ul><li>`password`</li><li>`username`</li></ul> |
+| JFrog Artifactory | `artifactory` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Microsoft Azure Container Registry | `acr` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Oracle Container Registry | `oracle` | <ul><li>`compartment_ids`</li><li>`password`</li><li>`scope_name`</li><li>`username` (tenancy email)</li></ul> |
+| Red Hat OpenShift | `openshift` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Sonatype Nexus | `nexus` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Quay.io (Red Hat) | `quay.io` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| VMWare Harbor | `harbor` | <ul><li>`password`</li><li>`username`</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keywords to use for your registry.
+response = falcon.create_registry_entities(aws_iam_role="string",
+                                           aws_external_id="string",
+                                           compartment_ids=compartments,
+                                           credential_type="string",
+                                           domain_url="string",
+                                           password="string",
+                                           project_id="string",
+                                           scope_name="string",
+                                           service_account_json=svc_acct,
+                                           type="string",
+                                           url="string",
+                                           url_uniqueness_key="string",
+                                           user_defined_alias="string",
+                                           username="string"
+                                           )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keywords to use for your registry.
+response = falcon.CreateRegistryEntities(aws_iam_role="string",
+                                         aws_external_id="string",
+                                         compartment_ids=compartments,
+                                         credential_type="string",
+                                         domain_url="string",
+                                         password="string",
+                                         project_id="string",
+                                         scope_name="string",
+                                         service_account_json=svc_acct,
+                                         type="string",
+                                         url="string",
+                                         url_uniqueness_key="string",
+                                         user_defined_alias="string",
+                                         username="string"
+                                         )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keys to use for your registry.
+body_payload = {
+    "type": "string",
+    "url": "string",
+    "url_uniqueness_key": "string",
+    "user_defined_alias": "string",
+    "credential": {
+        "aws_iam_role": "string",
+        "aws_external_id": "string",
+        "compartment_ids": compartments,
+        "credential_type": "string",
+        "domain_url": "string",
+        "password": "string",
+        "project_id": "string",
+        "scope_name": "string",
+        "service_account_json": svc_acct,
+        "username": "string"
+    }
+}
+
+response = falcon.command("CreateRegistryEntities", body=body_payload)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### UpdateRegistryEntities
+Update the registry entity, as identified by the entity UUID, using the provided details.
+
+#### PEP8 method name
+*update_registry_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/entities/registries/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
+| __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
+| __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
+| __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Container registry record UUID. |
+| __password__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password. |
+| __project_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Cloud Project ID (GAR, GCR (Google)). |
+| __scope_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Scope name (GAR, GCR (Google), OCR (Oracle)). |
+| __service_account_json__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _dictionary_ | GAR / GCR credential dictionary.<BR/><BR/>Keys:<ul><li>`client_email`</li><li>`client_id`</li><li>`private_key`</li><li>`private_key_id`</li><li>`project_id`</li><li>`type`</li></ul> |
+| __state__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Container registry state.<ul><li>`pause`</li><li>`resume`</li></ul> |
+| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The type of registry you want to connect (such as Amazon ECR).<BR/><BR/>Available values:<ul><li>acr</li><li>artifactory</li><li>docker</li><li>dockerhub</li><li>ecr</li><li>gar</li><li>gcr</li><li>github</li><li>gitlab</li><li>harbor</li><li>icr</li><li>nexus</li><li>openshift</li><li>oracle</li><li>quay.io</li></ul>__This argument is required and must be provided as a keyword or as part of the `body` payload.__<BR/><BR/>Review the [Required Credential Values](#required-credential-values-by-registry) table for more detail regarding specific registry requirements. |
+| __url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The URL used to log in to the registry. Note: If your registry URL contains an alias, provide just the base URL as the value.<BR/><BR/>_Example: https://docker.io/_<alias><BR/><BR/>__This argument is required and must be provided as a keyword or as part of the `body` payload.__|
+| __url_uniqueness_key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The registry URL alias.<BR/><BR/>_Example: https://docker.io/<alias>_<BR/><BR/>Available with<ul><li>Docker Hub</li><li>Google Artifact Registry</li><li>Google Container Registry</li><li>IBM Cloud</li><li>Oracle</li></ul> |
+| __user_defined_alias__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | A user-friendly name for the registry. This appears as the Registry name on the Registry connections page in the Falcon console.  |
+| __username__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username. |
+
+##### Required Credential Values by Registry
+| Registry | Type | Required credential values |
+| :-- | :-- | :-- |
+| Amazon Elastic Container Registry | `ecr` | <ul><li>`aws_iam_role`</li><li>`aws_external_id`</li></ul> |
+| Docker Hub | `dockerhub` | <ul><li>`password` (access token)</li><li>`username`</li></ul> |
+| Docker Registry v2 | `docker` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| GitHub | `github` | <ul><li>`credential_type`</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul>__Note:__ _Only classic tokens are supported_ |
+| GitLab Cloud| `gitlab` | <ul><li>`credential_type`</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul> |
+| GitLab On-prem| `gitlab` | <ul><li>`credential_type` (set to `PAT`)</li><li>`domain_url`</li><li>`password` (personal access token)</li><li>`username`</li></ul> |
+| Google Artifact Registry | `gar` | <ul><li>`project_id`</li><li>`scope_name`</li><li>`service_account_json`</li></ul> |
+| Google Container Registry | `gcr` | <ul><li>`project_id`</li><li>`service_account_json`</li></ul> |
+| IBM Cloud | `icr` | <ul><li>`password`</li><li>`username`</li></ul> |
+| JFrog Artifactory | `artifactory` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Microsoft Azure Container Registry | `acr` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Oracle Container Registry | `oracle` | <ul><li>`compartment_ids`</li><li>`password`</li><li>`scope_name`</li><li>`username` (tenancy email)</li></ul> |
+| Red Hat OpenShift | `openshift` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Sonatype Nexus | `nexus` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| Quay.io (Red Hat) | `quay.io` | <ul><li>`password` (API Key)</li><li>`username` (account ID)</li></ul> |
+| VMWare Harbor | `harbor` | <ul><li>`password`</li><li>`username`</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keywords to use for your registry.
+response = falcon.update_registry_entities(aws_iam_role="string",
+                                           aws_external_id="string",
+                                           compartment_ids=compartments,
+                                           credential_type="string",
+                                           domain_url="string",
+                                           id="string",
+                                           password="string",
+                                           project_id="string",
+                                           scope_name="string",
+                                           service_account_json=svc_acct,
+                                           state="string",
+                                           type="string",
+                                           url="string",
+                                           url_uniqueness_key="string",
+                                           user_defined_alias="string",
+                                           username="string"
+                                           )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keywords to use for your registry.
+response = falcon.UpdateRegistryEntities(aws_iam_role="string",
+                                         aws_external_id="string",
+                                         compartment_ids=compartments,
+                                         credential_type="string",
+                                         domain_url="string",
+                                         id="string",
+                                         password="string",
+                                         project_id="string",
+                                         scope_name="string",
+                                         service_account_json=svc_acct,
+                                         state="string",
+                                         type="string",
+                                         url="string",
+                                         url_uniqueness_key="string",
+                                         user_defined_alias="string",
+                                         username="string"
+                                         )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+svc_acct = {
+    "type": "string",
+    "private_key_id": "string",
+    "private_key": "string",
+    "client_email": "string",
+    "client_id": "string",
+    "project_id": "string"
+}
+
+compartments = [
+    "string",
+    "string"
+]
+
+# Review the Required Credential Values table for more
+# detail regarding which keys to use for your registry.
+body_payload = {
+    "id": "string",
+    "state": "string",
+    "type": "string",
+    "url": "string",
+    "url_uniqueness_key": "string",
+    "user_defined_alias": "string",
+    "credential": {
+        "aws_iam_role": "string",
+        "aws_external_id": "string",
+        "compartment_ids": compartments,
+        "credential_type": "string",
+        "domain_url": "string",
+        "password": "string",
+        "project_id": "string",
+        "scope_name": "string",
+        "service_account_json": svc_acct,
+        "username": "string"
+    }
+}
+
+response = falcon.command("UpdateRegistryEntities", body=body_payload)
+
+print(response)
+```
 
 > Back to [Table of Contents](#table-of-contents)
