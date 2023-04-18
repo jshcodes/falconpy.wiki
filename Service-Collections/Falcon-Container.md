@@ -96,7 +96,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 ### GetImageAssessmentReport
-Retrieve an assessment report for an image by specifying repository and tag.
+Retrieve an assessment report for an image by specifying image ID and digest or repository and tag.
 
 #### PEP8 method name
 *get_assessment*
