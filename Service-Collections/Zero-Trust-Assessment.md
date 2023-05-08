@@ -161,11 +161,11 @@ print(response)
 
 ```
 
-### getAssessmentsByScoresV1
+### getAssessmentsByScoreV1
 Get Zero Trust Assessment data for one or more hosts by providing a customer ID (CID) and a range of scores.
 
 #### PEP8 method name
-*get_assessments_by_scores*
+*get_assessments_by_score*
 
 #### Endpoint
 | Method | Route |
@@ -197,11 +197,11 @@ falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.get_assessments_by_scores(filter="string",
-                                            limit=integer,
-                                            after="string",
-                                            sort="string"
-                                            )
+response = falcon.get_assessments_by_score(filter="string",
+                                           limit=integer,
+                                           after="string",
+                                           sort="string"
+                                           )
 
 print(response)
 ```
@@ -217,11 +217,11 @@ falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
                              )
 
 
-response = falcon.getAssessmentsByScoresV1(filter="string",
-                                           limit=integer,
-                                           after="string",
-                                           sort="string"
-                                           )
+response = falcon.getAssessmentsByScoreV1(filter="string",
+                                          limit=integer,
+                                          after="string",
+                                          sort="string"
+                                          )
 
 print(response)
 ```
@@ -236,7 +236,7 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("getAssessmentsByScoresV1",
+response = falcon.command("getAssessmentsByScoreV1",
                           filter="string",
                           limit=integer,
                           after="string",
