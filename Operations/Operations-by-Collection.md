@@ -14,7 +14,7 @@
 | [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) 
 | [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) 
 | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) 
-| [FDR](FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) 
+| [FDR](#FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) 
 | [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) 
 | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) 
 | [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) 
