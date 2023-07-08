@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/sensor_update_policies)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/sensor_update_policies) posted to the repository.
@@ -138,6 +138,7 @@ Retrieve available builds for use with Sensor Update Policies
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The platform to return builds for.<BR/><BR/>Allowed values:<ul><li>linux</li><li>mac</li><li>windows</li></ul> |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __stage__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The stages to return builds for. |
 
 #### Usage
 
@@ -151,9 +152,11 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.query_combined_builds(platform="string")
-print(response)
+stages = 'STAGE1,STAGE2,STAGE3'  # Can also pass a list here: ['STAGE1', 'STAGE2', 'STAGE3']
 
+response = falcon.query_combined_builds(platform="string", stage=stages)
+
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -166,9 +169,11 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.queryCombinedSensorUpdateBuilds(platform="string")
-print(response)
+stages = 'STAGE1,STAGE2,STAGE3'  # Can also pass a list here: ['STAGE1', 'STAGE2', 'STAGE3']
 
+response = falcon.queryCombinedSensorUpdateBuilds(platform="string", stage=stages)
+
+print(response)
 ```
 
 ##### Uber class example
@@ -181,9 +186,11 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("queryCombinedSensorUpdateBuilds", platform="string")
-print(response)
+stages = 'STAGE1,STAGE2,STAGE3'  # Can also pass a list here: ['STAGE1', 'STAGE2', 'STAGE3']
 
+response = falcon.command("queryCombinedSensorUpdateBuilds", platform="string", stage=stages)
+
+print(response)
 ```
 
 
@@ -584,7 +591,7 @@ Perform the specified action on the Sensor Update Policies specified in the requ
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/> <img width="20"> | query | _string_ | Specify one of these actions:<BR/><ul><li>add-host-group</li><li>disable</li><li>enable</li><li>remove-host-group</li></ul> |
+| __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/> <img width="20"> | query | _string_ | Specify one of these actions:<BR/><ul><li>add-host-group</li><li>add-rule-group</li><li>disable</li><li>enable</li><li>remove-host-group</li><li>remove-rule-group</li></ul> |
 | __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Action specific parameter options.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"name": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"value": "string"<BR/>} |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | body | _dictionary_ | Full body payload in JSON format. |
 | __group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<BR/>_action_parameters_ | _string_ | Host Group ID to apply the policy to. String. Overridden if `action_parameters` is specified. |
@@ -1173,12 +1180,15 @@ Create Sensor Update Policies by specifying details about the policy to create w
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _dictionary_ | Full body payload in JSON format. |
-| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. Ignored if `settings` is provided. |
 | __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Sensor update policy description. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the Sensor Update policy. |
 | __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the OS platform the Sensor Update policy applies to. |
-| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
-| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
+| __scheduler__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing details for the schedule. Ignored if `settings` is provided. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build`, `scheduler`, `show_early_adopter_builds`, `uninstall_protection`, and `variants` if present. |
+| __show_early_adopter_builds__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if early adopter builds should be shown as part of this policy. Ignored if `settings` is provided. |
+| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled. Ignored if `settings` is provided.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
+| __variants__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of dictionaries containing details for variants to include in the policy. Ignored if `settings` is provided.<BR/><BR/>[{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"platform": "string"<BR/>}] |
 
 #### Usage
 
@@ -1192,11 +1202,61 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
+schedule = {
+    "enabled": boolean,
+    "schedules": [
+        {
+            "days": [
+                integer
+            ],
+            "end": "string",
+            "start": "string"
+        }
+    ],
+    "timezone": "string"
+}
+
+settings = {
+    "build": "string",
+    "scheduler": {
+        "enabled": boolean,
+        "schedules": [
+            {
+                "days": [
+                    integer
+                ],
+                "end": "string",
+                "start": "string"
+            }
+        ],
+        "timezone": "string"
+    },
+    "show_early_adopter_builds": boolean,
+    "uninstall_protection": "ENABLED",
+    "variants": [
+        {
+            "build": "string",
+            "platform": "string"
+        }
+    ]
+}
+
+variants = [
+    {
+        "build": "string",
+        "platform": "string"
+    }
+]
+
 response = falcon.create_policies_v2(build="string",
                                      description="string",
                                      name="string",
                                      platform_name="string",
-                                     uninstall_protection="ENABLED"
+                                     scheduler=schedule
+                                     settings=settings,
+                                     show_early_adopter_builds=boolean,
+                                     uninstall_protection="ENABLED",
+                                     variants=variants
                                      )
 print(response)
 
@@ -1212,11 +1272,61 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
+schedule = {
+    "enabled": boolean,
+    "schedules": [
+        {
+            "days": [
+                integer
+            ],
+            "end": "string",
+            "start": "string"
+        }
+    ],
+    "timezone": "string"
+}
+
+settings = {
+    "build": "string",
+    "scheduler": {
+        "enabled": boolean,
+        "schedules": [
+            {
+                "days": [
+                    integer
+                ],
+                "end": "string",
+                "start": "string"
+            }
+        ],
+        "timezone": "string"
+    },
+    "show_early_adopter_builds": boolean,
+    "uninstall_protection": "ENABLED",
+    "variants": [
+        {
+            "build": "string",
+            "platform": "string"
+        }
+    ]
+}
+
+variants = [
+    {
+        "build": "string",
+        "platform": "string"
+    }
+]
+
 response = falcon.createSensorUpdatePoliciesV2(build="string",
                                                description="string",
                                                name="string",
                                                platform_name="string",
-                                               uninstall_protection="ENABLED"
+                                               scheduler=schedule,
+                                               settings=settings,
+                                               show_early_adopter_builds=boolean,
+                                               uninstall_protection="ENABLED",
+                                               variants=variants
                                                )
 print(response)
 
@@ -1233,17 +1343,37 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 BODY = {
-    "resources": [
-        {
-            "description": "string",
-            "name": "string",
-            "platform_name": "Windows",
-            "settings": {
-                    "build": "string",
-                    "uninstall_protection": "ENABLED"
+  "resources": [
+    {
+      "description": "string",
+      "name": "string",
+      "platform_name": "string",
+      "settings": {
+        "build": "string",
+        "scheduler": {
+          "enabled": boolean,
+          "schedules": [
+            {
+              "days": [
+                integer
+              ],
+              "end": "string",
+              "start": "string"
             }
-        }
-    ]
+          ],
+          "timezone": "string"
+        },
+        "show_early_adopter_builds": boolean,
+        "uninstall_protection": "ENABLED",
+        "variants": [
+          {
+            "build": "string",
+            "platform": "string"
+          }
+        ]
+      }
+    }
+  ]
 }
 
 response = falcon.command("createSensorUpdatePoliciesV2", body=BODY)
@@ -1269,12 +1399,15 @@ Update Sensor Update Policies by specifying the ID of the policy and details to 
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="70"> | body | _dictionary_ | Full body payload in JSON format. |
-| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. |
+| __build__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Build this Sensor update policy applies to. Ignored if `settings` is provided. |
 | __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Sensor update policy description. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the Sensor Update policy to update. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the Sensor Update policy. |
-| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build` if present.<BR/><BR/>{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string"<BR/>}|
-| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
+| __scheduler__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary containing details for the schedule. Ignored if `settings` is provided. |
+| __settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Sensor Update policy specific settings.<BR/><BR/>Overrides the value of `build`, `scheduler`, `show_early_adopter_builds`, `uninstall_protection`, and `variants` if present. |
+| __show_early_adopter_builds__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if early adopter builds should be shown as part of this policy. Ignored if `settings` is provided. |
+| __uninstall_protection__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Boolean indicating if uninstall protection should be enabled. Ignored if `settings` is provided.<BR/><BR/>Allowed values:<ul><li>`ENABLED`</li><li>`DISABLED`</li></ul> |
+| __variants__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of dictionaries containing details for variants to include in the policy. Ignored if `settings` is provided.<BR/><BR/>[{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"build": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"platform": "string"<BR/>}] |
 
 #### Usage
 
@@ -1288,11 +1421,61 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
+schedule = {
+    "enabled": boolean,
+    "schedules": [
+        {
+            "days": [
+                integer
+            ],
+            "end": "string",
+            "start": "string"
+        }
+    ],
+    "timezone": "string"
+}
+
+settings = {
+    "build": "string",
+    "scheduler": {
+        "enabled": boolean,
+        "schedules": [
+            {
+                "days": [
+                    integer
+                ],
+                "end": "string",
+                "start": "string"
+            }
+        ],
+        "timezone": "string"
+    },
+    "show_early_adopter_builds": boolean,
+    "uninstall_protection": "ENABLED",
+    "variants": [
+        {
+            "build": "string",
+            "platform": "string"
+        }
+    ]
+}
+
+variants = [
+    {
+        "build": "string",
+        "platform": "string"
+    }
+]
+
 response = falcon.update_policies_v2(build="string",
                                      description="string",
                                      name="string",
                                      platform_name="string",
-                                     uninstall_protection="ENABLED"
+                                     scheduler=schedule,
+                                     settings=settings,
+                                     show_early_adopter_builds=boolean,
+                                     uninstall_protection="ENABLED",
+                                     variants=variants
                                      )
 print(response)
 
@@ -1308,11 +1491,61 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
+schedule = {
+    "enabled": boolean,
+    "schedules": [
+        {
+            "days": [
+                integer
+            ],
+            "end": "string",
+            "start": "string"
+        }
+    ],
+    "timezone": "string"
+}
+
+settings = {
+    "build": "string",
+    "scheduler": {
+        "enabled": boolean,
+        "schedules": [
+            {
+                "days": [
+                    integer
+                ],
+                "end": "string",
+                "start": "string"
+            }
+        ],
+        "timezone": "string"
+    },
+    "show_early_adopter_builds": boolean,
+    "uninstall_protection": "ENABLED",
+    "variants": [
+        {
+            "build": "string",
+            "platform": "string"
+        }
+    ]
+}
+
+variants = [
+    {
+        "build": "string",
+        "platform": "string"
+    }
+]
+
 response = falcon.updateSensorUpdatePoliciesV2(build="string",
                                                description="string",
                                                name="string",
                                                platform_name="string",
-                                               uninstall_protection="ENABLED"
+                                               scheduler=schedule,
+                                               settings=settings,
+                                               show_early_adopter_builds=boolean,
+                                               uninstall_protection="ENABLED",
+                                               variants=variants
                                                )
 print(response)
 
@@ -1329,26 +1562,43 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 BODY = {
-    "resources": [
-        {
-            "description": "string",
-            "id": "string",
-            "name": "string",
-            "settings": {
-                    "build": "string",
-                    "uninstall_protection": "ENABLED"
+  "resources": [
+    {
+      "description": "string",
+      "name": "string",
+      "platform_name": "string",
+      "settings": {
+        "build": "string",
+        "scheduler": {
+          "enabled": boolean,
+          "schedules": [
+            {
+              "days": [
+                integer
+              ],
+              "end": "string",
+              "start": "string"
             }
-        }
-    ]
+          ],
+          "timezone": "string"
+        },
+        "show_early_adopter_builds": boolean,
+        "uninstall_protection": "ENABLED",
+        "variants": [
+          {
+            "build": "string",
+            "platform": "string"
+          }
+        ]
+      }
+    }
+  ]
 }
 
 response = falcon.command("updateSensorUpdatePoliciesV2", body=BODY)
 print(response)
 
 ```
-
-
-
 
 
 ### querySensorUpdateKernelsDistinct

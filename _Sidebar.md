@@ -28,6 +28,7 @@
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
     + [Falcon Intelligence Sandbox](FalconX-Sandbox)
+    + [FDR](FDR)
     + [FileVantage](FileVantage)
     + [Firewall Management](Firewall-Management)
     + [Firewall Policies](Firewall-Policies)

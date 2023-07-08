@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.12-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -56,6 +56,7 @@ Provides a list of AWS accounts.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS Account ID(s). |
+| __is_horizon_account__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by whether an account originates from Horizon or not. Allowed values: __False__ or __True__ |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -78,7 +79,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.get_aws_accounts(status="string",
                                    limit=integer,
                                    offset=integer,
-                                   ids=id_list
+                                   ids=id_list,
+                                   is_horizon_account="string"
                                    )
 
 print(response)
@@ -99,7 +101,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.GetAWSAccountsMixin0(status="string",
                                        limit=integer,
                                        offset=integer,
-                                       ids=id_list
+                                       ids=id_list,
+                                       is_horizon_account="string"
                                        )
 
 print(response)
@@ -121,7 +124,8 @@ response = falcon.command("GetAWSAccountsMixin0",
                           status="string",
                           limit=integer,
                           offset=integer,
-                          ids=id_list
+                          ids=id_list,
+                          is_horizon_account="string"
                           )
 
 
@@ -1141,6 +1145,7 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
+| __is_self_managed_cluster__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Set to `True` if the cluster is not managed by a cloud provider, and `False` if it is. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1155,7 +1160,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.get_helm_values_yaml(cluster_name="string")
+response = falcon.get_helm_values_yaml(cluster_name="string", is_self_managed_cluster=boolean)
 
 print(response)
 ```
@@ -1170,7 +1175,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.GetHelmValuesYaml(cluster_name="string")
+response = falcon.GetHelmValuesYaml(cluster_name="string", is_self_managed_cluster=boolean)
 
 print(response)
 ```
@@ -1185,7 +1190,10 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("GetHelmValuesYaml", cluster_name="string")
+response = falcon.command("GetHelmValuesYaml",
+                          cluster_name="string",
+                          is_self_managed_cluster=boolean
+                          )
 
 print(response)
 ```
@@ -1283,6 +1291,7 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 | __cluster_service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster service. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting offset to begin returning results. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster status. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1303,12 +1312,15 @@ accounts = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 locations = 'LOC1,LOC2,LOC3'  # Can also pass a list here: ['LOC1', 'LOC2', 'LOC3']
 
+status_types = 'STAT1,STAT2,STAT3'  # Can also pass a list here: ['STAT1', 'STAT2', 'STAT3']
+
 response = falcon.get_clusters(cluster_names=clusters,
                                account_ids=accounts,
                                locations=locations,
                                cluster_service="string",
                                limit=integer,
-                               offset=integer
+                               offset=integer,
+                               status=status_types
                                )
 
 print(response)
@@ -1330,12 +1342,15 @@ accounts = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 locations = 'LOC1,LOC2,LOC3'  # Can also pass a list here: ['LOC1', 'LOC2', 'LOC3']
 
+status_types = 'STAT1,STAT2,STAT3'  # Can also pass a list here: ['STAT1', 'STAT2', 'STAT3']
+
 response = falcon.GetClusters(cluster_names=clusters,
                               account_ids=accounts,
                               locations=locations,
                               cluster_service="string",
                               limit=integer,
-                              offset=integer
+                              offset=integer,
+                              status=status_types
                               )
 
 print(response)
@@ -1357,13 +1372,16 @@ accounts = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 locations = 'LOC1,LOC2,LOC3'  # Can also pass a list here: ['LOC1', 'LOC2', 'LOC3']
 
+status_types = 'STAT1,STAT2,STAT3'  # Can also pass a list here: ['STAT1', 'STAT2', 'STAT3']
+
 response = falcon.command("GetClusters",
                           cluster_names=clusters,
                           account_ids=accounts,
                           locations=locations,
                           cluster_service="string",
                           limit=integer,
-                          offset=integer
+                          offset=integer,
+                          status=status_types
                           )
 
 print(response)

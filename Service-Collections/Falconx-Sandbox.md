@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/falconx_sandbox)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/falconx_sandbox) posted to the repository.
@@ -14,6 +14,9 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[GetArtifacts](#getartifacts)__</td></tr><tr><td>PEP 8</td><td>[get_artifacts](#getartifacts)</td></tr></table> | Download IOC packs, PCAP files, and other analysis artifacts. |
+| <table><tr><td colspan='2'>__[GetMemoryDumpExtractedStrings](#getmemorydumpextractedstrings)__</td></tr><tr><td>PEP 8</td><td>[get_dump_extracted_strings](#getmemorydumpextractedstrings)</td></tr></table> | Get extracted strings from a memory dump. |
+| <table><tr><td colspan='2'>__[GetMemoryDumpHexDump](#getmemorydumphexdump)__</td></tr><tr><td>PEP 8</td><td>[get_hex_dump](#getmemorydumphexdump)</td></tr></table> | Get the hex view of a memory dump. |
+| <table><tr><td colspan='2'>__[GetMemoryDump](#getmemorydump)__</td></tr><tr><td>PEP 8</td><td>[get_memory_dump](#getmemorydump)</td></tr></table> | Get memory dump content, as a binary. |
 | <table><tr><td colspan='2'>__[GetSummaryReports](#getsummaryreports)__</td></tr><tr><td>PEP 8</td><td>[get_summary_reports](#getsummaryreports)</td></tr></table> | Get a short summary version of a sandbox report. |
 | <table><tr><td colspan='2'>__[GetReports](#getreports)__</td></tr><tr><td>PEP 8</td><td>[get_reports](#getreports)</td></tr></table> | Get a full sandbox report. |
 | <table><tr><td colspan='2'>__[DeleteReport](#deletereport)__</td></tr><tr><td>PEP 8</td><td>[delete_report](#deletereport)</td></tr></table> | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
@@ -104,6 +107,220 @@ response = falcon.command("GetArtifacts", id="string", name="string", headers=HE
 print(response)
 
 ```
+
+### GetMemoryDumpExtractedStrings
+Get extracted strings from a memory dump.
+
+#### PEP8 method name
+*get_dump_extracted_strings*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falconx/entities/memory-dump/extracted-strings/v1` |
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __headers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | header | _string_ | Format used to compress your downloaded file. Currently, you must provide the value `gzip`, the only valid format, as the __Accept-Encoding__ header when using the Uber class. This keyword is not necessary when using the Service Class. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Extracted strings ID. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name given to your downloaded file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_dump_extracted_strings(id="string", name="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.GetMemoryDumpExtractedStrings(id="string", name="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+HEADERS = {
+    "Accept-Encoding": "gzip"
+}
+
+response = falcon.command("GetMemoryDumpExtractedStrings", id="string", name="string", headers=HEADERS)
+print(response)
+
+```
+
+### GetMemoryDumpHexDump
+Get the hex view of a memory dump.
+
+#### PEP8 method name
+*get_hex_dump*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falconx/entities/memory-dump/hex-dump/v1` |
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __headers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | header | _string_ | Format used to compress your downloaded file. Currently, you must provide the value `gzip`, the only valid format, as the __Accept-Encoding__ header when using the Uber class. This keyword is not necessary when using the Service Class. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Hex dump ID. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name given to your downloaded file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_hex_dump(id="string", name="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.GetMemoryDumpHexDump(id="string", name="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+HEADERS = {
+    "Accept-Encoding": "gzip"
+}
+
+response = falcon.command("GetMemoryDumpHexDump", id="string", name="string", headers=HEADERS)
+print(response)
+
+```
+
+### GetMemoryDump
+Get memory dump content, as a binary.
+
+#### PEP8 method name
+*get_memory_dump*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/falconx/entities/memory-dump/v1` |
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __headers__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="240"> | header | _string_ | Format used to compress your downloaded file. Currently, you must provide the value `gzip`, the only valid format, as the __Accept-Encoding__ header when using the Uber class. This keyword is not necessary when using the Service Class. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Memory dump ID. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The name given to your downloaded file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_memory_dump(id="string", name="string")
+print(response)
+
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconXSandbox
+
+# Do not hardcode API credentials!
+falcon = FalconXSandbox(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.GetMemoryDump(id="string", name="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+# Do not hardcode API credentials!
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+HEADERS = {
+    "Accept-Encoding": "gzip"
+}
+
+response = falcon.command("GetMemoryDump", id="string", name="string", headers=HEADERS)
+print(response)
+
+```
+
 
 ### GetSummaryReports
 Get a short summary version of a sandbox report.

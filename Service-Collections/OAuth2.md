@@ -2,7 +2,10 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Using the OAuth2 service collection
-![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-0.8.0-19F?logo=gitbook&logoColor=white)
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -37,6 +40,7 @@ Revoke a previously issued OAuth2 access token before the end of its standard 30
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | formData | _string_ | Full data payload in JSON format containing the OAuth2 access token you want to revoke. |
+| __client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | API client ID for the access token you want to revoke. <BR/><BR/>**Not Required** |
 | __token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="90"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | The OAuth2 access token you want to revoke. |
 
 #### Usage
@@ -51,9 +55,9 @@ falcon = OAuth2(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.revoke(token="string")
-print(response)
+response = falcon.revoke(token="string", client_id="string")
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -66,9 +70,9 @@ falcon = OAuth2(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.oauth2RevokeToken(token="string")
-print(response)
+response = falcon.oauth2RevokeToken(token="string", client_id="string")
 
+print(response)
 ```
 
 ##### Uber class example
@@ -82,12 +86,13 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 PAYLOAD = {
+    "client_id": "string",
     "token": "string"
 }
 
 response = falcon.command("oauth2RevokeToken", data=PAYLOAD)
-print(response)
 
+print(response)
 ```
 
 ### oauth2AccessToken

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.1.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -43,9 +43,13 @@ Get alert aggregates as specified via json in request body.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
 | __date_ranges__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
+| __exclude__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Elements to exclude. |
 | __field__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | The field on which to compute the aggregation. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | [FQL syntax](Falcon-Query-Language) formatted string to use to filter the results. |
+| __from__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Starting position. |
+| __include__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Elements to include. |
 | __interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Time interval for date histogram aggregations. Valid values include:<ul><li>`year`</li><li>`month`</li><li>`week`</li><li>`day`</li><li>`hour`</li><li>`minute`</li></ul> |
+| __max_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Only return buckets if values are less than or equal to the value here. |
 | __min_doc_count__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Only return buckets if values are greater than or equal to the value here. |
 | __missing__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Missing is the value to be used when the aggregation field is missing from the object. In other words, the missing parameter defines how documents that are missing a value should be treated. By default they will be ignored, but it is also possible to treat them as if they had a value. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the aggregate query, as chosen by the user. Used to identify the results returned to you. |
@@ -79,19 +83,23 @@ search_range = {
 }
 
 response = falcon.get_aggregate_alerts(date_ranges=[date_range],
-                                        field="string",
-                                        filter="string",
-                                        interval="string",
-                                        min_doc_count=integer,
-                                        missing="string",
-                                        name="string",
-                                        q="string",
-                                        ranges=[search_range],
-                                        size=integer,
-                                        sort="string",
-                                        time_zone="string",
-                                        type="string"
-                                        )
+                                       exclude="string",
+                                       field="string",
+                                       filter="string",
+                                       from=integer,
+                                       include="string",
+                                       interval="string",
+                                       max_doc_count=integer,
+                                       min_doc_count=integer,
+                                       missing="string",
+                                       name="string",
+                                       q="string",
+                                       ranges=[search_range],
+                                       size=integer,
+                                       sort="string",
+                                       time_zone="string",
+                                       type="string"
+                                       )
 print(response)
 
 ```
@@ -116,9 +124,13 @@ search_range = {
 }
 
 response = falcon.PostAggregateAlertsV1(date_ranges=[date_range],
+                                        exclude="string",
                                         field="string",
                                         filter="string",
+                                        from=integer,
+                                        include="string",
                                         interval="string",
+                                        max_doc_count=integer,
                                         min_doc_count=integer,
                                         missing="string",
                                         name="string",
@@ -143,33 +155,38 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-BODY = [
-    {
-        "date_ranges": [
+BODY = [{
+    "date_ranges": [
         {
             "from": "string",
             "to": "string"
         }
-        ],
-        "field": "string",
-        "filter": "string",
-        "interval": "string",
-        "min_doc_count": integer,
-        "missing": "string",
-        "name": "string",
-        "q": "string",
-        "ranges": [
+    ],
+    "exclude": "string",
+    "field": "string",
+    "filter": "string",
+    "from": integer,
+    "include": "string",
+    "interval": "string",
+    "max_doc_count": integer,
+    "min_doc_count": integer,
+    "missing": "string",
+    "name": "string",
+    "q": "string",
+    "ranges": [
         {
             "From": integer,
             "To": integer
         }
-        ],
-        "size": integer,
-        "sort": "string",
-        "time_zone": "string",
-        "type": "string"
-    }
-]
+    ],
+    "size": integer,
+    "sort": "string",
+    "sub_aggregates": [
+        null
+    ]
+    "time_zone": "string",
+    "type": "string"
+}]
 
 response = falcon.command("PostAggregateAlertsV1", body=BODY)
 print(response)

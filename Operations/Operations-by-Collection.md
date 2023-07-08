@@ -3,27 +3,27 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-51-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-530-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-52-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-544-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.15-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
-| [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
-| [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
-| [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Host Group](#host-group) |
-| [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
-| [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) | [IOCs](#iocs) |
-| [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
-| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) |
-| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) |
-| [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) | [Report Executions](#report-executions) |
-| [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
-| [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) |
-| [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment)  | &nbsp; |
+| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) 
+| [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) 
+| [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) 
+| [FDR](FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) 
+| [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) 
+| [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) 
+| [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) 
+| [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) 
+| [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) 
+| [Quick Scan](#quick-scan) | [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) 
+| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) 
+| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) 
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment)  
 
 
 ## Alerts
@@ -33,7 +33,6 @@
 | <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | retrieves all Alerts given their ids |
 | <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. |
 | <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
-
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -70,9 +69,12 @@
 | <a href='CSPM-Registration#getcspmazureuserscriptsattachment' title='GetCSPMAzureUserScriptsAttachment'>GetCSPMAzureUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <a href='CSPM-Registration#getbehaviordetections' title='GetBehaviorDetections'>GetBehaviorDetections</a> | Get list of detected behaviors |
 | <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | Get list of active misconfigurations |
+| <a href='CSPM-Registration#getconfigurationdetectionentities' title='GetConfigurationDetectionEntities'>GetConfigurationDetectionEntities</a> | Get misconfigurations based on the ID - including custom policy detections in addition to default policy detections. |
+| <a href='CSPM-Registration#getconfigurationdetectionidsv2' title='GetConfigurationDetectionIDsV2'>GetConfigurationDetectionIDsV2</a> | Get list of active misconfiguration ids - including custom policy detections in addition to default policy detections. |
 | <a href='CSPM-Registration#getioaevents' title='GetIOAEvents'>GetIOAEvents</a> | For CSPM IOA events, gets list of IOA events. |
 | <a href='CSPM-Registration#getioausers' title='GetIOAUsers'>GetIOAUsers</a> | For CSPM IOA users, gets list of IOA users. |
 | <a href='CSPM-Registration#getcspmpolicy' title='GetCSPMPolicy'>GetCSPMPolicy</a> | Given a policy ID, returns detailed policy information. |
+| <a href='CSPM-Registration#getcspmpoliciesdetails' title='GetCSPMPoliciesDetails'>GetCSPMPoliciesDetails</a> | Given an array of policy IDs, returns detailed policies information. |
 | <a href='CSPM-Registration#getcspmpolicysettings' title='GetCSPMPolicySettings'>GetCSPMPolicySettings</a> | Returns information about current policy settings. |
 | <a href='CSPM-Registration#updatecspmpolicysettings' title='UpdateCSPMPolicySettings'>UpdateCSPMPolicySettings</a> | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
 | <a href='CSPM-Registration#getcspmscanschedule' title='GetCSPMScanSchedule'>GetCSPMScanSchedule</a> | Returns scan schedule configuration for one or more cloud platforms. |
@@ -114,6 +116,7 @@
 | <a href='D4C-Registration#getd4cawsconsolesetupurls' title='GetD4CAwsConsoleSetupURLs'>GetD4CAwsConsoleSetupURLs</a> | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
 | <a href='D4C-Registration#getd4cawsaccountscriptsattachment' title='GetD4CAWSAccountScriptsAttachment'>GetD4CAWSAccountScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
 | <a href='D4C-Registration#getcspmazureaccount' title='GetCSPMAzureAccount'>GetCSPMAzureAccount</a> | Return information about Azure account registration |
+| <a href='D4C-Registration#getdiscovercloudazuretenantids' title='GetDiscoverCloudAzureTenantIDs'>GetDiscoverCloudAzureTenantIDs</a> | Return available tenant IDs for Discover for Cloud. |
 | <a href='D4C-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <a href='D4C-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='D4C-Registration#getcspmazureuserscriptsattachment' title='GetCSPMAzureUserScriptsAttachment'>GetCSPMAzureUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
@@ -218,6 +221,9 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Falconx-Sandbox#getartifacts' title='GetArtifacts'>GetArtifacts</a> | Download IOC packs, PCAP files, and other analysis artifacts. |
+| <a href='Falconx-Sandbox#getmemorydumpextractedstrings' title='GetMemoryDumpExtractedStrings'>GetMemoryDumpExtractedStrings</a> | Get extracted strings from a memory dump. |
+| <a href='Falconx-Sandbox#getmemorydumphexdump' title='GetMemoryDumpHexDump'>GetMemoryDumpHexDump</a> | Get the hex view of a memory dump. |
+| <a href='Falconx-Sandbox#getmemorydump' title='GetMemoryDump'>GetMemoryDump</a> | Get memory dump content, as a binary. |
 | <a href='Falconx-Sandbox#getsummaryreports' title='GetSummaryReports'>GetSummaryReports</a> | Get a short summary version of a sandbox report. |
 | <a href='Falconx-Sandbox#getreports' title='GetReports'>GetReports</a> | Get a full sandbox report. |
 | <a href='Falconx-Sandbox#deletereport' title='DeleteReport'>DeleteReport</a> | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
@@ -229,6 +235,17 @@
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Falconx-Sandbox#deletesamplev2' title='DeleteSampleV2'>DeleteSampleV2</a> | Removes a sample, including file, meta and submissions from the collection |
 | <a href='Falconx-Sandbox#querysamplev1' title='QuerySampleV1'>QuerySampleV1</a> | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## FDR
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='FDR#fdrschemacombinedeventget' title='fdrschema_combined_event_get'>fdrschema_combined_event_get</a> | Fetches the combined schema. |
+| <a href='FDR#fdrschemaentitieseventget' title='fdrschema_entities_event_get'>fdrschema_entities_event_get</a> | Fetch event schema by ID. |
+| <a href='FDR#fdrschemaquerieseventget' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | Get list of event IDs given a particular query. |
+| <a href='FDR#fdrschemaentitiesfieldget' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | Fetch field schema by ID. |
+| <a href='FDR#fdrschemaqueriesfieldget' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | Get list of field IDs given a particular query. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -561,6 +578,7 @@ This class has been deprecated and will ultimately be dropped. Developers should
 ## ODS (On Demand Scan)
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='ODS-(On-Demand-Scan)#aggregate_query_scan_host_metadata' title='aggregate_query_scan_host_metadata'>aggregate_query_scan_host_metadata</a> | Get aggregates on ODS scan-hosts data. |
 | <a href='ODS-(On-Demand-Scan)#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | Get aggregates on ODS scan data. |
 | <a href='ODS-(On-Demand-Scan)#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | Get aggregates on ODS scheduled-scan data. |
 | <a href='ODS-(On-Demand-Scan)#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | Get malicious files by ids. |

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.14-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -325,9 +325,11 @@ Check if an image matches a policy by specifying repository and tag.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __applicationPackages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of application packages for the image. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __osversion__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Operating system version for the image to be read. |
 | __packages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of packages to review. |
+
 
 #### Usage
 
@@ -341,6 +343,23 @@ falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
+app_packages = [
+    {
+      "libraries": [
+        {
+          "Hash": "string",
+          "LayerHash": "string",
+          "LayerIndex": integer,
+          "License": "string",
+          "Name": "string",
+          "Path": "string",
+          "Version": "string"
+        }
+      ],
+      "type": "string"
+    }
+]
+
 package_list = [
     {
         "LayerHash": "string",
@@ -356,7 +375,10 @@ package_list = [
     }
 ]
 
-response = falcon.read_image_vulnerabilities(osversion="string", packages=package_list)
+response = falcon.read_image_vulnerabilities(osversion="string",
+                                             packages=package_list,
+                                             applicationPackages=app_packages
+                                             )
 
 print(response)
 ```
@@ -370,6 +392,22 @@ from falconpy import FalconContainer
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
+app_packages = [
+    {
+      "libraries": [
+        {
+          "Hash": "string",
+          "LayerHash": "string",
+          "LayerIndex": integer,
+          "License": "string",
+          "Name": "string",
+          "Path": "string",
+          "Version": "string"
+        }
+      ],
+      "type": "string"
+    }
+]
 
 package_list = [
     {
@@ -386,7 +424,10 @@ package_list = [
     }
 ]
 
-response = falcon.ReadImageVulnerabilities(osversion="string", packages=package_list)
+response = falcon.ReadImageVulnerabilities(osversion="string",
+                                           packages=package_list,
+                                           applicationPackages=app_packages
+                                           )
 
 print(response)
 ```
@@ -402,6 +443,22 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 BODY = {
+    "applicationPackages": [
+        {
+        "libraries": [
+            {
+            "Hash": "string",
+            "LayerHash": "string",
+            "LayerIndex": integer,
+            "License": "string",
+            "Name": "string",
+            "Path": "string",
+            "Version": "string"
+            }
+        ],
+        "type": "string"
+        }
+    ]
     "osversion": "string",
     "packages": [
         {
