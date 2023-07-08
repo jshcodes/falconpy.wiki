@@ -147,11 +147,11 @@
 | <a href='Sample-Uploads#extractioncreatev1' title='ExtractionCreateV1'>ExtractionCreateV1</a> | [Sample Uploads](Sample-Uploads) | Extracts files from an uploaded archive and copies them to internal storage making it available for content analysis. |
 | <a href='Sample-Uploads#extractiongetv1' title='ExtractionGetV1'>ExtractionGetV1</a> | [Sample Uploads](Sample-Uploads) | Retrieves the files extraction operation statuses. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
 | <a href='Sample-Uploads#extractionlistv1' title='ExtractionListV1'>ExtractionListV1</a> | [Sample Uploads](Sample-Uploads) | Retrieves the files extractions in chunks. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
-| <a href='FDR#fdrschemacombinedeventget' title='fdrschema_combined_event_get'>fdrschema_combined_event_get</a> | [FDR](FDR) | Fetches the combined schema. |
-| <a href='FDR#fdrschemaentitieseventget' title='fdrschema_entities_event_get'>fdrschema_entities_event_get</a> | [FDR](FDR) | Fetch event schema by ID. |
-| <a href='FDR#fdrschemaquerieseventget' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | [FDR](FDR) | Get list of event IDs given a particular query. |
-| <a href='FDR#fdrschemaentitiesfieldget' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | [FDR](FDR) | Fetch field schema by ID. |
-| <a href='FDR#fdrschemaqueriesfieldget' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | [FDR](FDR) | Get list of field IDs given a particular query. |
+| <a href='FDR#fdrschema_combined_event_get' title='fdrschema_combined_event_get'>fdrschema_combined_event_get</a> | [FDR](FDR) | Fetches the combined schema. |
+| <a href='FDR#fdrschema_entities_event_get' title='fdrschema_entities_event_get'>fdrschema_entities_event_get</a> | [FDR](FDR) | Fetch event schema by ID. |
+| <a href='FDR#fdrschema_queries_event_get' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | [FDR](FDR) | Get list of event IDs given a particular query. |
+| <a href='FDR#fdrschema_entities_field_get' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | [FDR](FDR) | Fetch field schema by ID. |
+| <a href='FDR#fdrschema_queries_field_get' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | [FDR](FDR) | Get list of field IDs given a particular query. |
 | <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | [Discover](Discover) | Get details on accounts by providing one or more IDs. |
 | <a href='Discover#get_applications' title='get_applications'>get_applications</a> | [Discover](Discover) | Get details on applications by providing one or more IDs. |
 | <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | [Firewall Management](Firewall-Management) | Get events entities by ID and optionally version |

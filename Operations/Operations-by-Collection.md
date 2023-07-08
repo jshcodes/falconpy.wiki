@@ -241,11 +241,11 @@
 ## FDR
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='FDR#fdrschemacombinedeventget' title='fdrschema_combined_event_get'>fdrschema_combined_event_get</a> | Fetches the combined schema. |
-| <a href='FDR#fdrschemaentitieseventget' title='fdrschema_entities_event_get'>fdrschema_entities_event_get</a> | Fetch event schema by ID. |
-| <a href='FDR#fdrschemaquerieseventget' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | Get list of event IDs given a particular query. |
-| <a href='FDR#fdrschemaentitiesfieldget' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | Fetch field schema by ID. |
-| <a href='FDR#fdrschemaqueriesfieldget' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | Get list of field IDs given a particular query. |
+| <a href='FDR#fdrschema_combined_event_get' title='fdrschema_combined_event_get'>fdrschema_combined_event_get</a> | Fetches the combined schema. |
+| <a href='FDR#fdrschema_entities_event_get' title='fdrschema_entities_event_get'>fdrschema_entities_event_get</a> | Fetch event schema by ID. |
+| <a href='FDR#fdrschema_queries_event_get' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | Get list of event IDs given a particular query. |
+| <a href='FDR#fdrschema_entities_field_get' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | Fetch field schema by ID. |
+| <a href='FDR#fdrschema_queries_field_get' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | Get list of field IDs given a particular query. |
 
 > Back to [Table of Contents](#table-of-contents)
 
