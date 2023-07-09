@@ -15,17 +15,17 @@
 | <table><tr><td colspan='2'>__[DeleteD4CAwsAccount](#deleted4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[delete_aws_account](#deleted4cawsaccount)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
 | <table><tr><td colspan='2'>__[GetD4CAwsConsoleSetupURLs](#getd4cawsconsolesetupurls)__</td></tr><tr><td>PEP8</td><td>[get_aws_console_setup](#getd4cawsconsolesetupurls)</td></tr></table> | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
 | <table><tr><td colspan='2'>__[GetD4CAWSAccountScriptsAttachment](#getd4cawsaccountscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_aws_account_scripts](#getd4cawsaccountscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
-| <table><tr><td colspan='2'>__[GetCSPMAzureAccount](#getcspmazureaccount)__</td></tr><tr><td>PEP 8</td><td>[get_azure_account](#getcspmazureaccount)</td></tr></table> | Return information about Azure account registration |
-| <table><tr><td colspan='2'>__[CreateCSPMAzureAccount](#createcspmazureaccount)__</td></tr><tr><td>PEP 8</td><td>[create_azure_account](#createcspmazureaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
-| <table><tr><td colspan='2'>__[UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatecspmazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| <table><tr><td colspan='2'>__[GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
-| <table><tr><td colspan='2'>__[GetCSPMAzureUserScripts](#getcspmazureuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts](#getcspmazureuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
-| <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
-| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureAccount](#getdiscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[get_azure_account](#getdiscovercloudazureaccount)</td></tr></table> | Return information about Azure account registration |
+| <table><tr><td colspan='2'>__[CreateDiscoverCloudAzureAccount](#creatediscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[create_azure_account](#creatediscovercloudazureaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[UpdateDiscoverCloudAzureAccountClientID](#updatediscovercloudazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatediscovercloudazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureUserScriptsAttachment](#getdiscovercloudazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getdiscovercloudazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureUserScripts](#getdiscovercloudazureuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts](#getdiscovercloudazureuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudCGPAccount](#getdiscovercloudcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getdiscovercloudcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
+| <table><tr><td colspan='2'>__[CreateDiscoverCloudGCPAccount](#creatediscovercloudgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#creatediscovercloudgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <table><tr><td colspan='2'>__[DiscoverCloudAzureDownloadCertificate](#discovercloudazuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#discovercloudazuredownloadcertificate)</td></tr></table> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudAzureTenantIDs](#getdiscovercloudazuretenantids)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_ids](#getdiscovercloudazuretenantids)</td></tr></table> | Return all available Azure tenant IDs. |
-| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <table><tr><td colspan='2'>__[GetCSPMGCPUserScripts](#getcspmgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getcspmgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScriptsAttachment](#getdiscovercloudgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getdiscovercloudgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScripts](#getdiscovercloudgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getdiscovercloudgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 | <table><tr><td colspan='2'>__[GetHorizonD4CScripts](#gethorizond4cscripts)__</td></tr><tr><td>PEP8</td><td>[get_aws_horizon_scripts](#gethorizond4cscripts)</td></tr></table> | Returns static install scripts for Horizon. |
 
 #### Passing credentials
@@ -460,11 +460,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMAzureAccount
+<a name="GetCSPMAzureAccount"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudAzureAccount
 Return information about Azure account registration
 
 #### PEP8 method name
 *get_azure_account*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMAzureAccount`
 
 #### Endpoint
 | Method | Route |
@@ -527,13 +536,13 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
-response = falcon.GetCSPMAzureAccount(scan_type="string",
-                                      ids=id_list,
-                                      tenant_ids=tenants,
-                                      status="string",
-                                      limit=integer,
-                                      offset=integer
-                                      )
+response = falcon.GetDiscoverCloudAzureAccount(scan_type="string",
+                                               ids=id_list,
+                                               tenant_ids=tenants,
+                                               status="string",
+                                               limit=integer,
+                                               offset=integer
+                                               )
 
 print(response)
 ```
@@ -552,7 +561,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
-response = falcon.command("GetCSPMAzureAccount",
+response = falcon.command("GetDiscoverCloudAzureAccount",
                           scan_type="string",
                           ids=id_list,
                           tenant_ids=tenants,
@@ -566,11 +575,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### CreateCSPMAzureAccount
+<a name="CreateCSPMAzureAccount"><!-- Legacy OpID Redirect-->
+
+### CreateDiscoverCloudAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
 #### PEP8 method name
 *create_azure_account*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `CreateCSPMAzureAccount`
 
 #### Endpoint
 | Method | Route |
@@ -625,13 +643,13 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.CreateCSPMAzureAccount(account_type="string",
-                                         client_id="string",
-                                         default_subscription=boolean,
-                                         subscription_id="string",
-                                         tenant_id="string",
-                                         years_valid=integer
-                                         )
+response = falcon.CreateDiscoverCloudAzureAccount(account_type="string",
+                                                  client_id="string",
+                                                  default_subscription=boolean,
+                                                  subscription_id="string",
+                                                  tenant_id="string",
+                                                  years_valid=integer
+                                                  )
 
 print(response)
 ```
@@ -659,14 +677,16 @@ BODY = {
     ]
 }
 
-response = falcon.command("CreateCSPMAzureAccount", body=BODY)
+response = falcon.command("CreateDiscoverCloudAzureAccount", body=BODY)
 
 print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
 
-### UpdateCSPMAzureAccountClientID
+<a name="UpdateCSPMAzureAccountClientID"><!-- Legacy OpID Redirect -->
+
+### UpdateDiscoverCloudAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
 #### PEP8 method name
@@ -719,10 +739,10 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.UpdateCSPMAzureAccountClientID(id="string",
-                                                 object_id="string",
-                                                 tenant_id="string"
-                                                 )
+response = falcon.UpdateDiscoverCloudAzureAccountClientID(id="string",
+                                                          object_id="string",
+                                                          tenant_id="string"
+                                                          )
 
 print(response)
 ```
@@ -737,7 +757,7 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("UpdateCSPMAzureAccountClientID",
+response = falcon.command("UpdateDiscoverCloudAzureAccountClientID",
                           id="string",
                           object_id="string",
                           tenant_id="string"
@@ -748,11 +768,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMAzureUserScriptsAttachment
+<a name="GetCSPMAzureUserScriptsAttachment"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
 
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMAzureUserScriptsAttachment`
 
 #### Endpoint
 | Method | Route |
@@ -809,10 +838,10 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
-response = falcon.GetCSPMAzureUserScriptsAttachment(subscription_ids=subscriptions,
-                                                    tenant_id=tenants,
-                                                    template="string"
-                                                    )
+response = falcon.GetDiscoverCloudAzureUserScriptsAttachment(subscription_ids=subscriptions,
+                                                             tenant_id=tenants,
+                                                             template="string"
+                                                             )
 
 print(response)
 ```
@@ -831,7 +860,7 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
-response = falcon.command("GetCSPMAzureUserScriptsAttachment",
+response = falcon.command("GetDiscoverCloudAzureUserScriptsAttachment",
                           subscription_ids=subscriptions,
                           tenant_id=tenants,
                           template="string"
@@ -842,11 +871,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMAzureUserScripts
+<a name="GetCSPMAzureUserScripts"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
 
 #### PEP8 method name
 *get_azure_user_scripts*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMAzureUserScripts`
 
 #### Endpoint
 | Method | Route |
@@ -887,7 +925,7 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.GetCSPMAzureUserScripts()
+response = falcon.GetDiscoverCloudAzureUserScripts()
 
 print(response)
 ```
@@ -902,18 +940,27 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("GetCSPMAzureUserScripts")
+response = falcon.command("GetDiscoverCloudAzureUserScripts")
 
 print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMCGPAccount
+<a name="GetCSPMCGPAccount"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudCGPAccount
 Returns information about the current status of an GCP account.
 
 #### PEP8 method name
 *get_gcp_account*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMCGPAccount`
 
 #### Endpoint
 | Method | Route |
@@ -974,14 +1021,14 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetCSPMCGPAccount(ids=id_list,
-                                    limit=integer,
-                                    scan_type="string",
-                                    offset=integer,
-                                    parent_type="string",
-                                    sort="string",
-                                    status="string"
-                                    )
+response = falcon.GetDiscoverCloudCGPAccount(ids=id_list,
+                                             limit=integer,
+                                             scan_type="string",
+                                             offset=integer,
+                                             parent_type="string",
+                                             sort="string",
+                                             status="string"
+                                             )
 
 print(response)
 ```
@@ -998,7 +1045,7 @@ falcon = APIHarness(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetCSPMCGPAccount",
+response = falcon.command("GetDiscoverCloudCGPAccount",
                           ids=id_list,
                           limit=integer,
                           scan_type="string",
@@ -1013,11 +1060,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### CreateCSPMGCPAccount
+<a name="CreateCSPMGCPAccount"><!-- Legacy OpID Redirect -->
+
+### CreateDiscoverCloudGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
 
 #### PEP8 method name
 *create_gcp_account*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `CreateCSPMGCPAccount`
 
 #### Endpoint
 | Method | Route |
@@ -1063,7 +1119,7 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.CreateCSPMGCPAccount(parent_id="string", parent_type="string")
+response = falcon.CreateDiscoverCloudGCPAccount(parent_id="string", parent_type="string")
 
 print(response)
 ```
@@ -1087,7 +1143,7 @@ BODY = {
     ]
 }
 
-response = falcon.command("CreateCSPMGCPAccount", body=BODY)
+response = falcon.command("CreateDiscoverCloudGCPAccount", body=BODY)
 
 print(response)
 ```
@@ -1242,11 +1298,20 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMGCPUserScriptsAttachment
+<a name="GetCSPMGCPUserScriptsAttachment"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
 #### PEP8 method name
 *get_gcp_user_scripts_attachment*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMGCPUserScriptsAttachment`
 
 #### Endpoint
 | Method | Route |
@@ -1286,7 +1351,7 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.GetCSPMGCPUserScriptsAttachment()
+response = falcon.GetDiscoverCloudGCPUserScriptsAttachment()
 
 print(response)
 ```
@@ -1301,18 +1366,27 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("GetCSPMGCPUserScriptsAttachment")
+response = falcon.command("GetDiscoverCloudCPUserScriptsAttachment")
 
 print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCSPMGCPUserScripts
+<a name="GetCSPMGCPUserScripts"><!-- Legacy OpID Redirect -->
+
+### GetDiscoverCloudGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment.
 
 #### PEP8 method name
 *get_gcp_user_scripts*
+
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `GetCSPMGCPUserScripts`
 
 #### Endpoint
 | Method | Route |
@@ -1355,7 +1429,7 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.GetCSPMGCPUserScripts(parent_type="string")
+response = falcon.GetDiscoverCloudGCPUserScripts(parent_type="string")
 
 print(response)
 ```
@@ -1370,7 +1444,7 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("GetCSPMGCPUserScripts", parent_type="string")
+response = falcon.command("GetDiscoverCloudGCPUserScripts", parent_type="string")
 
 print(response)
 ```
