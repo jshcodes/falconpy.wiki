@@ -105,7 +105,10 @@ Get the Zero Trust Assessment audit report for one customer ID (CID).
 *get_audit*
 
 #### Deprecated ID
-This operation ID has recently been changed. Deprecated IDs and method names are still supported via aliases. Developers should consider moving code to leverage new IDs and method names.
+This operation ID has recently been changed. 
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID and method name when possible.
+
 - Legacy Operation ID: `getComplianceV1`
 - Legacy PEP8 method name: `get_compliance`
 
