@@ -97,6 +97,7 @@ print(response)
 ```
 
 <a name="getComplianceV1"><!-- Legacy OpID Redirect -->
+<a name="getcompliancev1"><!-- Legacy OpID Redirect -->
 
 ### getAuditV1
 Get the Zero Trust Assessment audit report for one customer ID (CID).

@@ -461,6 +461,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMAzureAccount"><!-- Legacy OpID Redirect -->
+<a name="getcspmazureaccount"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudAzureAccount
 Return information about Azure account registration
@@ -576,6 +577,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="CreateCSPMAzureAccount"><!-- Legacy OpID Redirect-->
+<a name="createcspmazureaccount"><!-- Legacy OpID Redirect-->
 
 ### CreateDiscoverCloudAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
@@ -685,6 +687,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="UpdateCSPMAzureAccountClientID"><!-- Legacy OpID Redirect -->
+<a name="updatecspmazureaccountclientid"><!-- Legacy OpID Redirect -->
 
 ### UpdateDiscoverCloudAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
@@ -776,6 +779,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMAzureUserScriptsAttachment"><!-- Legacy OpID Redirect -->
+<a name="getcspmazureuserscriptsattachment"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
@@ -879,6 +883,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMAzureUserScripts"><!-- Legacy OpID Redirect -->
+<a name="getcspmazureuserscripts"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudAzureUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment
@@ -955,6 +960,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMCGPAccount"><!-- Legacy OpID Redirect -->
+<a name="getcspmcgpaccount"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudCGPAccount
 Returns information about the current status of an GCP account.
@@ -1068,6 +1074,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="CreateCSPMGCPAccount"><!-- Legacy OpID Redirect -->
+<a name="createcspmgcpaccount"><!-- Legacy OpID Redirect -->
 
 ### CreateDiscoverCloudGCPAccount
 Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access.
@@ -1306,6 +1313,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMGCPUserScriptsAttachment"><!-- Legacy OpID Redirect -->
+<a name="getcspmgcpuserscriptsattachment"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
@@ -1381,6 +1389,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 <a name="GetCSPMGCPUserScripts"><!-- Legacy OpID Redirect -->
+<a name="getcspmgcpuserscripts"><!-- Legacy OpID Redirect -->
 
 ### GetDiscoverCloudGCPUserScripts
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment.
