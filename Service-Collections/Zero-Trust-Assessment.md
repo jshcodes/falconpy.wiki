@@ -105,8 +105,9 @@ Get the Zero Trust Assessment audit report for one customer ID (CID).
 *get_audit*
 
 #### Also know as
-Operation ID: *getComplianceV1*
-PEP8: *get_compliance*
+This operation is known by multiple operation IDs and can be access using either.
+- Operation ID: `getComplianceV1`
+- PEP8: `get_compliance`
 
 #### Endpoint
 | Method | Route |
