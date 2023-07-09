@@ -104,10 +104,10 @@ Get the Zero Trust Assessment audit report for one customer ID (CID).
 #### PEP8 method name
 *get_audit*
 
-#### Also know as
-This operation is known by multiple operation IDs and can be access using either.
-- Operation ID: `getComplianceV1`
-- PEP8: `get_compliance`
+#### Deprecated ID
+This operation ID has recently been changed. Deprecated IDs and method names are still supported via aliases. Developers should consider moving code to leverage new IDs and method names.
+- Legacy Operation ID: `getComplianceV1`
+- Legacy PEP8 method name: `get_compliance`
 
 #### Endpoint
 | Method | Route |
