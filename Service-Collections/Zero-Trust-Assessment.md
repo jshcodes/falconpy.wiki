@@ -99,10 +99,14 @@ print(response)
 <a name="getComplianceV1"><!-- Legacy OpID Redirect -->
 
 ### getAuditV1
-Get the Zero Trust Assessment compliance report for one customer ID (CID).
+Get the Zero Trust Assessment audit report for one customer ID (CID).
 
 #### PEP8 method name
-*get_compliance*
+*get_audit*
+
+#### Also know as
+Operation ID: *getComplianceV1*
+PEP8: *get_compliance*
 
 #### Endpoint
 | Method | Route |
