@@ -96,7 +96,9 @@ print(response)
 
 ```
 
-### getComplianceV1
+<a name="getComplianceV1"><!-- Legacy OpID Redirect -->
+
+### getAuditV1
 Get the Zero Trust Assessment compliance report for one customer ID (CID).
 
 #### PEP8 method name
