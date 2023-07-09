@@ -604,6 +604,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | status | String | ![No](https://img.shields.io/badge/-No-red) | Containment Status of the machine. "Normal" denotes good operations; other values might mean reduced functionality or support.<BR/><BR/>Possible values:<ul><li>_`normal`_</li><li>_`containment_pending`_</li><li>_`contained`_</li><li>_`lift_containment_pending`_</li></ul> |
 | system_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Name of system manufacturer<BR/><BR/>Ex: _`VMware, Inc.`_ |
 | system_product_name | String | ![No](https://img.shields.io/badge/-No-red) | Name of system product<BR/><BR/>Ex: _`VMware Virtual Platform`_ |
+| tags | String | ![No](https://img.shields.io/badge/-No-red) | Falcon grouping tags |
 
 #### Usage
 
@@ -730,6 +731,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | status | String | ![No](https://img.shields.io/badge/-No-red) | Containment Status of the machine. "Normal" denotes good operations; other values might mean reduced functionality or support.<BR/><BR/>Possible values:<ul><li>_`normal`_</li><li>_`containment_pending`_</li><li>_`contained`_</li><li>_`lift_containment_pending`_</li></ul> |
 | system_manufacturer | String | ![No](https://img.shields.io/badge/-No-red) | Name of system manufacturer<BR/><BR/>Ex: _`VMware, Inc.`_ |
 | system_product_name | String | ![No](https://img.shields.io/badge/-No-red) | Name of system product<BR/><BR/>Ex: _`VMware Virtual Platform`_ |
+| tags | String | ![No](https://img.shields.io/badge/-No-red) | Falcon grouping tags |
 
 #### Usage
 
