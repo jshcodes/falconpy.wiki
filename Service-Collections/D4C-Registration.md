@@ -692,6 +692,13 @@ Update an Azure service account in our system by with the user-created client_id
 #### PEP8 method name
 *update_azure_account_client_id*
 
+#### Deprecated ID
+This operation ID has recently been changed. The PEP8 method name remains unaffected by this update.
+
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID for this operation whenever possible.
+
+- Legacy Operation ID: `UpdateCSPMAzureAccountClientID`
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
