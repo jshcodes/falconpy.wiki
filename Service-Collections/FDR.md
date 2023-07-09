@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[fdrschema_combined_event_get](#fdrschema_combined_event_get)__</td></tr><tr><td>PEP 8</td><td>[get_event_combined](#fdrschemacombinedeventget)</td></tr></table> | Fetches the combined schema. |
-| <table><tr><td colspan='2'>__[fdrschema_entities_event_get](#fdrschema_entities_event_get)__</td></tr><tr><td>PEP 8</td><td>[get_event_entities](#fdrschemaentitieseventget)</td></tr></table> | Fetch event schema by ID. |
+| <table><tr><td colspan='2'>__[fdrschema_combined_event_get](#fdrschema_combined_event_get)__</td></tr><tr><td>PEP 8</td><td>[get_event_combined](#fdrschema_combined_event_get)</td></tr></table> | Fetches the combined schema. |
+| <table><tr><td colspan='2'>__[fdrschema_entities_event_get](#fdrschema_entities_event_get)__</td></tr><tr><td>PEP 8</td><td>[get_event_entities](#fdrschema_entities_event_get)</td></tr></table> | Fetch event schema by ID. |
 | <table><tr><td colspan='2'>__[fdrschema_queries_event_get](#fdrschema_queries_event_get)__</td></tr><tr><td>PEP 8</td><td>[query_event_entities](#fdrschema_queries_event_get)</td></tr></table> | Get list of event IDs given a particular query. |
 | <table><tr><td colspan='2'>__[fdrschema_entities_field_get](#fdrschema_entities_field_get)__</td></tr><tr><td>PEP 8</td><td>[get_field_entities](#fdrschema_entities_field_get)</td></tr></table> | Fetch field schema by ID. |
 | <table><tr><td colspan='2'>__[fdrschema_queries_field_get](#fdrschema_queries_field_get)__</td></tr><tr><td>PEP 8</td><td>[query_field_entities](#fdrschema_queries_field_get)</td></tr></table> | Get list of field IDs given a particular query. |
