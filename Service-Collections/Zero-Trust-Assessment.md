@@ -107,7 +107,7 @@ Get the Zero Trust Assessment audit report for one customer ID (CID).
 #### Deprecated ID
 This operation ID has recently been changed. 
 
-> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID and method name when possible.
+> FalconPy supports deprecated IDs and method names via aliases. Developers should consider moving code to leverage the updated ID and method name whenever possible.
 
 - Legacy Operation ID: `getComplianceV1`
 - Legacy PEP8 method name: `get_compliance`
@@ -136,7 +136,7 @@ falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.get_compliance()
+response = falcon.get_audit()
 print(response)
 
 ```
@@ -151,7 +151,7 @@ falcon = ZeroTrustAssessment(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.getComplianceV1()
+response = falcon.getAuditV1()
 print(response)
 
 ```
@@ -166,7 +166,7 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
 
-response = falcon.command("getComplianceV1")
+response = falcon.command("getAuditV1")
 print(response)
 
 ```
