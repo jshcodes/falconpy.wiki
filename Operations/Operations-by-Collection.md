@@ -889,7 +889,7 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Zero-Trust-Assessment#getassessmentv1' title='getAssessmentV1'>getAssessmentV1</a> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
-| <a href='Zero-Trust-Assessment#getcompliancev1' title='getComplianceV1'>getComplianceV1</a> | Get the Zero Trust Assessment compliance report for one customer ID (CID). |
+| <a href='Zero-Trust-Assessment#getauditv1' title='getAuditV1'>getAuditV1</a> | Get the Zero Trust Assessment audit report for one customer ID (CID). |
 | <a href='Zero-Trust-Assessment#getassessmentsbyscorev1' title='getAssessmentsByScoreV1'>getAssessmentsByScoreV1</a> | Get Zero Trust Assessment data for one or more hosts by providing a customer ID (CID) and a range of scores. |
 
 
