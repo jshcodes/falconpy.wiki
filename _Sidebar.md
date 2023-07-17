@@ -7,6 +7,7 @@
     + [Authenticating](Authenticating-to-the-API)
     + [Environment Configuration](Environment-Configuration)
     + [Falcon Query Language](Falcon-Query-Language)
+    + [Logging](Logging)
     + [Payload Handling](Payload-Handling)
     + [Response Handling](Response-Handling)
     + [Using Service Classes](Basic-Service-Class-usage)
