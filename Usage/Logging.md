@@ -56,7 +56,7 @@ from falconpy import Hosts
 logging.basicConfig(level=logging.DEBUG)
 # Create an instance of the Hosts Service Class, activating debugging when doing so.
 hosts = Hosts(client_id=CLIENT_ID,
-              client_secret=CLIENT_SECRET
+              client_secret=CLIENT_SECRET,
               debug=True
               )
 
@@ -96,7 +96,7 @@ logging.basicConfig(level=logging.DEBUG)
 # Create an instance of the Hosts Service Class, activating
 # debugging and disabling log sanitization when doing so.
 hosts = Hosts(client_id=CLIENT_ID,
-              client_secret=CLIENT_SECRET
+              client_secret=CLIENT_SECRET,
               debug=True,
               sanitize_log=False
               )
