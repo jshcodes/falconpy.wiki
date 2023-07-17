@@ -35,7 +35,7 @@ The following values are redacted from debug logs by default:
 
 Debug log sanitization can be disabled by setting the `sanitize_log` keyword to **`False`**.
 
-> :warning: PLEASE NOTE :warning:
+> :warning: __WARNING__ :warning:
 >
 > Disabling log sanitization will result in the values mentioned above being shown to the console or in the created log file and should not be used in production environments.
 
@@ -43,7 +43,7 @@ Debug log sanitization can be disabled by setting the `sanitize_log` keyword to 
 The following examples demonstrate leveraging debug logging while querying the Hosts service collection.
 
 #### Passing credentials
-> **WARNING**
+> :warning: **WARNING** :warning:
 >
 > `client_id`, `client_secret` and `member_cid` are keyword arguments that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
