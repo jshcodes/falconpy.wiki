@@ -35,7 +35,9 @@ The following values are redacted from debug logs by default:
 
 Debug log sanitization can be disabled by setting the `sanitize_log` keyword to **`False`**.
 
-> :warning: Disabling log sanitization will result in the values mentioned above being shown to the console or in the created log file and should not be used in production environments. :warning:
+> :warning: PLEASE NOTE :warning:
+>
+> Disabling log sanitization will result in the values mentioned above being shown to the console or in the created log file and should not be used in production environments.
 
 ## Basic usage examples
 The following examples demonstrate leveraging debug logging while querying the Hosts service collection.
