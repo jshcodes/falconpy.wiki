@@ -6,6 +6,7 @@
 * __Using FalconPy__
     + [Authenticating](Authenticating-to-the-API)
     + [Environment Configuration](Environment-Configuration)
+    + [Extensibility](Extensibility)
     + [Falcon Query Language](Falcon-Query-Language)
     + [Logging](Logging)
     + [Payload Handling](Payload-Handling)
