@@ -62,7 +62,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `log` | The logger object used for this object. | ![No](https://img.shields.io/badge/-No-red) |
 | `log_facility` | The attached debug logging facility for this object. | ![No](https://img.shields.io/badge/-No-red) |
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `pythonic` | A boolean flag indicating if results returned from the API should be provided as JSON dictionary or a pythonic object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `pythonic` | A boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `refreshable` | A boolean flag indicating if the current bearer token can be automatically refreshed. | ![No](https://img.shields.io/badge/-No-red) |
 | `sanitize_log` | A boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. | ![Yes](https://img.shields.io/badge/-Yes-green) |
@@ -121,7 +121,7 @@ This class contains the default object constructor, as well as the properties an
 | `log` | The logger object used for this object. | ![No](https://img.shields.io/badge/-No-red) |
 | `log_facility` | The attached debug logging facility for this object. | ![No](https://img.shields.io/badge/-No-red) |
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `pythonic` | A boolean flag indicating if results returned from the API should be provided as JSON dictionary or a pythonic object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `pythonic` | A boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `refreshable` | A boolean flag indicating if the current bearer token can be automatically refreshed. | ![No](https://img.shields.io/badge/-No-red) |
 | `sanitize_log` | A boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. | ![Yes](https://img.shields.io/badge/-Yes-green) |
@@ -204,7 +204,7 @@ All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceCla
 | `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached `auth_object`. When not specificially set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `pythonic` | Boolean flag indicating if results returned from the API should be provided as JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
+| `pythonic` | Boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
 
 [Back to top](#extensibility)
 
