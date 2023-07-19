@@ -72,7 +72,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `user_agent` | The User-Agent string that is send as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 
 ## APIRequest
 A generic data class comprised of several data sub-classes containing all of the details for the API request to be performed.
@@ -122,7 +122,7 @@ This class contains the default object constructor, as well as the properties an
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `user_agent` | The User-Agent string that is send as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 
 
 ## LogFacility
