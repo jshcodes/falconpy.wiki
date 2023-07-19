@@ -26,9 +26,9 @@ FalconPy leverages several class types to provide developer functionality.
 
 | Type | Purpose |
 | :-- | :-- |
-| Data Class | Generic class abstraction layer that represents a discrete type or block of data. |
+| Data Class | Generic class abstraction layer used to represent a discrete type or segment of data. |
 | Interface Class | Generic class abstraction layer used to provide base functionality to all derivative clases that leverage it. |
-| Derivative Class | Class that extends the functionality provided by an interface class to provide a solution for directly interacting with CrowdStrike APIs. |
+| Derivative Class | Class that extends the functionality provided by an interface class to deliver a solution for directly interacting with CrowdStrike APIs. |
 
 
 ## APIHarness
