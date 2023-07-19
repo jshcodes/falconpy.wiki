@@ -44,7 +44,6 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `login` | Leverages a private method to perform a request for a bearer token and updates the authentication objects current state. |
 | `logout` | Leverages a private method to revoke the current API bearer token and updates the objects current state. |
 | `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
-|
 
 #### Properties
 | Name | Purpose | Mutable? |
