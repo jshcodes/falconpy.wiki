@@ -72,6 +72,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `token_expired` | A boolean flag indicating if the current bearer token is expired. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_expiration` | The remaining time, in seconds, the current bearer token is considered valid. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
