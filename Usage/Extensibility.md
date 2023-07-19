@@ -178,7 +178,7 @@ A generic interface class that abstracts functionality leveraged by all derivati
 
 This class extends the `BaseServiceClass` object, which is not intended for extensible usage outside of this scenario.
 
-All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceClass` object to inherit common functionality.
+All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), extend the `ServiceClass` object to inherit common functionality.
 
 #### Attributes
 | Name | Purpose |
