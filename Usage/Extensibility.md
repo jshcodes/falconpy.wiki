@@ -9,32 +9,37 @@
 
 FalconPy has been designed to be fully extensible, allowing developers to customize or enhance its functionality as required.
 
-> Many of the features discussed on this page were released in the `1.3.0` version of FalconPy.
+> This page exists to provide documentation for developers wanting to extend native FalconPy functionality.
+> When the goal is to interact with CrowdStrike APIs in a standardized fashion, existing functionality provided by [Service Classes](Basic-Service-Class-usage) or the [Uber Class](Basic-Uber-Class-usage) should suffice for most scenarios.
+>
+> Many of the features discussed on this page were released in the `1.3.0` version of FalconPy and are not supported in prior versions.
 > Whenever possible, developers should upgrade to the [most recent stable release](https://github.com/CrowdStrike/falconpy/releases) in order to access the latest functionality.
 
-[![APIHarness](https://img.shields.io/badge/-APIHarness-maroon?style=for-the-badge)](#apiharness)
 [![FalconInterface](https://img.shields.io/badge/-FalconInterface-maroon?style=for-the-badge)](#falconinterface)
-[![ServiceClass](https://img.shields.io/badge/-ServiceClass-brown?style=for-the-badge)](#serviceclass)
-
+[![APIHarness](https://img.shields.io/badge/-APIHarness-brown?style=for-the-badge)](#apiharness)
+[![ServiceClass](https://img.shields.io/badge/-ServiceClass-maroon?style=for-the-badge)](#serviceclass)
 [![APIRequest](https://img.shields.io/badge/-APIRequest-brown?style=for-the-badge)](#apirequest)
-[![LogFacility](https://img.shields.io/badge/-LogFacility-brown?style=for-the-badge)](#logfacility)
 [![Result](https://img.shields.io/badge/-Result-maroon?style=for-the-badge)](#result)
-[![SDKError](https://img.shields.io/badge/-SDKError-brown?style=for-the-badge)](#sdkerror)
-[![SDKWarning](https://img.shields.io/badge/-SDKWarning-maroon?style=for-the-badge)](#sdkwarning)
+[![LogFacility](https://img.shields.io/badge/-LogFacility-brown?style=for-the-badge)](#logfacility)
+[![SDKError](https://img.shields.io/badge/-SDKError-maroon?style=for-the-badge)](#sdkerror)
+[![SDKWarning](https://img.shields.io/badge/-SDKWarning-brown?style=for-the-badge)](#sdkwarning)
 
+## Class types
 FalconPy leverages several class types to provide developer functionality.
 
 | Type | Purpose |
 | :-- | :-- |
-| Data Class | Generic class abstraction layer used to represent a discrete type or segment of data. |
-| Interface Class | Generic class abstraction layer used to provide base functionality to all derivative clases that leverage it. |
-| Derivative Class | Class that extends the functionality provided by an interface class to deliver a solution for directly interacting with CrowdStrike APIs. |
+| Data Class | A generic class abstraction layer used to represent a discrete type or segment of data. |
+| Interface Class | A generic class abstraction layer used to provide base functionality to all derivative clases that leverage it. |
+| Derivative Class | A stand-alone class that extends the functionality provided by an interface class to deliver a solution for directly interacting with CrowdStrike APIs. |
 
 
 ## APIHarness
 A derivative class and an interface class combined, the _Uber Class_ provides an all-in-one interface to the CrowdStrike Falcon API.
 
 `APIHarness` directly extends `UberInterface` (an Uber-specific interface class that extends the [`FalconInterface`](#falconinterface) class) by using it as a base class. This results in the Uber Class inheriting all functionality provided by the [`FalconInterface`](#falconinterface) class. The Uber Class does not maintain an `auth_object` attribute, as the Uber class _is_ an authentication object. This means the Uber Class can be used for [Object Authentication](Authenticating-to-the-API#object-authentication) just like any Service Class.
+
+> For more information on how to use the Uber Class to interact with the CrowdStrike API, please refer to the [Uber Class usage documentation](Basic-Uber-Class-usage).
 
 #### Methods
 | Name | Purpose |
@@ -92,11 +97,12 @@ A generic data class comprised of several data sub-classes containing all of the
 A generic object that represents the interface to the CrowdStrike Falcon API.
 
 This class contains the default object constructor, as well as the properties and methods used by derivative classes to maintain state and authenticate to the CrowdStrike API.
+Typically, a developer should not need to create an instance of the `FalconInterface` class. This class is intended to be used an attribute or inherited as a base class.
 
 > The `FalconInterface` class is frequently referred to as the "authentication object" or the "auth object". 
 > For all but one of the Service Classes that leverage it, this object is available as the `auth_object` attribute.
 > 
-> The OAuth2 Service Class directly extends the `FalconInterface` class by using it as a base class.
+> The [OAuth2 Service Class](/Service-Collections/OAuth2) directly extends the `FalconInterface` class by using it as a base class.
 >
 > The `UberInterface` class directly extends the `FalconInterface` class by using it as a base class. This class is used by the Uber Class ([`APIHarness`](#apiharness)) as it's base class, inheriting all functionality provided by the `FalconInterface` class.
 
@@ -211,6 +217,15 @@ All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceCla
 ---
 
 ## Service Classes
+Derivative classes that represent individual CrowdStrike API service collections, each Service Class contains methods that represent every API operation within the collection.
+
+Service Classes extend the `ServiceClass` class by using it as a base class and inheriting it's attributes, methods and properties.
+
+Service Classes can also be inherited, allowing developers to implement additional methods for extending core Servicee Class functionality.
+
+Each Service Class will contain a [PEP8](Terminology#pep-8) compliant method name, as well as an alias for the Operation ID (if this ID does not match [PEP8](Terminology#pep-8) formatting requirements), for [every operation within the service collection](Operations-by-Collection) it represents. More details regarding these methods and their usage can be found in the service collection documentation for the specific API in question or the [Operations by Collection](Operations-by-Collection) page.
+
+> For more information regarding how to use Service Classes to interact with the CrowdStrike API, please review the [Service Class usage documentation](Basic-Service-Class-usage).
 
 [Back to top](#extensibility)
 
