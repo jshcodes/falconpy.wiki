@@ -22,7 +22,7 @@ FalconPy has been designed to be fully extensible, allowing developers to custom
 [![SDKError](https://img.shields.io/badge/-SDKError-brown?style=for-the-badge)](#sdkerror)
 [![SDKWarning](https://img.shields.io/badge/-SDKWarning-maroon?style=for-the-badge)](#sdkwarning)
 
-FalconPy leverages several class types to provide this functionality.
+FalconPy leverages several class types to provide developer functionality.
 
 | Type | Purpose |
 | :-- | :-- |
