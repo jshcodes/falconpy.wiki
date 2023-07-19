@@ -17,11 +17,13 @@ FalconPy has been designed to be fully extensible, allowing developers to custom
 [![FalconInterface](https://img.shields.io/badge/-FalconInterface-maroon?style=for-the-badge)](#falconinterface)
 [![APIHarness](https://img.shields.io/badge/-APIHarness-brown?style=for-the-badge)](#apiharness)
 [![ServiceClass](https://img.shields.io/badge/-ServiceClass-maroon?style=for-the-badge)](#serviceclass)
-[![APIRequest](https://img.shields.io/badge/-APIRequest-brown?style=for-the-badge)](#apirequest)
-[![Result](https://img.shields.io/badge/-Result-maroon?style=for-the-badge)](#result)
-[![LogFacility](https://img.shields.io/badge/-LogFacility-brown?style=for-the-badge)](#logfacility)
-[![SDKError](https://img.shields.io/badge/-SDKError-maroon?style=for-the-badge)](#sdkerror)
-[![SDKWarning](https://img.shields.io/badge/-SDKWarning-brown?style=for-the-badge)](#sdkwarning)
+[![Service Classes](https://img.shields.io/badge/-Service_Classes-brown?style=for-the-badge)](#service-classes)
+
+[![APIRequest](https://img.shields.io/badge/-APIRequest-maroon?style=for-the-badge)](#apirequest)
+[![Result](https://img.shields.io/badge/-Result-brown?style=for-the-badge)](#result)
+[![LogFacility](https://img.shields.io/badge/-LogFacility-maroon?style=for-the-badge)](#logfacility)
+[![SDKError](https://img.shields.io/badge/-SDKError-brown?style=for-the-badge)](#sdkerror)
+[![SDKWarning](https://img.shields.io/badge/-SDKWarning-maroon?style=for-the-badge)](#sdkwarning)
 
 ## Class types
 FalconPy leverages several class types to provide developer functionality.
