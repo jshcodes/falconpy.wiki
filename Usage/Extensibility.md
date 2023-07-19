@@ -7,7 +7,7 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
 
-FalconPy has been designed to be fully extensible, allowing developers to customize or enhance functionality as required.
+FalconPy has been designed to be fully extensible, allowing developers to customize or enhance its functionality as required.
 
 > Many of the features discussed on this page were released in the `1.3.0` version of FalconPy.
 > Whenever possible, developers should upgrade to the [most recent stable release](https://github.com/CrowdStrike/falconpy/releases) in order to access the latest functionality.
@@ -42,7 +42,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `authenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for triggering a authentication request and state update. This method is __deprecated__, developers should move to using the updated `login` method to access updated functionality. |
 | `command` | The generic method handler for processing any API operation available within the CrowdStrike API. More details about the `command` method can be found in the [Uber Class usage documentation](Basic-Uber-Class-usage#the-command-method). |
 | `deauthenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for revoking the current API bearer token and performing a state update. This method is __deprecated__, developers should move to using the updated `logout` method to access updated functionality. |
-| `headers`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for returning the current authentication headers. This method is __deprecated__, developers should move to using the new `auth_headers` property to access this dictionary. |
+| `headers`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns the current authentication headers. This method is __deprecated__, developers should move to using the new `auth_headers` property to access this dictionary. |
 | `login` | Leverages a private method to perform a request for a bearer token and updates the authentication objects current state. |
 | `logout` | Leverages a private method to revoke the current API bearer token and updates the objects current state. |
 | `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
@@ -75,7 +75,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 
 [Back to top](#extensibility)
 
@@ -103,8 +103,8 @@ This class contains the default object constructor, as well as the properties an
 #### Methods
 | Name | Purpose |
 | :-- | :-- |
-| `login` | Leverages a private method to perform a request for a bearer token and updates the authentication objects current state. |
-| `logout` | Leverages a private method to revoke the current API bearer token and updates the objects current state. |
+| `login` | Leverages a private method to perform a request for a bearer token and updates the authentication object's current state. |
+| `logout` | Leverages a private method to revoke the current API bearer token and updates the object's current state. |
 
 #### Properties
 | Name | Purpose | Mutable? |
@@ -133,7 +133,7 @@ This class contains the default object constructor, as well as the properties an
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 
 [Back to top](#extensibility)
 
@@ -182,10 +182,10 @@ All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceCla
 #### Methods
 | Name | Purpose |
 | :-- | :-- |
-| `authenticated` | Method handler for returning the current authentication state. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
+| `authenticated` | Method handler that returns the current authentication state. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
 | `login` | Performs a request for a bearer token and updates the authentication objects current state. |
 | `logout` | Revokes the current API bearer token and updates the objects current state. |
-| `token_expired` | Method handler for returning t he current token expiration status. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
+| `token_expired` | Method handler that returns the current token expiration status. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
 
 #### Properties
 | Name | Purpose | Mutable? |
@@ -193,7 +193,7 @@ All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceCla
 | `base_url` | The [base URL](Environment-Configuration#base-url) address for the target CrowdStrike API. This can be the shortname, or the full address. This property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `ssl_verify` | The SSL verification setting (boolean or certificate location). This property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `log` | The logger object for this object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
-| `headers` | The headers that are sent for all API requests performed. This includes authentication headers that are requested from the attached `auth_object` and any custom headers provided when the object is created via the `ext_headers` keyword. | ![No](https://img.shields.io/badge/-No-red) |
+| `headers` | The headers that are sent for all API requests performed. This includes authentication headers that are requested from the attached `auth_object` and any custom headers provided when the object is created via the `ext_headers` keyword argument. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_status` | The current API bearer token status. This property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_fail_reason` | API authentication failure reason. This property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
 | `refreshable` | Boolean flag indicating if the current bearer token can be automatically refreshed. This property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
@@ -201,7 +201,7 @@ All FalconPy Service Classes, excluding [OAuth2](OAuth2), extend the `ServiceCla
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. This property is returned from the [`auth_object`](#falconinterface) attribute. Changing this value will impact all classes that leverage this same authentication object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `user_agent` | The User-Agent string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached `auth_object`. When not specificially set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `pythonic` | Boolean flag indicating if results returned from the API should be provided as JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
