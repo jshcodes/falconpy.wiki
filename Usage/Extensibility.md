@@ -10,7 +10,7 @@
 FalconPy has been designed to be fully extensible, allowing developers to customize or enhance functionality as required.
 
 > Many of the features discussed on this page were released in the `1.3.0` version of FalconPy.
-> Whenever possible, developers should upgrade to the latest version in order to access the latest functionality.
+> Whenever possible, developers should upgrade to the [most recent stable release](https://github.com/CrowdStrike/falconpy/releases) in order to access the latest functionality.
 
 [![APIHarness](https://img.shields.io/badge/-APIHarness-maroon?style=for-the-badge)](#apiharness)
 [![FalconInterface](https://img.shields.io/badge/-FalconInterface-maroon?style=for-the-badge)](#falconinterface)
