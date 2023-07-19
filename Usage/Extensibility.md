@@ -2,7 +2,7 @@
 [![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
 
 # Extensibility
-<img width="300px" src="https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/lunar-wizard.png" style="float:right">
+<img width="300px" src="https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/lunar-wizard.png" style="float:right" align="right">
 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
