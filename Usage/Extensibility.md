@@ -186,7 +186,21 @@ Typically, a developer should not need to create an instance of the `FalconInter
 ---
 
 ## LogFacility
-A generic interface class that provides logging functionality for all classes within the library.
+A generic interface class that provides logging functionality for all classes and functions within the library.
+
+#### Methods
+| Name | Purpose |
+| :-- | :-- |
+| `deactivate_log` | Removes the underlying `Logger` object, disabling the log facility. |
+
+#### Properties
+| Name | Purpose | Mutable? |
+| :-- | :-- | :-: |
+| `log` | Returns the underlying `Logger` object for the log facility. | No |
+| `active` | Boolean indicating if this log facility is currently active. | No |
+| `sanitize_log` | Boolean indicating if [log sanitization](Logging#log-sanitization) is currently enabled for the log facility. | Yes |
+| `debug_record_count` | Integer representing the maximum number of records the log facility will log per request performed. | Yes |
+
 
 [Back to top](#extensibility)
 
@@ -202,12 +216,43 @@ A generic interface class that represents the result received from the CrowdStri
 ## SDKError
 A generic interface class that is used as the base class for errors generated at runtime.
 
+The `SDKError` class inherits from the Python `Exception` class to provide FalconPy-specific error handling.
+
+The following custom error types are currently defined within the FalconPy SDK:
+| Error | Cause |
+| :-- | :-- |
+| `APIError` | An unexpected error was received from the CrowdStrike API. |
+| `CannotRevokeToken` | The token revocation request has failed. |
+| `FeatureNotSupportedByPythonVersion` | This feature is not supported by your version of Python. |
+| `FunctionalityNotImplemented` | This functionality is not currently implemented. |
+| `InvalidBaseURL` | The base URL specified is invalid or unavailable. |
+| `InvalidCredentialFormat` | The value provided for the `creds` keyword does not match the correct dictionary format. |
+| `InvalidCredentials` | The provided API credentials are invalid. |
+| `InvalidIndex` | The requested position within the list or string provided does not exist. |
+| `InvalidMethod` | The specified HTTP method is not accepted. |
+| `InvalidOperation` | The [API operation](/Operations/All-Operations) specified does not exist. |
+| `KeywordsOnly` | The specified method does not accept positional arguments, only keywords. |
+| `PayloadValidationError` | Payload validation has failed. |
+| `RegionSelectError` | [Cloud region auto-discovery](Environment-Configuration#cloud-region-autodiscovery) has failed. |
+| `SDKError` | Generic error handler leveraged for all unhandled errors. |
+| `TokenNotSpecified` | The keyword `token_value` was not provided to the [`revoke`](/Service-Collections/OAuth2#oauth2revoketoken) operation. |
+| `UnsupportedPythonVersion` | The version of Python you are attempting to use is not supported. |
+
 [Back to top](#extensibility)
 
 ---
 
 ## SDKWarning
 A generic interface class that is used as the base class for warnings generated at runtime.
+
+The `SDKWarning` class inherits from the Python `RuntimeWarning` class to provide FalconPy-specific warnings.
+
+The following custom warnings types are currently defined within the FalconPy SDK:
+| Warning | Cause |
+| :-- | :-- |
+| `NoAuthenticationMechanism` | A mechanism for performing authentication to the CrowdStrike API was not specified when creating an instance of this class. |
+| `NoContentWarning` | The API response indicates the request was successfully performed, but no content was receieved. |
+| `SSLDisabledWarning` | SSL verification has been disabled for requests made to the CrowdStrike API using this class. |
 
 [Back to top](#extensibility)
 
