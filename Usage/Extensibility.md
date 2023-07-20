@@ -196,10 +196,10 @@ A generic interface class that provides logging functionality for all classes an
 #### Properties
 | Name | Purpose | Mutable? |
 | :-- | :-- | :-: |
-| `log` | Returns the underlying `Logger` object for the log facility. | No |
-| `active` | Boolean indicating if this log facility is currently active. | No |
-| `sanitize_log` | Boolean indicating if [log sanitization](Logging#log-sanitization) is currently enabled for the log facility. | Yes |
-| `debug_record_count` | Integer representing the maximum number of records the log facility will log per request performed. | Yes |
+| `log` | Returns the underlying `Logger` object for the log facility. | ![No](https://img.shields.io/badge/-No-red) |
+| `active` | Boolean indicating if this log facility is currently active. | ![No](https://img.shields.io/badge/-No-red) |
+| `sanitize_log` | Boolean indicating if [log sanitization](Logging#log-sanitization) is currently enabled for the log facility. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `debug_record_count` | Integer representing the maximum number of records the log facility will log per request performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 
 
 [Back to top](#extensibility)
