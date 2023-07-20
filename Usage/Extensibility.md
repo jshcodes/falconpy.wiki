@@ -88,7 +88,46 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 ---
 
 ## APIRequest
-A generic data class comprised of several data sub-classes containing all of the details for the API request to be performed.
+A generic data class comprised of several sub-classes containing all of the details for the API request to be performed.
+
+The `APIRequest` object is used internally to store the details of a discrete request made to the CrowdStrike API.
+Most of the properties for this object, and it's sub-classes, are set when the object is constructed. 
+These properties are defined as immutable.
+
+#### Methods
+| Name | Purpose |
+| :-- | :-- |
+| `log_error` | Leverages the attached `LogFacility` to log errors generated as part of a request. |
+| `log_warning` | Leverages the attached `LogFacility` to log errors generated as part of a request. |
+
+#### Properties
+| Name | Purpose | Mutable? |
+| :-- | :-- | :-: |
+| `meta` | Returns the `RequestMeta` data sub-class object. | ![No](https://img.shields.io/badge/-No-red) |
+| `endpoint` | The URL route for the API request to perform.| ![No](https://img.shields.io/badge/-No-red) |
+| `method` | The HTTP method for the API request to perform. | ![No](https://img.shields.io/badge/-No-red) |
+| `debug_headers` | Temporary storage for headers returned by the request. Only used when debug logging is enabled. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `payloads` | Returns the `RequestPayloads` data sub-class object. | ![No](https://img.shields.io/badge/-No-red) |
+| `body_payload` | The request body content provided to the API. Typically, this is a dictionary. | ![No](https://img.shields.io/badge/-No-red) |
+| `param_payload` | The query string parameters appended to the route and provided to the API. Typically, this is a dictionary. | ![No](https://img.shields.io/badge/-No-red) |
+| `data_payload` | The request data content provided to the API. | ![No](https://img.shields.io/badge/-No-red) |
+| `files` | The list of files to be provided along with the API request. List of tuples. | ![No](https://img.shields.io/badge/-No-red) |
+| `behavior` | Returns the `RequestBehavior` data sub-class object. | ![No](https://img.shields.io/badge/-No-red) |
+| `expand_result` | Boolean indicating if [result expansion](Response-Handling#result-object-expansion) is enabled. | ![No](https://img.shields.io/badge/-No-red) |
+| `container` | Boolean indicating if this API request targets a Falcon Container endpoint. | ![No](https://img.shields.io/badge/-No-red) |
+| `authenticating` | Boolean indicating if this API request is performing an authentication event. | ![No](https://img.shields.io/badge/-No-red) |
+| `perform` | Boolean indicating if this API request has passed validation and should be performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `body_validator` | Dictionary containing body payload validation requirements for the API request to perform. | ![No](https://img.shields.io/badge/-No-red) |
+| `body_required` | List of required keys that must be present within the body payload for this API request. | ![No](https://img.shields.io/badge/-No-red) |
+| `request_log` | Returns the `LogFacility` sub-class object. | ![No](https://img.shields.io/badge/-No-red) |
+| `log_util` | Returns the underlying python `Logger` object from the `LogFacility` sub-class. | ![No](https://img.shields.io/badge/-No-red) |
+| `max_debug` | Maximum number of records to output to a debug log. | ![No](https://img.shields.io/badge/-No-red) |
+| `sanitize_log` | Boolean indicating if [log sanitization](Logging#log-sanitization) is enabled. | ![No](https://img.shields.io/badge/-No-red) |
+| `connection` | Returns the `RequestConnection` data sub-class object. | ![No](https://img.shields.io/badge/-No-red) |
+| `user_agent` | The string provided as the `User-Agent` header when the API request is performed. | ![No](https://img.shields.io/badge/-No-red) |
+| `proxy` | The dictionary of proxies used for the API request. | ![No](https://img.shields.io/badge/-No-red) |
+| `timeout` | The connect or connect / read timeout for performing the API request. | ![No](https://img.shields.io/badge/-No-red) |
+| `verify` | Boolean indicating the SSL verification status or string pointing to a local certificate file used for the API request. | ![No](https://img.shields.io/badge/-No-red) |
 
 [Back to top](#extensibility)
 
