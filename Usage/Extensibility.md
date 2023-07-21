@@ -209,6 +209,55 @@ A generic interface class that provides logging functionality for all classes an
 ## Result
 A generic interface class that represents the result received from the CrowdStrike API.
 
+The `Result` object is comprised of multiple dynamic components that together provide two discrete styles for consuming results from CrowdStrike APIs.
+
+| Style | Benefit |
+| :-- | :-- |
+| Dictionary | API results are presented in a standardized dictionary format (JSON). |
+| Pythonic | API results are presented as Python objects that can be handled like an iterator. | 
+
+> The default style for consuming API results is `Dictionary`.
+
+#### Attributes
+| Name | Purpose | Data type |
+| :-- | :-- | :-- |
+| `status_code` | The HTTP status code received for the performed request. | Integer |
+| `headers` | All HTTP headers received for the performed request. | `Headers` |
+| `meta` | All metadata received for the performed request. | `Meta` |
+| `resources` | All data results received for the performed request. | `Resources` |
+| `errors` | All errors received for the performed request. | `Errors` |
+| `raw` | The raw result received, regardless of format. | `RawBody` |
+
+#### Methods
+| Name | Purpose |
+| :-- | :-- |
+| `prune` | Returns a list of matches for the provided substring within available results. |
+
+#### Properties
+| Name | Purpose | Mutable? |
+| :-- | :-- | :-: |
+| `data` | Returns all data received from the underlying `Resources` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `total` | Returns the total number of records matching the request performed. | ![No](https://img.shields.io/badge/-No-red) |
+| `offset` | Returns the current record position for the results returned. | ![No](https://img.shields.io/badge/-No-red) |
+| `limit` | Returns the maximum number of return records allowed for the performed request. | ![No](https://img.shields.io/badge/-No-red) |
+| `query_time` | Returns the total execution time for the query performed. | ![No](https://img.shields.io/badge/-No-red) |
+| `powered_by` | Returns the `powered_by` value for the performed request from the underlying `Meta` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `trace_id` | Returns the `trace_id` for the performed request from the underlying `Meta` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `content_encoding` | Returns the encoding format used for the content received in this result. | ![No](https://img.shields.io/badge/-No-red) |
+| `content_type` | Returns the content type received for this result. | ![No](https://img.shields.io/badge/-No-red) |
+| `content_length` | Returns the total length of all content received for this result. | ![No](https://img.shields.io/badge/-No-red) |
+| `date` | Returns the date the request was performed. | ![No](https://img.shields.io/badge/-No-red) |
+| `region`| Returns the CrowdStrike region where the request was performed. | ![No](https://img.shields.io/badge/-No-red) |
+| `ratelimit_limit` | Returns the total rate limit from the underlying `Headers` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `ratelimit_remaining` | Returns the remaining rate limit from the underlying `Headers` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `headers_object` | Boolean flag indicating if the headers data for this result is stored as a `Result` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `meta_object` | Boolean flag indicating if the meta data for this result is stored as a `Meta` object. | ![No](https://img.shields.io/badge/-No-red) |
+| `tupled` | Returns the full result as a tuple. (`status_code`, `headers`, `content`) | ![No](https://img.shields.io/badge/-No-red) |
+| `body` | Returns just the `body` dictionary of the API result. | ![No](https://img.shields.io/badge/-No-red) |
+| `binary` | Boolean flag indicating if the result is in binary format. | ![No](https://img.shields.io/badge/-No-red) |
+| `full_return` | Returns the full result in dictionary format. | ![No](https://img.shields.io/badge/-No-red) |
+
+
 [Back to top](#extensibility)
 
 ---
@@ -266,9 +315,9 @@ This class extends the `BaseServiceClass` object, which is not intended for exte
 All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), extend the `ServiceClass` object to inherit common functionality.
 
 #### Attributes
-| Name | Purpose |
-| :-- | :-- |
-| `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. |
+| Name | Purpose | Data type |
+| :-- | :-- | :-- |
+| `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | `FalconInterface` or derivative |
 
 #### Methods
 | Name | Purpose |
