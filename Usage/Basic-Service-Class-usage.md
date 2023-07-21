@@ -18,6 +18,7 @@ Service Classes support multiple methods of authentication depending on the need
 + [Direct Authentication](#direct-authentication)
 + [Credential Authentication](#credential-authentication)
 + [Object Authentcation](#object-authentication)
++ [Environment Authentication](#environment-authentication)
 + [Legacy Authentication](#legacy-authentication)
 
 #### Passing credentials
@@ -87,8 +88,20 @@ auth = OAuth2(creds={
 falcon = CloudConnectAWS(auth_object=auth)
 ```
 
+### Environment Authentication
+Environment Authentication enables the storage of credentials within the running environment. When present, these credentials
+are leveraged to authentication to the CrowdStrike API if no other credentials are provided. These variables are named `FALCON_CLIENT_ID` and `FALCON_CLIENT_SECRET`.
+
+```python
+from falconpy import Detects
+
+detects = Detects()
+
+print(detects.query_detects())
+```
+
 ### Legacy Authentication
-In order to make use of legacy authentication, you will first need to create an instance of the OAuth2 class in order to generate a token. You may use [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) when you create an instance of this class but you may not mix the two.
+In order to make use of legacy authentication, you will first need to create an instance of the [`OAuth2`](/Service-Collections/OAuth2) [derivative class](Extensibility) in order to generate a token. You may use [Direct Authentication](#direct-authentication), [Credential Authentication](#credential-authentication) or [Environment Authentication](#environment-authentication) when you create an instance of this class.
 
 ```python
 from falconpy import OAuth2

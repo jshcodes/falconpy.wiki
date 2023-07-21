@@ -11,6 +11,7 @@ FalconPy is designed to make authentication and token management easy and suppor
 * [Direct Authentication](#direct-authentication)
 * [Credential Authentication](#credential-authentication)
 * [Object Authentication](#object-authentication)
+* [Environment Authentication](#environment-authentication)
 * [Legacy Authentication](#legacy-authentication)
 
 #### Passing credentials
@@ -87,6 +88,10 @@ response = falcon.command("QueryDevicesByFilter")
 print(response)
 ```
 
+[Back to Top](#authenticating-to-the-api)
+
+---
+
 ## Credential Authentication
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
@@ -159,10 +164,15 @@ response = falcon.command('QueryAWSAccounts')
 print(response)
 ```
 
+[Back to Top](#authenticating-to-the-api)
+
+---
+
 ## Object Authentication
 `Object Authentication` allows you to authenticate to the API, and then pass the returned authentication object to other Service Classes, allowing developers to easily authenticate to multiple API service collections with the same token.
 
-+ Object Authentication is only supported in __Service Classes__.
++ Using Object Authentication to authenticate to the CrowdStrike API is only supported in __Service Classes__.
++ Beginning in `v1.3.0`, the Uber Class may be used for Object Authentication to authenticate a Service Class.
 
 ### Example (Cloud Connect AWS and Detects)
 ```python
@@ -223,6 +233,79 @@ host_group = HostGroup(auth_object=hosts)
 print(host_group.query_combined_host_groups())
 ```
 
+### Example (Uber Class variation)
+With the [extensibility](Extensibility) updates included as part of [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0),
+the Uber Class may now be used to authenticate Service Classes.
+
+```python
+from falconpy import (
+     APIHarness,
+     Hosts
+)
+
+# The Uber Class does not have an auth_object attribute,
+# so we cannot authenticate it using Object Authentication.
+uber = APIHarness(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
+                  )
+
+# Since the Uber Class is a derivative of the FalconInterface
+# object, it can be used to authenticate Service Classes via
+# Object Authentication.
+hosts = Hosts(auth_object=uber)
+
+print(hosts.query_devices_by_filter_scroll())
+```
+
+[Back to Top](#authenticating-to-the-api)
+
+---
+
+## Environment Authentication
+This authentication mechanism is a variation of [Direct Authentication](#direct-authentication) that leverages environment variables to store the credentials used for authentication. Every other authentication mechanism supported within FalconPy takes precedence over Environment Authentication (this includes the [Legacy Authentication](#legacy-authentication) mechanism described below.)
+
+> Environment Authentication was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0). 
+
+There are two environment variables that must be present for Environment Authentication to work:
+| Variable Name | Purpose | Data type |
+| :-- | :-- | :-- |
+| `FALCON_CLIENT_ID` | CrowdStrike Falcon API client ID | `string` |
+| `FALCON_CLIENT_SECRET` | CrowdStrike Falcon API client secret | `string` |
+
+> Both variables must be present in order for Environment Authentication to work. If both environment variables are present,
+> and only one of these values is present within the `creds` dictionary, then the missing value will be replaced with the
+> value stored within the environment.
+
+### Examples (Hosts and the Uber Class)
+Environment Authentication allows developers to authenticate to the CrowdStrike API using credentials they defined in their environment.
+
+```python
+from falconpy import Hosts
+
+# Both environment variables, FALCON_CLIENT_ID and FALCON_CLIENT_SECRET
+# must be present in the running environment if we do not want to
+# provide credentials when we create the instance of the class.
+hosts = Hosts()
+
+print(hosts.query_devices_by_filter_scroll())
+```
+
+This functionality is also available to the Uber Class, and can be used to provide only one value if necessary.
+```python
+from falconpy import APIHarness
+
+# If only one of the required authentication keywords is provided
+# and both environment variables are present, the missing value
+# is retrieved from the environment.
+uber = APIHarness(client_id=CLIENT_ID)
+
+print(uber.command("QueryDevicesByFilterScroll"))
+```
+
+[Back to Top](#authenticating-to-the-api)
+
+---
+
 ## Legacy Authentication
 Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
@@ -256,3 +339,7 @@ if token:
     print(response)
 
 ```
+
+[Back to Top](#authenticating-to-the-api)
+
+---
