@@ -273,9 +273,9 @@ There are two environment variables that must be present for Environment Authent
 | `FALCON_CLIENT_ID` | CrowdStrike Falcon API client ID | `string` |
 | `FALCON_CLIENT_SECRET` | CrowdStrike Falcon API client secret | `string` |
 
-> Both variables must be present in order for Environment Authentication to work. If both environment variables are present,
-> and only one of these values is present within the `creds` dictionary, then the missing value will be replaced with the
-> value stored within the environment.
+> Both variables must be defined in the enviroment before Environment Authentication will be attempted.
+> If both environment variables are present, and only one of these values exists within the `creds` dictionary,
+> then the missing value will be replaced with the value stored within the environment.
 
 ### Examples (Hosts and the Uber Class)
 Environment Authentication allows developers to authenticate to the CrowdStrike API using credentials they defined in their environment.
