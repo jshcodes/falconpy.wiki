@@ -49,9 +49,9 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `command` | The generic method handler for processing any API operation available within the CrowdStrike API. More details about the `command` method can be found in the [Uber Class usage documentation](Basic-Uber-Class-usage#the-command-method). |
 | `deauthenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for revoking the current API bearer token and performing a state update. This method is __deprecated__, developers should move to using the updated `logout` method to access updated functionality. |
 | `headers`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns the current authentication headers. This method is __deprecated__, developers should move to using the new `auth_headers` property to access this dictionary. |
-| `login` | Leverages a private method to perform a request for a bearer token and updates the authentication objects current state. |
-| `logout` | Leverages a private method to revoke the current API bearer token and updates the objects current state. |
-| `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
+| `login` | Performs a request for a bearer token and updates the object's current state. |
+| `logout` | Performs a request to revoke the current API bearer token and updates the object's current state. |
+| `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary is formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
 
 #### Properties
 | Name | Purpose | Mutable? |
