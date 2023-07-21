@@ -3,7 +3,8 @@
 
 # Using Service Classes
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
 
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)
