@@ -94,7 +94,7 @@ print(detects.query_detects())
 ```
 
 ### Legacy Authentication
-In order to make use of legacy authentication, you will first need to create an instance of the [`OAuth2`](Service-Collections/OAuth2) [derivative class](Extensibility) in order to generate a token. You may use [Direct Authentication](#direct-authentication), [Credential Authentication](#credential-authentication) or [Environment Authentication](#environment-authentication) when you create an instance of this class.
+In order to make use of legacy authentication, you will first need to create an instance of the [`OAuth2`](OAuth2) [derivative class](Extensibility) in order to generate a token. You may use [Direct Authentication](#direct-authentication), [Credential Authentication](#credential-authentication) or [Environment Authentication](#environment-authentication) when you create an instance of this class.
 
 ```python
 from falconpy import OAuth2
@@ -220,7 +220,7 @@ Most API response results will be in the form of a JSON formatted dictionary.
 ## Service Class architecture
 Upon creation, Service Classes authenticate the attached [`auth_object`](Extensibility#falconinterface) using the specified authentication mechanism. The following default functionality is available in all regular Service Classes.
 
-> [OAuth2](Service-Collections/OAuth2) is a derivative of the [`FalconInterface`](Extensibility#falconinterface) class, hence it is considered an `auth_object` and does not function like regular Service Classes.
+> [OAuth2](OAuth2) is a derivative of the [`FalconInterface`](Extensibility#falconinterface) class, hence it is considered an `auth_object` and does not function like regular Service Classes.
 
 ### Attributes
 The following attributes are available in all regular Service Classes regardless of [service collection](Terminology#service-collection).
@@ -233,7 +233,7 @@ The following attributes are available in all regular Service Classes regardless
 
 ### Methods
 The following methods are available in all Service Classes regardless of [service collection](Terminology#service-collection).
-Service Classes will also have methods available specific to the [service collection](Operations/Operations-by-Collection) they represent.
+Service Classes will also have methods available specific to the [service collection](Operations-by-Collection) they represent.
 Documentation regarding specific API operations can be found in the related service collection documentation page.
 
 | Name | Purpose | Returns |
