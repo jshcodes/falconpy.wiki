@@ -233,7 +233,7 @@ The following attributes are available in all regular Service Classes regardless
 
 ### Methods
 The following methods are available in all Service Classes regardless of [service collection](Terminology#service-collection).
-Service Classes will also have methods available specific to the [service collection](Terminology#service-collection) they represent.
+Service Classes will also have methods available specific to the [service collection](/Operations/Operations-by-Collection) they represent.
 Documentation regarding specific API operations can be found in the related service collection documentation page.
 
 | Name | Purpose | Returns |
