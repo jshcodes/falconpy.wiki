@@ -56,7 +56,7 @@ hosts = Hosts(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
 For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
 
 ### Object Authentication
-Object Authentication allows you to create an instance of any Service Class (or the [Uber Class](Basic-Uber-Class-usage)), authenticate, and then use this class as the `auth_object` for additional Service Classes. Either [Direct Authentication](#direct-authentication) or [Credential Authentication](#credential-authentication) may be used to create the instance of the authenticating class.
+Object Authentication allows you to create an instance of any Service Class (or the [Uber Class](Basic-Uber-Class-usage)), authenticate, and then use this class as the `auth_object` for additional Service Classes. Either [Direct Authentication](#direct-authentication), [Credential Authentication](#credential-authentication) or [Environment Authentication](#environment-authentication) may be used to create the instance of the authenticating class.
 
 #### Object Authentication using keywords
 
