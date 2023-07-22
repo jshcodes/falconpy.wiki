@@ -71,6 +71,27 @@ falcon.deauthenticate()
 
 For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
 
+### Environment Authentication
+Starting in [v1.3.0](), you may now use the Environment Authentication mechanism to authenticate with the Uber Class.
+In order for Environment Authentication to be used, you must have the following two variables defined within the environment at runtime.
+
+| Name | Purpose |
+| :-- | :-- |
+| `FALCON_CLIENT_ID` | CrowdStrike Falcon API client ID |
+| `FALCON_CLIENT_SECRET` | CrowdStrike Falcon API client secret |
+
+> Both variables must be defined in the environment before Environment Authentication will be attempted. 
+> If both environment variables are present, and only one of these values exist within the `creds` dictionary, 
+> then the missing value will be replaced with the value stored within the environment.
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness()
+
+hidden_devices = hosts.query_hidden_devices()
+```
+
 ### Additional attributes
 Authorization status and the token are available as attributes.
 ```python

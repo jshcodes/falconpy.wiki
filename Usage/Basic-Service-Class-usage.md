@@ -6,13 +6,15 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
 
+A _Service Class_ provides a one-to-one interface to a single CrowdStrike API [service collection](Terminology#service-collection) with methods defined for every operation that exists within that [service collection](Terminology#service-collection).
+
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)
 + [API responses](#api-responses)
-+ [Service Class Attributes](#service-class-attributes)
++ [Service Class architecture](#service-class-architecture)
 
 ## Import and Authentication
-To make use of a Service Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
+To make use of a [Service Class](Terminology#service-class) to communicate with a specific CrowdStrike API [service collection](Terminology#service-collection), you will need to construct an [instance](Terminology#instance) of it. This involves importing the class, and then providing API credentials and additional [configuration options](Environment-Configuration) for your environment.
 
 Service Classes support multiple methods of authentication depending on the needs of your solution.
 
@@ -25,7 +27,8 @@ Service Classes support multiple methods of authentication depending on the need
 #### Passing credentials
 > **WARNING**
 >
-> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials.
+> Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
@@ -33,11 +36,9 @@ Service Classes support multiple methods of authentication depending on the need
 Direct Authentication allows you to pass your credentials directly to the class as keywords when you create it.
 
 ```python
-from falconpy import CloudConnectAWS
+from falconpy import Hosts
 
-auth = CloudConnectAWS(client_id=CLIENT_ID,
-                       client_secret=CLIENT_SECRET
-                       )
+hosts = Hosts(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 ```
 
 For more detail, please review the full [Direct Authentication](Authenticating-to-the-API#direct-authentication) documentation.
@@ -46,12 +47,9 @@ For more detail, please review the full [Direct Authentication](Authenticating-t
 Credential Authentication allows you to pass your credentials as a dictionary directly to the Service Class when you create it.
 
 ```python
-from falconpy import CloudConnectAWS
+from falconpy import Hosts
 
-auth = CloudConnectAWS(creds={
-        "client_id": CLIENT_ID,
-        "client_secret": CLIENT_SECRET
-    })
+hosts = Hosts(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
 ```
 
 For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
@@ -63,14 +61,11 @@ this object to interact with other API service collections. Either [Direct Authe
 #### Object Authentication using keywords
 
 ```python
-from falconpy import OAuth2
-from falconpy import CloudConnectAWS
+from falconpy import Hosts, OAuth2
 
-auth = OAuth2(client_id=CLIENT_ID,
-              client_secret=CLIENT_SECRET
-              )
+auth = OAuth2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-falcon = CloudConnectAWS(auth_object=auth)
+hosts = Hosts(auth_object=auth)
 ```
 
 For more detail, please review the full [Object Authentication](Authenticating-to-the-API#object-authentication) documentation.
@@ -78,15 +73,12 @@ For more detail, please review the full [Object Authentication](Authenticating-t
 #### Object Authentication using a credential dictionary
 
 ```python
-from falconpy import OAuth2
-from falconpy import CloudConnectAWS
+from falconpy import Detects, Hosts
 
-auth = OAuth2(creds={
-        "client_id": CLIENT_ID,
-        "client_secret": CLIENT_SECRET
-    })
-
-falcon = CloudConnectAWS(auth_object=auth)
+hosts = Hosts(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
+# We do not need to use an instance of the OAuth2 Service Class for Object Authentication.
+# Any Service Class can share it's auth_object with another.
+detects = Detects(auth_object=hosts)
 ```
 
 ### Environment Authentication
@@ -106,16 +98,13 @@ In order to make use of legacy authentication, you will first need to create an 
 
 ```python
 from falconpy import OAuth2
-from falconpy import CloudConnectAWS
+from falconpy import Hosts
 
-authorization = OAuth2(creds={
-        "client_id": CLIENT_ID,
-        "client_secret": CLIENT_SECRET
-    })
+authorization = OAuth2(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
 
 try:
     token = authorization.token()["body"]["access_token"]
-    falcon = CloudConnectAWS(access_token=token)
+    falcon = Hosts(access_token=token)
 except:
     token = False
     # Failure handling here
@@ -228,27 +217,51 @@ Most API response results will be in the form of a JSON formatted dictionary.
 }
 ```
 
-## Service Class attributes
-Upon creation, an instance of any Service Class will contain the following attributes.
+## Service Class architecture
+Upon creation, Service Classes authenticate the attached [`auth_object`](Extensibility#falconinterface) using the specified authentication mechanism. The following default functionality is available in all regular Service Classes.
 
-| Attribute name | Data type | Default Value | Description |
-| :-- | :--- | :--- | :--- |
-| `auth_object` | OAuth2 Class | None | An instance of the OAuth2 authentication object. |
-| `base_url` | String | _https://api.crowdstrike.com_ | The URL to use for all requests performed. |
-| `headers` | Dictionary | Empty | Dictionary containing the headers sent to the API. This dictionary is updated based upon the requirements of the requested operation. |
-| `proxy` | Dictionary | None | Dictionary of proxy servers to use for all requests made to the API. |
-| `refreshable` | Boolean | False | Flag indicating if the token within this Service Class can support automatic refresh. |
-| `timeout` | Float or Tuple of Floats | None | Amount of time before considering a connection as `Timed out`. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. |
-| `token` | String | None | String representation of the authentication token generated when instantiating this Service Class. |
-| `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. For Service Classes, this value will be populated immediately after instantiation. |
-| `token_renew_window` | Integer | 120 | Amount of time before token expiration where a token is automatically renewed. |
-| `token_status` | Integer | None | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. This attribute is populated after creating an instance of any Service Class. |
-| `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
-| `ssl_verify` | Boolean | True | Flag indicating if SSL verification should be used for all requests made to the API. |
-| `validate_payloads` | Boolean | False | Flag indicating if payload contents sent to the API should be validated before being sent. |
+> [OAuth2](/Service-Collections/OAuth2) is a derivative of the [`FalconInterface`](Extensibility#falconinterface) class, hence it is considered an `auth_object` and does not function like regular Service Classes.
+
+### Attributes
+The following attributes are available in all regular Service Classes regardless of [service collection](Terminology#service-collection).
+
+| Name | Purpose | Data type |
+| :-- | :-- | :-: |
+| `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | ![FalconInterface](https://img.shields.io/badge/-FalconInterface-darkred) |
+| `validate_payloads` | Flag indicating if payloa1d contents sent to the API should be validated before being sent. This functionality is only implemented in a limited number of Service Classes at this time. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 
 
+### Methods
+The following methods are available in all Service Classes regardless of [service collection](Terminology#service-collection).
+Service Classes will also have methods available specific to the [service collection](Terminology#service-collection) they represent.
+Documentation regarding specific API operations can be found in the related service collection documentation page.
 
+| Name | Purpose | Returns |
+| :-- | :-- | :-- |
+| `authenticated` | Method handler that returns the current authentication state. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
+| `login` | Performs a request for a bearer token and updates the authentication objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `logout` | Revokes the current API bearer token and updates the objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `token_expired` | Method handler that returns the current token expiration status. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 
+### Properties
+The following properties are available in all regular Service Classes regardless of [service collection](Terminology#service-collection).
 
-
+| Name | Purpose | Mutable? |
+| :-- | :-- | :-: |
+| `base_url` | The [base URL](Environment-Configuration#base-url) address for the target CrowdStrike API. This can be the shortname, or the full address. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `ssl_verify` | The SSL verification setting (boolean or certificate location). | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `log` | The logger object for this object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
+| `headers` | The headers that are sent for all API requests performed. This includes authentication headers that are requested from the attached [`auth_object`](Extensibility#falconinterface) and any custom headers provided when the object is created via the `ext_headers` keyword argument provide upon construction. | ![No](https://img.shields.io/badge/-No-red) |
+| `timeout` | Amount of time before considering a connection as __timed out__. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token` | The current token value as a string | ![No](https://img.shields.io/badge/-No-red) |
+| `token_status` | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_fail_reason` | API authentication failure reason. This property is only populated upon token generation failure. | ![No](https://img.shields.io/badge/-No-red) |
+| `refreshable` | Boolean flag indicating if the current bearer token can be automatically refreshed. | ![No](https://img.shields.io/badge/-No-red) |
+| `debug` | Boolean flag indicating if the current object has debug mode enabled. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute.| ![No](https://img.shields.io/badge/-No-red) |
+| `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. This property can be set to a unique value per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically set, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. This property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. Changing this value will impact all classes that leverage this same authentication object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy Service Class attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically set, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specificially set, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `pythonic` | Boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |

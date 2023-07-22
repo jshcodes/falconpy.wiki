@@ -318,6 +318,7 @@ All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), e
 | Name | Purpose | Data type |
 | :-- | :-- | :-- |
 | `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | `FalconInterface` or derivative |
+| `validate_payloads` | Flag indicating if payloa1d contents sent to the API should be validated before being sent. | Boolean |
 
 #### Methods
 | Name | Purpose |
@@ -341,6 +342,7 @@ All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), e
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. This property is returned from the [`auth_object`](#falconinterface) attribute. Changing this value will impact all classes that leverage this same authentication object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `timeout` | Amount of time before considering a connection as __timed out__. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached `auth_object`. When not specificially set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
