@@ -227,7 +227,7 @@ The following attributes are available in all regular Service Classes regardless
 
 | Name | Purpose | Data type |
 | :-- | :-- | :-: |
-| `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | <img src="https://img.shields.io/badge/-FalconInterface-darkred" width="150px" alt="FalconInterface"> |
+| `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | <img src="https://img.shields.io/badge/-FalconInterface-darkred" width="170px" alt="FalconInterface"> |
 | `validate_payloads` | Flag indicating if payload contents sent to the API should be validated before being sent. This functionality is only implemented in a limited number of Service Classes at this time. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 
 
