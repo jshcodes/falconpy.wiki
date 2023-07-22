@@ -14,7 +14,9 @@ A _Service Class_ provides a one-to-one interface to a single CrowdStrike API [s
 + [Service Class architecture](#service-class-architecture)
 
 ## Import and Authentication
-To make use of a [Service Class](Terminology#service-class) to communicate with a specific CrowdStrike API [service collection](Terminology#service-collection), you will need to construct an [instance](Terminology#instance) of it. This involves importing the class, and then providing API credentials and additional [configuration options](Environment-Configuration) for your environment.
+To make use of a [Service Class](Terminology#service-class) to communicate with a specific CrowdStrike API [service collection](Terminology#service-collection), you will need to construct an [instance](Terminology#instance) of it. This involves importing the class, and then providing API credentials and any additional [configuration options](Environment-Configuration) required for your environment.
+
+> For more detail regarding additional configuration options not related to authentication, please review the [Environment Configuration](Environment-Configuration) page.
 
 Service Classes support multiple methods of authentication depending on the needs of your solution.
 
@@ -25,7 +27,7 @@ Service Classes support multiple methods of authentication depending on the need
 + [Legacy Authentication](#legacy-authentication)
 
 #### Passing credentials
-> **WARNING**
+> :warning: **WARNING** :warning:
 >
 > `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials.
 > Please note that all examples below do not hard code these values. (These values are ingested as strings.)
@@ -112,22 +114,22 @@ except:
 
 For more detail, please review the full [Legacy Authentication](Authenticating-to-the-API#legacy-authentication) documentation.
 
+---
+
 ## Performing a request
 Once you have provided your API credentials (and any necessary [customization options](Environment-Configuration)) you are ready to interact with different API service collections. Each Service Class has a method defined for every [Operation](All-Operations) within the [API service collection](Operations-by-Collection). You may leverage either [PEP8](Terminology#PEP8) or [Operation ID](Operations-Overview#Operation-Ids) syntax to perform the operations. Depending on the requirements of the selected operation, different [payloads](Payload-Handling) will also need to be specified at the time of the request. More detail regarding the requirements of specific API operations and their payloads are provided in the wiki page for the related API service collection.
 
-> This examples leverages the Cloud Connect AWS service class to interact with the CrowdStrike OAuth2 API regarding Amazon Web Service deployments.
+> This examples leverages the [Hosts](Hosts) Service Class to interact with the CrowdStrike API to retrieve the IDs for 5 endpoints.
 
 ```python
-from falconpy import CloudConnectAWS
+from falconpy import Hosts
 
-falcon = CloudConnectAWS(client_id=CLIENT_ID,
-                         client_secret=CLIENT_SECRET
-                         )
+hosts = Hosts(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # You can use PEP8 or Operation ID syntax for this call
-account_list = falcon.query_aws_accounts(limit=100)
+response = falcon.query_devices_by_filter_scroll(limit=5)
 # Show our results
-print(account_list)
+print(response)
 ```
 
 ## API responses
@@ -137,85 +139,38 @@ Most API response results will be in the form of a JSON formatted dictionary.
 
 ```json
 {
-    "status_code": 200,
-    "headers": {
-        "Content-Encoding": "gzip",
-        "Content-Length": "699",
-        "Content-Type": "application/json",
-        "Date": "Thu, 12 Nov 2020 20:18:29 GMT",
-        "X-Cs-Region": "us-1",
-        "X-Ratelimit-Limit": "6000",
-        "X-Ratelimit-Remaining": "5987"
-    },
-    "body": {
-        "meta": {
-            "query_time": 0.003052599,
-            "pagination": {
-                "offset": 3,
-                "limit": 100,
-                "total": 3
-            },
-            "powered_by": "cloud-connect-manager",
-            "trace_id": "7c182b49-fe3c-4704-9042-12345678e8d3"
-        },
-        "errors": [],
-        "resources": [
-            {
-                "cid": "123456-redacted-cid",
-                "id": "987654321098",
-                "iam_role_arn": "arn:aws:iam::987654321098:role/FalconDiscover",
-                "external_id": "IwXe54tosfaSDfsE32dS",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "987654321098",
-                "cloudtrail_bucket_region": "eu-west-1",
-                "created_timestamp": "2020-11-12T20:18:28Z",
-                "last_modified_timestamp": "2020-11-12T20:18:28Z",
-                "last_scanned_timestamp": "2020-11-12T20:18:28Z",
-                "provisioning_state": "registered"
-            },
-            {
-                "cid": "123456-redacted-cid",
-                "id": "2109876543210",
-                "iam_role_arn": "arn:aws:iam::2109876543210:role/CrowdStrikeFalcon",
-                "external_id": "AnotherExternalID",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "2109876543210",
-                "cloudtrail_bucket_region": "eu-west-1",
-                "created_timestamp": "2020-10-08T12:44:49Z",
-                "last_modified_timestamp": "2020-10-08T12:44:49Z",
-                "last_scanned_timestamp": "2020-11-01T00:14:13Z",
-                "provisioning_state": "registered",
-                "access_health": {
-                    "api": {
-                        "valid": true,
-                        "last_checked": "2020-11-12T20:18:00Z"
-                    }
-                }
-            },
-            {
-                "cid": "123456-redacted-cid",
-                "id": "0123456789012",
-                "iam_role_arn": "arn:aws:iam::0123456789012:role/FalconDiscover",
-                "external_id": "CrossAccountExternalID",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "0123456789012",
-                "cloudtrail_bucket_region": "us-east-1",
-                "created_timestamp": "2020-08-12T12:43:16Z",
-                "last_modified_timestamp": "2020-10-07T09:44:00Z",
-                "last_scanned_timestamp": "2020-11-01T00:13:12Z",
-                "provisioning_state": "registered",
-                "access_health": {
-                    "api": {
-                        "valid": false,
-                        "last_checked": "2020-11-12T20:18:00Z",
-                        "reason": "Assume role failed. IAM role arn and/or external is invalid."
-                    }
-                }
-            }
-        ]
-    }
+	"status_code": 200,
+	"headers": {
+		"Server": "nginx",
+		"Date": "Sat, 22 Jul 2023 06:11:11 GMT",
+		"Content-Type": "application/json",
+		"Content-Length": "512",
+		"Connection": "keep-alive",
+		"Content-Encoding": "gzip",
+		"Strict-Transport-Security": "max-age=15724800; includeSubDomains, max-age=31536000; includeSubDomains",
+		"X-Cs-Region": "us-1",
+		"X-Cs-Traceid": "a1bcd234-efa5-6b78-9012-3c4d56ef7a8b",
+		"X-Ratelimit-Limit": "6000",
+		"X-Ratelimit-Remaining": "5999"
+	},
+	"body": {
+		"meta": {
+			"query_time": 0.006985558,
+			"pagination": {
+				"total": 21310,
+				"offset": "FQluY2x1ZGVfY29udGV4dF91dWlkDnF1ZXJ5VGhlbkZldGNoAhZHTF80UlNJYlRtbV9VVVB2TDNzeXFRAAAAABOoKoMWM1FBbS1nVEVRc0c0YjBsYWdVNnAzUYXASEb8bXRvSVFSS0VsQ3BLd3lZbmRRAAAAABTHsT4WWW0zSVFoM01UM2lmYWlRUFJwdzFwQQ==",
+				"expires_at": 1690006391067438708
+			},
+			"powered_by": "device-api",
+			"trace_id": "a1bcd234-efa5-6b78-9012-3c4d56ef7a8b"
+		},
+		"resources": ["123abcde45f67890a1234b5c6de789f01", "a1b2cde3fa4567bcd8e9f0a1b2c34d5d", "a1b23c45d67e8901fa2a34b56cd78ef9", "1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"],
+		"errors": []
+	}
 }
 ```
+
+---
 
 ## Service Class architecture
 Upon creation, Service Classes authenticate the attached [`auth_object`](Extensibility#falconinterface) using the specified authentication mechanism. The following default functionality is available in all regular Service Classes.

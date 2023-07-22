@@ -12,6 +12,7 @@ The responses received from the CrowdStrike Falcon API will be in either `binary
     - [Result object expansion](#result-object-expansion)
 - [JSON Responses](#json-responses)
     - [Pagination](#paginating-json-responses)
+- [Pythonic Responses](#pythonic-responses)
 
 #### Passing credentials
 > **WARNING**
@@ -69,6 +70,8 @@ print(f"Headers returned: {download_result[1]}")
 with open(example_file, "wb") as download_file:
     download_file.write(download_result[2])
 ```
+
+---
 
 ### JSON responses
 The bulk of the responses from the CrowdStrike Falcon API are in JSON format and have a standardized structure across all API service collections.
@@ -436,3 +439,7 @@ while running:
 for node in returned_nodes:
     print(node["primaryDisplayName"])
 ```
+
+---
+
+### Pythonic responses
