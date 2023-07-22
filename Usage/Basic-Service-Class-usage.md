@@ -10,7 +10,6 @@ A _Service Class_ provides a one-to-one interface to a single CrowdStrike API [s
 
 + [Import and Authentication](#import-and-authentication)
 + [Performing a request](#performing-a-request)
-+ [API responses](#api-responses)
 + [Service Class architecture](#service-class-architecture)
 
 ## Import and Authentication
@@ -18,11 +17,11 @@ To make use of a [Service Class](Terminology#service-class) to communicate with 
 
 > For more detail regarding additional configuration options not related to authentication, please review the [Environment Configuration](Environment-Configuration) page.
 
-Service Classes support multiple methods of authentication depending on the needs of your solution.
+Service Classes support multiple authentication mechanisms allowing developers to select the solution that best meets their needs.
 
 + [Direct Authentication](#direct-authentication)
 + [Credential Authentication](#credential-authentication)
-+ [Object Authentcation](#object-authentication)
++ [Object Authentication](#object-authentication)
 + [Environment Authentication](#environment-authentication)
 + [Legacy Authentication](#legacy-authentication)
 
@@ -132,8 +131,9 @@ response = falcon.query_devices_by_filter_scroll(limit=5)
 print(response)
 ```
 
-## API responses
-Most API response results will be in the form of a JSON formatted dictionary. 
+### API responses
+By default, API response results will be in the form of a JSON formatted dictionary or a binary object.
+Using FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0) or greater, developers are also able to construct Service Classes that return results as [pythonic objects](Response-Handling#pythonic-responses). 
 
 > Review the Content-Type section within the operation details of the related service collection wiki page to identify operations that produce results that are binary and will require being saved to a file.
 
