@@ -3,19 +3,21 @@
 
 # Using the Uber Class
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.1-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+
+Both an [interface](Extensibility) and a [derivative](Extensibility) class, The _Uber Class_ provides an all-in-one interface to every [service collection](Operations-by-Collection) within the CrowdStrike API.
 
 + [Import and Authentication](#import-and-authentication)
 + [The command method](#the-command-method)
-+ [API responses](#api-responses)
-+ [Uber Class attributes](#uber-class-attributes)
++ [Uber Class architecture](#uber-class-architecture)
 
 ## Import and Authentication
 To make use of the Uber Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
 
-The Uber class leverages two [authentication methods](Authenticating-to-the-API), `Direct Authentication` and `Credential Authentication`. These methods abstract token administration and allow developers to skip the initial authentication step if desired[^1].
+The Uber class leverages three [authentication mechanisms](Authenticating-to-the-API), [`Direct Authentication`](#direct-authentication), [`Credential Authentication`](#credential-authentication) and [`Environment Authentication`](#environment-authentication). These methods abstract token administration and allow developers to skip the initial authentication step if desired.
 
-[^1]: You will not authenticate until your first request to the API is made. If you check your authentication status, your token or your token_expiration before performing a request, the results will be __False__.
+> You will not authenticate until you request the `headers` property, or your first request to the API is made. If you check your authentication status, your token or your token_expiration before performing a request, the results will be __`0`__ or __`None`__.
 
 #### Passing credentials
 
@@ -31,19 +33,17 @@ Direct Authentication allows you to pass your credentials to the class as keywor
 ```python
 from falconpy import APIHarness
 
-auth = APIHarness(client_id=CLIENT_ID,
-                  client_secret=CLIENT_SECRET
-                  )
+auth = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # This example also demonstrates Parameter Abstraction
 # within the Uber Class, in our next example, we will
 # pass the same argument using the parameters dictionary.
-account_list = falcon.command(action="QueryAWSAccounts", limit=100)
+result = falcon.command(action="QueryDevicesByFilterScroll", limit=100)
 
-print(account_list)
+print(result)
 
-# Only de-auth when you are done interacting with the API
-falcon.deauthenticate()
+# Only logout when you are done interacting with the API
+falcon.logout()
 ```
 
 For more detail, please review the full [Direct Authentication](Authenticating-to-the-API#direct-authentication) documentation.
@@ -54,25 +54,23 @@ Credential Authentication allows you to pass your credentials as a dictionary to
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(creds={
-            "client_id": CLIENT_ID,
-            "client_secret": CLIENT_SECRET
-            })
+falcon = APIHarness(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
 
-PARAMS = {"limit": 100}
+PARAMS = {"limit": 10}
 
-account_list = falcon.command(action="QueryAWSAccounts", parameters=PARAMS)
+result = falcon.command(action="QueryDevicesByFilterScroll", parameters=PARAMS)
 
-print(account_list)
+print(result)
 
-# Only de-auth when you are done interacting with the API
-falcon.deauthenticate()
+# Only logout when you are done interacting with the API
+falcon.logout()
 ```
 
 For more detail, please review the full [Credential Authentication](Authenticating-to-the-API#credential-authentication) documentation.
 
 ### Environment Authentication
-Starting in [v1.3.0](), you may now use the Environment Authentication mechanism to authenticate with the Uber Class.
+Starting in [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0), you may now use the Environment Authentication mechanism to authenticate with the Uber Class.
+
 In order for Environment Authentication to be used, you must have the following two variables defined within the environment at runtime.
 
 | Name | Purpose |
@@ -90,20 +88,21 @@ from falconpy import APIHarness
 falcon = APIHarness()
 
 hidden_devices = hosts.query_hidden_devices()
+
+print(hidden_devices)
 ```
 
 ### Additional attributes
-Authorization status and the token are available as attributes.
+Authorization status and the token are available as properties.
+
 ```python
 from falconpy import APIHarness
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-falcon.authenticate()
+falcon.login()
 
 if falcon.authenticated:
-    print(falcon.token)
+    print(falcon.token_value)
 ```
 
 #### Example result
@@ -114,27 +113,30 @@ $ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
 ### Aditional configuration options
 The Uber Class supports [custom environment configuration](Environment-Configuration) similar to Service Classes and provides full support for all environment configuration keywords.
 
+[Back to Top](#using-the-uber-class)
+
+---
+
 ## The command method
 The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Classes](Basic-Service-Class-usage) handle.
 
 ### Allowed arguments and keywords
-The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or the action keyword present, in order to make use of the command method.
+The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or one of keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
 
 | Keyword | Description |
 | :--- | :--- |
-| `action` | Operation ID to perform. Can be omitted if passed as the first argument to the method. |
-| `action_name` | Name of the operation-specific action to perform. Only has effect on operations that require it. |
-| `parameters` | JSON formatted query string payload. |
-| `body` | JSON or binary formatted body payload. |
+| `action` | Operation ID to perform. Can be omitted if passed as the first argument to the method. If an Operation ID is not provided as an action, the `override` keyword must be used. |
+| `parameters` | Query string payload, provided as a dictionary (JSON). |
+| `body` | Body payload, provided as a dictionary (JSON) or a binary. |
 | `content_type` | Forces the Content-Type header for the request being performed. |
-| `data` | JSON or binary formatted form data payload. |
+| `data` | Data payload, provided as a dictionary (JSON) or binary. |
 | `files` | [File array](Payload-Handling#File-arrays) formatted file data payload. |
 | `file_name` | Name of the file represented within a form or file data payload. |
-| `headers` | Dictionary of additional headers to add to request performed. |
-| `ids` | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. |
+| `headers` | Dictionary of additional headers to add to headers provided when performing the request. |
+| `ids` | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. Only required by some API operations. The `ids` keyword is the only example of [Body Payload Abstraction](Payload-Handling#body-payload-abstraction) that the Uber Class supports. Values provided to this keyword will be propagated to the payload type required by the specific operation called. |
 | `partition` | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
 | `distinct_field` | Name of the field to search for distinct references. Specific to the [Sensor Update Policy](Sensor-Update-Policy) API service collection. |
-| `override` | String representation of the operation to perform when the Operation ID is unknown. Should be provided in `METHOD,ENDPOINT` format. Endpoint should _not_ contain the base URL. |
+| `override` | String representation of the desired API operation's HTTP method and route when the Operation ID is unknown. Should be provided in `METHOD,ROUTE` format. Route should _not_ contain the base URL. If the `override` keyword is not provided, the API operation must be specified as the first positional argument or as the `action` keyword. For more detail regarding the `override` keyword and it's usage, please review the [example below](#specifying-route-and-method-manually-override). |
 
 #### Parameter Abstraction
 As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) release, the Uber Class supports _Parameter Abstraction_. This functionality allows developers to specify query string parameter values using keywords as opposed to crafting a parameters dictionary and passing it to the command method using the `parameters` keyword.
@@ -144,15 +146,35 @@ As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) 
 ```python
 from falconpy import APIHarness
 
-falcon = APIHarness(client_id="API_KEY_HERE",
-                    client_secret="API_SECRET_HERE"
-                    )
+falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-result = falcon.command("QueryDevicesByFilter", limit=100, sort="hostname.asc")
+result = falcon.command("QueryDevicesByFilterScroll", limit=100, sort="hostname.asc")
+
+print(result)
 ```
 
+#### Specifying route and method manually (Override)
+The Uber Class supports specifying an API operation's HTTP method and route via the `override` keyword.
+This argument is provided as a string and should follow `METHOD,ROUTE` format.
 
-## API responses
+##### Example
+The following example performs the same request demonstrated above, but instead calls the endpoint manually by using the `override` keyword.
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+# When using the override keyword, parameter abstraction functionality is not supported. Instead,
+# we will create a dictionary to hold these values and provide them to the parameters keyword.
+PARAMS = {"limit": 100, "sort": "hostname.asc"}
+
+result = falcon.command(override="GET,/devices/queries/devices-scroll/v1", parameters=PARAMS)
+
+print(result)
+```
+
+### API responses
 Most API response results will be in the form of a JSON formatted dictionary. 
 
 > Review the Content-Type section within the operation details of the related service collection wiki page to identify operations that produce results that are binary and will require being saved to a file.
@@ -160,103 +182,97 @@ Most API response results will be in the form of a JSON formatted dictionary.
 ### Example
 ```json
 {
-    "status_code": 200,
-    "headers": {
-        "Content-Encoding": "gzip",
-        "Content-Length": "699",
-        "Content-Type": "application/json",
-        "Date": "Thu, 12 Nov 2020 22:34:47 GMT",
-        "X-Cs-Region": "us-1",
-        "X-Ratelimit-Limit": "6000",
-        "X-Ratelimit-Remaining": "5954"
-    },
-    "body": {
-        "meta": {
-            "query_time": 0.0030413,
-            "pagination": {
-                "offset": 3,
-                "limit": 100,
-                "total": 3
-            },
-            "powered_by": "cloud-connect-manager",
-            "trace_id": "7c182b49-fe3c-4704-9042-12345678e8d3"
-        },
-        "errors": [],
-        "resources": [
-            {
-                "cid": "123456-redacted-cid",
-                "id": "987654321098",
-                "iam_role_arn": "arn:aws:iam::987654321098:role/FalconDiscover",
-                "external_id": "IwXe54tosfaSDfsE32dS",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "987654321098",
-                "cloudtrail_bucket_region": "eu-west-1",
-                "created_timestamp": "2020-11-12T20:18:28Z",
-                "last_modified_timestamp": "2020-11-12T20:18:28Z",
-                "last_scanned_timestamp": "2020-11-12T20:18:28Z",
-                "provisioning_state": "registered"
-            },
-            {
-                "cid": "123456-redacted-cid",
-                "id": "2109876543210",
-                "iam_role_arn": "arn:aws:iam::2109876543210:role/CrowdStrikeFalcon",
-                "external_id": "AnotherExternalID",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "2109876543210",
-                "cloudtrail_bucket_region": "eu-west-1",
-                "created_timestamp": "2020-10-08T12:44:49Z",
-                "last_modified_timestamp": "2020-10-08T12:44:49Z",
-                "last_scanned_timestamp": "2020-11-01T00:14:13Z",
-                "provisioning_state": "registered",
-                "access_health": {
-                    "api": {
-                        "valid": true,
-                        "last_checked": "2020-11-12T22:34:00Z"
-                    }
-                }
-            },
-            {
-                "cid": "123456-redacted-cid",
-                "id": "0123456789012",
-                "iam_role_arn": "arn:aws:iam::0123456789012:role/FalconDiscover",
-                "external_id": "CrossAccountExternalID",
-                "policy_version": "1",
-                "cloudtrail_bucket_owner_id": "0123456789012",
-                "cloudtrail_bucket_region": "us-east-1",
-                "created_timestamp": "2020-08-12T12:43:16Z",
-                "last_modified_timestamp": "2020-10-07T09:44:00Z",
-                "last_scanned_timestamp": "2020-11-01T00:13:12Z",
-                "provisioning_state": "registered",
-                "access_health": {
-                    "api": {
-                        "valid": false,
-                        "last_checked": "2020-11-12T22:34:00Z",
-                        "reason": "Assume role failed. IAM role arn and/or external is invalid."
-                    }
-                }
-            }
-        ]
-    }
+	"status_code": 200,
+	"headers": {
+		"Server": "nginx",
+		"Date": "Sat, 22 Jul 2023 06:11:11 GMT",
+		"Content-Type": "application/json",
+		"Content-Length": "512",
+		"Connection": "keep-alive",
+		"Content-Encoding": "gzip",
+		"Strict-Transport-Security": "max-age=15724800; includeSubDomains, max-age=31536000; includeSubDomains",
+		"X-Cs-Region": "us-1",
+		"X-Cs-Traceid": "a1bcd234-efa5-6b78-9012-3c4d56ef7a8b",
+		"X-Ratelimit-Limit": "6000",
+		"X-Ratelimit-Remaining": "5999"
+	},
+	"body": {
+		"meta": {
+			"query_time": 0.006985558,
+			"pagination": {
+				"total": 21310,
+				"offset": "FQluY2x1ZGVfY29udGV4dF91dWlkDnF1ZXJ5VGhlbkZldGNoAhZHTF80UlNJYlRtbV9VVVB2TDNzeXFRAAAAABOoKoMWM1FBbS1nVEVRc0c0YjBsYWdVNnAzUYXASEb8bXRvSVFSS0VsQ3BLd3lZbmRRAAAAABTHsT4WWW0zSVFoM01UM2lmYWlRUFJwdzFwQQ==",
+				"expires_at": 1690006391067438708
+			},
+			"powered_by": "device-api",
+			"trace_id": "a1bcd234-efa5-6b78-9012-3c4d56ef7a8b"
+		},
+		"resources": ["123abcde45f67890a1234b5c6de789f01", "a1b2cde3fa4567bcd8e9f0a1b2c34d5d", "a1b23c45d67e8901fa2a34b56cd78ef9", "1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"],
+		"errors": []
+	}
 }
 ```
 
-## Uber Class attributes
+[Back to Top](#using-the-uber-class)
+
+---
+
+## Uber Class architecture
+The following attributes, methods and properties are available within the Uber Class upon creation.
+
+Documentation regarding specific API operations can be found in the related service collection documentation page.
+
+### Attributes
 Upon creation, an instance of the Uber Class will contain the following attributes.
 
 | Attribute name | Data type | Default Value | Description |
 | :-- | :--- | :--- | :--- |
-| `authenticated` | Boolean | False | Flag indicating if the Uber Class has successfully generated a token to use for requests to the API. |
-| `base_url` | String | _https://api.crowdstrike.com_ | The URL to use for all requests performed. |
 | `commands` | Dictionary | None | Complete list of available API operations. |
-| `creds` | Dictionary | None | Dictionary containing the credentials used for token generation. |
-| `headers` | Dictionary | Empty | Dictionary containing the headers sent to the API. This dictionary is updated based upon the requirements of the requested operation. |
-| `proxy` | Dictionary | None | Dictionary of proxy servers to use for all requests made to the API. |
-| `timeout` | Float or Tuple of Floats | None | Amount of time before considering a connection as `Timed out`. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. |
-| `token` | String | None | String representation of the current authentication token. |
-| `token_expiration` | Integer | 0 | Integer representation of the remaining seconds before the current token expires. |
-| `token_fail_reason` | String | None | String containing the authentication failure reason. This attribute is only populated upon token generation failure. This value will be populated immediately after calling the `authenticate` method, or after making your first request. |
-| `token_renew_window` | Integer | 120 | Amount of time before token expiration where a token is automatically renewed. |
-| `token_status` | Integer | None | The returned status code when the token was generated. For successful authentication scenarios, this value will be `201`. This attribute is populated after calling the `authenticate` method or after your first usage of the `command` method. |
-| `token_time` | Time | None | Timestamp for when the token was generated. |
-| `user_agent` | String | _crowdstrike-falconpy/VERSION_ | String used as the `User-Agent` header for all requests made to the API. |
-| `ssl_verify` | Boolean | True | Flag indicating if SSL verification should be used for all requests made to the API. |
+
+### Methods
+The following methods are available within any instance of the Uber Class.
+
+| Name | Purpose |
+| :-- | :-- |
+| `authenticate`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler to authenticate against the CrowdStrike API and generate a bearer token. This method is deprecated, developers should make use of the `login` method to access this functionality. |
+| `command` | Performs the specified API operation. If the class is not currently authenticated, an attempt to generate the bearer token will be made. |
+| `deauthenticate`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler to revoke the current bearer token. This method is deprecated, developers should make use of the `logout` method to access this functionality. |
+| `headers`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for retrieving the current authorization headers. This method is deprecated, developers should instead use the `auth_headers` property to access this functionality. |
+| `login` | Leverages a private method to perform a request for a bearer token and updates the authentication object's current state. |
+| `logout` | Leverages a private method to revoke the current API bearer token and updates the object's current state. |
+| `token`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for retrieving the current bearer token value as a string. This method is deprecated, developers should instead use the `token_value` property to access this functionality. |
+| `valid_cred_format`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler that returns a boolean indicating if the current credentials dictionary is in a valid format. This method is deprecated, developers should make use of the `cred_format_valid` property instead. |
+
+### Properties
+The following properties are available within any instance of the Uber Class.
+
+| Name | Purpose | Mutable? |
+| :-- | :-- | :-: |
+| `authenticated` | A boolean flag indicating if the current object is successfully authenticated to the CrowdStrike API. | ![No](https://img.shields.io/badge/-No-red) |
+| `auth_headers` | The authentication headers that are sent along with all requests to the CrowdStrike API. If the `FalconInterface` object is not currently authenticated, an authentication request will be performed when this property is referenced. | ![No](https://img.shields.io/badge/-No-red) |
+| `base_url` | The [base URL](Environment-Configuration#base-url) for the target CrowdStrike API. This can be the shortname, or the full address. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `bearer_token` | A data class that represents the current CrowdStrike bearer token.| ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `config` | The `InterfaceConfiguration` object used for this authentication object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `creds` | A dictionary containing the `client_id` and `client_secret` used to authenticate to the CrowdStrike API. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `cred_format_valid` | A boolean flag indicating if the current format of the `creds` dictionary is valid. | ![No](https://img.shields.io/badge/-No-red) |
+| `debug` | Boolean flag indicating if the current object has debug mode enabled. | ![No](https://img.shields.io/badge/-No-red) |
+| `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `log` | The logger object used for this object. | ![No](https://img.shields.io/badge/-No-red) |
+| `log_facility` | The attached debug logging facility for this object. | ![No](https://img.shields.io/badge/-No-red) |
+| `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `pythonic` | A boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `refreshable` | A boolean flag indicating if the current bearer token can be automatically refreshed. | ![No](https://img.shields.io/badge/-No-red) |
+| `sanitize_log` | A boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `ssl_verify` | The SSL verification setting (boolean or certificate location). | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `timeout` | The connect or connect / read timeout for requests made to the CrowdStrike API. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_status` | The current API bearer token status. For successful authentication scenarios, this value will be `201`. This attribute is populated after calling the `authenticate` method or after your first usage of the `command` method. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_expired` | A boolean flag indicating if the current bearer token is expired. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_expiration` | The remaining time, in seconds, the current bearer token is considered valid. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy Service Class attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+
+[Back to Top](#using-the-uber-class)

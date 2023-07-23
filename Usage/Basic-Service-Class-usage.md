@@ -112,6 +112,8 @@ except:
 
 For more detail, please review the full [Legacy Authentication](Authenticating-to-the-API#legacy-authentication) documentation.
 
+[Back to Top](#using-service-classes)
+
 ---
 
 ## Performing a request
@@ -169,6 +171,8 @@ Using FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.
 }
 ```
 
+[Back to Top](#using-service-classes)
+
 ---
 
 ## Service Class architecture
@@ -219,3 +223,7 @@ The following properties are available in all regular Service Classes regardless
 | `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specificially set, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `pythonic` | Boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
+
+[Back to Top](#using-service-classes)
+
+---
