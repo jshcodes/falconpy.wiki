@@ -37,7 +37,8 @@ Debug log sanitization can be disabled by setting the `sanitize_log` keyword to 
 
 > ⚠️ __WARNING__ ⚠️
 >
-> Disabling log sanitization will result in the values mentioned above being shown to the console or in the created log file and should not be used in production environments.
+> Disabling log sanitization will result in the values mentioned above being shown to the console or in the created log file.
+> This setting should be used in production environments with _extreme_ caution and not be left enabled when it is not required.
 
 ## Basic usage examples
 The following examples demonstrate leveraging debug logging while querying the Hosts service collection.
