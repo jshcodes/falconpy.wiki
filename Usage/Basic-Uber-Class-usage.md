@@ -126,7 +126,7 @@ The Uber Class provides full support for all [custom environment configuration](
 The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Class](Basic-Service-Class-usage) API operation methods handle.
 
 ### Allowed arguments and keywords
-The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or one of keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
+The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#operation-ids). Either this argument must be specified, or one of keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
 
 | Keyword | Description |
 | :--- | :--- |
@@ -135,13 +135,13 @@ The command method accepts only one positional argument, which is assumed to be 
 | `body` | Body payload, provided as a dictionary (JSON) or a binary. |
 | `content_type` | Forces the Content-Type header for the request being performed. |
 | `data` | Data payload, provided as a dictionary (JSON) or a binary. |
-| `files` | [File array](Payload-Handling#File-arrays) formatted file data payload. |
+| `files` | [File array](Payload-Handling#file-arrays) formatted file data payload. |
 | `file_name` | Name of the file represented within a form or file data payload. |
 | `headers` | Dictionary of additional headers to add to headers provided when performing the request. |
 | `ids` | Comma-delimited string or list of strings containing the IDs necessary for the requested operation. Only required by some API operations. The `ids` keyword is the only example of [Body Payload Abstraction](Payload-Handling#body-payload-abstraction) that the Uber Class supports. Values provided to this keyword will be propagated to the payload type required by the specific operation called. |
 | `partition` | Number of the stream partition to refresh. Specific to the [Event Streams](Event-Streams) API service collection. |
 | `distinct_field` | Name of the field to search for distinct references. Specific to the [Sensor Update Policy](Sensor-Update-Policy) API service collection. |
-| `override` | String representation of the desired API operation's HTTP method and route when the Operation ID is unknown. Should be provided in `METHOD,ROUTE` format. Route should _not_ contain the base URL. If the `override` keyword is not provided, the API [Operation ID](Operations-Overview#Operation-Ids) must be specified as the first positional argument or as the `action` keyword. For more detail regarding the `override` keyword and it's usage, please review the [example below](#specifying-route-and-method-manually-override). |
+| `override` | String representation of the desired API operation's HTTP method and route when the Operation ID is unknown. Should be provided in `METHOD,ROUTE` format. Route should _not_ contain the base URL. If the `override` keyword is not provided, the API [Operation ID](Operations-Overview#operation-ids) must be specified as the first positional argument or as the `action` keyword. For more detail regarding the `override` keyword and it's usage, please review the [example below](#specifying-route-and-method-manually-override). |
 
 #### Parameter Abstraction
 As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) release, the Uber Class supports [_Parameter Abstraction_](Payload-Handling#parameter-abstraction). This functionality allows developers to specify query string parameter values using keywords as opposed to crafting a parameters dictionary and passing it to the command method using the `parameters` keyword.
