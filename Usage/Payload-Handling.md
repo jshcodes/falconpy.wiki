@@ -213,22 +213,58 @@ print(response)
 ```
 
 ## Customizing headers
-Custom headers can be used with any endpoint and any HTTP method. Most operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Typically custom headers are used to specify content type, but can be used for other payload delivery purposes.
+Most operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Those that do, will define this requirement as a keyword. Typically custom headers are used to specify content type or encoding, but can be used for other payload delivery purposes.
 
 #### Example
 ```python
 from falconpy import FalconXSandbox
 
-falcon = FalconXSandbox(client_id=CLIENT_ID,
-                        client_secret=CLIENT_SECRET
-                        )
-
+falcon = FalconXSandbox(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+# For this example we will define a dictionary that contains the header we want to provide.
 HEADERS = {
     "Accept-Encoding": "gzip"
 }
-
+# Our resulting binary that we receive from the API will be saved here.
 save_file = "downloaded.gz"
-
+# This operation allows for the specification of the content encoding via
+# the "Accept-Encoding" header. We can specify this using the headers keyword.
 response = falcon.get_artifacts(id="123456", name="testfile.gz", headers=HEADERS)
-open(save_file, 'wb').write(response)
+# We can leverage a context manager to handle opening and closing our save file.
+with open(save_file, 'wb') as save_to:
+    save_to.write(response)
+```
+
+This does not preclude developers from defining additional headers to be sent along with every API request.
+FalconPy supports the definition of custom headers to be sent along with standard headers for every API operation performed.
+
+#### Service Class Example
+In a Service Class, we can define custom headers using the `ext_headers` keyword when constructing an instance of the class.
+
+```python
+from falconpy import Hosts
+
+# We define a dictionary that contains our custom header.
+extra_headers = {
+    "X-MY-CUSTOM-HEADER": "CUSTOM_VALUE"
+}
+# We then inform the Service Class to add these headers to every request it makes.
+falcon = Hosts(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, ext_headers=extra_headers)
+
+result = falcon.query_devices_by_filter_scroll()
+```
+
+#### Uber Class Example
+In the Uber Class, custom headers can be specified per request using the `headers` keyword that is available to the [`command` method](Basic-Uber-Class-usage#the-command-method).
+
+```python
+from falconpy import APIHarness
+
+uber = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+# We define a dictionary that contains our custom header.
+extra_headers = {
+    "X-MY-CUSTOM-HEADER": "CUSTOM_VALUE"
+}
+# The Uber Class command method will accept these headers for every operation performed.
+result = uber.command("QueryDevicesByFilterScroll", headers=extra_headers)
 ```
