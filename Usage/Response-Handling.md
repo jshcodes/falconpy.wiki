@@ -448,6 +448,8 @@ for node in returned_nodes:
 ### Pythonic responses
 FalconPy supports handling responses from the CrowdStrike API using Python objects as opposed to JSON dictionaries. Binary responses are still processed as normal. Whenever the SDK is unable to properly create an object modeled after the API response received, the result falls back to a raw JSON formatted dictionary.
 
+When enabled, pythonic response handling will generate Python error conditions as opposed to handling errors and returning the error message. This allows developers to catch and handle error conditions generated while interacting with API endpoints using their own logic.
+
 API response handling is performed by the [`Result`](Extensibility#result) object. For more information regarding the architecture of the `Result` object, including attributes, methods and properties available, please review the [result object](Extensibility#result) documentation.
 
 > Pythonic response support was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0).
