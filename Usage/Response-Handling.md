@@ -448,9 +448,11 @@ for node in returned_nodes:
 ### Pythonic responses
 FalconPy supports handling responses from the CrowdStrike API using Python objects as opposed to JSON dictionaries. Binary responses are still processed as normal. Whenever the SDK is unable to properly create an object modeled after the API response received, the result falls back to a raw JSON formatted dictionary.
 
-> Pythonic response support was released in FalconPy [v1.3.0]().
+API response handling is performed by the [`Result`](Extensibility#result) object. For more information regarding the architecture of the `Result` object, including attributes, methods and properties available, please review the [result object](Extensibility#result) documentation.
 
-#### Example
+> Pythonic response support was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0).
+
+#### List example
 
 ```python
 from falconpy import Hosts
@@ -477,3 +479,46 @@ a1b23c45d67e8901fa2a34b56cd78ef9
 1a2b3cd4ef5a67b8c9012dfe34567890
 1a2bcde34f5a6b789012cd3ef456a7b8
 ```
+
+#### List of dictionaries example
+
+```python
+# ... continued from the example above
+
+details = hosts.get_device_details(ids=result.data)
+
+if not details.raw:
+    for device_info in details:
+        print(device_info["hostname"])
+```
+
+#### Example result
+
+```shell
+example-host1
+example-host3
+example-host4
+example-host5
+example-host2
+```
+
+#### Pruning results example
+Results can be pruned using the `prune` method.
+
+```python
+# ... continued from the examples above
+
+pruned = result.prune("1a2b")
+
+print(pruned)
+```
+
+#### Example result
+
+```shell
+["1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"]
+```
+
+[Back to Top](#consuming-responses-from-the-crowdstrike-api)
+
+---
