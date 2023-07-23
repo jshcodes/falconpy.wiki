@@ -214,7 +214,7 @@ print(response)
 ```
 
 ## Customizing headers
-Most operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Those that do, will define this requirement as a keyword. Typically custom headers are used to specify content type or encoding, but can be used for other payload delivery purposes.
+Most API operations do not require custom header payloads, as a default header dictionary is maintained for every operation. Those operations that do, will define this requirement as a keyword. Typically custom headers are used to specify content type or encoding, but can be used for other payload delivery purposes.
 
 #### Example
 ```python
