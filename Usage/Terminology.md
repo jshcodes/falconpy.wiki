@@ -3,7 +3,7 @@
 
 # Glossary of Terms
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
 
 
 ## Table of contents
@@ -11,16 +11,24 @@ The following terms have specific definitions for usage within this documentatio
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Action](#action) | [FQL / FQL Syntax](#fql--fql-syntax) | [Operation ID](#operation-id) | [Release](#release) |
-| [Base URL](#base-url) | [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [Route](#route)|
-| [Body Payload Abstraction](#body-payload-abstraction) | [IDP](#idp) | [Package](#package) | [RTR](#rtr) |
-| [Bleeding Edge](#bleeding-edge) | [IOA](#ioa) | [Package Index](#package-index) | [Service Class](#service-class) |
-| [Class](#class) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Service Collection](#service-collection) |
-| [Cloud Region Autodiscovery](#cloud-region-autodiscovery) | [Instance](#instance) | [Payload](#payload) | [Swagger](#swagger) |
-| [Code Coverage](#code-coverage) | [Issue](#issue) | [Payload Module](#payload-module) | [Uber Class](#uber-class) |
-| [Endpoint](#endpoint) | [Method](#method) | [PEP 8](#pep-8) | [Unit test](#unit-test) |
-| [Endpoint Module](#endpoint-module) | [ML](#ml) | [PEP 257](#pep-257) | [Unit testing / Unit test series](#unit-testing--unit-test-series) |
-| [FalconDebug](#falcondebug) | [Operation](#operation) | [PR](#pr) | [ZTA](#zta) |
+| [Action](#action) | [Endpoint Module](#endpoint-module) | [Method](#method) | [PR](#pr) |
+| [Authentication Mechanism](#authentication-mechanism)| [Extensibility](#extensibility)| [ML](#ml) | [Pythonic Response](#pythonic-response)  |
+| [Base URL](#base-url) | [FalconDebug](#falcondebug) | [Operation](#operation) | [Release](#release)  |
+| [Body Payload Abstraction](#body-payload-abstraction) | [FQL / FQL Syntax](#fql--fql-syntax) | [Operation ID](#operation-id) | [Route](#route) |
+| [Bleeding Edge](#bleeding-edge) | [HTTP Method](#http-method) | [Operation ID syntax](#operation-id-syntax) | [RTR](#rtr)  |
+| [Class](#class) | [IDP](#idp) | [Package](#package) | [Service Class](#service-class)  |
+| [Cloud Region Autodiscovery](#cloud-region-autodiscovery) | [IOA](#ioa) | [Package Index](#package-index) | [Service Collection](#service-collection)  |
+| [Code Coverage](#code-coverage) | [IOC](#ioc) | [Parameter Abstraction](#parameter-abstraction) | [Swagger](#swagger)  |
+| [Constructor](#constructor)| [Interface Class](#interface-class)| [Payload](#payload) | [Uber Class](#uber-class)  |
+| [Data Class](#data-class)| [Instance](#instance) | [Payload Module](#payload-module) | [Unit test](#unit-test)  |
+| [Derivative Class](#derivative-class)| [Issue](#issue) | [PEP 8](#pep-8) | [Unit testing / Unit test series](#unit-testing--unit-test-series)  |
+| [Endpoint](#endpoint) | [Log Sanitization](#log-sanitization)| [PEP 257](#pep-257) | [ZTA](#zta)  |
+
+
+
+
+
+
 
 
 ## Definitions
@@ -32,6 +40,21 @@ GitHub-powered [workflow](https://github.com/CrowdStrike/falconpy/tree/main/.git
 _**Example**: Package deployment, Unit testing_
 
 Not to be confused with the `action` keyword used in the Uber Class, or keys potentially found in body and parameter [payloads](Payload-Handling).
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Authentication Mechanism
+Solution used to perform authentication to the CrowdStrike API. The FalconPy SDK supports 5 discrete authentication mechanisms.
+
+| Mechanism | Behavior |
+| :-- | :-- |
+| [`Credential Authentication`](Authenticating-to-the-API#credential-authentication) | Credentials are provided as a dictionary containing the keys `client_id` and `client_secret` to the class using the `creds` keyword. |
+| [`Direct Authentication`](Authenticating-to-the-API#direct-authentication) | Credentials are provided directly to the class as the keywords `client_id` and `client_secret`. |
+| [`Environment Authentication`](Authenticating-to-the-API#environment-authentication) | Credentials are retrieved from the environment at runtime from the `FALCON_CLIENT_ID` and `FALCON_CLIENT_SECRET` variables. |
+| [`Legacy Authentication`](Authenticating-to-the-API#legacy-authentication)<BR/><img width="210px" height="1px">| A token is generated using the [`OAuth2`](OAuth2) Service Class or the Uber Class and then provided to the new class using the `access_token` keyword.<BR/><BR/>_This mechanism does not support automatic token refresh._ |
+| [`Object Authentication`](Authenticating-to-the-API#object-authentication) | The `auth_object` from a previously authenticated instance of a Service Class or the Uber Class is leveraged to share authentication between classes. |
 
 [Back to top](#glossary-of-terms)
 
@@ -106,6 +129,31 @@ The percentage of code which is covered by automated [unit testing](#unit-testin
 
 ---
 
+
+### Constructor
+The method that is called when creating an instance of a class. By convention, this method is named `__init__`.
+
+> This term is sometimes used as a verb: _First construct an instance of the class..._
+
+[Back to top](#glossary-of-terms)
+
+---
+
+
+### Data Class
+A class used as a generic abstraction layer to represent a discrete segment or type of data.
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Derivative Class
+A stand-alone class that extends the functionality provided by an [interface class](#interface-class).
+
+[Back to top](#glossary-of-terms)
+
+---
+
 ### Endpoint 
 A combination of [HTTP method](#http-method) and [route](#route) that is used to perform a specific API [operation](#operation).
 
@@ -115,6 +163,17 @@ A combination of [HTTP method](#http-method) and [route](#route) that is used to
 
 ### Endpoint Module 
 The [sub-module](https://github.com/CrowdStrike/falconpy/tree/main/src/falconpy/_endpoint) within FalconPy that contains definitions for every [endpoint](#endpoint) within the CrowdStrike API.
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Extensibility
+The measure of the ability to extend a software system and the level of effort required to implement the extension. 
+
+<small>_(Definition provided by [Wikipedia](https://en.wikipedia.org/wiki/Extensibility))_</small> 
+
+More detail regarding extending existing functionality within FalconPy can be found in the [Extensibility](Extensibility) documentation.
 
 [Back to top](#glossary-of-terms)
 
@@ -152,6 +211,13 @@ Shorthand abbreviation for _Identity Protection_.
 
 ---
 
+### Interface Class
+A class used as a generic abstraction layer to provide base functionality to all derivative classes that inherit it.
+
+[Back to top](#glossary-of-terms)
+
+---
+
 ### IOA 
 Shorthand abbreviation for _Indicator of Attack_.
 
@@ -181,6 +247,13 @@ A question, bug or enhancement request for the FalconPy library.
 User submitted issues that do not result in a bug finding or enhancement request are converted into discussions and posted to the [q & a section](https://github.com/CrowdStrike/falconpy/discussions/categories/q-a) of our discussion board.
 
 We want to hear from you! Please let us know of any [issues](https://github.com/CrowdStrike/falconpy/issues/new/choose) you encounter.
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Log Sanitization
+The process of redacting sensitive information from debug logs. Log Sanitization is enabled within FalconPy by default, but can be disabled using the `sanitize_log` keyword. Currently _bearer tokens_, `client_id`, `client_secret` and `member_cid` are redacted.
 
 [Back to top](#glossary-of-terms)
 
@@ -290,6 +363,13 @@ More details about PEP 257 can be found [here](https://www.python.org/dev/peps/p
 
 ### PR 
 Shorthand abbreviation for _Pull Request_.
+
+[Back to top](#glossary-of-terms)
+
+---
+
+### Pythonic Response
+Consuming the response from the CrowdStrike API as a Python object instead of a JSON formatted dictionary.
 
 [Back to top](#glossary-of-terms)
 
