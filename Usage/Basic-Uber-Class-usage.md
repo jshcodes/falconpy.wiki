@@ -87,10 +87,15 @@ from falconpy import APIHarness
 
 falcon = APIHarness()
 
-hidden_devices = hosts.query_hidden_devices()
+hidden_devices = falcon.command("QueryHiddenDevices")
 
 print(hidden_devices)
+
+# Only logout when you are done interacting with the API
+falcon.logout()
 ```
+
+For more detail, please review the full [Environment Authentication](Authenticating-to-the-API#environment-authentication) documentation.
 
 ### Additional attributes
 Authorization status and the token are available as properties.
@@ -111,14 +116,14 @@ $ eyJhbGciOiJSUzI1NiIsImtpZCI6InB1YmxpYzph...really long token string
 ```
 
 ### Aditional configuration options
-The Uber Class supports [custom environment configuration](Environment-Configuration) similar to Service Classes and provides full support for all environment configuration keywords.
+The Uber Class provides full support for all [custom environment configuration](Environment-Configuration) options supported by Service Classes.
 
 [Back to Top](#using-the-uber-class)
 
 ---
 
 ## The command method
-The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Classes](Basic-Service-Class-usage) handle.
+The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Class](Basic-Service-Class-usage) API operation methods handle.
 
 ### Allowed arguments and keywords
 The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#Operation-Ids). Either this argument must be specified, or one of keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
@@ -139,7 +144,7 @@ The command method accepts only one positional argument, which is assumed to be 
 | `override` | String representation of the desired API operation's HTTP method and route when the Operation ID is unknown. Should be provided in `METHOD,ROUTE` format. Route should _not_ contain the base URL. If the `override` keyword is not provided, the API operation must be specified as the first positional argument or as the `action` keyword. For more detail regarding the `override` keyword and it's usage, please review the [example below](#specifying-route-and-method-manually-override). |
 
 #### Parameter Abstraction
-As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) release, the Uber Class supports _Parameter Abstraction_. This functionality allows developers to specify query string parameter values using keywords as opposed to crafting a parameters dictionary and passing it to the command method using the `parameters` keyword.
+As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) release, the Uber Class supports [_Parameter Abstraction_](Payload-Handling#parameter-abstraction). This functionality allows developers to specify query string parameter values using keywords as opposed to crafting a parameters dictionary and passing it to the command method using the `parameters` keyword.
 
 ##### Example
 
@@ -157,8 +162,10 @@ print(result)
 The Uber Class supports specifying an API operation's HTTP method and route via the `override` keyword.
 This argument is provided as a string and should follow `METHOD,ROUTE` format.
 
+> [Parameter Abstraction](#parameter-abstraction) functionality is not supported when making use of the `override` keyword.
+
 ##### Example
-The following example performs the same request demonstrated above, but instead calls the endpoint manually by using the `override` keyword.
+The following example performs the same request demonstrated above, but instead calls the endpoint manually using the `override` keyword.
 
 ```python
 from falconpy import APIHarness
