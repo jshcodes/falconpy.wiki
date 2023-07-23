@@ -134,7 +134,7 @@ The command method accepts only one positional argument, which is assumed to be 
 | `parameters` | Query string payload, provided as a dictionary (JSON). |
 | `body` | Body payload, provided as a dictionary (JSON) or a binary. |
 | `content_type` | Forces the Content-Type header for the request being performed. |
-| `data` | Data payload, provided as a dictionary (JSON) or binary. |
+| `data` | Data payload, provided as a dictionary (JSON) or a binary. |
 | `files` | [File array](Payload-Handling#File-arrays) formatted file data payload. |
 | `file_name` | Name of the file represented within a form or file data payload. |
 | `headers` | Dictionary of additional headers to add to headers provided when performing the request. |
