@@ -16,15 +16,13 @@ The following keywords can be provided to Service Classes and the Uber Class dur
 | [`debug_record_count`](#setting-the-debug-record-count) | Integer | Maximum number of records to write to debug logs per API operation performed. |
 | [`ext_headers`](#extended-headers) | String | Extended headers that are prepended to the default headers dictionary for the newly created Service Class.<BR/><BR/>**Service Classes only** |
 | [`proxy`](#proxy) | Dictionary | A dictionary containing a list of proxy servers to utilize for making requests to the CrowdStrike API. |
+| [`pythonic`](#enabling-pythonic-responses) | Boolean | Flag indicating that API responses received using this class should be delivered as [Python Objects](Response-Handling#pythonic-responses) as opposed to JSON dictionaries. |
 | [`renew_window`](#renew-window) | Integer | Amount of buffer time allotted before token expiration where a token is refreshed automatically.<BR/><BR/>Minimum: __120 seconds__<BR/>Maximum: __1,200 seconds__<BR/>Default: __120__ |
+| [`sanitize_log`](#disabling-log-sanitization) | Boolean | Flag indicating if [`Log Sanitization`](Logging#log-sanitization) should be enabled. |
 | [`ssl_verify`](#ssl-verify) | Boolean or String | Boolean flag used to specify SSL verification configuration, or a string representing the path to a CA_BUNDLE file or directory with certificates of trusted CAs.<BR/><BR/>When set to _**False**_, API requests will accept any TLS certificate presented, and will ignore hostname mismatches and/or expired certificates.<BR/><BR/>Defaults to _**True**_ |
 | [`timeout`](#timeout) | Float or Tuple | Connect / Read or Total timeout for requests made to the CrowdStrike API. |
 | [`user_agent`](#user-agent) | String | Custom User-Agent string to use for requests to the API.<BR/><BR/>Recommended format: `vendor-productname/version`. |
-
 | [`validate_payloads`](#validating-payloads) | Boolean | Flag indicating that payloads should be validated before the API request is performed. |
-
-| [`sanitize_log`](#disabling-log-sanitization) | Boolean | Flag indicating if [`Log Sanitization`](Logging#log-sanitization) should be enabled.
-| [`pythonic`](#enabling-pythonic-responses) | Boolean | Flag indicating that API responses received using this class should be delivered as [Python Objects](Response-Handling#pythonic-responses) as opposed to JSON dictionaries. |
 
 ## Usage examples
 Simple examples of these keywords being used to configure an environment.
