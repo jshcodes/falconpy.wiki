@@ -165,7 +165,7 @@ Using FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.
 			"powered_by": "device-api",
 			"trace_id": "a1bcd234-efa5-6b78-9012-3c4d56ef7a8b"
 		},
-		"resources": ["123abcde45f67890a1234b5c6de789f01", "a1b2cde3fa4567bcd8e9f0a1b2c34d5d", "a1b23c45d67e8901fa2a34b56cd78ef9", "1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"],
+		"resources": ["123abcde45f67890a1234b5c6de789f0", "a1b2cde3fa4567bcd8e9f0a1b2c34d5d", "a1b23c45d67e8901fa2a34b56cd78ef9", "1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"],
 		"errors": []
 	}
 }

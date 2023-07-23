@@ -3,10 +3,15 @@
 
 # Consuming responses from the CrowdStrike API
 
-![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.11-19F?logo=gitbook&logoColor=white)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+
+The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
 
 ## Response types
-The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
+The default FalconPy behavior returns API results in the format they are received. 
+
+Starting in [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0), developers are able to specify they would prefer API responses be received as Python objects when they construct an instance of the class using the `pythonic` keyword. For more detail regarding pythonic responses and how to use them please review the [Python Responses](#pythonic-responses) documentation.
 
 - [Binary Responses](#binary-responses)
     - [Result object expansion](#result-object-expansion)
@@ -29,9 +34,7 @@ Binary responses are files that have been requested by the operation performed, 
 ```python
 from falconpy import SampleUploads
 
-falcon = SampleUploads(client_id=CLIENT_ID,
-                       client_secret=CLIENT_SECRET
-                       )
+falcon = SampleUploads(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # File unique identifier
 file_sha = "50d858e0985ecc7f60418aaf0cc5ab587f42c2570a884095a9e8ccacd0f6545c"
@@ -71,10 +74,12 @@ with open(example_file, "wb") as download_file:
     download_file.write(download_result[2])
 ```
 
+[Back to Top](#consuming-responses-from-the-crowdstrike-api)
+
 ---
 
 ### JSON responses
-The bulk of the responses from the CrowdStrike Falcon API are in JSON format and have a standardized structure across all API service collections.
+The bulk of the responses from the CrowdStrike Falcon API are in JSON format and have a standardized structure across all API [service collections](Terminology#service-collection).
 
 ```json
 {
@@ -97,7 +102,7 @@ The bulk of the responses from the CrowdStrike Falcon API are in JSON format and
                 "total": integer
             },
             "powered_by": "string",
-            "trace_id": "1c142b37-fa3f-4e04-9042-12345678e8d3"
+            "trace_id": "1a234b56-cd7e-8f90-1234-56789012a3b4"
         },
         "errors": [],
         "resources": [
@@ -113,9 +118,9 @@ API responses are segregated into 3 main branches.
 
 | Branch name | Description |
 | :--- | :--- |
-| `status_code` | This will contain the resulting HTTP status code received from the API in integer format. These results follow standard HTTP status code syntax.<BR/><ul><li>`200` - `299` - Successes</li><li>`400` - `499` - Failures</li><li>`500` - `599` - Server errors</li></ul> |
-| `headers` | The header branch contains details regarding the returned payload. This will include content details, the time of the request, the CrowdStrike cloud returning the response, and the overall remaining requests available within your current rate limit. |
-| `body`| This branch contains the primary result for the response. The body branch has three sub-branches.<BR/><ul><li>`meta` - Additional metadata regarding the request. This will include overall query time, pagination details and the `trace_id`.</li><li>`errors` - Errors received from the API will be found in this branch and will vary based upon the type of error generated. The errors branch is always a list, with individual errors returned as objects within the list. Each error object will contain a single `code` and `message` value.</li><li>`resources` - The resources branch is always a list, and contains the successful results received from the API. These results may be a list of strings, a list of integers, or a list of dictionaries depending upon the API and the operation performed.</li></ul> |
+| `status_code` | This will contain the resulting HTTP status code received from the API in integer format.<BR/><BR/>These results follow standard HTTP status code syntax:<BR/><ul><li>`100` - `199` - Informational<li>`200` - `299` - Successes</li><li>`300` - `399` - Redirections</li><li>`400` - `499` - Failures</li><li>`500` - `599` - Server errors</li></ul> |
+| `headers` | The headers branch contains details regarding the returned payload. This will include content details, the time of the request, the CrowdStrike cloud returning the response, and the overall remaining requests available within your current rate limit. |
+| `body`| This branch contains the primary result for the response. The body branch has three sub-branches.<BR/><ul><li>`meta` - Additional metadata regarding the request. This will include overall query time, pagination details and the `trace_id`.</li><li>`errors` - Errors received from the API will be found in this branch and will vary based upon the type of error generated. The errors branch is always a list, with individual errors returned as objects within the list. Each error object will contain a single `code` and `message` value.</li><li>`resources` - The resources branch is always a list or a dictionary, and contains the successful results received from the API. These results may be a dictionary, a list of strings, a list of integers, or a list of dictionaries depending upon the API and the operation performed.</li></ul> |
 
 ##### Example
 In this example we will interact with the Hosts API to create a list of IDs. For example purposes, we're going to drop the limit down and build our list using multiple requests to the API.
@@ -171,9 +176,7 @@ In this example we will interact with the QueryVulnerabilities operation within 
 from falconpy import SpotlightVulnerabilities
 
 # Instantiate the Service Class.
-spotlight = SpotlightVulnerabilities(client_id=CLIENT_ID,
-                                     client_secret=CLIENT_SECRET
-                                     )
+spotlight = SpotlightVulnerabilities(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 # Total number of records to retrieve per request to the QueryVulnerabilities operation. (1-400)
 LIMIT = 400
 # A simple filter for the query operation
@@ -234,9 +237,7 @@ import datetime
 from falconpy import Intel
 
 # Instantiate the Service Class
-intel = Intel(client_id=CLIENT_ID,
-              client_secret=CLIENT_SECRET
-              )
+intel = Intel(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 # Calculate our current timestamp in seconds (%s),
 # we will use this value for our _marker timestamp.
 current_page = datetime.datetime.now().timestamp()
@@ -440,6 +441,39 @@ for node in returned_nodes:
     print(node["primaryDisplayName"])
 ```
 
+[Back to Top](#consuming-responses-from-the-crowdstrike-api)
+
 ---
 
 ### Pythonic responses
+FalconPy supports handling responses from the CrowdStrike API using Python objects as opposed to JSON dictionaries. Binary responses are still processed as normal. Whenever the SDK is unable to properly create an object modeled after the API response received, the result falls back to a raw JSON formatted dictionary.
+
+> Pythonic response support was released in FalconPy [v1.3.0]().
+
+#### Example
+
+```python
+from falconpy import Hosts
+
+# Enable pythonic responses when you construct an instance of the class
+hosts = Hosts(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
+
+result = hosts.query_devices_by_filter_scroll()
+
+# You can check to see if this a raw response by
+# confirming that the raw attribute is not populated.
+if not result.raw:
+    # You can then loop the returned results
+    # using the result object as an iterator.
+    for device_id in result:
+        print(device_id)
+```
+
+#### Example result
+```shell
+123abcde45f67890a1234b5c6de789f0
+a1b2cde3fa4567bcd8e9f0a1b2c34d5d
+a1b23c45d67e8901fa2a34b56cd78ef9
+1a2b3cd4ef5a67b8c9012dfe34567890
+1a2bcde34f5a6b789012cd3ef456a7b8
+```
