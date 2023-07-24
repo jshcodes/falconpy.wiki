@@ -521,6 +521,20 @@ print(pruned)
 ["1a2b3cd4ef5a67b8c9012dfe34567890", "1a2bcde34f5a6b789012cd3ef456a7b8"]
 ```
 
+#### Error handling example
+Errors received from the API can be handled using standard Python error handling.
+
+```python
+from falconpy import HostGroup, APIError
+
+falcon = HostGroup(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
+
+try:
+    result = falcon.get_host_groups("12345678901234567890123456789012")
+except APIError as api_error:
+    print("This record was not found.")
+```
+
 [Back to Top](#consuming-responses-from-the-crowdstrike-api)
 
 ---
