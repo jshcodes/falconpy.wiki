@@ -126,7 +126,7 @@ The Uber Class provides full support for all [custom environment configuration](
 The Uber Class leverages a single method to make calls to the CrowdStrike API. This method is called `command`, and handles all the same [payload types](Payload-Handling) that [Service Class](Basic-Service-Class-usage) API operation methods handle.
 
 ### Allowed arguments and keywords
-The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#operation-ids). Either this argument must be specified, or one of keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
+The command method accepts only one positional argument, which is assumed to be the `action` keyword and contain the requested [Operation ID](Operations-Overview#operation-ids). Either this argument must be specified, or one of the keywords, `action` or `override`, in order to make use of the command method. All other keywords are optional based upon the API operation being performed.
 
 | Keyword | Description |
 | :--- | :--- |
