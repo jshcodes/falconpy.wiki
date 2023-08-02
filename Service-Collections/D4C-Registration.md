@@ -7,26 +7,31 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
 
+[![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](ioc)
+
+> This service collection has been superseded by the [CSPMRegistration](CSPMRegistration) service collection and is now deprecated. Developers should move code over to use the new operations available within the updated collection.
+
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetD4CAwsAccount](#getd4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[get_aws_account](#getd4cawsaccount)</td></tr></table> | Returns information about the current status of an AWS account. |
-| <table><tr><td colspan='2'>__[CreateD4CAwsAccount](#created4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[create_aws_account](#created4cawsaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
-| <table><tr><td colspan='2'>__[DeleteD4CAwsAccount](#deleted4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[delete_aws_account](#deleted4cawsaccount)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
-| <table><tr><td colspan='2'>__[GetD4CAwsConsoleSetupURLs](#getd4cawsconsolesetupurls)__</td></tr><tr><td>PEP8</td><td>[get_aws_console_setup](#getd4cawsconsolesetupurls)</td></tr></table> | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
-| <table><tr><td colspan='2'>__[GetD4CAWSAccountScriptsAttachment](#getd4cawsaccountscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_aws_account_scripts](#getd4cawsaccountscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
-| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureAccount](#getdiscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[get_azure_account](#getdiscovercloudazureaccount)</td></tr></table> | Return information about Azure account registration |
-| <table><tr><td colspan='2'>__[CreateDiscoverCloudAzureAccount](#creatediscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[create_azure_account](#creatediscovercloudazureaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
-| <table><tr><td colspan='2'>__[UpdateDiscoverCloudAzureAccountClientID](#updatediscovercloudazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatediscovercloudazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
-| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureUserScriptsAttachment](#getdiscovercloudazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getdiscovercloudazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetD4CAwsAccount](#getd4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[get_aws_account](#getd4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns information about the current status of an AWS account. |
+| <table><tr><td colspan='2'>__[CreateD4CAwsAccount](#created4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[create_aws_account](#created4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteD4CAwsAccount](#deleted4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[delete_aws_account](#deleted4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes an existing AWS account or organization in our system. |
+| <table><tr><td colspan='2'>__[GetD4CAwsConsoleSetupURLs](#getd4cawsconsolesetupurls)__</td></tr><tr><td>PEP8</td><td>[get_aws_console_setup](#getd4cawsconsolesetupurls)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| <table><tr><td colspan='2'>__[GetD4CAWSAccountScriptsAttachment](#getd4cawsaccountscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_aws_account_scripts](#getd4cawsaccountscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureAccount](#getdiscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[get_azure_account](#getdiscovercloudazureaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return information about Azure account registration |
+| <table><tr><td colspan='2'>__[CreateDiscoverCloudAzureAccount](#creatediscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[create_azure_account](#creatediscovercloudazureaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[UpdateDiscoverCloudAzureAccountClientID](#updatediscovercloudazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatediscovercloudazureaccountclientid)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureUserScriptsAttachment](#getdiscovercloudazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getdiscovercloudazureuserscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudAzureUserScripts](#getdiscovercloudazureuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts](#getdiscovercloudazureuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
-| <table><tr><td colspan='2'>__[GetDiscoverCloudCGPAccount](#getdiscovercloudcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getdiscovercloudcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
-| <table><tr><td colspan='2'>__[CreateDiscoverCloudGCPAccount](#creatediscovercloudgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#creatediscovercloudgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
-| <table><tr><td colspan='2'>__[DiscoverCloudAzureDownloadCertificate](#discovercloudazuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#discovercloudazuredownloadcertificate)</td></tr></table> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
-| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureTenantIDs](#getdiscovercloudazuretenantids)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_ids](#getdiscovercloudazuretenantids)</td></tr></table> | Return all available Azure tenant IDs. |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudCGPAccount](#getdiscovercloudcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getdiscovercloudcgpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns information about the current status of an GCP account. |
+| <table><tr><td colspan='2'>__[CreateDiscoverCloudGCPAccount](#creatediscovercloudgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#creatediscovercloudgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[DiscoverCloudAzureDownloadCertificate](#discovercloudazuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#discovercloudazuredownloadcertificate)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudAzureTenantIDs](#getdiscovercloudazuretenantids)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_ids](#getdiscovercloudazuretenantids)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return all available Azure tenant IDs. |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScriptsAttachment](#getdiscovercloudgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getdiscovercloudgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScripts](#getdiscovercloudgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getdiscovercloudgcpuserscripts)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
-| <table><tr><td colspan='2'>__[GetHorizonD4CScripts](#gethorizond4cscripts)__</td></tr><tr><td>PEP8</td><td>[get_aws_horizon_scripts](#gethorizond4cscripts)</td></tr></table> | Returns static install scripts for Horizon. |
+| <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScripts](#getdiscovercloudgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getdiscovercloudgcpuserscripts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
+| <table><tr><td colspan='2'>__[GetHorizonD4CScripts](#gethorizond4cscripts)__</td></tr><tr><td>PEP8</td><td>[get_aws_horizon_scripts](#gethorizond4cscripts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns static install scripts for Horizon. |
 
 #### Passing credentials
 > **WARNING**
@@ -38,6 +43,9 @@
 
 ### GetD4CAwsAccount
 Returns information about the current status of an AWS account.
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#getcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_aws_account*
@@ -140,6 +148,9 @@ print(response)
 ### CreateD4CAwsAccount
 Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access.
 
+#### Deprecated operation
+This operation has been superseded by the [CreateCSPMAwsAccount](CSPM-Registration#createcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *create_aws_account*
 
@@ -238,6 +249,9 @@ print(response)
 ### DeleteD4CAwsAccount
 Deletes an existing AWS account or organization in our system.
 
+#### Deprecated operation
+This operation has been superseded by the [DeleteCSPMAwsAccount](CSPM-Registration#deletecspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *delete_aws_account*
 
@@ -323,6 +337,9 @@ print(response)
 ### GetD4CAwsConsoleSetupURLs
 Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment.
 
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAwsConsoleSetupURLs](CSPM-Registration#getcspmawsconsolesetupurls) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *get_aws_console_setup*
 
@@ -390,6 +407,9 @@ print(response)
 
 ### GetD4CAWSAccountScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment.
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAwsAccountScriptsAttachment](CSPM-Registration#getcspmawsaccountscriptsattachment) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_aws_account_scripts*
@@ -465,6 +485,9 @@ print(response)
 
 ### GetDiscoverCloudAzureAccount
 Return information about Azure account registration
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAzureAccount](CSPM-Registration#getcspmazureaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_azure_account*
@@ -582,6 +605,9 @@ print(response)
 ### CreateDiscoverCloudAzureAccount
 Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access.
 
+#### Deprecated operation
+This operation has been superseded by the [CreateCSPMAzureAccount](CSPM-Registration#createcspmazureaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *create_azure_account*
 
@@ -692,6 +718,9 @@ print(response)
 ### UpdateDiscoverCloudAzureAccountClientID
 Update an Azure service account in our system by with the user-created client_id created with the public key we've provided
 
+#### Deprecated operation
+This operation has been superseded by the [UpdateCSPMAzureAccountClientID](CSPM-Registration#updatecspmazureaccountclientid) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *update_azure_account_client_id*
 
@@ -783,6 +812,9 @@ print(response)
 
 ### GetDiscoverCloudAzureUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAzureUserScriptsAttachment](CSPM-Registration#getcspmazureuserscriptsattachment) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_azure_user_scripts_attachment*
@@ -1167,6 +1199,9 @@ print(response)
 ### DiscoverCloudAzureDownloadCertificate
 Returns JSON object(s) that contain the base64 encoded certificate for a service principal.
 
+#### Deprecated operation
+This operation has been superseded by the [AzureDownloadCertificate](CSPM-Registration#azuredownloadcertificate) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *azure_download_certificate*
 
@@ -1248,6 +1283,9 @@ print(response)
 
 ### GetDiscoverCloudAzureTenantIDs
 Return available tenant ids for discover for cloud
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *get_azure_tenant_ids*
@@ -1469,6 +1507,9 @@ print(response)
 
 ### GetHorizonD4CScripts
 Returns static install scripts for Horizon.
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *get_aws_horizon_scripts*

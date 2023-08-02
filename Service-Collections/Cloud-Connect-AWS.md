@@ -10,17 +10,21 @@
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/discover_aws) posted to the repository.
 
+[![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](ioc)
+
+> This service collection has been superseded by the [CSPMRegistration](CSPMRegistration) service collection and is now deprecated. Developers should move code over to use the new operations available within the updated collection.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[QueryAWSAccounts](#queryawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts](#queryawsaccounts)</td></tr></table> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
-| <table><tr><td colspan='2'>__[GetAWSSettings](#getawssettings)__</td></tr><tr><td>PEP 8</td><td>[get_aws_settings](#getawssettings)</td></tr></table> | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
-| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Retrieve a set of AWS Accounts by specifying their IDs |
-| <table><tr><td colspan='2'>__[ProvisionAWSAccounts](#provisionawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[provision_aws_accounts](#provisionawsaccounts)</td></tr></table> | Provision AWS Accounts by specifying details about the accounts to provision |
-| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> | Delete a set of AWS Accounts by specifying their IDs |
-| <table><tr><td colspan='2'>__[UpdateAWSAccounts](#updateawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[update_aws_accounts](#updateawsaccounts)</td></tr></table> | Update AWS Accounts by specifying the ID of the account and details to update |
-| <table><tr><td colspan='2'>__[CreateOrUpdateAWSSettings](#createorupdateawssettings)__</td></tr><tr><td>PEP 8</td><td>[create_or_update_aws_settings](#createorupdateawssettings)</td></tr></table> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
-| <table><tr><td colspan='2'>__[VerifyAWSAccountAccess](#verifyawsaccountaccess)__</td></tr><tr><td>PEP 8</td><td>[verify_aws_account_access](#verifyawsaccountaccess)</td></tr></table> | Performs an Access Verification check on the specified AWS Account IDs |
+| <table><tr><td colspan='2'>__[QueryAWSAccounts](#queryawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts](#queryawsaccounts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
+| <table><tr><td colspan='2'>__[GetAWSSettings](#getawssettings)__</td></tr><tr><td>PEP 8</td><td>[get_aws_settings](#getawssettings)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts |
+| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve a set of AWS Accounts by specifying their IDs |
+| <table><tr><td colspan='2'>__[ProvisionAWSAccounts](#provisionawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[provision_aws_accounts](#provisionawsaccounts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)  | Provision AWS Accounts by specifying details about the accounts to provision |
+| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Delete a set of AWS Accounts by specifying their IDs |
+| <table><tr><td colspan='2'>__[UpdateAWSAccounts](#updateawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[update_aws_accounts](#updateawsaccounts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Update AWS Accounts by specifying the ID of the account and details to update |
+| <table><tr><td colspan='2'>__[CreateOrUpdateAWSSettings](#createorupdateawssettings)__</td></tr><tr><td>PEP 8</td><td>[create_or_update_aws_settings](#createorupdateawssettings)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
+| <table><tr><td colspan='2'>__[VerifyAWSAccountAccess](#verifyawsaccountaccess)__</td></tr><tr><td>PEP 8</td><td>[verify_aws_account_access](#verifyawsaccountaccess)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Performs an Access Verification check on the specified AWS Account IDs |
 | <table><tr><td colspan='2'>__[QueryAWSAccountsForIDs](#queryawsaccountsforids)__</td></tr><tr><td>PEP 8</td><td>[query_aws_accounts_for_ids](#queryawsaccountsforids)</td></tr></table> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
 
 #### Passing credentials
@@ -33,6 +37,9 @@
 
 ### QueryAWSAccounts
 Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#getcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *query_aws_accounts*
@@ -118,6 +125,9 @@ print(response)
 ### GetAWSSettings
 Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### PEP8 method name
 *get_aws_settings*
 
@@ -182,6 +192,9 @@ print(response)
 
 ### GetAWSAccounts
 Retrieve a set of AWS Accounts by specifying their IDs
+
+#### Deprecated operation
+This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#getcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_aws_accounts*
@@ -256,6 +269,9 @@ print(response)
 
 ### ProvisionAWSAccounts
 Provision AWS Accounts by specifying details about the accounts to provision
+
+#### Deprecated operation
+This operation has been superseded by the [CreateCSPMAwsAccount](CSPM-Registration#createcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *provision_aws_accounts*
@@ -361,6 +377,9 @@ print(response)
 ### DeleteAWSAccounts
 Delete a set of AWS Accounts by specifying their IDs
 
+#### Deprecated operation
+This operation has been superseded by the [DeleteCSPMAwsAccount](CSPM-Registration#deletecspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *delete_aws_accounts*
 
@@ -434,6 +453,9 @@ print(response)
 
 ### UpdateAWSAccounts
 Update AWS Accounts by specifying the ID of the account and details to update
+
+#### Deprecated operation
+This operation has been superseded by the [PatchCSPMAwsAccount](CSPM-Registration#patchcspmawsaccount) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *update_aws_accounts*
@@ -537,6 +559,9 @@ print(response)
 ### CreateOrUpdateAWSSettings
 Create or update Global Settings which are applicable to all provisioned AWS accounts
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### PEP8 method name
 *create_or_update_aws_settings*
 
@@ -618,6 +643,9 @@ print(response)
 
 ### VerifyAWSAccountAccess
 Performs an Access Verification check on the specified AWS Account IDs
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *verify_aws_account_access*
