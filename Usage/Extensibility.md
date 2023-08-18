@@ -268,6 +268,7 @@ A generic interface class that is used as the base class for errors generated at
 The `SDKError` class inherits from the Python `Exception` class to provide FalconPy-specific error handling.
 
 The following custom error types are currently defined within the FalconPy SDK:
+
 | Error | Cause |
 | :-- | :-- |
 | `APIError` | An unexpected error was received from the CrowdStrike API. |
@@ -297,6 +298,7 @@ A generic interface class that is used as the base class for warnings generated 
 The `SDKWarning` class inherits from the Python `RuntimeWarning` class to provide FalconPy-specific warnings.
 
 The following custom warnings types are currently defined within the FalconPy SDK:
+
 | Warning | Cause |
 | :-- | :-- |
 | `NoAuthenticationMechanism` | A mechanism for performing authentication to the CrowdStrike API was not specified when creating an instance of this class. |
