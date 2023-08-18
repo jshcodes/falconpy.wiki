@@ -268,6 +268,7 @@ This authentication mechanism is a variation of [Direct Authentication](#direct-
 > Environment Authentication was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0). 
 
 There are two environment variables that must be present for Environment Authentication to work:
+
 | Variable Name | Purpose | Data type |
 | :-- | :-- | :-- |
 | `FALCON_CLIENT_ID` | CrowdStrike Falcon API client ID | `string` |
