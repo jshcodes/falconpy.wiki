@@ -1,9 +1,9 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Environment Configuration
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -88,9 +88,9 @@ print(response)
 #### Uber Class examples
 Specifying EU1 using the full Base URL.
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     base_url="https://api.eu-1.crowdstrike.com"
                     )
@@ -105,9 +105,9 @@ print(result)
 
 Specifying US2 using the short name.
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, base_url="us2")
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, base_url="us2")
 
 # This example also demonstrates Parameter Abstraction within the Uber Class (v0.8.0+)
 result = falcon.command("QueryRulesV1", limit=100, q="search-string")
@@ -143,7 +143,7 @@ print(result)
 #### Uber Class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Create a dictionary to hold our proxies. 
 # There should be at least one http or https key,
@@ -153,7 +153,7 @@ proxies = {
     "https": "https://myotherproxy:8080"
 }
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, proxy=proxies)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, proxy=proxies)
 
 result = falcon.command("QueryDetects")
 print(result)
@@ -184,9 +184,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     ssl_verify=False
                     )
@@ -209,9 +209,9 @@ falcon = Hosts(client_id=CLIENT_ID,
 
 ###### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     ssl_verify="/path/to/CA_BUNDLE"
                     )
@@ -256,9 +256,9 @@ Specifying a global timeout for the entire operation.
 
 ```python
 # Times out after thirty seconds for the entire operation
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     timeout=30
                     )
@@ -271,9 +271,9 @@ Specifying individual timeouts for connect and read operations.
 
 ```python
 # Times out after 3 seconds for connect and 27 seconds for read
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     timeout=(3.05,26.95)
                     )
@@ -306,9 +306,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET,
                     user_agent="company-productname/1.0"
                     )
@@ -338,9 +338,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, renew_window=300)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, renew_window=300)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 print(result)
@@ -387,9 +387,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, validate_payloads=True)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, validate_payloads=True)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 print(result)
@@ -419,10 +419,10 @@ result = falcon.query_devices_by_filter_scroll()
 #### Uber Class example
 ```python
 import logging
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 log = logging.basicConfig(level=logging.DEBUG)
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, debug=True)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, debug=True)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 ```
@@ -449,9 +449,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, debug_record_count=500)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, debug_record_count=500)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 print(result)
@@ -483,9 +483,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, sanitize_log=False)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, sanitize_log=False)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 print(result)
@@ -512,9 +512,9 @@ print(result)
 
 #### Uber Class example
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
 
 result = falcon.command("QueryDevicesByFilterScroll")
 print(result)

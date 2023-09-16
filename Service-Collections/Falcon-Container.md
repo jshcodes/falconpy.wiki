@@ -1,15 +1,16 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Using the Falcon Container service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
@@ -28,6 +29,88 @@
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
+### GetCombinedImages
+Get image assessment results by providing an FQL filter and paging details.
+
+#### PEP8 method name
+*get_combined_images*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/image-assessment/images/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-200] |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL).<BR/><BR/>Supported filters:<ul><li>`container_running_status`</li><li>`cve_id`</li><li>`first_seen`</li><li>`image_digest`</li><li>`image_id`</li><li>`registry`</li><li>`repository`</li><li>`tag`</li><li>`vulnerability_severity`</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Hosts
+
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.get_combined_images(offset=integer,
+                                      limit=integer,
+                                      sort="string",
+                                      filter="string"
+                                      )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Hosts
+
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+response = falcon.GetCombinedImages(offset=integer,
+                                    limit=integer,
+                                    sort="string",
+                                    filter="string"
+                                    )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetCombinedImages",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string"
+                          )
+
+print(response)
+```
 
 ### GetCredentials
 Gets the registry credentials
@@ -81,12 +164,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("GetCredentials")
 print(response)
@@ -155,12 +238,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("GetImageAssessmentReport", repository="string", tag="string")
 print(response)
@@ -223,12 +306,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("DeleteImageDetails", image_id="string")
 print(response)
@@ -294,12 +377,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("ImageMatchesPolicy", repository="string", tag="string")
 print(response)
@@ -435,12 +518,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
     "applicationPackages": [
@@ -543,12 +626,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("ReadRegistryEntities", limit=integer, offset=integer, sort="string")
 
@@ -618,12 +701,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -694,12 +777,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -858,12 +941,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 svc_acct = {
     "type": "string",
@@ -1061,12 +1144,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 svc_acct = {
     "type": "string",

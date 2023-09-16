@@ -1,9 +1,9 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Payload Handling
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
 
@@ -105,11 +105,11 @@ Available starting in [`v0.8.0`](../releases/tag/v0.8.0).
 
 ```python
 # Uber class example
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("querySensorVisibilityExclusionsV1", limit=100)
 print(response)
@@ -120,11 +120,11 @@ print(response)
 #### Example
 ```python
 # Uber class example for version prior to v0.8.0
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 PARAMS = {
     "limit": 100
 }
@@ -258,9 +258,9 @@ result = falcon.query_devices_by_filter_scroll()
 In the Uber Class, custom headers can be specified per request using the `headers` keyword that is available to the [`command` method](Basic-Uber-Class-usage#the-command-method).
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-uber = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+uber = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # We define a dictionary that contains our custom header.
 extra_headers = {

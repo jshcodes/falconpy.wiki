@@ -1,10 +1,10 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Using the Uber Class
 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 Both an [interface](Extensibility) and a [derivative](Extensibility) class, the _Uber Class_ provides an all-in-one interface to every [service collection](Operations-by-Collection) within the CrowdStrike API.
 
@@ -12,8 +12,10 @@ Both an [interface](Extensibility) and a [derivative](Extensibility) class, the 
 + [The command method](#the-command-method)
 + [Uber Class architecture](#uber-class-architecture)
 
+> This documentation reflects functionality available within the latest version of the Uber Class (_APIHarnessV2_) released in [`v1.3.2`](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.2). The legacy version of the Uber Class (_APIHarness_) is deprecated, does not support [`Environment Authentication`](#environment-authentication), or several of the methods and properties detailed here.
+
 ## Import and Authentication
-To make use of the Uber Class, you will need to import it, provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
+To make use of the Uber Class, you will need to import it, and then construct an instance of the class. During this construction, you will provide API credentials for authentication and specify any additional [configuration options](Environment-Configuration) required by your environment.
 
 The Uber class leverages three [authentication mechanisms](Authenticating-to-the-API), [`Direct Authentication`](#direct-authentication), [`Credential Authentication`](#credential-authentication) and [`Environment Authentication`](#environment-authentication). These methods abstract token administration and allow developers to skip the initial authentication step if desired.
 
@@ -31,9 +33,9 @@ The Uber class leverages three [authentication mechanisms](Authenticating-to-the
 Direct Authentication allows you to pass your credentials to the class as keywords when you create it.
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-auth = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+auth = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # This example also demonstrates Parameter Abstraction
 # within the Uber Class, in our next example, we will
@@ -52,9 +54,9 @@ For more detail, please review the full [Direct Authentication](Authenticating-t
 Credential Authentication allows you to pass your credentials as a dictionary to the class when you create it.
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
+falcon = APIHarnessV2(creds={"client_id": CLIENT_ID, "client_secret": CLIENT_SECRET})
 
 PARAMS = {"limit": 10}
 
@@ -83,9 +85,9 @@ In order for Environment Authentication to be used, you must have the following 
 > then the missing value will be replaced with the value stored within the environment.
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness()
+falcon = APIHarnessV2()
 
 hidden_devices = falcon.command("QueryHiddenDevices")
 
@@ -101,8 +103,8 @@ For more detail, please review the full [Environment Authentication](Authenticat
 Authorization status and the token are available as properties.
 
 ```python
-from falconpy import APIHarness
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+from falconpy import APIHarnessV2
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 falcon.login()
 
@@ -149,9 +151,9 @@ As of the [v0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0) 
 ##### Example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 result = falcon.command("QueryDevicesByFilterScroll", limit=100, sort="hostname.asc")
 
@@ -168,9 +170,9 @@ This argument is provided as a string and should follow `METHOD,ROUTE` format.
 The following example performs the same request demonstrated above, but instead calls the endpoint manually using the `override` keyword.
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 # When using the override keyword, parameter abstraction functionality is not supported. Instead,
 # we will create a dictionary to hold these values and provide them to the parameters keyword.

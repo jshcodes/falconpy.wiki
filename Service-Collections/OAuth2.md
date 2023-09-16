@@ -1,11 +1,11 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Using the OAuth2 service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 Unlike regular Service Classes, the _OAuth2_ Service Class inherits from the [`FalconInterface`](Extensibility#falconinterface) object, meaning the _OAuth2_ Service Class also represents the _authorization object_ used by regular Service Classes for all authentication processing and state management.
 
@@ -80,12 +80,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 PAYLOAD = {
     "client_id": "string",
@@ -159,12 +159,12 @@ different than the token generated when you create an instance
 of the Uber class.
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 PAYLOAD = {
     "client_id": "string",

@@ -1,11 +1,11 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Using the Message Center service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.13-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -153,12 +153,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 date_ranges = [
     {
@@ -258,12 +258,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = ['ID1', 'ID2', 'ID3']
 
@@ -341,12 +341,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 # Raw BODY payload uses the key `body` not `content`
 BODY = {
@@ -415,12 +415,12 @@ with open("savefile.exe", "w") as save_file:
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 with open("savefile.exe", "w") as save_file:
     save_file.write(falcon.command("CaseDownloadAttachment", id="string"))
@@ -497,12 +497,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 FILENAME = "testfile.png"
 PAYLOAD = open(FILENAME, 'rb').read()
@@ -616,12 +616,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 detect_list = [
     {
@@ -753,12 +753,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 detect_list = [
     {
@@ -885,12 +885,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 detect_list = [
     {
@@ -979,12 +979,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = ['ID1', 'ID2', 'ID3']
 
@@ -1065,12 +1065,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("QueryActivityByCaseID",
                           case_id="string",
@@ -1147,12 +1147,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("QueryCasesIdsByFilter",
                           limit=integer,

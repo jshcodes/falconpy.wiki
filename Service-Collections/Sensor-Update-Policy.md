@@ -1,11 +1,11 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Using the Sensor Update Policy service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/sensor_update_policies)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/sensor_update_policies) posted to the repository.
@@ -102,12 +102,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
     "audit_message": "string",
@@ -179,12 +179,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 stages = 'STAGE1,STAGE2,STAGE3'  # Can also pass a list here: ['STAGE1', 'STAGE2', 'STAGE3']
 
@@ -257,12 +257,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("queryCombinedSensorUpdateKernels",
                           filter="string",
@@ -358,12 +358,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("queryCombinedSensorUpdatePolicyMembers",
                           id="string",
@@ -458,12 +458,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("queryCombinedSensorUpdatePolicies",
                           filter="string",
@@ -557,12 +557,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("queryCombinedSensorUpdatePoliciesV2",
                           filter="string",
@@ -645,12 +645,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 # Only one ID may be updated at a time
 BODY = {
@@ -736,12 +736,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = ['ID1', 'ID2', 'ID3']
 
@@ -814,12 +814,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -895,12 +895,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
     "resources": [
@@ -979,12 +979,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -1064,12 +1064,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
     "resources": [
@@ -1148,12 +1148,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -1335,12 +1335,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
   "resources": [
@@ -1554,12 +1554,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 BODY = {
   "resources": [
@@ -1667,12 +1667,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("querySensorUpdateKernelsDistinct",
                           distinct_field="string",
@@ -1769,12 +1769,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("querySensorUpdatePolicyMembers",
                           id="string",
@@ -1869,12 +1869,12 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # Do not hardcode API credentials!
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("querySensorUpdatePolicies",
                           filter="string",

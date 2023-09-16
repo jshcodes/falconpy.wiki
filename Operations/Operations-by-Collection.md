@@ -1,29 +1,30 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-52-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-544-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-53-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-573-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.2.16-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) 
-| [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) 
-| [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) 
-| [FDR](#FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) 
-| [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) 
-| [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) 
-| [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) 
-| [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) 
-| [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) 
-| [Quick Scan](#quick-scan) | [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Recon](#recon) 
-| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) 
-| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) 
-| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Zero Trust Assessment](#zero-trust-assessment)  
+| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [Cloud Snapshots](#cloud-snapshots) | [CSPM Registration](#cspm-registration) |
+| [Custom IOA](#custom-ioa) | [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) |
+| [Discover](#discover) | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) |
+| [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) |
+| [Firewall Policies](#firewall-policies) | [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | 
+| [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) |
+| [IOC](#Ioc) | [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | 
+| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
+| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | 
+| [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | 
+| [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | 
+| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | 
+| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
 
 
 ## Alerts
@@ -48,6 +49,15 @@
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | Performs an Access Verification check on the specified AWS Account IDs |
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Snapshots
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
+| <a href='Cloud-Snapshots#createinventory' title='CreateInventory'>CreateInventory</a> | Create inventory from data received from a snapshot. |
+| <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | Register an account for snapshot scanning. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -184,6 +194,7 @@
 ## Falcon Container
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Falcon-Container#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | Gets image assessment results by providing a FQL filter and paging details. |
 | <a href='Falcon-Container#getcredentials' title='GetCredentials'>GetCredentials</a> | Gets the registry credentials. |
 | <a href='Falcon-Container#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | Retrieve vulnerabilities for a specified image. |
 | <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | Retrieve an assessment report for an image by specifying repository and tag. |
@@ -200,6 +211,7 @@
 ## Falcon Complete Dashboard
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Falcon-Complete-Dashboard#aggregatealerts' title='AggregateAlerts'>AggregateAlerts</a> | Retrieve aggregate alerts values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | Retrieve aggregate blocklist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatedetections' title='AggregateDetections'>AggregateDetections</a> | Retrieve aggregate detection values based on the matched filter |
@@ -207,6 +219,7 @@
 | <a href='Falcon-Complete-Dashboard#aggregateescalations' title='AggregateEscalations'>AggregateEscalations</a> | Retrieve aggregate escalation ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatefcincidents' title='AggregateFCIncidents'>AggregateFCIncidents</a> | Retrieve aggregate incident values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateremediations' title='AggregateRemediations'>AggregateRemediations</a> | Retrieve aggregate remediation ticket values based on the matched filter |
+| <a href='Falcon-Complete-Dashboard#queryalertidsbyfilter' title='QueryAlertIdsByFilter'>QueryAlertIdsByFilter</a> | Retrieve alert IDs that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#querydetectionidsbyfilter' title='QueryDetectionIdsByFilter'>QueryDetectionIdsByFilter</a> | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
@@ -252,8 +265,32 @@
 ## FileVantage
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='FileVantage#getchanges' title='getChanges'>getChanges</a> | Retrieve information on changes |
-| <a href='FileVantage#querychanges' title='queryChanges'>queryChanges</a> | Returns one or more change IDs |
+| <a href='FileVantage#getchanges' title='getChanges'>getChanges</a> | Retrieve information on changes. |
+| <a href='FileVantage#querychanges' title='queryChanges'>queryChanges</a> | Returns one or more change IDs. |
+| <a href='FileVantage#updatepolicyhostgroups' title='updatePolicyHostGroups'>updatePolicyHostGroups</a> | Manage host groups assigned to a policy. |
+| <a href='FileVantage#updatepolicyrulegroups' title='updatePolicyRuleGroups'>updatePolicyRuleGroups</a> | Manage the rule groups assigned to the policy or set the rule group precedence for all rule groups within the policy. |
+| <a href='FileVantage#updatepolicyprecedence' title='updatePolicyPrecedence'>updatePolicyPrecedence</a> | Updates the policy precedence for all policies of a specific type. |
+| <a href='FileVantage#getpolicies' title='getPolicies'>getPolicies</a> | Retrieves the configuration for one or more policies. |
+| <a href='FileVantage#createpolicies' title='createPolicies'>createPolicies</a> | Creates a new policy of the specified type. New policies are always added at the end of the precedence list for the provided policy type. |
+| <a href='FileVantage#deletepolicies' title='deletePolicies'>deletePolicies</a> | Deletes one or more policies. |
+| <a href='FileVantage#updatepolicies' title='updatePolicies'>updatePolicies</a> | Updates the general information of the provided policy. |
+| <a href='FileVantage#getscheduledexclusions' title='getScheduledExclusions'>getScheduledExclusions</a> | Retrieves the configuration for one or more scheduled exclusions from the provided policy ID. |
+| <a href='FileVantage#createscheduledexclusions' title='createScheduledExclusions'>createScheduledExclusions</a> | Creates a new scheduled exclusion configuration for the provided policy ID. |
+| <a href='FileVantage#deletescheduledexclusions' title='deleteScheduledExclusions'>deleteScheduledExclusions</a> | Deletes one or more scheduled exclusions from the provided policy ID. |
+| <a href='FileVantage#updatescheduledexclusions' title='updateScheduledExclusions'>updateScheduledExclusions</a> | Updates the provided scheduled exclusion configuration within the provided polciy. |
+| <a href='FileVantage#updaterulegroupprecedence' title='updateRuleGroupPrecedence'>updateRuleGroupPrecedence</a> | Updates the rule precedence for all ruels in the identified rule group. |
+| <a href='FileVantage#getrules' title='getRules'>getRules</a> | Retrieves the configuration for one or more rules. |
+| <a href='FileVantage#createrules' title='createRules'>createRules</a> | Creates a new rule configuration within the specified rule group. |
+| <a href='FileVantage#deleterules' title='deleteRules'>deleteRules</a>| Deletes one or more rules from the specified rule group. |
+| <a href='FileVantage#updaterules' title='updateRules'>updateRules</a> | Updates the provided rule configuration within the specified rule group. |
+| <a href='FileVantage#getrulegroups' title='getRuleGroups'>getRuleGroups</a> | Retrieves the rule group details for one or more rule groups. |
+| <a href='FileVantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | Creates a new rule group of the specified type. |
+| <a href='FileVantage#deleterulegroups' title='deleteRuleGroups'>deleteRuleGroups</a> | Deletes one or more rule groups |
+| <a href='FileVantage#updaterulegroups' title='updateRuleGroups'>updateRuleGroups</a> | Updates the provided rule group. |
+| <a href='FileVantage#highvolumequerychanges' title='highVolumeQueryChanges'>highVolumeQueryChanges</a> | Returns a list of Falcon FileVantage change IDs filtered, sorted and limited by the query parameters provided. It can retrieve an unlimited number of results using multiple requests. |
+| <a href='FileVantage#queryrulegroups' title='queryRulesGroups'>queryRulesGroups</a> | Retrieve the IDs of all rule groups that are of the provided rule group type. |
+| <a href='FileVantage#queryscheduledexclusions' title='queryScheduledExclusions'>queryScheduledExclusions</a> | Retrieve the IDs of all scheduled exclusions contained within the provided policy ID. |
+| <a href='FileVantage#querypolicies' title='queryPolicies'>queryPolicies</a> | Retrieve the ids of all policies that are assigned the provided policy type. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -349,6 +386,9 @@
 ## Identity Protection
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Identity-Protection#getsensoraggregates' title='GetSensorAggregates'>GetSensorAggregates</a> | Get sensor aggregates as specified via json in request body. |
+| <a href='Identity-Protection#getsensordetails' title='GetSensorDetails'>GetSensorDetails</a> | Get details on one or more sensors by provdiing device IDs in a POST body. Supports up to a maximum of 5000 IDs. |
+| <a href='Identity-Protection#querysensorsbyfilter' title='QuerySensorsByFilter'>QuerySensorsByFilter</a> | Search for sensors in your environment by hostname, IP, or other criteria. |
 | <a href='Identity-Protection#api_preempt_proxy_post_graphql' title='api_preempt_proxy_post_graphql'>api_preempt_proxy_post_graphql</a> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
 
 > Back to [Table of Contents](#table-of-contents)

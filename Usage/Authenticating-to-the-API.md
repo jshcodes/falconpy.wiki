@@ -1,9 +1,9 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Follow%20%40CrowdStrike&style=social&url=https%3A%2F%2Ftwitter.com%2FCrowdStrike)](https://twitter.com/CrowdStrike)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Authenticating to the API
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
@@ -47,11 +47,11 @@ response = falcon.query_devices_by_filter()
 ### Uber Class Example (Hosts)
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("QueryDevicesByFilter")
 print(response)
@@ -78,9 +78,9 @@ print(response)
 #### Uber Class
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
+falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     member_cid=CHILD_CID
                     )
@@ -118,9 +118,9 @@ print(response)
 ### Uber Class Example (Cloud Connect AWS)
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(creds={
+falcon = APIHarnessV2(creds={
       "client_id": CLIENT_ID,
       "client_secret": CLIENT_SECRET
    }
@@ -152,9 +152,9 @@ print(response)
 #### Uber Class
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(creds={
+falcon = APIHarnessV2(creds={
       "client_id": CLIENT_ID,
       "client_secret": CLIENT_SECRET
       "member_cid": CHILD_CID
@@ -240,13 +240,13 @@ the Uber Class may now be used to authenticate Service Classes.
 
 ```python
 from falconpy import (
-     APIHarness,
+     APIHarnessV2,
      Hosts
 )
 
 # The Uber Class does not have an auth_object attribute,
 # so we cannot authenticate it using Object Authentication.
-uber = APIHarness(client_id=CLIENT_ID,
+uber = APIHarnessV2(client_id=CLIENT_ID,
                   client_secret=CLIENT_SECRET
                   )
 
@@ -294,12 +294,12 @@ print(hosts.query_devices_by_filter_scroll())
 
 This functionality is also available to the Uber Class, and can be used to provide only one value if necessary.
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
 # If only one of the required authentication keywords is provided
 # and both environment variables are present, the missing value
 # is retrieved from the environment.
-uber = APIHarness(client_id=CLIENT_ID)
+uber = APIHarnessV2(client_id=CLIENT_ID)
 
 print(uber.command("QueryDevicesByFilterScroll"))
 ```

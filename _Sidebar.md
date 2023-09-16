@@ -20,6 +20,7 @@
 * __Service Collections__
     + [Alerts](Alerts)
     + [Cloud Connect AWS](Cloud-Connect-AWS)
+    + [Cloud Snapshots](Cloud-Snapshots)
     + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
     + [D4C Registration](D4C-Registration)
