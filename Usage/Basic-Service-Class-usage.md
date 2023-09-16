@@ -196,10 +196,10 @@ Documentation regarding specific API operations can be found in the related serv
 
 | Name | Purpose | Returns |
 | :-- | :-- | :-- |
-| `authenticated` | Method handler that returns the current authentication state. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
+| `authenticated`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)  | Method handler that returns the current authentication state. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 | `login` | Performs a request for a bearer token and updates the authentication objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
 | `logout` | Revokes the current API bearer token and updates the objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
-| `token_expired` | Method handler that returns the current token expiration status. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
+| `token_expired`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Method handler that returns the current token expiration status. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 
 ### Properties
 The following properties are available in all regular Service Classes regardless of [service collection](Terminology#service-collection).
@@ -214,6 +214,8 @@ The following properties are available in all regular Service Classes regardless
 | `token` | The current token value as a string | ![No](https://img.shields.io/badge/-No-red) |
 | `token_status` | The returned status code when the token was generated for this Service Class. For successful authentication scenarios, this value will be `201`. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_fail_reason` | API authentication failure reason. This property is only populated upon token generation failure. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_stale` | Boolean flag indicating if the current token has expired | ![No](https://img.shields.io/badge/-No-red) |
+| `token_valid` | Boolean flag indicating if the current token is valid. | ![No](https://img.shields.io/badge/-No-red) |
 | `refreshable` | Boolean flag indicating if the current bearer token can be automatically refreshed. | ![No](https://img.shields.io/badge/-No-red) |
 | `debug` | Boolean flag indicating if the current object has debug mode enabled. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically enabled or disabled, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute.| ![No](https://img.shields.io/badge/-No-red) |
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. This property can be set to a unique value per Service Class regardless of the setting specified in the attached [`auth_object`](Extensibility#falconinterface).<BR/><BR/>When not specifically set, this property is returned from the [`auth_object`](Extensibility#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |

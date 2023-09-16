@@ -244,12 +244,14 @@ The following methods are available within any instance of the Uber Class.
 | Name | Purpose |
 | :-- | :-- |
 | `authenticate`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler to authenticate against the CrowdStrike API and generate a bearer token. This method is deprecated, developers should make use of the `login` method to access this functionality. |
+| `authenticated`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns a boolean flag indicating if the current object is successfully authenticated to the CrowdStrike API. | ![No](https://img.shields.io/badge/-No-red) |
 | `command` | Performs the specified API operation. If the class is not currently authenticated, an attempt to generate the bearer token will be made. |
 | `deauthenticate`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler to revoke the current bearer token. This method is deprecated, developers should make use of the `logout` method to access this functionality. |
 | `headers`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for retrieving the current authorization headers. This method is deprecated, developers should instead use the `auth_headers` property to access this functionality. |
 | `login` | Leverages a private method to perform a request for a bearer token and updates the authentication object's current state. |
 | `logout` | Leverages a private method to revoke the current API bearer token and updates the object's current state. |
 | `token`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for retrieving the current bearer token value as a string. This method is deprecated, developers should instead use the `token_value` property to access this functionality. |
+| `token_expired`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns a boolean flag indicating if the current bearer token is expired. | ![No](https://img.shields.io/badge/-No-red) |
 | `valid_cred_format`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy handler that returns a boolean indicating if the current credentials dictionary is in a valid format. This method is deprecated, developers should make use of the `cred_format_valid` property instead. |
 
 ### Properties
@@ -257,7 +259,6 @@ The following properties are available within any instance of the Uber Class.
 
 | Name | Purpose | Mutable? |
 | :-- | :-- | :-: |
-| `authenticated` | A boolean flag indicating if the current object is successfully authenticated to the CrowdStrike API. | ![No](https://img.shields.io/badge/-No-red) |
 | `auth_headers` | The authentication headers that are sent along with all requests to the CrowdStrike API. If the `FalconInterface` object is not currently authenticated, an authentication request will be performed when this property is referenced. | ![No](https://img.shields.io/badge/-No-red) |
 | `base_url` | The [base URL](Environment-Configuration#base-url) for the target CrowdStrike API. This can be the shortname, or the full address. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `bearer_token` | A data class that represents the current CrowdStrike bearer token.| ![Yes](https://img.shields.io/badge/-Yes-green) |
@@ -276,9 +277,10 @@ The following properties are available within any instance of the Uber Class.
 | `ssl_verify` | The SSL verification setting (boolean or certificate location). | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `timeout` | The connect or connect / read timeout for requests made to the CrowdStrike API. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_status` | The current API bearer token status. For successful authentication scenarios, this value will be `201`. This attribute is populated after calling the `authenticate` method or after your first usage of the `command` method. | ![No](https://img.shields.io/badge/-No-red) |
-| `token_expired` | A boolean flag indicating if the current bearer token is expired. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_expiration` | The remaining time, in seconds, the current bearer token is considered valid. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
+| `token_stale` | Boolean flag indicating if the current token has expired | ![No](https://img.shields.io/badge/-No-red) |
+| `token_valid` | Boolean flag indicating if the current token is valid. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy Service Class attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
