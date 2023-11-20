@@ -3,27 +3,28 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-53-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-573-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-57-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-594-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [Cloud Snapshots](#cloud-snapshots) | [CSPM Registration](#cspm-registration) |
-| [Custom IOA](#custom-ioa) | [D4C Registration](#d4c-registration) | [Detects](#detects) | [Device Control Policies](#device-control-policies) |
-| [Discover](#discover) | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) |
-| [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#FDR) | [Filevantage](#filevantage) | [Firewall Management](#firewall-management) |
-| [Firewall Policies](#firewall-policies) | [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | 
-| [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) |
-| [IOC](#Ioc) | [IOCs](#iocs) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | 
-| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
-| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
-| [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | 
-| [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | 
-| [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | 
-| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | 
+| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws) | [Cloud Snapshots](#cloud-snapshots) | [CSPM Registration](#cspm-registration)|
+| [Custom IOA](#custom-ioa) | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration) | [Detects](#detects) |
+| [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
+| [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#FDR) | [Filevantage](#filevantage) |
+| [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) |
+| [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
+| [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) | [IOCs](#iocs) |
+| [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
+| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) |
+| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) |
+| [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) |
+| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
+| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Workflows](#workflows) |
 | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
 
 
@@ -114,6 +115,18 @@
 | <a href='Custom-IOA#query_rule_groupsmixin0' title='query_rule_groupsMixin0'>query_rule_groupsMixin0</a> | Finds all rule group IDs matching the query with optional filter. |
 | <a href='Custom-IOA#query_rule_types' title='query_rule_types'>query_rule_types</a> | Get all rule type IDs. |
 | <a href='Custom-IOA#query_rulesmixin0' title='query_rulesMixin0'>query_rulesMixin0</a> | Finds all rule IDs matching the query with optional filter. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Custom Storage
+| Operation ID | Description |
+| :--- | :--- |
+| <a href="Custom-Storage#listobjects" title="ListObjects">ListObjects</a> | List the object keys in the specified collection in alphabetical order. |
+| <a href="Custom-Storage#searchobjects" title="SearchObjects">SearchObjects</a> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
+| <a href="Custom-Storage#getobject" title="GetObject">GetObject</a> | Get the bytes for the specified object. |
+| <a href="Custom-Storage#putobject" title="PutObject">PutObject</a> | Put the specified new object at the given key or overwrite an existing object at the given key. |
+| <a href="Custom-Storage#deleteobject" title="DeleteObject">DeleteObject</a> | Delete the specified object. |
+| <a href="Custom-Storage#getobjectmetadata" title="GetObjectMetadata">GetObjectMetadata</a> | Get the metadata for the specified object. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -348,6 +361,22 @@
 | <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 
 > Back to [Table of Contents](#table-of-contents)
+
+
+## Foundry LogScale
+| Operation ID | Description |
+| :--- | :--- |
+| <a href="Foundry-LogScale#listreposv1" title="ListReposV1">ListReposV1</a> | Lists available repositories and views. |
+| <a href="Foundry-LogScale#ingestdatav1" title="IngestDataV1">IngestDataV1</a> | Ingest data into the application repository. |
+| <a href="Foundry-LogScale#createsavedsearchesdynamicexecutev1" title="CreateSavedSearchesDynamicExecuteV1">CreateSavedSearchesDynamicExecuteV1</a> | Execute a dynamic saved search. |
+| <a href="Foundry-LogScale#getsavedsearchesexecutev1" title="GetSavedSearchesExecuteV1">GetSavedSearchesExecuteV1</a> | Get the results of a saved search. |
+| <a href="Foundry-LogScale#createsavedsearchesexecutev1" title="CreateSavedSearchesExecuteV1">CreateSavedSearchesExecuteV1</a> | Execute a saved search. |
+| <a href="Foundry-LogScale#createsavedsearchesingestv1" title="CreateSavedSearchesIngestV1">CreateSavedSearchesIngestV1</a> | Populate a saved search. |
+| <a href="Foundry-LogScale#getsavedsearchesjobresultsdownloadv1" title="GetSavedSearchesJobResultsDownloadV1">GetSavedSearchesJobResultsDownloadV1</a> | Get the results of a saved search as a file. |
+| <a href="Foundry-LogScale#listviewv1" title="ListViewV1">ListViewV1</a> | List views. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ## Host Group
 | Operation ID | Description |
@@ -735,6 +764,13 @@ This class has been deprecated and will ultimately be dropped. Developers should
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Real Time Response Audit
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Real-Time-Response-Audit#rtrauditsessions' title='RTRAuditSessions'>RTRAuditSessions</a> | Get all RTR sessions created for a customer during a specified time period. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Recon
 | Operation ID | Description |
 | :--- | :--- |
@@ -922,6 +958,18 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href='User-Management#createuserv1' title='createUserV1'>createUserV1</a> | Create a new user. Supports Flight Control. |
 | <a href='User-Management#deleteuserv1' title='deleteUserV1'>deleteUserV1</a> | Delete a user permanently. Supports Flight Control. |
 | <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | Modify an existing user's first or last name. Supports Flight Control. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Workflows
+| Operation ID | Description |
+| :--- | :--- |
+| <a href="Workflows#workflowexecute" title="WorkflowExecute">WorkflowExecute</a> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s). |
+| <a href="Workflows#workflowexecutionsaction" title="WorkflowExecutionsAction">WorkflowExecutionsAction</a> | Allows a user to resume/retry a failed workflow execution. |
+| <a href="Workflows#workflowexecutionresults" title="WorkflowExecutionResults">WorkflowExecutionResults</a> | Get execution result of a given execution. |
+| <a href="Workflows#workflowsystemdefinitionsdeprovision" title="WorkflowSystemDefinitionsDeProvision">WorkflowSystemDefinitionsDeProvision</a> | Deprovisions a system definition that was previously provisioned on the target CID. |
+| <a href="Workflows#workflowsystemdefinitionspromote" title="WorkflowSystemDefinitionsPromote">WorkflowSystemDefinitionsPromote</a> | Promote a version of a system definition. |
+| <a href="Workflows#workflowsystemdefinitionsprovision" title="WorkflowSystemDefinitionsProvision">WorkflowSystemDefinitionsProvision</a> | Provisions a system definition onto the target CID by using the template and provided parameters. |
 
 > Back to [Table of Contents](#table-of-contents)
 
