@@ -117,8 +117,10 @@ More advanced details regarding FalconPy usage and functionality can be found in
 
 + [API Operations Overview](Operations-Overview)
 + [Authentication](Authenticating-to-the-API)
++ [Extensibility](Extensibility)
 + [Falcon Query Language (FQL)](Falcon-Query-Language)
 + [Glossary of Terms](Terminology)
++ [Debug Logging](Logging)
 + [Payload Handling](Payload-Handling)
 + [Response Handling](Response-Handling)
 
@@ -149,4 +151,3 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org>
-
