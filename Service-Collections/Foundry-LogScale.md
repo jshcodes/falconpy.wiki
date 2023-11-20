@@ -11,7 +11,7 @@
 | <table><tr><td colspan='2'>__[IngestDataV1](#ingestdatav1)__</td></tr><tr><td>PEP8</td><td>[ingest_data](#ingestdatav1)</td></tr></table> | Ingest data into the application repository |
 | <table><tr><td colspan='2'>__[CreateSavedSearchesDynamicExecuteV1](#createsavedsearchesdynamicexecutev1)__</td></tr><tr><td>PEP8</td><td>[execute_dynamic](#createsavedsearchesdynamicexecutev1)</td></tr></table> | Execute a dynamic saved search |
 | <table><tr><td colspan='2'>__[GetSavedSearchesExecuteV1](#getsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[get_search_results](#getsavedsearchesexecutev1)</td></tr></table> | Get the results of a saved search |
-| <table><tr><td colspan='2'>__[CreateSavedSearchesExecuteV1](#createsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[NOTtobeconfusedwiththedefaultparametersdictionary.](#createsavedsearchesexecutev1)</td></tr></table> | Execute a saved search |
+| <table><tr><td colspan='2'>__[CreateSavedSearchesExecuteV1](#createsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[execute](#createsavedsearchesexecutev1)</td></tr></table> | Execute a saved search |
 | <table><tr><td colspan='2'>__[CreateSavedSearchesIngestV1](#createsavedsearchesingestv1)__</td></tr><tr><td>PEP8</td><td>[populate](#createsavedsearchesingestv1)</td></tr></table> | Populate a saved search |
 | <table><tr><td colspan='2'>__[GetSavedSearchesJobResultsDownloadV1](#getsavedsearchesjobresultsdownloadv1)__</td></tr><tr><td>PEP8</td><td>[download_results](#getsavedsearchesjobresultsdownloadv1)</td></tr></table> | Get the results of a saved search as a file |
 | <table><tr><td colspan='2'>__[ListViewV1](#listviewv1)__</td></tr><tr><td>PEP8</td><td>[list_views](#listviewv1)</td></tr></table> | List views |
