@@ -32,12 +32,12 @@ There are currently 52 Service Classes defined that provide an interface to indi
 | Service Collection | Service Class Name | Functional API Scope |
 | :---- | :--- | :--- |
 | Alerts | [Alerts](Alerts) | CrowdStrike Falcon Alerts |
-| Cloud Connect AWS| [CloudConnectAWS](Cloud-Connect-Aws) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
+| Cloud Connect AWS &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-Aws) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | Cloud Snapshots | [Cloud Snapshots](Cloud-Snapshots) | CrowdStrike Falcon Horizon Cloud Snapshots |
 | CSPM Registration| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon |
 | Custom IOA | [CustomIOA](Custom-IOA) | CrowdStrike Falcon Custom Indicators of Attack |
 | Custom Storage | [CustomStorage](Custom-Storage) | CrowdStrike Falcon Custom Storage |
-| D4C Registration | [D4CRegistration](D4C-Registration) | CrowdStrike Falcon Discover for Cloud and Containers (Azure / GCP) |
+| D4C Registration &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [D4CRegistration](D4C-Registration) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (Azure / GCP) |
 | Detects | [Detects](Detects) | CrowdStrike Falcon Detections |
 | Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
