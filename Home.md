@@ -50,7 +50,7 @@ There are currently 52 Service Classes defined that provide an interface to indi
 | Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
 | Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
 | Flight Control | [FlightControl](FlightControl) | CrowdStrike Falcon Flight Control |
-| Foundry LogScale | [FoundryLogScale](#Foundry-LogScale) | CrowdStrike Falcon Foundry LogScale |
+| Foundry LogScale | [FoundryLogScale](Foundry-LogScale) | CrowdStrike Falcon Foundry LogScale |
 | Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
 | Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
 | Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
