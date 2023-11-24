@@ -27,7 +27,7 @@ This SDK provides two distinct methods for interacting with the CrowdStrike Falc
 | Representing a single service collection, Service Classes have methods defined for every available operation within that specific service collection. | A single harness for interacting with the entire API, the Uber Class can interact with [every available operation](All-Operations) within every [service collection](Operations-by-Collection).|
 
 ### Service Collections
-There are currently 52 Service Classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
+There are currently 58 Service Classes defined that provide an interface to individual service collections within the CrowdStrike Falcon OAuth2 API. 
 
 | Service Collection | Service Class Name | Functional API Scope |
 | :---- | :--- | :--- |
