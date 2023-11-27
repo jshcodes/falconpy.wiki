@@ -325,10 +325,10 @@ All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), e
 #### Methods
 | Name | Purpose |
 | :-- | :-- |
-| `authenticated` | Method handler that returns the current authentication state. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
+| `authenticated` | Method handler that returns the current authentication state. Retrieved from the attached [`auth_object`](#falconinterface) attribute. |
 | `login` | Performs a request for a bearer token and updates the authentication objects current state. |
 | `logout` | Revokes the current API bearer token and updates the objects current state. |
-| `token_expired` | Method handler that returns the current token expiration status. Retrieved from the attached [`auth_objeect`](#falconinterface) attribute. |
+| `token_expired` | Method handler that returns the current token expiration status. Retrieved from the attached [`auth_object`](#falconinterface) attribute. |
 
 #### Properties
 | Name | Purpose | Mutable? |
