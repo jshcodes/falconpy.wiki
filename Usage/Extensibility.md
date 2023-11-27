@@ -15,7 +15,7 @@ FalconPy has been designed to be fully extensible, allowing developers to custom
 > Whenever possible, developers should upgrade to the [most recent stable release](https://github.com/CrowdStrike/falconpy/releases) in order to access the latest functionality.
 
 [![FalconInterface](https://img.shields.io/badge/-FalconInterface-maroon?style=for-the-badge)](#falconinterface)
-[![APIHarness](https://img.shields.io/badge/-APIHarness-brown?style=for-the-badge)](#apiharness)
+[![APIHarnessV2](https://img.shields.io/badge/-APIHarnessV2-brown?style=for-the-badge)](#apiharnessv2)
 [![ServiceClass](https://img.shields.io/badge/-ServiceClass-maroon?style=for-the-badge)](#serviceclass)
 [![Service Classes](https://img.shields.io/badge/-Service_Classes-brown?style=for-the-badge)](#service-classes)
 
@@ -35,10 +35,10 @@ FalconPy leverages several class types to provide developer functionality.
 | Derivative Class | A stand-alone class that extends the functionality provided by an interface class to deliver a solution for directly interacting with CrowdStrike APIs. |
 
 
-## APIHarness
+## APIHarnessV2
 A derivative class and an interface class combined, the _Uber Class_ provides an all-in-one interface to the CrowdStrike Falcon API.
 
-`APIHarness` directly extends `UberInterface` (an Uber-specific interface class that extends the [`FalconInterface`](#falconinterface) class) by using it as a base class. This results in the Uber Class inheriting all functionality provided by the [`FalconInterface`](#falconinterface) class. The Uber Class does not maintain an `auth_object` attribute, as the Uber class _is_ an authentication object. This means the Uber Class can be used for [Object Authentication](Authenticating-to-the-API#object-authentication) just like any Service Class.
+`APIHarnessV2` directly extends `UberInterface` (an Uber-specific interface class that extends the [`FalconInterface`](#falconinterface) class) by using it as a base class. This results in the Uber Class inheriting all functionality provided by the [`FalconInterface`](#falconinterface) class. The Uber Class does not maintain an `auth_object` attribute, as the Uber class _is_ an authentication object. This means the Uber Class can be used for [Object Authentication](Authenticating-to-the-API#object-authentication) just like any Service Class.
 
 > For more information on how to use the Uber Class to interact with the CrowdStrike API, please refer to the [Uber Class usage documentation](Basic-Uber-Class-usage).
 
@@ -144,7 +144,7 @@ Typically, a developer should not need to create an instance of the `FalconInter
 > 
 > The [OAuth2 Service Class](/Service-Collections/OAuth2) directly extends the `FalconInterface` class by using it as a base class.
 >
-> The `UberInterface` class directly extends the `FalconInterface` class by using it as a base class. This class is used by the Uber Class ([`APIHarness`](#apiharness)) as it's base class, inheriting all functionality provided by the `FalconInterface` class.
+> The `UberInterface` class directly extends the `FalconInterface` class by using it as a base class. This class is used by the Uber Class ([`APIHarnessV2`](#apiharnessv2)) as it's base class, inheriting all functionality provided by the `FalconInterface` class.
 
 #### Methods
 | Name | Purpose |
