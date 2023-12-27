@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[PostAggregateAlertsV1](#postaggregatealertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts](#postaggregatealertsv1)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
+| <table><tr><td colspan='2'>__[PostAggregatesAlertsV1](#postaggregatesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts](#postaggregatesalertsv1)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
 | <table><tr><td colspan='2'>__[PatchEntitiesAlertsV2](#patchentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[update_alerts](#patchentitiesalertsv2)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts](#postentitiesalertsv1)</td></tr></table> | Retrieve all alerts given their IDs. |
 | <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts](#getqueriesalertsv1)</td></tr></table> | Search for alert IDs that match a given query. |
@@ -123,24 +123,24 @@ search_range = {
     "To": integer
 }
 
-response = falcon.PostAggregateAlertsV1(date_ranges=[date_range],
-                                        exclude="string",
-                                        field="string",
-                                        filter="string",
-                                        from=integer,
-                                        include="string",
-                                        interval="string",
-                                        max_doc_count=integer,
-                                        min_doc_count=integer,
-                                        missing="string",
-                                        name="string",
-                                        q="string",
-                                        ranges=[search_range],
-                                        size=integer,
-                                        sort="string",
-                                        time_zone="string",
-                                        type="string"
-                                        )
+response = falcon.PostAggregatesAlertsV1(date_ranges=[date_range],
+                                         exclude="string",
+                                         field="string",
+                                         filter="string",
+                                         from=integer,
+                                         include="string",
+                                         interval="string",
+                                         max_doc_count=integer,
+                                         min_doc_count=integer,
+                                         missing="string",
+                                         name="string",
+                                         q="string",
+                                         ranges=[search_range],
+                                         size=integer,
+                                         sort="string",
+                                         time_zone="string",
+                                         type="string"
+                                         )
 print(response)
 
 ```
@@ -188,7 +188,7 @@ BODY = [{
     "type": "string"
 }]
 
-response = falcon.command("PostAggregateAlertsV1", body=BODY)
+response = falcon.command("PostAggregatesAlertsV1", body=BODY)
 print(response)
 
 ```
