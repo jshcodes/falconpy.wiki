@@ -1668,6 +1668,7 @@ Get list of active misconfiguration ids - including custom policy detections in 
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of detections to return. [1-5000] |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. `timestamp\|desc` or `policy_id\|asc`)<BR/><BR/>Default: `timestamp\|desc`<BR/><BR/>Available fields:<ul><li>account_name</li><li>account_id</li><li>attack_types</li><li>azure_subscription_id</li><li>cloud_provider</li><li>cloud_service_keyword</li><li>status</li><li>is_managed</li><li>policy_id</li><li>policy_type</li><li>resource_id</li><li>region</li><li>scan_time</li><li>severity</li><li>severity_string</li><li>timestamp</li></ul>|
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The [FQL](Falcon-Query-Language) filter expression that should be used to limit the results.<BR/><BR/>Available filters:<ul><li>use_current_scan_ids (use this to get records for latest scans)</li><li>account_name</li><li>account_id</li><li>agent_id</li><li>attack_types</li><li>azure_subscription_id</li><li>cloud_provider</li><li>cloud_service_keyword</li><li>custom_policy_id</li><li>is_managed</li><li>policy_id</li><li>policy_type</li><li>resource_id</li><li>region</li><li>status</li><li>scan_time</li><li>severity</li><li>severity_string</li></ul> |
+| __next_token__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | String to get next page of results. Cannot be combined with any other keyword except `limit`. |
 
 
 #### Usage
@@ -1685,7 +1686,8 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 response = falcon.get_configuration_detection_ids_v2(offset=integer,
                                                      limit=integer,
                                                      sort="string",
-                                                     filter="string"
+                                                     filter="string",
+                                                     next_token="string"
                                                      )
 
 print(response)
@@ -1704,7 +1706,8 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 response = falcon.GetConfigurationDetectionIDsV2(offset=integer,
                                                  limit=integer,
                                                  sort="string",
-                                                 filter="string"
+                                                 filter="string",
+                                                 next_token="string"
                                                  )
 
 print(response)
@@ -1724,7 +1727,8 @@ response = falcon.command("GetConfigurationDetectionIDsV2",
                           offset=integer,
                           limit=integer,
                           sort="string",
-                          filter="string"
+                          filter="string",
+                          next_token="string"
                           )
 
 print(response)
