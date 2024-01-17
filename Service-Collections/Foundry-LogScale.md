@@ -35,7 +35,9 @@ Lists available repositories and views
 - Produces: _application/json_
 
 #### Keyword Arguments
-No parameters
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __check_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include whether test data is present in the application repository. |
 
 #### Usage
 
@@ -48,7 +50,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.list_repos()
+response = falcon.list_repos(check_test_data=boolean)
 print(response)
 ```
 
@@ -61,7 +63,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.ListReposV1()
+response = falcon.ListReposV1(check_test_data=boolean)
 print(response)
 ```
 
@@ -74,7 +76,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("ListReposV1")
+response = falcon.command("ListReposV1", check_test_data=boolean)
 print(response)
 ```
 
@@ -177,7 +179,7 @@ Execute a dynamic saved search
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Include generated schemas in the response |
+| __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
 | __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Dynamic search end |
 | __include_schema_generation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include generated schemas in the response |
 | __include_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include test data when executing searches |
@@ -283,6 +285,7 @@ Get the results of a saved search
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
 | __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Job ID for a previously executed async query |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of records to return. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
@@ -301,7 +304,8 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.get_search_results(job_id="string",
+response = falcon.get_search_results(app_id="string",
+                                     job_id="string",
                                      limit="string",
                                      metadata=boolean,
                                      offset="string",
@@ -319,7 +323,8 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.GetSavedSearchesExecuteV1(job_id="string",
+response = falcon.GetSavedSearchesExecuteV1(app_id="string",
+                                            job_id="string",
                                             limit="string",
                                             metadata=boolean,
                                             offset="string",
@@ -338,6 +343,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetSavedSearchesExecuteV1",
+                          app_id="string",
                           job_id="string",
                           limit="string",
                           metadata=boolean,
@@ -365,6 +371,7 @@ Execute a saved search
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Full body payload in JSON format. Not required if using other keywords. |
 | __detailed__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include search field details |
 | __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Saved search end. |
@@ -424,7 +431,8 @@ with_sort_dictionary = {
     ]
 }
 
-response = falcon.execute(detailed=boolean,
+response = falcon.execute(app_id="string",
+                          detailed=boolean,
                           end="string",
                           id="string",
                           include_test_data=boolean,
@@ -481,7 +489,8 @@ with_sort_dictionary = {
     ]
 }
 
-response = falcon.CreateSavedSearchesExecuteV1(detailed=boolean,
+response = falcon.CreateSavedSearchesExecuteV1(app_id="string",
+                                               detailed=boolean,
                                                end="string",
                                                id="string",
                                                include_test_data=boolean,
@@ -553,6 +562,7 @@ body_payload = {
 }
 
 response = falcon.command("CreateSavedSearchesExecuteV1",
+                          app_id="string",
                           detailed=boolean,
                           include_test_data=boolean,
                           metadata=boolean,
@@ -707,7 +717,9 @@ List views
 - Produces: _application/json_
 
 #### Keyword Arguments
-No parameters
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __check_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include whether test data is present in the application repository. |
 
 #### Usage
 
@@ -720,7 +732,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.list_views()
+response = falcon.list_views(check_test_data=boolean)
 print(response)
 ```
 
@@ -733,7 +745,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.ListViewV1()
+response = falcon.ListViewV1(check_test_data=boolean)
 print(response)
 ```
 
@@ -746,6 +758,6 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("ListViewV1")
+response = falcon.command("ListViewV1", check_test_data=boolean)
 print(response)
 ```
