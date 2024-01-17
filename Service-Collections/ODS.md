@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -16,7 +16,8 @@
 | <table><tr><td colspan='2'>__[get_malicious_files_by_ids](#get_malicious_files_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_malicious_files](#get_malicious_files_by_ids)</td></tr></table> | Get malicious files by ids. |
 | <table><tr><td colspan='2'>__[cancel_scans](#cancel_scans)__</td></tr><tr><td>PEP8</td><td>[cancel_scans](#cancel_scans)</td></tr></table> | Cancel ODS scans for the given scan ids. |
 | <table><tr><td colspan='2'>__[get_scan_host_metadata_by_ids](#get_scan_host_metadata_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_scan_hosts](#get_scan_host_metadata_by_ids)</td></tr></table> | Get scan hosts by ids. |
-| <table><tr><td colspan='2'>__[get_scans_by_scan_ids](#get_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scans](#get_scans_by_scan_ids)</td></tr></table> | Get Scans by IDs. |
+| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)</td></tr></table> | Get Scans by IDs. |
+| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)</td></tr></table> | Get Scans by IDs. |
 | <table><tr><td colspan='2'>__[create_scan](#create_scan)__</td></tr><tr><td>PEP8</td><td>[create_scan](#create_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
 | <table><tr><td colspan='2'>__[get_scheduled_scans_by_scan_ids](#get_scheduled_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_scans](#get_scheduled_scans_by_scan_ids)</td></tr></table> | Get ScheduledScans by IDs. |
 | <table><tr><td colspan='2'>__[schedule_scan](#schedule_scan)__</td></tr><tr><td>PEP8</td><td>[schedule_scan](#schedule_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
@@ -217,6 +218,7 @@ print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
+
 
 ### aggregate_scans
 Get aggregates on ODS scan data.
@@ -666,16 +668,73 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 
-### get_scans_by_scan_ids
+### get_scans_by_scan_ids_v1
 Get Scans by IDs.
 
 #### PEP8 method name
-*get_scans*
+*get_scans_by_scan_ids_v1*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
 | ![GET](https://img.shields.io/badge/-GET-green) | `/ods/entities/scans/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Scan IDs to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import ODS
+
+# Do not hardcode API credentials!
+falcon = ODS(client_id=CLIENT_ID,
+             client_secret=CLIENT_SECRET
+             )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_scans_by_scan_ids_v1(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      ) )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("get_scans_by_scan_ids", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### get_scans_by_scan_ids_v2
+Get Scans by IDs.
+
+#### PEP8 method name
+*get_scans_by_scan_ids_v2* (or *get_scans*)
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ods/entities/scans/v2`|
 
 #### Content-Type
 - Produces: _application/json_
@@ -716,7 +775,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("get_scans_by_scan_ids", ids=id_list)
+response = falcon.command("get_scans_by_scan_ids_v2", ids=id_list)
 
 print(response)
 ```
