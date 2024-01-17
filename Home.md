@@ -36,11 +36,11 @@ There are currently 58 Service Classes defined that provide an interface to indi
 | Cloud Snapshots | [Cloud Snapshots](Cloud-Snapshots) | CrowdStrike Falcon Horizon Cloud Snapshots |
 | Configuration Assessment | [ConfigurationAssessment](Configuration-Assessment) |
 | Configuration Assessment Evaluation Logic | [ConfigurationAssessmentEvaluationLogic](Configuration-Assessment-Evaluation-Logic) |
-| Container Alerts | [ContainerAlerts](Container-Alerts) |
-| Container Detections | [ContainerDetections](Container-Detections) |
-| Container Images | [ContainerImages](Container-Images) |
-| Container Packages | [ContainerPackages](Container-Packages) |
-| Container Vulnerabilities | [ContainerVulnerabilities](Container-Vulnerabilities) |
+| Container Alerts | [ContainerAlerts](Container-Alerts) | CrowdStrike Falcon Container Alerts |
+| Container Detections | [ContainerDetections](Container-Detections) | CrowdStrike Falcon Container Detections | 
+| Container Images | [ContainerImages](Container-Images) | CrowdStrike Falcon Container Images |
+| Container Packages | [ContainerPackages](Container-Packages) | CrowdStrike Falcon Container Packages |
+| Container Vulnerabilities | [ContainerVulnerabilities](Container-Vulnerabilities) | CrowdStrike Falcon Container Vulnerabilities |
 | CSPM Registration| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon |
 | Custom IOA | [CustomIOA](Custom-IOA) | CrowdStrike Falcon Custom Indicators of Attack |
 | Custom Storage | [CustomStorage](Custom-Storage) | CrowdStrike Falcon Custom Storage |
@@ -48,7 +48,7 @@ There are currently 58 Service Classes defined that provide an interface to indi
 | Detects | [Detects](Detects) | CrowdStrike Falcon Detections |
 | Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
-| Drift Indicators | [DriftIndicators](Drift-Indicators) |
+| Drift Indicators | [DriftIndicators](Drift-Indicators) | CrowdStrike Falcon Drift Indicators |
 | Event Streams | [EventStreams](Event-Streams) | CrowdStrike Falcon Event Streams |
 | Falcon Complete Dashboard | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard |
 | Falcon Container | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container |
@@ -92,8 +92,8 @@ There are currently 58 Service Classes defined that provide an interface to indi
 | Sensor Visibility Exclusions | [SensorVisibilityExclusions](Sensor-Visibility-Exclusions) | CrowdStrike Falcon Sensor Visibility Exclusions |
 | Spotlight Evaluation Logic | [SpotlightEvaluationLogic](Spotlight-Evaluation-Logic) | CrowdStrike Falcon Spotlight Evaluation Logic |
 | Spotlight Vulnerabilities | [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Falcon Spotlight |
-| Tailored Intelligence | [TailoredIntelligence](Tailored-Intelligence) | CrowdStrike Tailored Intelligence |
-| Unidentified Containers | [UnidentifiedContainers](Unidentified-Containers) |
+| Tailored Intelligence | [TailoredIntelligence](Tailored-Intelligence) | CrowdStrike Falcon Tailored Intelligence |
+| Unidentified Containers | [UnidentifiedContainers](Unidentified-Containers) | CrowdStrike Falcon Unidentified Containers |
 | User Management | [UserManagement](User-Management) | CrowdStrike Falcon User and Roles |
 | Workflows | [Workflows](Workflows) | CrowdStrike Falcon Workflows |
 | Zero Trust Assessment | [ZeroTrustAssessment](Zero-Trust-Assessment) | CrowdStrike Falcon Zero Trust Assessment |
