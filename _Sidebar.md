@@ -35,7 +35,7 @@
     + [Detects](Detects)
     + [Device Control Policies](Device-Control-Policies)
     + [Discover](Discover)
-    + [Drift Detection](Drift-Detection)
+    + [Drift Indicators](Drift-Indicators)
     + [Event Streams](Event-Streams)
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
