@@ -34,8 +34,8 @@ There are currently 58 Service Classes defined that provide an interface to indi
 | Alerts | [Alerts](Alerts) | CrowdStrike Falcon Alerts |
 | Cloud Connect AWS <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-Aws) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | Cloud Snapshots | [Cloud Snapshots](Cloud-Snapshots) | CrowdStrike Falcon Horizon Cloud Snapshots |
-| Configuration Assessment | [ConfigurationAssessment](Configuration-Assessment) |
-| Configuration Assessment Evaluation Logic | [ConfigurationAssessmentEvaluationLogic](Configuration-Assessment-Evaluation-Logic) |
+| Configuration Assessment | [ConfigurationAssessment](Configuration-Assessment) | CrowdStrike Falcon Configuration Assessment |
+| Configuration Assessment Evaluation Logic | [ConfigurationAssessmentEvaluationLogic](Configuration-Assessment-Evaluation-Logic) | CrowdStrike Falcon Configuration Assessment Evaluation Logic |
 | Container Alerts | [ContainerAlerts](Container-Alerts) | CrowdStrike Falcon Container Alerts |
 | Container Detections | [ContainerDetections](Container-Detections) | CrowdStrike Falcon Container Detections | 
 | Container Images | [ContainerImages](Container-Images) | CrowdStrike Falcon Container Images |
