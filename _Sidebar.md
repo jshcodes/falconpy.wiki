@@ -19,7 +19,7 @@
     + [Operations by Collection](Operations-by-Collection)
 * __Service Collections__
     + [Alerts](Alerts)
-    + [Cloud Connect AWS](Cloud-Connect-AWS)
+    + [Cloud Connect AWS](Cloud-Connect-AWS) <small>_(deprecated)_</small>
     + [Cloud Snapshots](Cloud-Snapshots)
     + [Configuration Assessment](Configuration-Assessment)
     + [Configuration Assessment Evaluation Logic](Configuration-Assessment-Evaluation-Logic)
@@ -31,7 +31,7 @@
     + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
     + [Custom Storage](Custom-Storage)
-    + [D4C Registration](D4C-Registration)
+    + [D4C Registration](D4C-Registration) <small>_(deprecated)_</small>
     + [Detects](Detects)
     + [Device Control Policies](Device-Control-Policies)
     + [Discover](Discover)
