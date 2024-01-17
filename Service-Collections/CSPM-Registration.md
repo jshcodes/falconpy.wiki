@@ -30,8 +30,8 @@
 | <table><tr><td colspan='2'>__[GetConfigurationDetections](#getconfigurationdetections)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detections](#getconfigurationdetections)</td></tr></table> | Retrieve a list of active misconfigurations. |
 | <table><tr><td colspan='2'>__[GetConfigurationDetectionEntities](#getconfigurationdetectionentities)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detection_entities](#getconfigurationdetectionentities)</td></tr></table> | Get misconfigurations based on the ID - including custom policy detections in addition to default policy detections. |
 | <table><tr><td colspan='2'>__[GetConfigurationDetectionIDsV2](#getconfigurationdetectionidsv2)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detection_ids_v2](#getconfigurationdetectionidsv2)</td></tr></table> | Get a list of active misconfiguration ids - including custom policy detections in addition to default policy detections. |
-| <table><tr><td colspan='2'>__[GetIOAEvents](#getioaevents)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_events](#getioaevents)</td></tr></table> | For CSPM IOA events, gets list of IOA events. |
-| <table><tr><td colspan='2'>__[GetIOAUsers](#getioausers)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_users](#getioausers)</td></tr></table> | For CSPM IOA users, gets list of IOA users. |
+<!--| <table><tr><td colspan='2'>__[GetIOAEvents](#getioaevents)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_events](#getioaevents)</td></tr></table> | For CSPM IOA events, gets list of IOA events. |
+| <table><tr><td colspan='2'>__[GetIOAUsers](#getioausers)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_users](#getioausers)</td></tr></table> | For CSPM IOA users, gets list of IOA users. |-->
 | <table><tr><td colspan='2'>__[GetCSPMPolicy](#getcspmpolicy)__</td></tr><tr><td>PEP 8</td><td>[get_policy](#getcspmpolicy)</td></tr></table> | Given a policy ID, returns detailed policy information. |
 | <table><tr><td colspan='2'>__[GetCSPMPoliciesDetails](#getcspmpoliciesdetails)__</td></tr><tr><td>PEP 8</td><td>[get_policy_details](#getcspmpoliciesdetails)</td></tr></table> | Given an array of policy IDs, returns detailed policies information. |
 | <table><tr><td colspan='2'>__[GetCSPMPolicySettings](#getcspmpolicysettings)__</td></tr><tr><td>PEP 8</td><td>[get_policy_settings](#getcspmpolicysettings)</td></tr></table> | Returns information about current policy settings. |
@@ -1737,6 +1737,7 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
+<!--
 ### GetIOAEvents
 For CSPM IOA events, gets list of IOA events.
 
@@ -1950,6 +1951,8 @@ print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
+
+-->
 
 ### GetCSPMPolicy
 Given a policy ID, returns detailed policy information.
