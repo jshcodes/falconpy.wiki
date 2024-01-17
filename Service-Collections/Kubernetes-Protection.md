@@ -5,11 +5,52 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[ReadClustersByDateRangeCount](#readclustersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_date_range](#readclustersbydaterangecount)</td></tr></table> | Retrieve clusters by date range counts |
+| <table><tr><td colspan='2'>__[ReadClustersByKubernetesVersionCount](#readclustersbykubernetesversioncount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_version](#readclustersbykubernetesversioncount)</td></tr></table> | Bucket clusters by kubernetes version |
+| <table><tr><td colspan='2'>__[ReadClustersByStatusCount](#readclustersbystatuscount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_status](#readclustersbystatuscount)</td></tr></table> | Bucket clusters by status |
+| <table><tr><td colspan='2'>__[ReadClusterCount](#readclustercount)__</td></tr><tr><td>PEP8</td><td>[read_cluster_count](#readclustercount)</td></tr></table> | Retrieve cluster counts |
+| <table><tr><td colspan='2'>__[ReadContainersByDateRangeCount](#readcontainersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_date_range](#readcontainersbydaterangecount)</td></tr></table> | Retrieve containers by date range counts |
+| <table><tr><td colspan='2'>__[ReadContainerCountByRegistry](#readcontainercountbyregistry)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_registry](#readcontainercountbyregistry)</td></tr></table> | Retrieve top container image registries |
+| <table><tr><td colspan='2'>__[FindContainersCountAffectedByZeroDayVulnerabilities](#findcontainerscountaffectedbyzerodayvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_zero_day_affected_counts](#findcontainerscountaffectedbyzerodayvulnerabilities)</td></tr></table> | Retrieve containers count affected by zero day vulnerabilities |
+| <table><tr><td colspan='2'>__[ReadVulnerableContainerImageCount](#readvulnerablecontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerable_container_count](#readvulnerablecontainerimagecount)</td></tr></table> | Retrieve count of vulnerable images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerCount](#readcontainercount)__</td></tr><tr><td>PEP8</td><td>[read_container_counts](#readcontainercount)</td></tr></table> | Retrieve container counts |
+| <table><tr><td colspan='2'>__[FindContainersByContainerRunTimeVersion](#findcontainersbycontainerruntimeversion)__</td></tr><tr><td>PEP8</td><td>[find_containers_by_runtime_version](#findcontainersbycontainerruntimeversion)</td></tr></table> | Retrieve containers by container_runtime_version |
+| <table><tr><td colspan='2'>__[GroupContainersByManaged](#groupcontainersbymanaged)__</td></tr><tr><td>PEP8</td><td>[group_managed_containers](#groupcontainersbymanaged)</td></tr></table> | Group the containers by Managed |
+| <table><tr><td colspan='2'>__[ReadContainerImageDetectionsCountByDate](#readcontainerimagedetectionscountbydate)__</td></tr><tr><td>PEP8</td><td>[read_detections_count_by_date](#readcontainerimagedetectionscountbydate)</td></tr></table> | Retrieve count of image assessment detections on running containers over a period of time |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByState](#readcontainerimagesbystate)__</td></tr><tr><td>PEP8</td><td>[read_images_by_state](#readcontainerimagesbystate)</td></tr></table> | Retrieve count of image states running on containers |
+| <table><tr><td colspan='2'>__[ReadContainersSensorCoverage](#readcontainerssensorcoverage)__</td></tr><tr><td>PEP8</td><td>[read_sensor_coverage](#readcontainerssensorcoverage)</td></tr></table> | Bucket containers by agent type and calculate sensor coverage |
+| <table><tr><td colspan='2'>__[ReadContainerVulnerabilitiesBySeverityCount](#readcontainervulnerabilitiesbyseveritycount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_severity](#readcontainervulnerabilitiesbyseveritycount)</td></tr></table> | Retrieve container vulnerabilities by severity counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
+| <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
+| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
+| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
+| <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
+| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
+| <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP8</td><td>["""ReturnthecountofKubernetesIOMsbythedate.bydefaultit'sfor7days.](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
+| <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
+| <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
+| <table><tr><td colspan='2'>__[ReadNodesByDateRangeCount](#readnodesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_date_range](#readnodesbydaterangecount)</td></tr></table> | Retrieve nodes by date range counts |
+| <table><tr><td colspan='2'>__[ReadNodeCount](#readnodecount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts](#readnodecount)</td></tr></table> | Retrieve node counts |
+| <table><tr><td colspan='2'>__[ReadPodsByDateRangeCount](#readpodsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts_by_date_range](#readpodsbydaterangecount)</td></tr></table> | Retrieve pods by date range counts |
+| <table><tr><td colspan='2'>__[ReadPodCount](#readpodcount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts](#readpodcount)</td></tr></table> | Retrieve pod counts |
+| <table><tr><td colspan='2'>__[ReadClusterCombined](#readclustercombined)__</td></tr><tr><td>PEP8</td><td>[read_clusters_combined](#readclustercombined)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadRunningContainerImages](#readrunningcontainerimages)__</td></tr><tr><td>PEP8</td><td>[read_running_images](#readrunningcontainerimages)</td></tr></table> | Retrieve images on running containers |
+| <table><tr><td colspan='2'>__[ReadContainerCombined](#readcontainercombined)__</td></tr><tr><td>PEP8</td><td>[read_containers_combined](#readcontainercombined)</td></tr></table> | Retrieve containers identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadDeploymentCombined](#readdeploymentcombined)__</td></tr><tr><td>PEP8</td><td>[read_deployments_combined](#readdeploymentcombined)</td></tr></table> | Retrieve kubernetes deployments identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[SearchAndReadKubernetesIomEntities](#searchandreadkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[search_and_read_ioms](#searchandreadkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadNodeCombined](#readnodecombined)__</td></tr><tr><td>PEP8</td><td>[read_nodes_combined](#readnodecombined)</td></tr></table> | Retrieve kubernetes nodes identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
+| <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
 | <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
 | <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script. |
 | <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
@@ -36,6 +77,2753 @@
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
+
+### ReadClustersByDateRangeCount
+Retrieve clusters by date range counts
+
+#### PEP8 method name
+*read_clusters_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/clusters/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+No parameters
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_clusters_by_date_range()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadClustersByDateRangeCount()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadClustersByDateRangeCount")
+
+print(response)
+```
+
+### ReadClustersByKubernetesVersionCount
+Bucket clusters by kubernetes version
+
+#### PEP8 method name
+*read_clusters_by_version*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/clusters/count-by-kubernetes-version/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_clusters_by_version(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadClustersByKubernetesVersionCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadClustersByKubernetesVersionCount", filter="string")
+
+print(response)
+```
+
+### ReadClustersByStatusCount
+Bucket clusters by status
+
+#### PEP8 method name
+*read_clusters_by_status*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/clusters/count-by-status/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_clusters_by_status(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadClustersByStatusCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadClustersByStatusCount", filter="string")
+
+print(response)
+```
+
+### ReadClusterCount
+Retrieve cluster counts
+
+#### PEP8 method name
+*read_cluster_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/clusters/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_cluster_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadClusterCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadClusterCount", filter="string")
+
+print(response)
+```
+
+### ReadContainersByDateRangeCount
+Retrieve containers by date range counts
+
+#### PEP8 method name
+*read_containers_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Get container counts using a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_containers_by_date_range(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainersByDateRangeCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainersByDateRangeCount", filter="string")
+
+print(response)
+```
+
+### ReadContainerCountByRegistry
+Retrieve top container image registries
+
+#### PEP8 method name
+*read_containers_by_registry*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/count-by-registry/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __under_assessment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | (true/false) whether to return registries under assessment or not under assessment. If not  provided all registries are considered |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_containers_by_registry(under_assessment=boolean, limit=integer)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerCountByRegistry(under_assessment=boolean, limit=integer)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerCountByRegistry", under_assessment=boolean, limit=integer)
+
+print(response)
+```
+
+### FindContainersCountAffectedByZeroDayVulnerabilities
+Retrieve containers count affected by zero day vulnerabilities
+
+#### PEP8 method name
+*read_zero_day_affected_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/count-by-zero-day/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+No parameters
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_zero_day_affected_counts()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.FindContainersCountAffectedByZeroDayVulnerabilities()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("FindContainersCountAffectedByZeroDayVulnerabilities")
+
+print(response)
+```
+
+### ReadVulnerableContainerImageCount
+Retrieve count of vulnerable images running on containers
+
+#### PEP8 method name
+*read_vulnerable_container_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/count-vulnerable-images/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_vulnerable_container_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadVulnerableContainerImageCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadVulnerableContainerImageCount", filter="string")
+
+print(response)
+```
+
+### ReadContainerCount
+Retrieve container counts
+
+#### PEP8 method name
+*read_container_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_container_counts(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerCount", filter="string")
+
+print(response)
+```
+
+### FindContainersByContainerRunTimeVersion
+Retrieve containers by container_runtime_version
+
+#### PEP8 method name
+*find_containers_by_runtime_version*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/find-by-runtimeversion/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of container records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | It is used to get the offset |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.find_containers_by_runtime_version(limit=integer,
+                                                     offset=integer,
+                                                     sort="string",
+                                                     filter="string"
+                                                     )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.FindContainersByContainerRunTimeVersion(limit=integer,
+                                                          offset=integer,
+                                                          sort="string",
+                                                          filter="string"
+                                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("FindContainersByContainerRunTimeVersion",
+                          limit=integer,
+                          offset=integer,
+                          sort="string",
+                          filter="string"
+                          )
+print(response)
+```
+
+### GroupContainersByManaged
+Group the containers by Managed
+
+#### PEP8 method name
+*group_managed_containers*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/group-by-managed/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.group_managed_containers(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.GroupContainersByManaged(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GroupContainersByManaged", filter="string")
+
+print(response)
+```
+
+### ReadContainerImageDetectionsCountByDate
+Retrieve count of image assessment detections on running containers over a period of time
+
+#### PEP8 method name
+*read_detections_count_by_date*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/image-detections-count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_detections_count_by_date(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerImageDetectionsCountByDate(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerImageDetectionsCountByDate", filter="string")
+
+print(response)
+```
+
+### ReadContainerImagesByState
+Retrieve count of image states running on containers
+
+#### PEP8 method name
+*read_images_by_state*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/images-by-state/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter using a query in Falcon Query Language (FQL). Supported filters: cid |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_images_by_state(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerImagesByState(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerImagesByState", filter="string")
+
+print(response)
+```
+
+### ReadContainersSensorCoverage
+Bucket containers by agent type and calculate sensor coverage
+
+#### PEP8 method name
+*read_sensor_coverage*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/sensor-coverage/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_sensor_coverage(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainersSensorCoverage(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainersSensorCoverage", filter="string")
+
+print(response)
+```
+
+### ReadContainerVulnerabilitiesBySeverityCount
+Retrieve container vulnerabilities by severity counts
+
+#### PEP8 method name
+*read_vulnerability_counts_by_severity*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/containers/vulnerability-count-by-severity/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Get vulnerabilities count by severity for container using a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_vulnerability_counts_by_severity(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerVulnerabilitiesBySeverityCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerVulnerabilitiesBySeverityCount", filter="string")
+
+print(response)
+```
+
+### ReadDeploymentsByDateRangeCount
+Retrieve deployments by date range counts
+
+#### PEP8 method name
+*read_deployment_counts_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/deployments/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+No parameters
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_deployment_counts_by_date_range()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadDeploymentsByDateRangeCount()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadDeploymentsByDateRangeCount")
+
+print(response)
+```
+
+### ReadDeploymentCount
+Retrieve deployment counts
+
+#### PEP8 method name
+*read_deployment_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/deployments/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes deployments that match a query in Falcon Query Language (FQL). Supported filters:  annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,deployment_id,deployment_name,first_seen,last_seen,namespace,pod_count |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_deployment_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadDeploymentCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadDeploymentCount", filter="string")
+
+print(response)
+```
+
+### ReadClusterEnrichment
+Retrieve cluster enrichment data
+
+#### PEP8 method name
+*read_cluster_enrichment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/enrichment/clusters/entities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cluster_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more cluster ids for which to retrieve enrichment info |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.read_cluster_enrichment(cluster_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.ReadClusterEnrichment(cluster_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.command("ReadClusterEnrichment", cluster_id=id_list, filter="string")
+
+print(response)
+```
+
+### ReadContainerEnrichment
+Retrieve container enrichment data
+
+#### PEP8 method name
+*read_container_enrichment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/enrichment/containers/entities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __container_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more container ids for which to retrieve enrichment info |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.read_container_enrichment(container_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.ReadContainerEnrichment(container_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.command("ReadContainerEnrichment", container_id=id_list, filter="string")
+
+print(response)
+```
+
+### ReadDeploymentEnrichment
+Retrieve deployment enrichment data
+
+#### PEP8 method name
+*read_deployment_enrichment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/enrichment/deployments/entities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __deployment_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more deployment ids for which to retrieve enrichment info |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.read_deployment_enrichment(deployment_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.ReadDeploymentEnrichment(deployment_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.command("ReadDeploymentEnrichment", deployment_id=id_list, filter="string")
+
+print(response)
+```
+
+### ReadNodeEnrichment
+Retrieve node enrichment data
+
+#### PEP8 method name
+*read_node_enrichment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/enrichment/nodes/entities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __node_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more node names for which to retrieve enrichment info |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.read_node_enrichment(node_name=id_list, filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.ReadNodeEnrichment(node_name=id_list, filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.command("ReadNodeEnrichment", node_name=id_list, filter="string")
+
+print(response)
+```
+
+### ReadPodEnrichment
+Retrieve pod enrichment data
+
+#### PEP8 method name
+*read_pod_enrichment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/enrichment/pods/entities/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __pod_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more pod ids for which to retrieve enrichment info |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.read_pod_enrichment(pod_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.ReadPodEnrichment(pod_id=id_list, filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = "ID1,ID2,ID3"  # You may also provide a list of strings here: ["ID1", "ID2", "ID3"]
+
+response = falcon.command("ReadPodEnrichment", pod_id=id_list, filter="string")
+
+print(response)
+```
+
+### ReadDistinctContainerImageCount
+Retrieve count of distinct images running on containers
+
+#### PEP8 method name
+*read_distinct_image_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/count-by-distinct/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes containers using a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_distinct_image_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadDistinctContainerImageCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadDistinctContainerImageCount", filter="string")
+
+print(response)
+```
+
+### ReadContainerImagesByMostUsed
+Bucket container by image-digest
+
+#### PEP8 method name
+*read_images_by_most_used*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/most-used/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes containers that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_images_by_most_used(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerImagesByMostUsed(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerImagesByMostUsed", filter="string")
+
+print(response)
+```
+
+### ReadKubernetesIomByDateRange
+Returns the count of Kubernetes IOMs by the date. by default it's for 7 days.
+
+#### PEP8 method name
+*read_iom_count_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/kubernetes-ioms/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,severity |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_iom_count_by_date_range(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadKubernetesIomByDateRange(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadKubernetesIomByDateRange", filter="string")
+
+print(response)
+```
+
+### ReadKubernetesIomCount
+Returns the total count of Kubernetes IOMs over the past seven days
+
+#### PEP8 method name
+*read_iom_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/kubernetes-ioms/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,severity |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_iom_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadKubernetesIomCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadKubernetesIomCount", filter="string")
+
+print(response)
+```
+
+### ReadNodesByCloudCount
+Bucket nodes by cloud providers
+
+#### PEP8 method name
+*read_node_counts_by_cloud*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/nodes/count-by-cloud/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes nodes using a query in Falcon Query Language (FQL). Supported filters:  aid,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,container_runtime_version,first_seen,image_digest,ipv4,last_seen,node_name,pod_count |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_node_counts_by_cloud(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadNodesByCloudCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadNodesByCloudCount", filter="string")
+
+print(response)
+```
+
+### ReadNodesByContainerEngineVersionCount
+Bucket nodes by their container engine version
+
+#### PEP8 method name
+*read_nodes_by_container_engine_version*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/nodes/count-by-container-engine-version/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes nodes using a query in Falcon Query Language (FQL). Supported filters:  aid,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,container_runtime_version,first_seen,image_digest,ipv4,last_seen,node_name,pod_count |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_nodes_by_container_engine_version(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadNodesByContainerEngineVersionCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadNodesByContainerEngineVersionCount", filter="string")
+
+print(response)
+```
+
+### ReadNodesByDateRangeCount
+Retrieve nodes by date range counts
+
+#### PEP8 method name
+*read_node_counts_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/nodes/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes nodes using a query in Falcon Query Language (FQL). Supported filters:  aid,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,container_runtime_version,first_seen,image_digest,ipv4,last_seen,node_name,pod_count |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_node_counts_by_date_range(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadNodesByDateRangeCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadNodesByDateRangeCount", filter="string")
+
+print(response)
+```
+
+### ReadNodeCount
+Retrieve node counts
+
+#### PEP8 method name
+*read_node_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/nodes/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes nodes that match a query in Falcon Query Language (FQL). Supported filters:  aid,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,container_runtime_version,first_seen,image_digest,ipv4,last_seen,node_name,pod_count |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_node_counts(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadNodeCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadNodeCount", filter="string")
+
+print(response)
+```
+
+### ReadPodsByDateRangeCount
+Retrieve pods by date range counts
+
+#### PEP8 method name
+*read_pod_counts_by_date_range*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/pods/count-by-date/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+No parameters
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_pod_counts_by_date_range()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadPodsByDateRangeCount()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadPodsByDateRangeCount")
+
+print(response)
+```
+
+### ReadPodCount
+Retrieve pod counts
+
+#### PEP8 method name
+*read_pod_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/pods/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes pods that match a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,owner_id,owner_type,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_pod_counts(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadPodCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadPodCount", filter="string")
+
+print(response)
+```
+
+### ReadClusterCombined
+Retrieve kubernetes clusters identified by the provided filter criteria
+
+#### PEP8 method name
+*read_clusters_combined*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/clusters/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes clusters using a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_clusters_combined(filter="string",
+                                         limit=integer,
+                                         offset=integer,
+                                         sort="string"
+                                         )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadClusterCombined(filter="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadClusterCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadRunningContainerImages
+Retrieve images on running containers
+
+#### PEP8 method name
+*read_running_images*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/container-images/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve list of images on running containers using a query in Falcon Query Language (FQL). Supported filters:  cid,hosts,image_digest,image_has_been_assessed,image_id,image_name,image_registry,image_repository,image_tag,last_seen,running_status |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_running_images(filter="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadRunningContainerImages(filter="string",
+                                             limit=integer,
+                                             offset=integer,
+                                             sort="string"
+                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+PARAMS = {
+    "filter": "string",
+    "limit": integer,
+    "offset": integer,
+    "sort": "string"
+}
+
+response = falcon.command("ReadRunningContainerImages",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadContainerCombined
+Retrieve containers identified by the provided filter criteria
+
+#### PEP8 method name
+*read_containers_combined*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/containers/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes containers using a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_id,container_name,cve_id,detection_name,first_seen,image_detection_count,image_digest,image_has_been_assessed,image_id,image_registry,image_repository,image_tag,image_vulnerability_count,insecure_mount_source,insecure_mount_type,insecure_propagation_mode,interactive_mode,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,package_name_version,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user,running_status |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_containers_combined(filter="string",
+                                           limit=integer,
+                                           offset=integer,
+                                           sort="string"
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadContainerCombined(filter="string",
+                                        limit=integer,
+                                        offset=integer,
+                                        sort="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadDeploymentCombined
+Retrieve kubernetes deployments identified by the provided filter criteria
+
+#### PEP8 method name
+*read_deployments_combined*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/deployments/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes deployments using a query in Falcon Query Language (FQL). Supported filters:  annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,deployment_id,deployment_name,first_seen,last_seen,namespace,pod_count |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_deployments_combined(filter="string",
+                                            limit=integer,
+                                            offset=integer,
+                                            sort="string"
+                                            )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadDeploymentCombined(filter="string",
+                                         limit=integer,
+                                         offset=integer,
+                                         sort="string"
+                                         )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadDeploymentCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### SearchAndReadKubernetesIomEntities
+Search Kubernetes IOM by the provided search criteria
+
+#### PEP8 method name
+*search_and_read_ioms*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/kubernetes-ioms/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,severity |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.search_and_read_ioms(filter="string",
+                                       limit=integer,
+                                       offset=integer,
+                                       sort="string"
+                                       )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.SearchAndReadKubernetesIomEntities(filter="string",
+                                                     limit=integer,
+                                                     offset=integer,
+                                                     sort="string"
+                                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("SearchAndReadKubernetesIomEntities",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadNodeCombined
+Retrieve kubernetes nodes identified by the provided filter criteria
+
+#### PEP8 method name
+*read_nodes_combined*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/nodes/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes nodes using a query in Falcon Query Language (FQL). Supported filters:  aid,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,container_runtime_version,first_seen,image_digest,ipv4,last_seen,node_name,pod_count |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_nodes_combined(filter="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadNodeCombined(filter="string",
+                                   limit=integer,
+                                   offset=integer,
+                                   sort="string"
+                                   )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadNodeCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadPodCombined
+Retrieve kubernetes pods identified by the provided filter criteria
+
+#### PEP8 method name
+*read_pods_combined*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/pods/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes pods using a query in Falcon Query Language (FQL). Supported filters:  agent_id,agent_type,allow_privilege_escalation,annotations_list,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,container_count,ipv4,ipv6,labels,last_seen,namespace,node_name,node_uid,owner_id,owner_type,pod_id,pod_name,port,privileged,root_write_access,run_as_root_group,run_as_root_user |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.read_pods_combined(filter="string",
+                                     limit=integer,
+                                     offset=integer,
+                                     sort="string"
+                                     )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.ReadPodCombined(filter="string",
+                                  limit=integer,
+                                  offset=integer,
+                                  sort="string"
+                                  )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadPodCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadKubernetesIomEntities
+Retrieve Kubernetes IOM entities identified by the provided IDs
+
+#### PEP8 method name
+*read_iom_entities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/entities/kubernetes-ioms/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | Search Kubernetes IOMs by ids - The maximum amount is 100 IDs |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.read_iom_entities(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.ReadKubernetesIomEntities(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("ReadKubernetesIomEntities", ids=id_list)
+
+print(response)
+```
+
+### SearchKubernetesIoms
+Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query
+
+#### PEP8 method name
+*search_ioms*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/queries/kubernetes-ioms/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,severity |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.kubernetes_protection import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.search_ioms(filter="string",
+                              limit=integer,
+                              offset=integer,
+                              sort="string"
+                              )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.SearchKubernetesIoms(filter="string",
+                                       limit=integer,
+                                       offset=integer,
+                                       sort="string"
+                                       )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+PARAMS = {
+    "filter": "string",
+    "limit": integer,
+    "offset": integer,
+    "sort": "string"
+}
+
+response = falcon.command("SearchKubernetesIoms",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
 
 ### GetAWSAccountsMixin0
 Provides a list of AWS accounts.
