@@ -1,0 +1,155 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
+
+# Using the Container Alerts service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+
+## Table of Contents
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria |
+| <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria |
+
+
+### ReadContainerAlertsCount
+Search Container Alerts by the provided search criteria
+
+#### PEP8 method name
+*read_counts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/container-alerts/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  cid,last_seen |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_alerts import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.read_counts(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.ReadContainerAlertsCount(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerAlertsCount", parameters=PARAMS)
+
+print(response)
+```
+
+### SearchAndReadContainerAlerts
+Search Container Alerts by the provided search criteria
+
+#### PEP8 method name
+*search_and_read*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/container-alerts/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  cid,container_id,last_seen,name,severity |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_alerts import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.search_and_read(filter="string",
+                                  limit=integer,
+                                  offset=integer,
+                                  sort="string"
+                                  )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.SearchAndReadContainerAlerts(filter="string",
+                                               limit=integer,
+                                               offset=integer,
+                                               sort="string"
+                                               )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("SearchAndReadContainerAlerts",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+

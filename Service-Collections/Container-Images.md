@@ -1,0 +1,740 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
+
+# Using the Container Images service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+
+## Table of Contents
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[AggregateImageAssessmentHistory](#aggregateimageassessmenthistory)__</td></tr><tr><td>PEP8</td><td>[aggregate_assessment_history](#aggregateimageassessmenthistory)</td></tr></table> | Image assessment history |
+| <table><tr><td colspan='2'>__[AggregateImageCountByBaseOS](#aggregateimagecountbybaseos)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_base_os](#aggregateimagecountbybaseos)</td></tr></table> | Aggregate count of images grouped by Base OS distribution |
+| <table><tr><td colspan='2'>__[AggregateImageCountByState](#aggregateimagecountbystate)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_state](#aggregateimagecountbystate)</td></tr></table> | Aggregate count of images grouped by state |
+| <table><tr><td colspan='2'>__[AggregateImageCount](#aggregateimagecount)__</td></tr><tr><td>PEP8</td><td>[aggregate_count](#aggregateimagecount)</td></tr></table> | Aggregate count of images |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details |
+| <table><tr><td colspan='2'>__[CombinedImageByVulnerabilityCount](#combinedimagebyvulnerabilitycount)__</td></tr><tr><td>PEP8</td><td>[get_combined_images_by_vulnerability_count](#combinedimagebyvulnerabilitycount)</td></tr></table> | Retrieve top x images with the most vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageDetail](#combinedimagedetail)__</td></tr><tr><td>PEP8</td><td>[get_combined_detail](#combinedimagedetail)</td></tr></table> | Retrieve image entities identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
+| <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
+
+
+### AggregateImageAssessmentHistory
+Image assessment history
+
+#### PEP8 method name
+*aggregate_assessment_history*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/assessment-history/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter using a query in Falcon Query Language (FQL). Supported filters:  cid,registry,repository |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.aggregate_assessment_history(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.AggregateImageAssessmentHistory(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("AggregateImageAssessmentHistory", filter="string")
+
+print(response)
+```
+
+### AggregateImageCountByBaseOS
+Aggregate count of images grouped by Base OS distribution
+
+#### PEP8 method name
+*aggregate_count_by_base_os*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/count-by-os-distribution/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  arch,base_os,cid,registry,repository,tag |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.aggregate_count_by_base_os(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.AggregateImageCountByBaseOS(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("AggregateImageCountByBaseOS", filter="string")
+
+print(response)
+```
+
+### AggregateImageCountByState
+Aggregate count of images grouped by state
+
+#### PEP8 method name
+*aggregate_count_by_state*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/count-by-state/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  cid,last_seen,registry,repository |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.aggregate_count_by_state(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.AggregateImageCountByState(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("AggregateImageCountByState", filter="string")
+
+print(response)
+```
+
+### AggregateImageCount
+Aggregate count of images
+
+#### PEP8 method name
+*aggregate_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/images/count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  arch,base_os,cid,container_id,container_running_status,cps_rating,crowdstrike_user,cve_id,detection_count,detection_name,detection_severity,first_seen,image_digest,image_id,layer_digest,package_name_version,registry,repository,tag,vulnerability_count,vulnerability_severity |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.aggregate_count(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.AggregateImageCount(filter="string")
+print(response)
+
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("AggregateImageCount", filter="string")
+
+print(response)
+```
+
+### GetCombinedImages
+Get image assessment results by providing an FQL filter and paging details
+
+#### PEP8 method name
+*get_combined_images*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/image-assessment/images/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  container_id, container_running_status, cve_id, detection_name, detection_severity, first_seen, image_digest, image_id, registry, repository, tag, vulnerability_severity |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve [1-100] |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. Supported columns:  [first_seen highest_detection_severity highest_vulnerability_severity image_digest image_id registry repository tag] |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_combined_images(filter="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.GetCombinedImages(filter="string",
+                                    limit=integer,
+                                    offset=integer,
+                                    sort="string"
+                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetCombinedImages",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### CombinedImageByVulnerabilityCount
+Retrieve top x images with the most vulnerabilities
+
+#### PEP8 method name
+*get_combined_images_by_vulnerability_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/images/by-vulnerability-count/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  arch,base_os,cid,registry,repository,tag |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | This is not used in the backend but is added here for compatibility purposes as some clients expects this i.e UI widgets. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_combined_images_by_vulnerability_count(filter="string",
+                                                             limit=integer,
+                                                             offset=integer
+                                                             )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.CombinedImageByVulnerabilityCount(filter="string",
+                                                    limit=integer,
+                                                    offset=integer
+                                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("CombinedImageByVulnerabilityCount",
+                          filter="string",
+                          limit=integer,
+                          offset=integer
+                          )
+print(response)
+```
+
+### CombinedImageDetail
+Retrieve image entities identified by the provided filter criteria
+
+#### PEP8 method name
+*get_combined_detail*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/images/detail/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  registry,repository,tag |
+| __with_config__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | (true/false) include image config, default is false |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_combined_detail(filter="string",
+                                      with_config=boolean,
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.CombinedImageDetail(filter="string",
+                                      with_config=boolean,
+                                      limit=integer,
+                                      offset=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("CombinedImageDetail",
+                          filter="string",
+                          with_config=boolean,
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### ReadCombinedImagesExport
+Retrieve images with an option to expand aggregated vulnerabilities/detections
+
+#### PEP8 method name
+*read_combined_export*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/images/export/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  arch,base_os,cid,container_id,container_running_status,cps_rating,crowdstrike_user,cve_id,detection_count,detection_name,detection_severity,first_seen,image_digest,image_id,layer_digest,package_name_version,registry,repository,tag,vulnerability_count,vulnerability_severity |
+| __expand_vulnerabilities__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand vulnerabilities |
+| __expand_detections__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand detections |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. Supported columns:  [base_os cid containers detections firstScanned first_seen highest_detection_severity highest_vulnerability_severity image_digest image_id last_seen layers_with_vulnerabilities packages registry repository tag vulnerabilities] |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.read_combined_export(filter="string",
+                                       expand_vulnerabilities=boolean,
+                                       expand_detections=boolean,
+                                       limit=integer,
+                                       offset=integer,
+                                       sort="string"
+                                       )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.ReadCombinedImagesExport(filter="string",
+                                           expand_vulnerabilities=boolean,
+                                           expand_detections=boolean,
+                                           limit=integer,
+                                           offset=integer,
+                                           sort="string"
+                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadCombinedImagesExport",
+                          filter="string",
+                          expand_vulnerabilities=boolean,
+                          expand_detections=boolean,
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### CombinedImageIssuesSummary
+Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities
+
+#### PEP8 method name
+*get_combined_issues_summary*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/images/issues-summary/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | CID |
+| __registry__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | registry name |
+| __repository__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | repository name |
+| __tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | tag name |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_combined_issues_summary(cid="string",
+                                              registry="string",
+                                              repository="string",
+                                              tag="string"
+                                              )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.CombinedImageIssuesSummary(cid="string",
+                                             registry="string",
+                                             repository="string",
+                                             tag="string"
+                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("CombinedImageIssuesSummary",
+                          cid="string",
+                          registry="string",
+                          repository="string",
+                          tag="string"
+                          )
+print(response)
+```
+
+### CombinedImageVulnerabilitySummary
+aggregates information about vulnerabilities for an image
+
+#### PEP8 method name
+*get_combined_vulnerabilities_summary*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/combined/images/vulnerabilities-summary/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | CID |
+| __registry__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | registry name |
+| __repository__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | repository name |
+| __tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | tag name |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_images import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_combined_vulnerabilities_summary(cid="string",
+                                                       registry="string",
+                                                       repository="string",
+                                                       tag="string"
+                                                       )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerImages
+
+falcon = ContainerImages(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.CombinedImageVulnerabilitySummary(cid="string",
+                                                    registry="string",
+                                                    repository="string",
+                                                    tag="string"
+                                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("CombinedImageVulnerabilitySummary",
+                          cid="string",
+                          registry="string",
+                          repository="string",
+                          tag="string"
+                          )
+print(response)
+```
+
