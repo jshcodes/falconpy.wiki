@@ -31,10 +31,14 @@
 ## Alerts
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Alerts#postaggregatesalertsv1' title='PostAggregatesAlertsV1'>PostAggregatesAlertsV1</a> | retrieves aggregates for Alerts across all CIDs |
+| <a href='Alerts#postaggregatesalertsv1' title='PostAggregatesAlertsV1'>PostAggregatesAlertsV1</a> | retrieves aggregate values for Alerts across all CIDs |
+| <a href='Alerts#postaggregatesalertsv2' title='PostAggregatesAlertsV2'>PostAggregatesAlertsV2</a> | retrieves aggregate values for Alerts across all CIDs |
 | <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | retrieves all Alerts given their ids |
-| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. |
+| <a href='Alerts#postentitiesalertsv2' title='PostEntitiesAlertsV2'>PostEntitiesAlertsV2</a> | retrieves all Alerts given their composite ids |
+| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
+| <a href='Alerts#patchentitiesalertsv3' title='PatchEntitiesAlertsV3'>PatchEntitiesAlertsV3</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
 | <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
+| <a href='Alerts#getqueriesalertsv2' title='GetQueriesAlertsV2'>GetQueriesAlertsV2</a> | retrieves all Alerts ids that match a given query |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -62,6 +66,84 @@
 | <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
 | <a href='Cloud-Snapshots#createinventory' title='CreateInventory'>CreateInventory</a> | Create inventory from data received from a snapshot. |
 | <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | Register an account for snapshot scanning. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Configuration Assessment
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Configuration-Assessment#getcombinedassessmentsquery' title='getCombinedAssessmentsQuery'>getCombinedAssessmentsQuery</a> | Search for assessments in your environment by providing an FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
+| <a href='Configuration-Assessment#getruledetails' title='getRuleDetails'>getRuleDetails</a> | Get rules details for provided one or more rule IDs |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Configuration Assessment Evaluation Logic
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Configuration-Assessment-Evaluation-Logic#getevaluationlogicmixin0' title='getEvaluationLogicMixin0'>getEvaluationLogicMixin0</a> | Get details on evaluation logic items by providing one or more finding IDs. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Alerts
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Container-Alerts#readcontaineralertscount' title='ReadContainerAlertsCount'>ReadContainerAlertsCount</a> | Search Container Alerts by the provided search criteria |
+| <a href='Container-Alerts#searchandreadcontaineralerts' title='SearchAndReadContainerAlerts'>SearchAndReadContainerAlerts</a> | Search Container Alerts by the provided search criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Detections
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Container-Detections#readdetectionscountbyseverity' title='ReadDetectionsCountBySeverity'>ReadDetectionsCountBySeverity</a> | Aggregate counts of detections by severity |
+| <a href='Container-Detections#readdetectionscountbytype' title='ReadDetectionsCountByType'>ReadDetectionsCountByType</a> | Aggregate counts of detections by detection type |
+| <a href='Container-Detections#readdetectionscount' title='ReadDetectionsCount'>ReadDetectionsCount</a> | Aggregate count of detections |
+| <a href='Container-Detections#readcombineddetections' title='ReadCombinedDetections'>ReadCombinedDetections</a> | Retrieve image assessment detections identified by the provided filter criteria |
+| <a href='Container-Detections#readdetections' title='ReadDetections'>ReadDetections</a> | Retrieve image assessment detection entities identified by the provided filter criteria |
+| <a href='Container-Detections#searchdetections' title='SearchDetections'>SearchDetections</a> | Retrieve image assessment detection entities identified by the provided filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Images
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Container-Images#aggregateimageassessmenthistory' title='AggregateImageAssessmentHistory'>AggregateImageAssessmentHistory</a> | Image assessment history |
+| <a href='Container-Images#aggregateimagecountbybaseos' title='AggregateImageCountByBaseOS'>AggregateImageCountByBaseOS</a> | Aggregate count of images grouped by Base OS distribution |
+| <a href='Container-Images#aggregateimagecountbystate' title='AggregateImageCountByState'>AggregateImageCountByState</a> | Aggregate count of images grouped by state |
+| <a href='Container-Images#aggregateimagecount' title='AggregateImageCount'>AggregateImageCount</a> | Aggregate count of images |
+| <a href='Container-Images#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | Get image assessment results by providing an FQL filter and paging details |
+| <a href='Container-Images#combinedimagebyvulnerabilitycount' title='CombinedImageByVulnerabilityCount'>CombinedImageByVulnerabilityCount</a> | Retrieve top x images with the most vulnerabilities |
+| <a href='Container-Images#combinedimagedetail' title='CombinedImageDetail'>CombinedImageDetail</a> | Retrieve image entities identified by the provided filter criteria |
+| <a href='Container-Images#readcombinedimagesexport' title='ReadCombinedImagesExport'>ReadCombinedImagesExport</a> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
+| <a href='Container-Images#combinedimageissuessummary' title='CombinedImageIssuesSummary'>CombinedImageIssuesSummary</a> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
+| <a href='Container-Images#combinedimagevulnerabilitysummary' title='CombinedImageVulnerabilitySummary'>CombinedImageVulnerabilitySummary</a> | aggregates information about vulnerabilities for an image |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Packages
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Container-Packages#readpackagescountbyzeroday' title='ReadPackagesCountByZeroDay'>ReadPackagesCountByZeroDay</a> | Retrieve packages count affected by zero day vulnerabilities |
+| <a href='Container-Packages#readpackagesbyfixablevulncount' title='ReadPackagesByFixableVulnCount'>ReadPackagesByFixableVulnCount</a> | Retrieve top x app packages with the most fixable vulnerabilities |
+| <a href='Container-Packages#readpackagesbyvulncount' title='ReadPackagesByVulnCount'>ReadPackagesByVulnCount</a> | Retrieve top x packages with the most vulnerabilities |
+| <a href='Container-Packages#readpackagescombinedexport' title='ReadPackagesCombinedExport'>ReadPackagesCombinedExport</a> | Retrieve packages identified by the provided filter criteria for the purpose of export |
+| <a href='Container-Packages#readpackagescombined' title='ReadPackagesCombined'>ReadPackagesCombined</a> | Retrieve packages identified by the provided filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Vulnerabilities
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Container-Vulnerabilities#readvulnerabilitycountbyactivelyexploited' title='ReadVulnerabilityCountByActivelyExploited'>ReadVulnerabilityCountByActivelyExploited</a> | Aggregate count of vulnerabilities grouped by actively exploited |
+| <a href='Container-Vulnerabilities#readvulnerabilitycountbycpsrating' title='ReadVulnerabilityCountByCPSRating'>ReadVulnerabilityCountByCPSRating</a> | Aggregate count of vulnerabilities grouped by csp_rating |
+| <a href='Container-Vulnerabilities#readvulnerabilitycountbycvssscore' title='ReadVulnerabilityCountByCVSSScore'>ReadVulnerabilityCountByCVSSScore</a> | Aggregate count of vulnerabilities grouped by cvss score |
+| <a href='Container-Vulnerabilities#readvulnerabilitycountbyseverity' title='ReadVulnerabilityCountBySeverity'>ReadVulnerabilityCountBySeverity</a> | Aggregate count of vulnerabilities grouped by severity |
+| <a href='Container-Vulnerabilities#readvulnerabilitycount' title='ReadVulnerabilityCount'>ReadVulnerabilityCount</a> | Aggregate count of vulnerabilities |
+| <a href='Container-Vulnerabilities#readvulnerabilitiesbyimagecount' title='ReadVulnerabilitiesByImageCount'>ReadVulnerabilitiesByImageCount</a> | Retrieve top x vulnerabilities with the most impacted images |
+| <a href='Container-Vulnerabilities#readvulnerabilitiespublicationdate' title='ReadVulnerabilitiesPublicationDate'>ReadVulnerabilitiesPublicationDate</a> | Retrieve top x vulnerabilities with the most recent publication date |
+| <a href='Container-Vulnerabilities#readcombinedvulnerabilitiesdetails' title='ReadCombinedVulnerabilitiesDetails'>ReadCombinedVulnerabilitiesDetails</a> | Retrieve vulnerability details related to an image |
+| <a href='Container-Vulnerabilities#readcombinedvulnerabilitiesinfo' title='ReadCombinedVulnerabilitiesInfo'>ReadCombinedVulnerabilitiesInfo</a> | Retrieve vulnerability and package related info for this customer |
+| <a href='Container-Vulnerabilities#readcombinedvulnerabilities' title='ReadCombinedVulnerabilities'>ReadCombinedVulnerabilities</a> | Retrieve vulnerability and aggregate data filtered by the provided FQL |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -106,8 +188,8 @@
 | <a href='Custom-IOA#delete_rule_groupsmixin0' title='delete_rule_groupsMixin0'>delete_rule_groupsMixin0</a> | Delete rule groups by ID. |
 | <a href='Custom-IOA#update_rule_groupmixin0' title='update_rule_groupMixin0'>update_rule_groupMixin0</a> | Update a rule group. The following properties can be modified: name, description, enabled. |
 | <a href='Custom-IOA#get_rule_types' title='get_rule_types'>get_rule_types</a> | Get rule types by ID. |
-| <a href='Custom-IOA#get_rules_get' title='get_rules_get'>get_rules_get</a> | Get rules by ID and optionally version in the following format: `ID[:version]`. |
-| <a href='Custom-IOA#get_rulesmixin0' title='get_rulesMixin0'>get_rulesMixin0</a> | Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size. |
+| <a href='Custom-IOA#get_rules_get' title='get_rules_get'>get_rules_get</a> | Get rules by ID and optionally with cid and/or version in the following format: `[cid:]ID[:version]`. |
+| <a href='Custom-IOA#get_rulesmixin0' title='get_rulesMixin0'>get_rulesMixin0</a> | Get rules by ID and optionally with cid and/or version in the following format: `[cid:]ID[:version]`. The max number of IDs is constrained by URL size. |
 | <a href='Custom-IOA#create_rule' title='create_rule'>create_rule</a> | Create a rule within a rule group. Returns the rule. |
 | <a href='Custom-IOA#delete_rules' title='delete_rules'>delete_rules</a> | Delete rules from a rule group by ID. |
 | <a href='Custom-IOA#update_rules' title='update_rules'>update_rules</a> | Update rules within a rule group. Return the updated rules. |
@@ -403,6 +485,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Hosts#querydeviceloginhistory' title='QueryDeviceLoginHistory'>QueryDeviceLoginHistory</a> | Retrieve details about recent login sessions for a set of devices. |
+| <a href='Hosts#querydeviceloginhistoryv2' title='QueryDeviceLoginHistoryV2'>QueryDeviceLoginHistoryV2</a> | Retrieve details about recent interactive login sessions for a set of devices powered by the Host Timeline. A max of 10 device ids can be specified |
 | <a href='Hosts#querygetnetworkaddresshistoryv1' title='QueryGetNetworkAddressHistoryV1'>QueryGetNetworkAddressHistoryV1</a> | Retrieve history of IP and MAC addresses of devices. |
 | <a href='Hosts#performactionv2' title='PerformActionV2'>PerformActionV2</a> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
 | <a href='Hosts#updatedevicetags' title='UpdateDeviceTags'>UpdateDeviceTags</a> | Append or remove one or more Falcon Grouping Tags on one or more hosts. |
@@ -494,7 +577,8 @@
 ## IOC
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Ioc#indicator_aggregate_v1' title='indicator_aggregate_v1'>indicator_aggregate_v1</a> | Get Indicators aggregates as specified via json in the request body. |
+| <a href='IOC#indicator_get_device_count_v1' title='indicator_get_device_count_v1'>indicator_get_device_count_v1</a> | Get the number of devices the indicator has run on |
+| <a href='IOC#indicator_aggregate_v1' title='indicator_aggregate_v1'>indicator_aggregate_v1</a> | Get Indicators aggregates as specified via json in the request body. |
 | <a href='IOC#indicator_combined_v1' title='indicator_combined_v1'>indicator_combined_v1</a> | Get Combined for Indicators. |
 | <a href='IOC#action_get_v1' title='action_get_v1'>action_get_v1</a> | Get Actions by ids. |
 | <a href='IOC#getindicatorsreport' title='GetIndicatorsReport'>GetIndicatorsReport</a> | Launch an indicators report creation job |
@@ -503,6 +587,8 @@
 | <a href='IOC#indicator_delete_v1' title='indicator_delete_v1'>indicator_delete_v1</a> | Delete Indicators by ids. |
 | <a href='IOC#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | Update Indicators. |
 | <a href='IOC#action_query_v1' title='action_query_v1'>action_query_v1</a> | Query Actions. |
+| <a href='IOC#indicator_get_devices_ran_on_v1' title='indicator_get_devices_ran_on_v1'>indicator_get_devices_ran_on_v1</a> | Get the IDs of devices the indicator has run on |
+| <a href='IOC#indicator_get_processes_ran_on_v1' title='indicator_get_processes_ran_on_v1'>indicator_get_processes_ran_on_v1</a> | Get the number of processes the indicator has run on |
 | <a href='IOC#indicator_search_v1' title='indicator_search_v1'>indicator_search_v1</a> | Search for Indicators. |
 | <a href='IOCs#devicescount' title='DevicesCount'>DevicesCount</a> | Number of hosts in your customer account that have observed a given custom IOC |
 | <a href='IOCs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | Find hosts that have observed a given custom IOC. For details about those hosts, use [GetDeviceDetails](#hosts) |
@@ -536,6 +622,47 @@
 ## Kubernetes Protection
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Kubernetes-Protection#readclustersbydaterangecount' title='ReadClustersByDateRangeCount'>ReadClustersByDateRangeCount</a> | Retrieve clusters by date range counts |
+| <a href='Kubernetes-Protection#readclustersbykubernetesversioncount' title='ReadClustersByKubernetesVersionCount'>ReadClustersByKubernetesVersionCount</a> | Bucket clusters by kubernetes version |
+| <a href='Kubernetes-Protection#readclustersbystatuscount' title='ReadClustersByStatusCount'>ReadClustersByStatusCount</a> | Bucket clusters by status |
+| <a href='Kubernetes-Protection#readclustercount' title='ReadClusterCount'>ReadClusterCount</a> | Retrieve cluster counts |
+| <a href='Kubernetes-Protection#readcontainersbydaterangecount' title='ReadContainersByDateRangeCount'>ReadContainersByDateRangeCount</a> | Retrieve containers by date range counts |
+| <a href='Kubernetes-Protection#readcontainercountbyregistry' title='ReadContainerCountByRegistry'>ReadContainerCountByRegistry</a> | Retrieve top container image registries |
+| <a href='Kubernetes-Protection#findcontainerscountaffectedbyzerodayvulnerabilities' title='FindContainersCountAffectedByZeroDayVulnerabilities'>FindContainersCountAffectedByZeroDayVulnerabilities</a> | Retrieve containers count affected by zero day vulnerabilities |
+| <a href='Kubernetes-Protection#readvulnerablecontainerimagecount' title='ReadVulnerableContainerImageCount'>ReadVulnerableContainerImageCount</a> | Retrieve count of vulnerable images running on containers |
+| <a href='Kubernetes-Protection#readcontainercount' title='ReadContainerCount'>ReadContainerCount</a> | Retrieve container counts |
+| <a href='Kubernetes-Protection#findcontainersbycontainerruntimeversion' title='FindContainersByContainerRunTimeVersion'>FindContainersByContainerRunTimeVersion</a> | Retrieve containers by container_runtime_version |
+| <a href='Kubernetes-Protection#groupcontainersbymanaged' title='GroupContainersByManaged'>GroupContainersByManaged</a> | Group the containers by Managed |
+| <a href='Kubernetes-Protection#readcontainerimagedetectionscountbydate' title='ReadContainerImageDetectionsCountByDate'>ReadContainerImageDetectionsCountByDate</a> | Retrieve count of image assessment detections on running containers over a period of time |
+| <a href='Kubernetes-Protection#readcontainerimagesbystate' title='ReadContainerImagesByState'>ReadContainerImagesByState</a> | Retrieve count of image states running on containers |
+| <a href='Kubernetes-Protection#readcontainerssensorcoverage' title='ReadContainersSensorCoverage'>ReadContainersSensorCoverage</a> | Bucket containers by agent type and calculate sensor coverage |
+| <a href='Kubernetes-Protection#readcontainervulnerabilitiesbyseveritycount' title='ReadContainerVulnerabilitiesBySeverityCount'>ReadContainerVulnerabilitiesBySeverityCount</a> | Retrieve container vulnerabilities by severity counts |
+| <a href='Kubernetes-Protection#readdeploymentsbydaterangecount' title='ReadDeploymentsByDateRangeCount'>ReadDeploymentsByDateRangeCount</a> | Retrieve deployments by date range counts |
+| <a href='Kubernetes-Protection#readdeploymentcount' title='ReadDeploymentCount'>ReadDeploymentCount</a> | Retrieve deployment counts |
+| <a href='Kubernetes-Protection#readclusterenrichment' title='ReadClusterEnrichment'>ReadClusterEnrichment</a> | Retrieve cluster enrichment data |
+| <a href='Kubernetes-Protection#readcontainerenrichment' title='ReadContainerEnrichment'>ReadContainerEnrichment</a> | Retrieve container enrichment data |
+| <a href='Kubernetes-Protection#readdeploymentenrichment' title='ReadDeploymentEnrichment'>ReadDeploymentEnrichment</a> | Retrieve deployment enrichment data |
+| <a href='Kubernetes-Protection#readnodeenrichment' title='ReadNodeEnrichment'>ReadNodeEnrichment</a> | Retrieve node enrichment data |
+| <a href='Kubernetes-Protection#readpodenrichment' title='ReadPodEnrichment'>ReadPodEnrichment</a> | Retrieve pod enrichment data |
+| <a href='Kubernetes-Protection#readdistinctcontainerimagecount' title='ReadDistinctContainerImageCount'>ReadDistinctContainerImageCount</a> | Retrieve count of distinct images running on containers |
+| <a href='Kubernetes-Protection#readcontainerimagesbymostused' title='ReadContainerImagesByMostUsed'>ReadContainerImagesByMostUsed</a> | Bucket container by image-digest |
+| <a href='Kubernetes-Protection#readkubernetesiombydaterange' title='ReadKubernetesIomByDateRange'>ReadKubernetesIomByDateRange</a> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
+| <a href='Kubernetes-Protection#readkubernetesiomcount' title='ReadKubernetesIomCount'>ReadKubernetesIomCount</a> | Returns the total count of Kubernetes IOMs over the past seven days |
+| <a href='Kubernetes-Protection#readnodesbycloudcount' title='ReadNodesByCloudCount'>ReadNodesByCloudCount</a> | Bucket nodes by cloud providers |
+| <a href='Kubernetes-Protection#readnodesbycontainerengineversioncount' title='ReadNodesByContainerEngineVersionCount'>ReadNodesByContainerEngineVersionCount</a> | Bucket nodes by their container engine version |
+| <a href='Kubernetes-Protection#readnodesbydaterangecount' title='ReadNodesByDateRangeCount'>ReadNodesByDateRangeCount</a> | Retrieve nodes by date range counts |
+| <a href='Kubernetes-Protection#readnodecount' title='ReadNodeCount'>ReadNodeCount</a> | Retrieve node counts |
+| <a href='Kubernetes-Protection#readpodsbydaterangecount' title='ReadPodsByDateRangeCount'>ReadPodsByDateRangeCount</a> | Retrieve pods by date range counts |
+| <a href='Kubernetes-Protection#readpodcount' title='ReadPodCount'>ReadPodCount</a> | Retrieve pod counts |
+| <a href='Kubernetes-Protection#readclustercombined' title='ReadClusterCombined'>ReadClusterCombined</a> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#readrunningcontainerimages' title='ReadRunningContainerImages'>ReadRunningContainerImages</a> | Retrieve images on running containers |
+| <a href='Kubernetes-Protection#readcontainercombined' title='ReadContainerCombined'>ReadContainerCombined</a> | Retrieve containers identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#readdeploymentcombined' title='ReadDeploymentCombined'>ReadDeploymentCombined</a> | Retrieve kubernetes deployments identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#searchandreadkubernetesiomentities' title='SearchAndReadKubernetesIomEntities'>SearchAndReadKubernetesIomEntities</a> | Search Kubernetes IOM by the provided search criteria |
+| <a href='Kubernetes-Protection#readnodecombined' title='ReadNodeCombined'>ReadNodeCombined</a> | Retrieve kubernetes nodes identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#readpodcombined' title='ReadPodCombined'>ReadPodCombined</a> | Retrieve kubernetes pods identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#readkubernetesiomentities' title='ReadKubernetesIomEntities'>ReadKubernetesIomEntities</a> | Retrieve Kubernetes IOM entities identified by the provided IDs |
+| <a href='Kubernetes-Protection#searchkubernetesioms' title='SearchKubernetesIoms'>SearchKubernetesIoms</a> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
 | <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | Provides a list of AWS accounts. |
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | Creates a new AWS account in our system for a customer and generates the installation script |
 | <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | Delete AWS accounts. |
@@ -654,22 +781,22 @@
 ## ODS (On Demand Scan)
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='ODS-(On-Demand-Scan)#aggregate_query_scan_host_metadata' title='aggregate_query_scan_host_metadata'>aggregate_query_scan_host_metadata</a> | Get aggregates on ODS scan-hosts data. |
-| <a href='ODS-(On-Demand-Scan)#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | Get aggregates on ODS scan data. |
-| <a href='ODS-(On-Demand-Scan)#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | Get aggregates on ODS scheduled-scan data. |
-| <a href='ODS-(On-Demand-Scan)#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | Get malicious files by ids. |
-| <a href='ODS-(On-Demand-Scan)#cancel_scans' title='cancel_scans'>cancel_scans</a> | Cancel ODS scans for the given scan ids. |
-| <a href='ODS-(On-Demand-Scan)#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | Get scan hosts by ids. |
-| <a href='ODS-(On-Demand-Scan)#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | Get Scans by IDs. |
-| <a href='ODS-(On-Demand-Scan)#create_scan' title='create_scan'>create_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
-| <a href='ODS-(On-Demand-Scan)#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | Get ScheduledScans by IDs. |
-| <a href='ODS-(On-Demand-Scan)#schedule_scan' title='schedule_scan'>schedule_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
-| <a href='ODS-(On-Demand-Scan)#delete_scheduled_scans' title='delete_scheduled_scans'>delete_scheduled_scans</a> | Delete ODS scheduled-scans for the given scheduled-scan ids. |
-| <a href='ODS-(On-Demand-Scan)#query_malicious_files' title='query_malicious_files'>query_malicious_files</a> | Query malicious files. |
-| <a href='ODS-(On-Demand-Scan)#query_scan_host_metadata' title='query_scan_host_metadata'>query_scan_host_metadata</a> | Query scan hosts. |
-| <a href='ODS-(On-Demand-Scan)#query_scans' title='query_scans'>query_scans</a> | Query Scans. |
-| <a href='ODS-(On-Demand-Scan)#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
-
+| <a href='ODS#aggregate_query_scan_host_metadata' title='aggregate_query_scan_host_metadata'>aggregate_query_scan_host_metadata</a> | Get aggregates on ODS scan-hosts data. |
+| <a href='ODS#aggregate_scans' title='aggregate_scans'>aggregate_scans</a> | Get aggregates on ODS scan data. |
+| <a href='ODS#aggregate_scheduled_scans' title='aggregate_scheduled_scans'>aggregate_scheduled_scans</a> | Get aggregates on ODS scheduled-scan data. |
+| <a href='ODS#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | Get malicious files by ids. |
+| <a href='ODS#cancel_scans' title='cancel_scans'>cancel_scans</a> | Cancel ODS scans for the given scan ids. |
+| <a href='ODS#get_scan_host_metadata_by_ids' title='get_scan_host_metadata_by_ids'>get_scan_host_metadata_by_ids</a> | Get scan hosts by ids. |
+| <a href='ODS#get_scans_by_scan_ids' title='get_scans_by_scan_ids'>get_scans_by_scan_ids</a> | Get Scans by IDs. |
+| <a href='ODS#create_scan' title='create_scan'>create_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS#get_scans_by_scan_ids_v2' title='get_scans_by_scan_ids_v2'>get_scans_by_scan_ids_v2</a> | Get Scans by IDs. |
+| <a href='ODS#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | Get ScheduledScans by IDs. |
+| <a href='ODS#schedule_scan' title='schedule_scan'>schedule_scan</a> | Create ODS scan and start or schedule scan for the given scan request. |
+| <a href='ODS#delete_scheduled_scans' title='delete_scheduled_scans'>delete_scheduled_scans</a> | Delete ODS scheduled-scans for the given scheduled-scan ids. |
+| <a href='ODS#query_malicious_files' title='query_malicious_files'>query_malicious_files</a> | Query malicious files. |
+| <a href='ODS#query_scan_host_metadata' title='query_scan_host_metadata'>query_scan_host_metadata</a> | Query scan hosts. |
+| <a href='ODS#query_scans' title='query_scans'>query_scans</a> | Query Scans. |
+| <a href='ODS#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -757,6 +884,7 @@
 | <a href='Real-Time-Response-Admin#batchadmincmd' title='BatchAdminCmd'>BatchAdminCmd</a> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
 | <a href='Real-Time-Response-Admin#rtr_checkadmincommandstatus' title='RTR_CheckAdminCommandStatus'>RTR_CheckAdminCommandStatus</a> | Get status of an executed RTR administrator command on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_executeadmincommand' title='RTR_ExecuteAdminCommand'>RTR_ExecuteAdminCommand</a> | Execute a RTR administrator command on a single host. |
+| <a href='Real-Time-Response-Admin#rtr_getfalconscripts' title='RTR_GetFalconScripts'>RTR_GetFalconScripts</a> | Get Falcon scripts with metadata and content of script |
 | <a href='Real-Time-Response-Admin#rtr_getput_files' title='RTR_GetPut_Files'>RTR_GetPut_Files</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_getput_filesv2' title='RTR_GetPut_FilesV2'>RTR_GetPut_FilesV2</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_createput_files' title='RTR_CreatePut_Files'>RTR_CreatePut_Files</a> | Upload a new put-file to use for the RTR `put` command. |
@@ -766,6 +894,7 @@
 | <a href='Real-Time-Response-Admin#rtr_createscripts' title='RTR_CreateScripts'>RTR_CreateScripts</a> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_deletescripts' title='RTR_DeleteScripts'>RTR_DeleteScripts</a> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | Upload a new scripts to replace an existing one. |
+| <a href='Real-Time-Response-Admin#rtr_listfalconscripts' title='RTR_ListFalconScripts'>RTR_ListFalconScripts</a> | Get a list of Falcon script IDs available to the user to run |
 | <a href='Real-Time-Response-Admin#rtr_listput_files' title='RTR_ListPut_Files'>RTR_ListPut_Files</a> | Get a list of put-file ID's that are available to the user for the `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_listscripts' title='RTR_ListScripts'>RTR_ListScripts</a> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 
@@ -940,31 +1069,40 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Unidentified Containers
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Unidentified-Containers#readunidentifiedcontainersbydaterangecount' title='ReadUnidentifiedContainersByDateRangeCount'>ReadUnidentifiedContainersByDateRangeCount</a> | Returns the count of Unidentified Containers over the last 7 days |
+| <a href='Unidentified-Containers#readunidentifiedcontainerscount' title='ReadUnidentifiedContainersCount'>ReadUnidentifiedContainersCount</a> | Returns the total count of Unidentified Containers over a time period |
+| <a href='Unidentified-Containers#searchandreadunidentifiedcontainers' title='SearchAndReadUnidentifiedContainers'>SearchAndReadUnidentifiedContainers</a> | Search Unidentified Containers by the provided search criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## User Management
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='User-Management#getroles' title='GetRoles'>GetRoles</a> | Get info about a role |
-| <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | Assign one or more roles to a user |
-| <a href='User-Management#revokeuserroleids' title='RevokeUserRoleIds'>RevokeUserRoleIds</a> | Revoke one or more roles from a user |
-| <a href='User-Management#getavailableroleids' title='GetAvailableRoleIds'>GetAvailableRoleIds</a> | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `GetRoles`. |
-| <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `GetRoles`. |
-| <a href='User-Management#retrieveuser' title='RetrieveUser'>RetrieveUser</a> | Get info about a user |
-| <a href='User-Management#createuser' title='CreateUser'>CreateUser</a> | Create a new user. After creating a user, assign one or more roles with `GrantUserRoleIds`. |
-| <a href='User-Management#deleteuser' title='DeleteUser'>DeleteUser</a> | Delete a user permanently |
-| <a href='User-Management#updateuser' title='UpdateUser'>UpdateUser</a> | Modify an existing user's first or last name |
-| <a href='User-Management#retrieveemailsbycid' title='RetrieveEmailsByCID'>RetrieveEmailsByCID</a> | List the usernames (usually an email address) for all users in your customer account |
-| <a href='User-Management#retrieveuseruuidsbycid' title='RetrieveUserUUIDsByCID'>RetrieveUserUUIDsByCID</a> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `RetrieveUser`. |
-| <a href='User-Management#retrieveuseruuid' title='RetrieveUserUUID'>RetrieveUserUUID</a> | Get a user's ID by providing a username (usually an email address) |
-| <a href='User-Management#combineduserrolesv1' title='combinedUserRolesV1'>combinedUserRolesV1</a> | Get User Grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
-| <a href='User-Management#queriesrolesv1' title='queriesRolesV1'>queriesRolesV1</a> | Show role IDs for all roles available in your customer account. Supports Flight Control. |
-| <a href='User-Management#queryuserv1' title='queryUserV1'>queryUserV1</a> | List user IDs for all users in your customer account. |
-| <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | Get information about a role, supports Flight Control. |
-| <a href='User-Management#useractionv1' title='userActionV1'>userActionV1</a> | Apply actions to one or more users. |
-| <a href='User-Management#userrolesactionv1' title='userRolesActionV1'>userRolesActionV1</a> | Grant or Revoke one or more role(s) to a user against a CID. |
-| <a href='User-Management#retrieveusersgetv1' title='retrieveUsersGETV1'>retrieveUsersGETV1</a> | Get info about users including their name, UID and CID by providing user UUIDs. |
-| <a href='User-Management#createuserv1' title='createUserV1'>createUserV1</a> | Create a new user. Supports Flight Control. |
-| <a href='User-Management#deleteuserv1' title='deleteUserV1'>deleteUserV1</a> | Delete a user permanently. Supports Flight Control. |
-| <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | Modify an existing user's first or last name. Supports Flight Control. |
+| <a href='User-Management#combineduserrolesv1' title='combinedUserRolesV1'>combinedUserRolesV1</a> | Get User Grant(s). This endpoint lists both direct as well as flight control grants between a User and a Customer. |
+| <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | Get info about a role |
+| <a href='User-Management#useractionv1' title='userActionV1'>userActionV1</a> | Apply actions to one or more User. Available action names: reset_2fa, reset_password. User UUIDs can be provided in `ids` param as part of request payload. |
+| <a href='User-Management#userrolesactionv1' title='userRolesActionV1'>userRolesActionV1</a> | Grant or Revoke one or more role(s) to a user against a CID. User UUID, CID and Role ID(s) can be provided in request payload. Available Action(s) : grant, revoke |
+| <a href='User-Management#retrieveusersgetv1' title='retrieveUsersGETV1'>retrieveUsersGETV1</a> | Get info about users including their name, UID and CID by providing user UUIDs |
+| <a href='User-Management#createuserv1' title='createUserV1'>createUserV1</a> | Create a new user. After creating a user, assign one or more roles with POST '/user-management/entities/user-role-actions/v1' |
+| <a href='User-Management#deleteuserv1' title='deleteUserV1'>deleteUserV1</a> | Delete a user permanently. |
+| <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | Modify an existing user's first or last name. |
+| <a href='User-Management#queriesrolesv1' title='queriesRolesV1'>queriesRolesV1</a> | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/user-management/entities/roles/v1`. |
+| <a href='User-Management#queryuserv1' title='queryUserV1'>queryUserV1</a> | List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/user-management/entities/users/GET/v1`. |
+| <a href='User-Management#getroles' title='GetRoles'>GetRoles</a> | Deprecated : Please use GET /user-management/entities/roles/v1. Get info about a role |
+| <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | Deprecated : Please use POST /user-management/entities/user-role-actions/v1. Assign one or more roles to a user |
+| <a href='User-Management#revokeuserroleids' title='RevokeUserRoleIds'>RevokeUserRoleIds</a> | Deprecated : Please use POST /user-management/entities/user-role-actions/v1. Revoke one or more roles from a user |
+| <a href='User-Management#getavailableroleids' title='GetAvailableRoleIds'>GetAvailableRoleIds</a> | Deprecated : Please use GET /user-management/queries/roles/v1. Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | Deprecated : Please use GET /user-management/combined/user-roles/v1. Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
+| <a href='User-Management#retrieveuser' title='retrieveUser'>retrieveUser</a> | Deprecated : Please use POST /user-management/entities/users/GET/v1. Get info about a user |
+| <a href='User-Management#createuser' title='CreateUser'>CreateUser</a> | Deprecated : Please use POST /user-management/entities/users/v1. Create a new user. After creating a user, assign one or more roles with POST /user-roles/entities/user-roles/v1 |
+| <a href='User-Management#deleteuser' title='DeleteUser'>DeleteUser</a> | Deprecated : Please use DELETE /user-management/entities/users/v1. Delete a user permanently |
+| <a href='User-Management#updateuser' title='UpdateUser'>UpdateUser</a> | Deprecated : Please use PATCH /user-management/entities/users/v1. Modify an existing user's first or last name |
+| <a href='User-Management#retrieveemailsbycid' title='RetrieveEmailsByCID'>RetrieveEmailsByCID</a> | Deprecated : Please use POST /user-management/entities/users/GET/v1. List the usernames (usually an email address) for all users in your customer account |
+| <a href='User-Management#retrieveuseruuidsbycid' title='RetrieveUserUUIDsByCID'>RetrieveUserUUIDsByCID</a> | Deprecated : Please use GET /user-management/queries/users/v1. List user IDs for all users in your customer account. For more information on each user, provide the user ID to `/users/entities/user/v1`. |
+| <a href='User-Management#retrieveuseruuid' title='RetrieveUserUUID'>RetrieveUserUUID</a> | Deprecated : Please use GET /user-management/queries/users/v1. Get a user's ID by providing a username (usually an email address) |
 
 > Back to [Table of Contents](#table-of-contents)
 

@@ -359,16 +359,8 @@
 | <a href='OAuth2#oauth2revoketoken' title='oauth2RevokeToken'>oauth2RevokeToken</a> | [OAuth2](OAuth2) | Revoke a previously issued OAuth2 access token before the end of its standard 30-minute lifespan. |
 | <a href='Kubernetes-Protection#patchazureserviceprincipal' title='PatchAzureServicePrincipal'>PatchAzureServicePrincipal</a> | [Kubernetes Protection](Kubernetes-Protection) | Adds the client ID for the given tenant ID to our system |
 | <a href='CSPM-Registration#patchcspmawsaccount' title='PatchCSPMAwsAccount'>PatchCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Patches a existing account in our system for a customer. |
-| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | [Alerts](Alerts) | Perform actions on detections identified by detection ID(s) in request.
-Each action has a name and a description which describes what the action does.
-If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in.
-
- |
-| <a href='Alerts#patchentitiesalertsv3' title='PatchEntitiesAlertsV3'>PatchEntitiesAlertsV3</a> | [Alerts](Alerts) | Perform actions on detections identified by detection ID(s) in request.
-Each action has a name and a description which describes what the action does.
-If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in.
-
- |
+| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | [Alerts](Alerts) | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
+| <a href='Alerts#patchentitiesalertsv3' title='PatchEntitiesAlertsV3'>PatchEntitiesAlertsV3</a> | [Alerts](Alerts) | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
 | <a href='Hosts#performactionv2' title='PerformActionV2'>PerformActionV2</a> | [Hosts](Hosts) | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
 | <a href='Device-Control-Policies#performdevicecontrolpoliciesaction' title='performDeviceControlPoliciesAction'>performDeviceControlPoliciesAction</a> | [Device Control Policies](Device-Control-Policies) | Perform the specified action on the Device Control Policies specified in the request |
 | <a href='Firewall-Policies#performfirewallpoliciesaction' title='performFirewallPoliciesAction'>performFirewallPoliciesAction</a> | [Firewall Policies](Firewall-Policies) | Perform the specified action on the Firewall Policies specified in the request |
