@@ -11,21 +11,23 @@
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud Snapshots](#cloud-snapshots) | [CSPM Registration](#cspm-registration)|
-| [Custom IOA](#custom-ioa) | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Detects](#detects) |
-| [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
-| [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#FDR) | [Filevantage](#filevantage) |
-| [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) |
-| [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
-| [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#Ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
-| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) |
-| [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) |
-| [Real Time Response](#real-Time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) |
-| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
-| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
-| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [User Management](#user-management) | [Workflows](#workflows) |
-| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
+| [Alerts](#Alerts) | [Cloud Connect AWS](#Cloud-Connect-AWS)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud Snapshots](#Cloud-Snapshots) | [Configuration Assessment](#Configuration-Assessment) |
+| [Configuration Assessment Evaluation Logic](#Configuration-Assessment-Evaluation-Logic) | [Container Alerts](#Container-Alerts) | [Container Detections](#Container-Detections) | [Container Images](#Container-Images) |
+| [Container Packages](#Container-Packages) | [Container Vulnerabilities](#Container-Vulnerabilities) | [CSPM Registration](#CSPM-Registration) | [Custom IOA](#Custom-IOA) |
+| [Custom Storage](#Custom-Storage) | [D4C Registration](#D4C-Registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Detects](#Detects) | [Device Control Policies](#Device-Control-Policies) |
+| [Discover](#Discover) | [Drift Indicators](#Drift-Indicators) | [Event Streams](#Event-Streams) | [Falcon Complete Dashboard](#Falcon-Complete-Dashboard) |
+| [Falcon Container](#Falcon-Container) | [Falcon Intelligence Sandbox](#Falcon-Intelligence-Sandbox) | [FDR](#FDR) | [FileVantage](#FileVantage) |
+| [Firewall Management](#Firewall-Management) | [Firewall Policies](#Firewall-Policies) | [Foundry LogScale](#Foundry-Logscale) | [Host Group](#Host-Group) |
+| [Hosts](#Hosts) | [Identity Protection](#Identity-Protection) | [Incidents](#Incidents) | [Installation Tokens](#Installation-Tokens) |
+| [Intel](#Intel) | [IOA Exclusions](#IOA-Exclusions) | [IOC](#IOC) | [IOCs](#IOCs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
+| [Kubernetes Protection](#Kubernetes-Protection) | [Malquery](#Malquery) | [Message Center](#Message-Center) | [ML Exclusions](#ML-Exclusions) |
+| [Mobile Enrollment](#Mobile-Enrollment) | [MSSP (Flight Control)](#MSSP-Flight-Control) | [OAuth2](#OAuth2) | [ODS](#ODS) |
+| [Overwatch Dashboard](#Overwatch-Dashboard) | [Prevention Policies](#Prevention-Policies) | [Quarantine](#Quarantine) | [Quick Scan](#Quick-Scan) |
+| [Real Time Response](#Real-Time-Response) | [Real Time Response Admin](#Real-Time-Response-Admin) | [Real Time Response Audit](#Real-Time-Response-Audit) | [Recon](#Recon) |
+| [Report Executions](#Report-Executions) | [Response Policies](#Response-Policies) | [Sample Uploads](#Sample-Uploads) | [Scheduled Reports](#Scheduled-Reports) |
+| [Sensor Download](#Sensor-Download) | [Sensor Update Policies](#Sensor-Update-Policies) | [Sensor Visibility Exclusions](#Sensor-Visibility-Exclusions) | [Snapshots Registration](#Snapshots-Registration) |
+| [Spotlight Evaluation Logic](#Spotlight-Evaluation-Logic) | [Spotlight Vulnerabilities](#Spotlight-Vulnerabilities) | [Tailored Intelligence](#Tailored-Intelligence) | [Unidentified Containers](#Unidentified-Containers) |
+| [User Management](#User-Management) | [Workflows](#Workflows) | [Zero Trust Assessment](#Zero-Trust-Assessment) | &nbsp; |
 
 
 ## Alerts
