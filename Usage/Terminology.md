@@ -406,9 +406,9 @@ More detail regarding basic Service Class usage can be found [here](Basic-Servic
 ---
 
 ### Service Collection 
-Collection of API [endpoints](#endpoint) that comprise a specific CrowdStrike offering.
+Collection of API [endpoints](#endpoint) that comprise a specific CrowdStrike offering. Service Collections can also be called the generic term "API" or "API collection".
 
-_**Examples**: Detects, Hosts, Real Time Response_
+_**Examples**: Detects, or the Hosts collection, or the Real Time Response API_
 
 [Back to top](#glossary-of-terms)
 
