@@ -686,7 +686,7 @@ print(response)
 ```
 
 ### PostEntitiesAlertsV2
-Retrieve all Alerts given their IDs.
+Retrieve all Alerts given their composite IDs.
 
 #### PEP8 method name
 *get_alerts_v2*
