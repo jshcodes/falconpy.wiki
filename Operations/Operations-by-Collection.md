@@ -531,17 +531,17 @@
 ## Image Assessment Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href="Image-Assessment-Policies#readpolicies' title='ReadPolicies'>ReadPolicies</a> | Get all Image Assessment policies |
-| <a href="Image-Assessment-Policies#createpolicies' title='CreatePolicies'>CreatePolicies</a> | Create Image Assessment policies |
-| <a href="Image-Assessment-Policies#deletepolicy' title='DeletePolicy'>DeletePolicy</a> | Delete Image Assessment Policy by policy UUID |
-| <a href="Image-Assessment-Policies#updatepolicies' title='UpdatePolicies'>UpdatePolicies</a> | Update Image Assessment Policy entities |
-| <a href="Image-Assessment-Policies#readpolicyexclusions' title='ReadPolicyExclusions'>ReadPolicyExclusions</a> | Retrieve Image Assessment Policy Exclusion entities |
-| <a href="Image-Assessment-Policies#updatepolicyexclusions' title='UpdatePolicyExclusions'>UpdatePolicyExclusions</a> | Update Image Assessment Policy Exclusion entities |
-| <a href="Image-Assessment-Policies#readpolicygroups' title='ReadPolicyGroups'>ReadPolicyGroups</a> | Retrieve Image Assessment Policy Group entities |
-| <a href="Image-Assessment-Policies#createpolicygroups' title='CreatePolicyGroups'>CreatePolicyGroups</a> | Create Image Assessment Policy Group entities |
-| <a href="Image-Assessment-Policies#deletepolicygroup' title='DeletePolicyGroup'>DeletePolicyGroup</a> | Delete Image Assessment Policy Group entities |
-| <a href="Image-Assessment-Policies#updatepolicygroups' title='UpdatePolicyGroups'>UpdatePolicyGroups</a> | Update Image Assessment Policy Group entities |
-| <a href="Image-Assessment-Policies#updatepolicyprecedence' title='UpdatePolicyPrecedence'>UpdatePolicyPrecedence</a> | Update Image Assessment Policy precedence |
+| <a href='Image-Assessment-Policies#readpolicies' title='ReadPolicies'>ReadPolicies</a> | Get all Image Assessment policies |
+| <a href='Image-Assessment-Policies#createpolicies' title='CreatePolicies'>CreatePolicies</a> | Create Image Assessment policies |
+| <a href='Image-Assessment-Policies#deletepolicy' title='DeletePolicy'>DeletePolicy</a> | Delete Image Assessment Policy by policy UUID |
+| <a href='Image-Assessment-Policies#updatepolicies' title='UpdatePolicies'>UpdatePolicies</a> | Update Image Assessment Policy entities |
+| <a href='Image-Assessment-Policies#readpolicyexclusions' title='ReadPolicyExclusions'>ReadPolicyExclusions</a> | Retrieve Image Assessment Policy Exclusion entities |
+| <a href='Image-Assessment-Policies#updatepolicyexclusions' title='UpdatePolicyExclusions'>UpdatePolicyExclusions</a> | Update Image Assessment Policy Exclusion entities |
+| <a href='Image-Assessment-Policies#readpolicygroups' title='ReadPolicyGroups'>ReadPolicyGroups</a> | Retrieve Image Assessment Policy Group entities |
+| <a href='Image-Assessment-Policies#createpolicygroups' title='CreatePolicyGroups'>CreatePolicyGroups</a> | Create Image Assessment Policy Group entities |
+| <a href='Image-Assessment-Policies#deletepolicygroup' title='DeletePolicyGroup'>DeletePolicyGroup</a> | Delete Image Assessment Policy Group entities |
+| <a href='Image-Assessment-Policies#updatepolicygroups' title='UpdatePolicyGroups'>UpdatePolicyGroups</a> | Update Image Assessment Policy Group entities |
+| <a href='Image-Assessment-Policies#updatepolicyprecedence' title='UpdatePolicyPrecedence'>UpdatePolicyPrecedence</a> | Update Image Assessment Policy precedence |
 
 > Back to [Table of Contents](#table-of-contents)
 
