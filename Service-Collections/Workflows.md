@@ -43,6 +43,7 @@ Execute an on-demand workflow. Response will contain the execution ID.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __definition_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Definition ID to execute, either a name or an ID can be specified. |
+| __execution_cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID(s) to execute on. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">  | query | _string_ | Workflow name to execute, either a name or an ID can be specified. |
 | __key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Key used to help deduplicate executions, if unset a new UUID is used |
 | __depth__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
@@ -63,7 +64,10 @@ workflow_schema = {
     "schema details": "go here"
 }
 
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
 response = falcon.execute(definition_id=["string", "string"],
+                          execution_cid=id_list,
                           name="string",
                           key="string",
                           depth=integer,
@@ -85,7 +89,10 @@ workflow_schema = {
     "schema details": "go here"
 }
 
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
 response = falcon.WorkflowExecute(definition_id=["string", "string"],
+                                  execution_cid=id_list,
                                   name="string",
                                   key="string",
                                   depth=integer,
@@ -107,8 +114,11 @@ workflow_schema = {
     "schema details": "go here"
 }
 
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
 response = falcon.command("WorkflowExecute",
                           definition_id=["string", "string"],
+                          execution_cid=id_list,
                           name="string",
                           key="string",
                           depth=integer,

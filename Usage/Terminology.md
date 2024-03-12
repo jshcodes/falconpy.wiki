@@ -287,7 +287,7 @@ More detail regarding Operations can be found [here](Operations-Overview).
 ---
 
 ### Operation ID 
-Unique string used to identify an [operation](#operation) from among all available operations within all CrowdStrike API service collections. 
+Unique string used to identify an [operation](#operation) from among all available operations within all CrowdStrike API service collections. Operation IDs are __*case sensitive*__.
 
 More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).
 

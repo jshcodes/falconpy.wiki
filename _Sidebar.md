@@ -48,6 +48,7 @@
     + [Host Group](Host-Group)
     + [Hosts](Hosts)
     + [Identity Protection](Identity-Protection)
+    + [Image Assessment Policies](Image-Assessment-Policies)
     + [Incidents](Incidents)
     + [Installation Tokens](Installation-Tokens)
     + [Intel](Intel)
@@ -88,7 +89,9 @@
     + [Report broken link](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=broken+link+%3Alink%3A&template=brokenlink.md&title=%5B+LINK+%5D+...)
     + [Report documentation error](https://github.com/CrowdStrike/falconpy/issues/new?assignees=&labels=documentation+%3Abook%3A&template=documentation.md&title=%5B+DOC+%5D+...)
 * __CrowdStrike SDKs__
+    + [Crimson Falcon](https://github.com/CrowdStrike/crimson-falcon) - Ruby
     + [FalconPy](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
+    + [FalconJS](https://github.com/CrowdStrike/falconjs) - Javascript
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - Go
     + [PSFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
     + [Rusty Falcon](https://docs.rs/rusty_falcon/latest/rusty_falcon) - Rust

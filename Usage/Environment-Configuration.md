@@ -159,6 +159,8 @@ result = falcon.command("QueryDetects")
 print(result)
 ```
 
+> Proxies requiring username / password credentials should be provided in https://`PROXY_USER`:`PROXY_PASSWORD`@`PROXY HOST`:`PROXY_PORT` format.
+
 [Back to Top](#environment-configuration)
 
 ---

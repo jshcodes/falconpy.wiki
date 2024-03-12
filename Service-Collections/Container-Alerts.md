@@ -5,14 +5,77 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.1-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria |
-| <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadContainerAlertsCountBySeverity](#readcontaineralertscountbyseverity)__</td></tr><tr><td>PEP8</td><td>[read_counts_by_severity](#readcontaineralertscountbyseverity)</td></tr></table> | Get Container Alert counts by severity. |
+| <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria. |
+| <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria. |
 
+### ReadContainerAlertsCountBySeverity
+Get Container Alert counts by severity.
+
+#### PEP8 method name
+*read_counts_by_severity*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/container-security/aggregates/container-alerts/count-by-severity/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  `cid`, `container_id`, `last_seen` |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy.container_alerts import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.read_counts_by_severity(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ContainerAlerts
+
+falcon = ContainerAlerts(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.ReadContainerAlertsCountBySeverity(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadContainerAlertsCountBySeverity", parameters=PARAMS)
+
+print(response)
+```
 
 ### ReadContainerAlertsCount
 Search Container Alerts by the provided search criteria

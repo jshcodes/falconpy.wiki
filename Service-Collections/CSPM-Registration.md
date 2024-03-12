@@ -27,7 +27,7 @@
 | <table><tr><td colspan='2'>__[AzureDownloadCertificate](#azuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#azuredownloadcertificate)</td></tr></table> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <table><tr><td colspan='2'>__[GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetBehaviorDetections](#getbehaviordetections)__</td></tr><tr><td>PEP 8</td><td>[get_behavior_detections](#getbehaviordetections)</td></tr></table> | Retrieve a list of detected behaviors. |
-| <table><tr><td colspan='2'>__[GetConfigurationDetections](#getconfigurationdetections)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detections](#getconfigurationdetections)</td></tr></table> | Retrieve a list of active misconfigurations. |
+| <table><tr><td colspan='2'>__[GetConfigurationDetections](#getconfigurationdetections)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detections](#getconfigurationdetections)</td></tr></table> <!-- ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) --> | Retrieve a list of active misconfigurations. |
 | <table><tr><td colspan='2'>__[GetConfigurationDetectionEntities](#getconfigurationdetectionentities)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detection_entities](#getconfigurationdetectionentities)</td></tr></table> | Get misconfigurations based on the ID - including custom policy detections in addition to default policy detections. |
 | <table><tr><td colspan='2'>__[GetConfigurationDetectionIDsV2](#getconfigurationdetectionidsv2)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detection_ids_v2](#getconfigurationdetectionidsv2)</td></tr></table> | Get a list of active misconfiguration ids - including custom policy detections in addition to default policy detections. |
 | <table><tr><td colspan='2'>__[GetCSPMPolicy](#getcspmpolicy)__</td></tr><tr><td>PEP 8</td><td>[get_policy](#getcspmpolicy)</td></tr></table> | Given a policy ID, returns detailed policy information. |
@@ -36,8 +36,15 @@
 | <table><tr><td colspan='2'>__[UpdateCSPMPolicySettings](#updatecspmpolicysettings)__</td></tr><tr><td>PEP 8</td><td>[update_policy_settings](#updatecspmpolicysettings)</td></tr></table> | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
 | <table><tr><td colspan='2'>__[GetCSPMScanSchedule](#getcspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[get_scan_schedule](#getcspmscanschedule)</td></tr></table> | Returns scan schedule configuration for one or more cloud platforms. |
 | <table><tr><td colspan='2'>__[UpdateCSPMScanSchedule](#updatecspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[update_scan_schedule](#updatecspmscanschedule)</td></tr></table> | Updates scan schedule configuration for one or more cloud platforms. |
-<!--| <table><tr><td colspan='2'>__[GetIOAEvents](#getioaevents)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_events](#getioaevents)</td></tr></table> | For CSPM IOA events, gets list of IOA events. |
-| <table><tr><td colspan='2'>__[GetIOAUsers](#getioausers)__</td></tr><tr><td>PEP 8</td><td>[get_ioa_users](#getioausers)</td></tr></table> | For CSPM IOA users, gets list of IOA users. |-->
+| <table><tr><td colspan='2'>__[GetCSPMAzureManagementGroup](#getcspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[get_azure_management_group](#getcspmazuremanagementgroup)</td></tr></table> | Return information about Azure management group registration |
+| <table><tr><td colspan='2'>__[CreateCSPMAzureManagementGroup](#createcspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[default_subscription_id--IDofthedefaultazuresubscription.String.](#createcspmazuremanagementgroup)</td></tr></table> | Creates a new management group in our system for a customer. |
+| <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
+| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteCSPMGCPAccount](#deletecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deletecspmgcpaccount)</td></tr></table> | Deletes a GCP account from the system. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
+| <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 
 
 #### Passing credentials
@@ -66,6 +73,7 @@ Returns information about the current status of an AWS account.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cspm_lite__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Only return CSPM lite accounts. |
 | __group_by__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The field to group by. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS Account ID(s). |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Default: __100__) |
@@ -95,7 +103,8 @@ orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
 
 arns = 'ARN1,ARN2,ARN3'  # Can also pass a list here: ['ARN1', 'ARN2', 'ARN3']
 
-response = falcon.get_aws_account(scan_type="string",
+response = falcon.get_aws_account(cspm_lite=boolean,
+                                  scan_type="string",
                                   organization_ids=orgs,
                                   iam_role_arns=arns,
                                   status="string",
@@ -125,7 +134,8 @@ orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
 
 arns = 'ARN1,ARN2,ARN3'  # Can also pass a list here: ['ARN1', 'ARN2', 'ARN3']
 
-response = falcon.GetCSPMAwsAccount(scan_type="string",
+response = falcon.GetCSPMAwsAccount(cspm_lite=boolean,
+                                    scan_type="string",
                                     organization_ids=orgs,
                                     iam_role_arns=arns,
                                     status="string",
@@ -156,6 +166,7 @@ orgs = 'ORG1,ORG2,ORG3'  # Can also pass a list here: ['ORG1', 'ORG2', 'ORG3']
 arns = 'ARN1,ARN2,ARN3'  # Can also pass a list here: ['ARN1', 'ARN2', 'ARN3']
 
 response = falcon.command("GetCSPMAwsAccount",
+                          cspm_lite=boolean,
                           scan_type="string",
                           organization_ids=orgs,
                           iam_role_arns=arns,
@@ -660,6 +671,7 @@ Return information about Azure account registration
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cspm_lite__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Only return CSPM lite accounts. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Subscription ID(s). When empty, all accounts are returned. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Default: __100__) |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting record position. |
@@ -685,6 +697,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.get_azure_account(scan_type="string",
+                                    cspm_lite=boolean,
                                     status="string",
                                     limit=integer,
                                     offset=integer,
@@ -710,6 +723,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.GetCSPMAzureAccount(scan_type="string",
+                                      cspm_lite=boolean,
                                       status="string",
                                       limit=integer,
                                       offset=integer,
@@ -735,6 +749,7 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.command("GetCSPMAzureAccount",
+                          cspm_lite=boolean,
                           scan_type="string",
                           status="string",
                           limit=integer,
@@ -1186,6 +1201,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __account_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Account type (`gov` or `commercial`). |
+| __azure_management_group__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Use Azure Management Group. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __subscription_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Subscription IDs to generate scripts for. Defaults to __all__. |
 | __template__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Template to be rendered. |
@@ -1206,6 +1222,7 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 'SUB3']
 
 response = falcon.get_azure_user_scripts_attachment(account_type="string",
+                                                    azure_management_group=boolean,
                                                     subscription_ids=subscriptions,
                                                     template="string",
                                                     tenant_id="string"
@@ -1227,6 +1244,7 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 'SUB3']
 
 response = falcon.GetCSPMAzureUserScriptsAttachment(account_type="string",
+                                                    azure_management_group=boolean,
                                                     subscription_ids=subscriptions,
                                                     template="string",
                                                     tenant_id="string"
@@ -1247,6 +1265,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetCSPMAzureUserScriptsAttachment",
                           account_type="string",
+                          azure_management_group=boolean,
                           subscription_ids=subscriptions,
                           template="string",
                           tenant_id="string"
@@ -1425,6 +1444,9 @@ print(response)
 
 ### GetConfigurationDetections
 Retrieve list of detected behaviors.
+
+<!--#### Deprecated operation
+This operation has been superseded by the [GetConfigurationDetectionEntities](CSPM-Registration#getconfigurationdetectionentities) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.-->
 
 #### PEP8 method name
 *get_configuration_detections*
@@ -2461,3 +2483,719 @@ print(response)
 
 
 > Back to [Table of Contents](#table-of-contents)
+
+
+### GetCSPMAzureManagementGroup
+Return information about Azure management group registration
+
+#### PEP8 method name
+*get_azure_management_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-azure/entities/management-group/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __tenant_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Tenant ids to filter azure accounts |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. Defaults to 100. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_azure_management_group(tenant_ids=id_list,
+                                             limit=integer,
+                                             offset=integer
+                                             )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMAzureManagementGroup(tenant_ids=id_list,
+                                              limit=integer,
+                                              offset=integer
+                                              )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetCSPMAzureManagementGroup", 
+                          tenant_ids=id_list,
+                          limit=integer,
+                          offset=integer
+                          )
+print(response)
+```
+
+### CreateCSPMAzureManagementGroup
+Creates a new management group in our system for a customer.
+
+#### PEP8 method name
+*default_subscription_id--IDofthedefaultazuresubscription.String.*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-cspm-azure/entities/management-group/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| :white_check_mark: | __body__ | body | _string_ 
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __default_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.create_azure_management_group(default_subscription_id="string",
+                                                tenant_id="string"
+                                                )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.CreateCSPMAzureManagementGroup(default_subscription_id="string",
+                                                 tenant_id="string"
+                                                 )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "default_subscription_id": "string"
+            "tenant_id": "string",
+        }
+    ]
+}
+
+response = falcon.command("CreateCSPMAzureManagementGroup", body=body_payload)
+
+print(response)
+```
+
+
+### GetCSPMCGPAccount
+Returns information about the current status of an GCP account.
+
+#### PEP8 method name
+*get_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-gcp/entities/account/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Hierarchical Resource IDs of accounts. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of results to return. (Default: __100__) |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting record position. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __parent_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | GCP Hierarchy Parent Type in `organization/folder/project` format. |
+| __scan_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Type of scan to perform, `dry` or `full`. |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Account status to filter results by. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Order fields in ascending or descending order. Example: `parent_type\|asc` |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_gcp_account(parent_type="string",
+                                  scan_type="string",
+                                  status="string",
+                                  limit=integer,
+                                  offset=integer,
+                                  sort="string",
+                                  ids=id_list
+                                  )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMCGPAccount(parent_type="string",
+                                    scan_type="string",
+                                    status="string",
+                                    limit=integer,
+                                    offset=integer,
+                                    sort="string",
+                                    ids=id_list
+                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetCSPMCGPAccount",
+                          parent_type="string",
+                          scan_type="string",
+                          status="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string",
+                          ids=id_list
+                          )
+print(response)
+```
+
+### CreateCSPMGCPAccount
+Creates a new account and generates a new service account to add access to your GCP environment.
+
+#### PEP8 method name
+*create_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-cspm-gcp/entities/account/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __parent_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent ID. |
+| __parent_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent Type. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.create_gcp_account(parent_id="string", parent_type="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.CreateCSPMGCPAccount(parent_id="string", parent_type="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "parent_id": "string",
+            "parent_type": "string"
+        }
+    ]
+}
+
+response = falcon.command("CreateCSPMGCPAccount", body=body_payload)
+
+print(response)
+```
+
+### DeleteCSPMGCPAccount
+Deletes a GCP account from the system.
+
+#### PEP8 method name
+*delete_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-connect-cspm-gcp/entities/account/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Hierarchical Resource IDs of accounts to delete. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_gcp_account(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteCSPMGCPAccount(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("DeleteCSPMGCPAccount", ids=id_list)
+
+print(response)
+```
+
+### UpdateCSPMGCPAccount
+Updates an existing GCP account.
+
+#### PEP8 method name
+*update_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-cspm-gcp/entities/account/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __environment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Environment. |
+| __parent_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent ID. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.update_gcp_account(environment="string", parent_id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.UpdateCSPMGCPAccount(environment="string", parent_id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "environment": "string",
+            "parent_id": "string"
+        }
+    ]
+}
+
+response = falcon.command("UpdateCSPMGCPAccount", body=body_payload)
+
+print(response)
+```
+
+### ConnectCSPMGCPAccount
+Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: `parent_id`, `parent_type` and `service_account_id`.
+
+#### PEP8 method name
+*connect_gcp_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-cspm-gcp/entities/account/v2`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __client_email__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP client email. |
+| __client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP client ID. |
+| __parent_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent ID. |
+| __parent_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Parent type. |
+| __private_key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key. |
+| __private_key_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key ID. |
+| __project_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP project ID. |
+| __service_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | GCP service account ID. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.connect_gcp_account(client_email="string",
+                                      client_id="string",
+                                      parent_id="string",
+                                      parent_type="string",
+                                      private_key="string",
+                                      private_key_id="string",
+                                      project_id="string",
+                                      service_account_id=integer
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.ConnectCSPMGCPAccount(client_email="string",
+                                        client_id="string",
+                                        parent_id="string",
+                                        parent_type="string",
+                                        private_key="string",
+                                        private_key_id="string",
+                                        project_id="string",
+                                        service_account_id=integer
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "client_email": "string",
+            "client_id": "string",
+            "parent_id": "string",
+            "parent_type": "string",
+            "private_key": "string",
+            "private_key_id": "string",
+            "project_id": "string",
+            "service_account_id": integer
+        }
+    ]
+}
+
+response = falcon.command("ConnectCSPMGCPAccount", body=body_payload)
+
+print(response)
+```
+
+### GetCSPMGCPServiceAccountsExt
+Returns the service account id and client email for external clients.
+
+#### PEP8 method name
+*get_gcp_service_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-gcp/entities/service-accounts/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Service account ID to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.get_gcp_service_account(id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.GetCSPMGCPServiceAccountsExt(id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetCSPMGCPServiceAccountsExt", id="string")
+
+print(response)
+```
+
+### GetCSPMGCPUserScriptsAttachment
+Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
+
+#### PEP8 method name
+*get_gcp_user_scripts_attachment*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-cspm-gcp/entities/user-scripts-download/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Hierarchical Resource IDs of accounts. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __parent_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | GCP Hierarchy Parent Type.  Allowed values: `organization`, `folder` or `project` |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_gcp_user_scripts_attachment(parent_type="string", ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetCSPMGCPUserScriptsAttachment(parent_type="string", ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarness
+
+falcon = APIHarness(client_id=CLIENT_ID,
+                    client_secret=CLIENT_SECRET
+                    )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetCSPMGCPUserScriptsAttachment", parent_type="string", ids=id_list)
+
+print(response)
+```
