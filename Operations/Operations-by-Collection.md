@@ -1149,6 +1149,13 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href="Workflows#workflowsystemdefinitionsdeprovision" title="WorkflowSystemDefinitionsDeProvision">WorkflowSystemDefinitionsDeProvision</a> | Deprovisions a system definition that was previously provisioned on the target CID. |
 | <a href="Workflows#workflowsystemdefinitionspromote" title="WorkflowSystemDefinitionsPromote">WorkflowSystemDefinitionsPromote</a> | Promote a version of a system definition. |
 | <a href="Workflows#workflowsystemdefinitionsprovision" title="WorkflowSystemDefinitionsProvision">WorkflowSystemDefinitionsProvision</a> | Provisions a system definition onto the target CID by using the template and provided parameters. |
+| <a href='Workflows#workflowdefinitionscombined' title='WorkflowDefinitionsCombined'>WorkflowDefinitionsCombined</a> | Search workflow definitions based on the provided filter |
+| <a href='Workflows#workflowexecutionscombined' title='WorkflowExecutionsCombined'>WorkflowExecutionsCombined</a> | Search workflow executions based on the provided filter |
+| <a href='Workflows#workflowdefinitionsexport' title='WorkflowDefinitionsExport'>WorkflowDefinitionsExport</a> | Exports a workflow definition for the given definition ID |
+| <a href='Workflows#workflowdefinitionsimport' title='WorkflowDefinitionsImport'>WorkflowDefinitionsImport</a> | Imports a workflow definition based on the provided model |
+| <a href='Workflows#workflowdefinitionsupdate' title='WorkflowDefinitionsUpdate'>WorkflowDefinitionsUpdate</a> | Updates a workflow definition based on the provided model. |
+| <a href='Workflows#workflowgethumaninputv1' title='WorkflowGetHumanInputV1'>WorkflowGetHumanInputV1</a> | Gets one or more specific human inputs by their IDs. |
+| <a href='Workflows#workflowupdatehumaninputv1' title='WorkflowUpdateHumanInputV1'>WorkflowUpdateHumanInputV1</a> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
 
 > Back to [Table of Contents](#table-of-contents)
 
