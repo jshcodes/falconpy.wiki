@@ -312,10 +312,10 @@ print(uber.command("QueryDevicesByFilterScroll"))
 Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 
-+ Legacy Authentication is only supported in __Service Classes__.
++ Legacy Authentication is only supported in __Service Classes__ and the latest version of the __Uber Class__ (_APIHarnessV2_).
 + This method of authentication **does not** support automatic token refresh.
 + This method of authentication __cannot__ automatically authenticate your first request.
-+ Developers _can_ authenticate to multiple Service Classes using the same token utilizing this method.
++ Developers _can_ authenticate to multiple classes using the same token utilizing this method.
 
 ### Example (Falcon Intelligence Sandbox)
 ```python

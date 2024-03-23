@@ -97,6 +97,27 @@ print(hidden_devices)
 falcon.logout()
 ```
 
+### Legacy Authentication
+In order to make use of legacy authentication, you will first need to create an instance of the [`OAuth2`](OAuth2) [derivative class](Extensibility) in order to generate a token. You may use [Direct Authentication](#direct-authentication), [Credential Authentication](#credential-authentication) or [Environment Authentication](#environment-authentication) when you create an instance of this class.
+
+```python
+from falconpy import OAuth2
+from falconpy import APIHarnessV2
+
+authorization = OAuth2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+try:
+    token = authorization.token()["body"]["access_token"]
+    falcon = APIHarnessV2(access_token=token)
+except:
+    token = False
+    # Failure handling here
+```
+
+For more detail, please review the full [Legacy Authentication](Authenticating-to-the-API#legacy-authentication) documentation.
+
+[Back to Top](#using-the-uber-class)
+
 For more detail, please review the full [Environment Authentication](Authenticating-to-the-API#environment-authentication) documentation.
 
 ### Additional attributes
