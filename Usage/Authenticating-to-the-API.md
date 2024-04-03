@@ -18,7 +18,8 @@ FalconPy is designed to make authentication and token management easy and suppor
 #### Passing credentials
 > **WARNING**
 >
-> `client_id`, `client_secret` and `member_cid` are keyword arguments that contain your CrowdStrike API credentials and the customer ID of a child tenant. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+> `client_id`, `client_secret` and `member_cid` are keyword arguments that contain your CrowdStrike API credentials and the customer ID of a child tenant. 
+> Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_NOT_** recommend hard coding API credentials or customer identifiers within source code.
 
@@ -30,7 +31,7 @@ As of [version 0.6.2](https://github.com/CrowdStrike/falconpy/releases/tag/v0.6.
 + Your token and your authentication status will not be valid / True until the first request is made.
 + You _**cannot**_ mix Direct Authentication and [Credential Authentication](#credential-authentication). Values provided directly via keywords will be __overridden__ by any `creds` dictionaries provided (regardless if that value is used).
 
-> <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
+> The legacy Uber class only supports `Credential Authentication` and `Direct Authentication`. The newer version (APIHarnessV2) supports `Direct Authentication`, `Credential Authentication`, `Environment Authentication` and `Legacy Authentication`. The new version of the Uber Class may also be used as an authentication object for `Object Authentication` but cannot be authenticated in this manner.
 
 ### Service Class Example (Hosts)
 ```python
