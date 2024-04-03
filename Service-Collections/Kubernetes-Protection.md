@@ -28,10 +28,10 @@
 | <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
 | <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
 | <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
-| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
-| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
+<!--| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |-->
+<!--| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |-->
 | <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
-| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
+<!--| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |-->
 | <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
 | <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
 | <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
@@ -1280,6 +1280,7 @@ response = falcon.command("ReadClusterEnrichment", cluster_id=id_list, filter="s
 print(response)
 ```
 
+<!---
 ### ReadContainerEnrichment
 Retrieve container enrichment data
 
@@ -1352,7 +1353,8 @@ response = falcon.command("ReadContainerEnrichment", container_id=id_list, filte
 
 print(response)
 ```
-
+--->
+<!---
 ### ReadDeploymentEnrichment
 Retrieve deployment enrichment data
 
@@ -1425,6 +1427,7 @@ response = falcon.command("ReadDeploymentEnrichment", deployment_id=id_list, fil
 
 print(response)
 ```
+--->
 
 ### ReadNodeEnrichment
 Retrieve node enrichment data
@@ -1499,6 +1502,7 @@ response = falcon.command("ReadNodeEnrichment", node_name=id_list, filter="strin
 print(response)
 ```
 
+<!---
 ### ReadPodEnrichment
 Retrieve pod enrichment data
 
@@ -1571,6 +1575,7 @@ response = falcon.command("ReadPodEnrichment", pod_id=id_list, filter="string")
 
 print(response)
 ```
+--->
 
 ### ReadDistinctContainerImageCount
 Retrieve count of distinct images running on containers
