@@ -3,7 +3,7 @@
 
 # Authenticating to the API
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 FalconPy is designed to make authentication and token management easy and supports multiple methods of providing your API credentials.
 
@@ -278,6 +278,8 @@ There are two environment variables that must be present for Environment Authent
 You can specify which values are used for environment authentication by providing the `environment` keyword argument when you construct an instance of any Service Class or the Uber Class.
 This argument is a dictionary and contains three keys with the following default values.
 
+> Environment Authentication variable customization was released in FalconPy [v1.4.2](https://github.com/CrowdStrike/falconpy/releases/tag/v1.4.2).
+
 ```json
 {
     "prefix": "FALCON_",
@@ -286,7 +288,7 @@ This argument is a dictionary and contains three keys with the following default
 }
 ```
 
-Any or all of these values may be overriden.
+Any or all of these values may be overridden.
 
 > Both variables specified must be defined in the enviroment before Environment Authentication will be attempted.
 > If both environment variables are present, and only one of these values exists within the `creds` dictionary,
