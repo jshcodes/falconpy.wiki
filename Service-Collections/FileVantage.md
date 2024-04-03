@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -64,8 +64,9 @@ Retrieve information on changes
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -82,6 +83,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -98,6 +100,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -136,8 +139,9 @@ Manage host groups assigned to a policy.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -154,6 +158,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -170,6 +175,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -216,8 +222,9 @@ Updates the policy precedence for all policies of a specific type.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -234,6 +241,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -250,6 +258,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -288,8 +297,9 @@ Manage the rule groups assigned to the policy or set the rule group precedence f
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -306,6 +316,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -322,6 +333,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -363,8 +375,9 @@ Retrieves the configuration for 1 or more policies.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -372,8 +385,8 @@ falcon = FileVantage(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_policies(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -381,6 +394,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -388,8 +402,8 @@ falcon = FileVantage(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.getPolicies(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -397,6 +411,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -404,8 +419,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getPolicies", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### createPolicies
@@ -436,8 +451,9 @@ Creates a new policy of the specified type. New policies are always added at the
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -454,6 +470,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -470,6 +487,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -510,8 +528,9 @@ Deletes 1 or more policies.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -528,6 +547,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -535,8 +555,8 @@ falcon = FileVantage(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.deletePolicies(ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -544,6 +564,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -551,8 +572,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("deletePolicies", ids=id_list)
-print(response)
 
+print(response)
 ```
 
 ### updatePolicies
@@ -584,8 +605,9 @@ Updates the general information of the provided policy.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -603,6 +625,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -620,6 +643,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -663,8 +687,9 @@ Retrieves the configuration of 1 or more scheduled exclusions from the provided 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -681,6 +706,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -697,6 +723,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -740,8 +767,9 @@ Creates a new scheduled exclusion configuration for the provided policy id.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -762,6 +790,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -782,6 +811,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -827,8 +857,9 @@ Deletes 1 or more scheduled exclusions from the provided policy id.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -845,6 +876,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -861,6 +893,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -906,8 +939,9 @@ Updates the provided scheduled exclusion configuration within the provided polic
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -929,6 +963,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -950,6 +985,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -996,8 +1032,9 @@ Updates the rule precedence for all rules in the identified rule group.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1013,6 +1050,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1028,6 +1066,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1064,8 +1103,9 @@ Retrieves the configuration for 1 or more rules.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1081,6 +1121,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1096,6 +1137,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1150,6 +1192,7 @@ Creates a new rule configuration within the specified rule group.
 | __watch_permissions_file_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system file monitoring.<BR><BR>_**MacOS is not supported at this time**_ |
 | __watch_create_key_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value monitoring. |
 | __watch_delete_key_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value monitoring. |
+| __watch_permissions_key_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value permissions monitoring. |
 | __watch_set_value_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value monitoring. |
 | __watch_delete_value_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value monitoring. |
 | __watch_rename_key_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Windows registry key and value monitoring. |
@@ -1160,8 +1203,9 @@ Creates a new rule configuration within the specified rule group.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1203,6 +1247,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1244,6 +1289,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1310,8 +1356,9 @@ Deletes 1 or more rules from the specified rule group.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1328,6 +1375,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1344,6 +1392,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1413,8 +1462,9 @@ Updates the provided rule configuration within the specified rule group.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1457,6 +1507,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1499,6 +1550,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1565,8 +1617,9 @@ Retrieves the rule group details for 1 or more rule groups.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1582,6 +1635,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1597,6 +1651,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1635,8 +1690,9 @@ Creates a new rule group of the specified type.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1653,6 +1709,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1669,6 +1726,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1709,8 +1767,9 @@ Deletes 1 or more rule groups
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1727,6 +1786,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1743,6 +1803,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1783,8 +1844,9 @@ Updates the provided rule group.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1802,6 +1864,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1819,6 +1882,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1863,8 +1927,9 @@ Returns 1 or more change ids
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1882,6 +1947,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1899,6 +1965,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1941,8 +2008,9 @@ Returns 1 or more change ids
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1961,6 +2029,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -1979,6 +2048,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2020,8 +2090,9 @@ Retrieve the ids of all policies that are assigned the provided policy type.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2040,6 +2111,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2058,6 +2130,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2097,8 +2170,9 @@ Retrieve the ids of all scheduled exclusions contained within the provided polic
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2113,6 +2187,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2127,6 +2202,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2163,8 +2239,9 @@ Retrieve the ids of all rule groups that are of the provided rule group type.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2183,6 +2260,7 @@ print(response)
 ```python
 from falconpy import FileVantage
 
+# Do not hardcode API credentials!
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -2201,6 +2279,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

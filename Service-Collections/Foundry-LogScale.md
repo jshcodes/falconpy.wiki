@@ -5,12 +5,13 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[ListReposV1](#listreposv1)__</td></tr><tr><td>PEP8</td><td>[list_repos](#listreposv1)</td></tr></table> | Lists available repositories and views |
+| <table><tr><td colspan='2'>__[IngestDataAsyncV1](#ingestdataasyncv1)__</td></tr><tr><td>PEP8</td><td>[ingest_data_async](#ingestdataasyncv1)</td></tr></table> | Ingest data into the application repository asynchronously |
 | <table><tr><td colspan='2'>__[IngestDataV1](#ingestdatav1)__</td></tr><tr><td>PEP8</td><td>[ingest_data](#ingestdatav1)</td></tr></table> | Ingest data into the application repository |
 | <table><tr><td colspan='2'>__[CreateSavedSearchesDynamicExecuteV1](#createsavedsearchesdynamicexecutev1)__</td></tr><tr><td>PEP8</td><td>[execute_dynamic](#createsavedsearchesdynamicexecutev1)</td></tr></table> | Execute a dynamic saved search |
 | <table><tr><td colspan='2'>__[GetSavedSearchesExecuteV1](#getsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[get_search_results](#getsavedsearchesexecutev1)</td></tr></table> | Get the results of a saved search |
@@ -46,6 +47,7 @@ Lists available repositories and views
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -59,6 +61,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -72,11 +75,100 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
 response = falcon.command("ListReposV1", check_test_data=boolean)
+print(response)
+```
+
+### IngestDataAsyncV1
+Ingest data into the application repository asynchronously
+
+#### PEP8 method name
+*ingest_data_async*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/loggingapi/entities/data-ingestion/ingest-async/v1`|
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data_file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _file_ | Data file to ingest. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __repo__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Repository name to ingest data into. (If not part of a Foundry application.) |
+| __tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ or _list of strings_ | Custom tag for ingested data in the form tag:value. |
+| __tag_source__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Tag the data with the specified source. |
+| __test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _boolean_ | Tag the data with test-ingest. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FoundryLogScale
+
+# Do not hardcode API credentials!
+falcon = FoundryLogScale(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+with open("file_name.ext", "rb") as upload_file:
+    response = falcon.ingest_data_async(tag="string",
+                                        tag_source="string",
+                                        test_data=boolean,
+                                        repo="string",
+                                        data_file=upload_file.read()
+                                        )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FoundryLogScale
+
+# Do not hardcode API credentials!
+falcon = FoundryLogScale(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+with open("file_name.ext", "rb") as upload_file:
+    response = falcon.IngestDataAsyncV1(tag="string",
+                                        tag_source="string",
+                                        test_data=boolean,
+                                        repo="string",
+                                        data_file=upload_file.read()
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+with open("file_name.ext", "rb") as upload_file:
+    response = falcon.command("IngestDataAsyncV1",
+                              tag="string",
+                              tag_source="string",
+                              test_data=boolean,
+                              repo="string",
+                              data_file=upload_file.read()
+                              )
 print(response)
 ```
 
@@ -111,6 +203,7 @@ Ingest data into the application repository
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -129,6 +222,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -147,6 +241,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -183,6 +278,8 @@ Execute a dynamic saved search
 | __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Dynamic search end |
 | __include_schema_generation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include generated schemas in the response |
 | __include_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include test data when executing searches |
+| __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
+| __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
 | __mode__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Mode to execute the query under. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Full body payload in JSON format, not required if using other keywords. |
@@ -199,6 +296,7 @@ Execute a dynamic saved search
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -207,6 +305,8 @@ response = falcon.execute_dynamic(app_id="string",
                                   end="string",
                                   include_schema_generation=boolean,
                                   include_test_data=boolean,
+                                  infer_json_types=boolean,
+                                  match_response_schema=boolean,
                                   metadata=boolean,
                                   mode="string",
                                   repo_or_view="string",
@@ -222,6 +322,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -230,6 +331,8 @@ response = falcon.CreateSavedSearchesDynamicExecuteV1(app_id="string",
                                                       end="string",
                                                       include_schema_generation=boolean,
                                                       include_test_data=boolean,
+                                                      infer_json_types=boolean,
+                                                      match_response_schema=boolean,
                                                       metadata=boolean,
                                                       mode="string",
                                                       repo_or_view="string",
@@ -244,6 +347,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -260,6 +364,8 @@ response = falcon.command("CreateSavedSearchesDynamicExecuteV1",
                           app_id="string",
                           include_schema_generation=boolean,
                           include_test_data=boolean,
+                          infer_json_types=boolean,
+                          match_response_schema=boolean,
                           metadata=boolean,
                           mode="string",
                           body=body_payload
@@ -288,6 +394,8 @@ Get the results of a saved search
 | __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
 | __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Job ID for a previously executed async query |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of records to return. |
+| __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
+| __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Starting pagination offset of records to return. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -300,6 +408,7 @@ Get the results of a saved search
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -307,6 +416,8 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
 response = falcon.get_search_results(app_id="string",
                                      job_id="string",
                                      limit="string",
+                                     infer_json_types=boolean,
+                                     match_response_schema=boolean,
                                      metadata=boolean,
                                      offset="string",
                                      version="string"
@@ -319,6 +430,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -326,6 +438,8 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
 response = falcon.GetSavedSearchesExecuteV1(app_id="string",
                                             job_id="string",
                                             limit="string",
+                                            infer_json_types=boolean,
+                                            match_response_schema=boolean,
                                             metadata=boolean,
                                             offset="string",
                                             version="string"
@@ -338,6 +452,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -346,6 +461,8 @@ response = falcon.command("GetSavedSearchesExecuteV1",
                           app_id="string",
                           job_id="string",
                           limit="string",
+                          infer_json_types=boolean,
+                          match_response_schema=boolean,
                           metadata=boolean,
                           offset="string",
                           version="string"
@@ -377,6 +494,8 @@ Execute a saved search
 | __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Saved search end. |
 | __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Saved search ID. |
 | __include_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include test data when executing searches |
+| __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
+| __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
 | __mode__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Mode to execute the query under.  If provided, takes precedence over the mode provided in the body. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the saved search. |
@@ -397,6 +516,7 @@ Execute a saved search
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -436,6 +556,8 @@ response = falcon.execute(app_id="string",
                           end="string",
                           id="string",
                           include_test_data=boolean,
+                          infer_json_types=boolean,
+                          match_response_schema=boolean,
                           metadata=boolean,
                           mode="string",
                           name="string",
@@ -455,6 +577,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -494,6 +617,8 @@ response = falcon.CreateSavedSearchesExecuteV1(app_id="string",
                                                end="string",
                                                id="string",
                                                include_test_data=boolean,
+                                               infer_json_types=boolean,
+                                               match_response_schema=boolean,
                                                metadata=boolean,
                                                mode="string",
                                                name="string",
@@ -513,6 +638,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -565,6 +691,8 @@ response = falcon.command("CreateSavedSearchesExecuteV1",
                           app_id="string",
                           detailed=boolean,
                           include_test_data=boolean,
+                          infer_json_types=boolean,
+                          match_response_schema=boolean,
                           metadata=boolean,
                           body=body_payload
                           )
@@ -599,6 +727,7 @@ Populate a saved search
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -612,6 +741,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -625,6 +755,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -652,6 +783,7 @@ Get the results of a saved search as a file
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Job ID for a previously executed async query |
+| __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __result_format__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Result Format |
 
@@ -662,12 +794,16 @@ Get the results of a saved search as a file
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
 with open("some_file.ext", "wb", encoding="utf-8") as save_file:
-    save_file.write(falcon.download_results(job_id="string", result_format="string"))
+    save_file.write(falcon.download_results(job_id="string",
+                                            result_format="string",
+                                            infer_json_types=boolean
+                                            ))
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -675,14 +811,16 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
 with open("some_file.ext", "wb", encoding="utf-8") as save_file:
     save_file.write(falcon.GetSavedSearchesJobResultsDownloadV1(job_id="string",
-                                                                result_format="string")
-                                                                )
+                                                                result_format="string",
+                                                                infer_json_types=boolean
+                                                                ))
 ```
 
 ##### Uber class example
@@ -690,6 +828,7 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -697,7 +836,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 with open("some_file.ext", "wb", encoding="utf-8") as save_file:
     save_file.write(falcon.command("GetSavedSearchesJobResultsDownloadV1",
                                    job_id="string",
-                                   result_format="string"
+                                   result_format="string",
+                                   infer_json_types=boolean
                                    ))
 ```
 
@@ -728,6 +868,7 @@ List views
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -741,6 +882,7 @@ print(response)
 ```python
 from falconpy import FoundryLogScale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogScale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -754,6 +896,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -31,14 +31,16 @@ Get details on evaluation logic items by providing one or more finding IDs.
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more evaluation logic finding IDs. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.configuration_assessment_evaluation_logic import ConfigurationAssessmentEvaluationLogic
+from falconpy import ConfigurationAssessmentEvaluationLogic
 
+# Do not hardcode API credentials!
 falcon = ConfigurationAssessmentEvaluationLogic(client_id=CLIENT_ID,
                                                 client_secret=CLIENT_SECRET
                                                 )
@@ -55,6 +57,7 @@ print(response)
 ```python
 from falconpy import ConfigurationAssessmentEvaluationLogic
 
+# Do not hardcode API credentials!
 falcon = ConfigurationAssessmentEvaluationLogic(client_id=CLIENT_ID,
                                                 client_secret=CLIENT_SECRET
                                                 )
@@ -71,6 +74,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

@@ -45,6 +45,7 @@ Get all the RTR sessions created for a customer in a specified duration
 ```python
 from falconpy import RealTimeResponseAudit
 
+# Do not hardcode API credentials!
 falcon = RealTimeResponseAudit(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -63,6 +64,7 @@ print(response)
 ```python
 from falconpy import RealTimeResponseAudit
 
+# Do not hardcode API credentials!
 falcon = RealTimeResponseAudit(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -81,6 +83,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -100,8 +100,9 @@ No parameters
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -116,6 +117,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -130,6 +132,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -163,8 +166,9 @@ Bucket clusters by kubernetes version
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -179,6 +183,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -193,6 +198,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -226,8 +232,9 @@ Bucket clusters by status
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -242,6 +249,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -256,6 +264,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -289,8 +298,9 @@ Retrieve cluster counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -305,6 +315,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -319,6 +330,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -352,8 +364,9 @@ Retrieve containers by date range counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -368,6 +381,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -382,6 +396,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -416,8 +431,9 @@ Retrieve top container image registries
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -432,6 +448,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -446,6 +463,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -477,8 +495,9 @@ No parameters
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -493,6 +512,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -507,6 +527,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -540,8 +561,9 @@ Retrieve count of vulnerable images running on containers
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -556,6 +578,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -570,6 +593,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -603,8 +627,9 @@ Retrieve container counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -619,6 +644,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -633,6 +659,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -669,8 +696,9 @@ Retrieve containers by container_runtime_version
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -688,6 +716,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -705,6 +734,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -742,8 +772,9 @@ Group the containers by Managed
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -758,6 +789,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -772,6 +804,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -805,8 +838,9 @@ Retrieve count of image assessment detections on running containers over a perio
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -821,6 +855,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -835,6 +870,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -868,8 +904,9 @@ Retrieve count of image states running on containers
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -884,6 +921,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -898,6 +936,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -931,8 +970,9 @@ Bucket containers by agent type and calculate sensor coverage
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -947,6 +987,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -961,6 +1002,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -994,8 +1036,9 @@ Retrieve container vulnerabilities by severity counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1010,6 +1053,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1024,6 +1068,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1055,8 +1100,9 @@ No parameters
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1071,6 +1117,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1085,6 +1132,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1118,8 +1166,9 @@ Retrieve deployment counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1134,6 +1183,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1148,6 +1198,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1182,8 +1233,9 @@ Retrieve cluster enrichment data
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1200,6 +1252,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1216,6 +1269,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1251,8 +1305,9 @@ Retrieve container enrichment data
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1269,6 +1324,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1285,6 +1341,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1321,8 +1378,9 @@ Retrieve deployment enrichment data
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1339,6 +1397,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1355,6 +1414,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1391,8 +1451,9 @@ Retrieve node enrichment data
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1409,6 +1470,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1425,6 +1487,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1461,8 +1524,9 @@ Retrieve pod enrichment data
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1479,6 +1543,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1495,6 +1560,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1530,8 +1596,9 @@ Retrieve count of distinct images running on containers
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1546,6 +1613,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1560,6 +1628,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1593,8 +1662,9 @@ Bucket container by image-digest
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1609,6 +1679,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1623,6 +1694,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1649,15 +1721,16 @@ Returns the count of Kubernetes IOMs by the date. by default it's for 7 days.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,severity |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,prevented,severity |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1672,6 +1745,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1686,6 +1760,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1712,15 +1787,16 @@ Returns the total count of Kubernetes IOMs over the past seven days
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,severity |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters: cid,created_timestamp,detect_timestamp,prevented,severity |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1735,6 +1811,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1749,6 +1826,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1782,8 +1860,9 @@ Bucket nodes by cloud providers
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1798,6 +1877,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1812,6 +1892,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1845,8 +1926,9 @@ Bucket nodes by their container engine version
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1861,6 +1943,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1875,6 +1958,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1908,8 +1992,9 @@ Retrieve nodes by date range counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1924,6 +2009,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1938,6 +2024,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1971,8 +2058,9 @@ Retrieve node counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -1987,6 +2075,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2001,6 +2090,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2032,8 +2122,9 @@ No parameters
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2048,6 +2139,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2062,6 +2154,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2095,8 +2188,9 @@ Retrieve pod counts
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2111,6 +2205,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2125,6 +2220,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2161,8 +2257,9 @@ Retrieve kubernetes clusters identified by the provided filter criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2180,6 +2277,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2197,6 +2295,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2237,8 +2336,9 @@ Retrieve images on running containers
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2256,6 +2356,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2273,6 +2374,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2320,8 +2422,9 @@ Retrieve containers identified by the provided filter criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2339,6 +2442,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2356,6 +2460,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2396,8 +2501,9 @@ Retrieve kubernetes deployments identified by the provided filter criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2415,6 +2521,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2432,6 +2539,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2462,7 +2570,7 @@ Search Kubernetes IOM by the provided search criteria
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,severity |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,prevented,severity |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
@@ -2472,8 +2580,9 @@ Search Kubernetes IOM by the provided search criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2491,6 +2600,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2508,6 +2618,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2548,8 +2659,9 @@ Retrieve kubernetes nodes identified by the provided filter criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2567,6 +2679,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2584,6 +2697,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2624,8 +2738,9 @@ Retrieve kubernetes pods identified by the provided filter criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2643,6 +2758,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2660,6 +2776,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2697,8 +2814,9 @@ Retrieve Kubernetes IOM entities identified by the provided IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2715,6 +2833,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2731,6 +2850,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2759,7 +2879,7 @@ Search Kubernetes IOMs by the provided search criteria. this endpoint returns a 
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,severity |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes IOMs using a query in Falcon Query Language (FQL). Supported filters:  cid,cis_id,cluster_id,cluster_name,containers_impacted_count,containers_impacted_ids,detection_type,name,namespace,resource_id,resource_name,resource_type,prevented,severity |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
@@ -2769,8 +2889,9 @@ Search Kubernetes IOMs by the provided search criteria. this endpoint returns a 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.kubernetes_protection import KubernetesProtection
+from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2788,6 +2909,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2805,6 +2927,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4245,8 +4368,6 @@ response = falcon.command("TriggerScan", scan_type="string")
 print(response)
 ```
 
-
-
 > Back to [Table of Contents](#table-of-contents)
 
 ### PatchAzureServicePrincipal
@@ -4317,6 +4438,5 @@ response = falcon.command("PatchAzureServicePrincipal", id="string", client_id="
 
 print(response)
 ```
-
 
 > Back to [Table of Contents](#table-of-contents)

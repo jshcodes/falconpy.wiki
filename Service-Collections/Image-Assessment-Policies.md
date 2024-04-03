@@ -46,6 +46,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -60,6 +61,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -74,6 +76,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -111,6 +114,7 @@ Create Image Assessment policies.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -125,6 +129,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -139,6 +144,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -180,6 +186,7 @@ Delete Image Assessment Policy by policy UUID.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -194,6 +201,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -208,6 +216,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -249,6 +258,7 @@ Update Image Assessment Policy entities.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -279,6 +289,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -309,6 +320,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -361,6 +373,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -375,6 +388,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -389,6 +403,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -429,6 +444,7 @@ Update Image Assessment Policy Exclusion entities.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -448,6 +464,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -467,6 +484,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -528,6 +546,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -542,6 +561,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -556,6 +576,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -596,6 +617,7 @@ Create Image Assessment Policy Group entities.
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -616,6 +638,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -636,6 +659,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -685,6 +709,7 @@ Delete Image Assessment Policy Group entities
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -699,6 +724,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -713,6 +739,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -754,6 +781,7 @@ Update Image Assessment Policy Group entities
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -775,6 +803,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -796,6 +825,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -845,6 +875,7 @@ Update Image Assessment Policy precedence
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -862,6 +893,7 @@ print(response)
 ```python
 from falconpy import ImageAssessmentPolicies
 
+# Do not hardcode API credentials!
 falcon = ImageAssessmentPolicies(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -879,6 +911,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

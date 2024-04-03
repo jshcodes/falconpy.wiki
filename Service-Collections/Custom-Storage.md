@@ -49,6 +49,7 @@ List the object keys in the specified collection in alphabetical order
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -66,6 +67,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -83,6 +85,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -128,6 +131,7 @@ Search for objects that match the specified filter criteria (returns metadata, n
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -146,6 +150,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -164,6 +169,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -206,6 +212,7 @@ Get the bytes for the specified object
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -219,6 +226,7 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -232,6 +240,7 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -272,6 +281,7 @@ Put the specified new object at the given key or overwrite an existing object at
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -290,6 +300,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -308,6 +319,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -353,6 +365,7 @@ Delete the specified object
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -367,6 +380,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -381,6 +395,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -421,6 +436,7 @@ Get the metadata for the specified object
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -434,6 +450,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -447,6 +464,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

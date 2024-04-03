@@ -5,12 +5,14 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[WorkflowExecute](#workflowexecute)__</td></tr><tr><td>PEP8</td><td>[execute](#workflowexecute)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
+| <table><tr><td colspan='2'>__[WorkflowExecuteInternal](#workflowexecuteinternal)__</td></tr><tr><td>PEP8</td><td>[execute_internal](#workflowexecuteinternal)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
+| <table><tr><td colspan='2'>__[WorkflowMockExecute](#workflowmockexecute)__</td></tr><tr><td>PEP8</td><td>[mock_execute](#workflowmockexecute)</td></tr></table> | Executes an on-demand Workflow with mocks |
 | <table><tr><td colspan='2'>__[WorkflowExecutionsAction](#workflowexecutionsaction)__</td></tr><tr><td>PEP8</td><td>[execution_action](#workflowexecutionsaction)</td></tr></table> | Allows a user to resume/retry a failed workflow execution. |
 | <table><tr><td colspan='2'>__[WorkflowExecutionResults](#workflowexecutionresults)__</td></tr><tr><td>PEP8</td><td>[execution_results](#workflowexecutionresults)</td></tr></table> | Get execution result of a given execution |
 | <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsDeProvision](#workflowsystemdefinitionsdeprovision)__</td></tr><tr><td>PEP8</td><td>[deprovision](#workflowsystemdefinitionsdeprovision)</td></tr></table> | Deprovisions a system definition that was previously provisioned on the target CID |
@@ -63,8 +65,9 @@ Execute an on-demand workflow. Response will contain the execution ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 workflow_schema = {
@@ -90,6 +93,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 workflow_schema = {
@@ -115,6 +119,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 workflow_schema = {
@@ -133,6 +138,237 @@ response = falcon.command("WorkflowExecute",
                           body=workflow_schema
                           )
 
+print(response)
+```
+
+### WorkflowExecuteInternal
+Execute an on-demand workflow. Response will contain the execution ID.
+
+#### PEP8 method name
+*execute_internal*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/workflows/entities/execute/internal/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __batch_size__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to set the size of the batch. |
+| __definition_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Definition ID to execute, either a name or an ID can be specified. |
+| __execution_cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID(s) to execute on. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">  | query | _string_ | Workflow name to execute, either a name or an ID can be specified. |
+| __key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Key used to help deduplicate executions, if unset a new UUID is used |
+| __depth__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __source_event_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Used to record a URL to the source that led to triggering this workflow |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+workflow_schema = {
+    "schema details": "go here"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.execute_internal(batch_size=integer,
+                                   definition_id=["string", "string"],
+                                   execution_cid=id_list,
+                                   name="string",
+                                   key="string",
+                                   depth=integer,
+                                   source_event_url="string",
+                                   body=workflow_schema
+                                   )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+workflow_schema = {
+    "schema details": "go here"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.WorkflowExecuteInternal(batch_size=integer,
+                                          definition_id=["string", "string"],
+                                          execution_cid=id_list,
+                                          name="string",
+                                          key="string",
+                                          depth=integer,
+                                          source_event_url="string",
+                                          body=workflow_schema
+                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+workflow_schema = {
+    "schema details": "go here"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.command("WorkflowExecuteInternal",
+                          batch_size=integer,
+                          definition_id=["string", "string"],
+                          execution_cid=id_list,
+                          name="string",
+                          key="string",
+                          depth=integer,
+                          source_event_url="string",
+                          body=workflow_schema
+                          )
+print(response)
+```
+
+### WorkflowMockExecute
+Execute an on-demand workflow with mocks.
+
+#### PEP8 method name
+*mock_execute*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/workflows/entities/execute/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __definition_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Definition ID to execute, either a name or an ID can be specified. |
+| __execution_cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | CID(s) to execute on. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">  | query | _string_ | Workflow name to execute, either a name or an ID can be specified. |
+| __key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Key used to help deduplicate executions, if unset a new UUID is used |
+| __depth__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __source_event_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Used to record a URL to the source that led to triggering this workflow |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format containing the schema definition, mocks, and the on demand trigger. |
+| __validate_only__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Prevent execution after validating mocks against definition. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+body_payload = {
+    "definition" {
+        Workflow schema
+    },
+    "mocks": "string",
+    "on_demand_trigger": "string"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.mock_execute(definition_id=["string", "string"],
+                               execution_cid=id_list,
+                               name="string",
+                               key="string",
+                               depth=integer,
+                               source_event_url="string",
+                               body=body_payload,
+                               validate_only=boolean
+                               )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+body_payload = {
+    "definition" {
+        Workflow schema
+    },
+    "mocks": "string",
+    "on_demand_trigger": "string"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.WorkflowMockExecute(definition_id=["string", "string"],
+                                      execution_cid=id_list,
+                                      name="string",
+                                      key="string",
+                                      depth=integer,
+                                      source_event_url="string",
+                                      body=body_payload,
+                                      validate_only=boolean
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+body_payload = {
+    "definition" {
+        Workflow schema
+    },
+    "mocks": "string",
+    "on_demand_trigger": "string"
+}
+
+id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
+
+response = falcon.command("WorkflowMockExecute",
+                          definition_id=["string", "string"],
+                          execution_cid=id_list,
+                          name="string",
+                          key="string",
+                          depth=integer,
+                          source_event_url="string",
+                          body=body_payload,
+                          validate_only=boolean
+                          )
 print(response)
 ```
 
@@ -166,8 +402,9 @@ Allows a user to resume/retry a failed workflow execution.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 response = falcon.execution_action(action_name="string",
@@ -184,6 +421,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 response = falcon.WorkflowExecutionsAction(action_name="string",
@@ -200,6 +438,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 body_payload = {
@@ -245,8 +484,9 @@ Get execution result of a given execution
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -261,6 +501,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -275,6 +516,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
@@ -313,8 +555,9 @@ Deprovisions a system definition that was previously provisioned on the target C
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 response = falcon.deprovision(definition_id="string",
@@ -331,6 +574,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 response = falcon.WorkflowSystemDefinitionsDeProvision(definition_id="string",
@@ -347,6 +591,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 body_payload = {
@@ -400,8 +645,9 @@ customer workflow should be update.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -453,6 +699,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -504,6 +751,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -588,8 +836,9 @@ Provisions a system definition onto the target CID by using the template and pro
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.workflows import Workflows
+from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -641,6 +890,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -692,6 +942,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 activities = {
@@ -774,6 +1025,7 @@ Search workflow definitions based on the provided filter.
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -791,6 +1043,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -808,6 +1061,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -852,6 +1106,7 @@ Search workflow executions based on the provided filter.
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -869,6 +1124,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -886,6 +1142,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -928,6 +1185,7 @@ Exports a workflow definition for the given definition ID.
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -942,6 +1200,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -956,6 +1215,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -995,6 +1255,7 @@ Imports a workflow definition based on the provided model
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1010,6 +1271,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1027,6 +1289,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1074,6 +1337,7 @@ Updates a workflow definition based on the provided model.
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1106,6 +1370,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1137,6 +1402,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -1194,6 +1460,7 @@ Gets one or more specific human inputs by their IDs.
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1210,6 +1477,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1226,6 +1494,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1268,6 +1537,7 @@ Provides an input in response to a human input action. Depending on action confi
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1282,6 +1552,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -1296,6 +1567,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

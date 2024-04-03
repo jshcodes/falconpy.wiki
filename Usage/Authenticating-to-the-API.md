@@ -267,14 +267,28 @@ This authentication mechanism is a variation of [Direct Authentication](#direct-
 
 > Environment Authentication was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0). 
 
-There are two environment variables that must be present for Environment Authentication to work:
+There are two environment variables that must be present for Environment Authentication to work, one containing the API client ID, and one containing the API client secret. By default, the following two variable names are used if they are present within the running environment:
 
 | Variable Name | Purpose | Data type |
 | :-- | :-- | :-- |
 | `FALCON_CLIENT_ID` | CrowdStrike Falcon API client ID | `string` |
 | `FALCON_CLIENT_SECRET` | CrowdStrike Falcon API client secret | `string` |
 
-> Both variables must be defined in the enviroment before Environment Authentication will be attempted.
+### Specifying variable names
+You can specify which values are used for environment authentication by providing the `environment` keyword argument when you construct an instance of any Service Class or the Uber Class.
+This argument is a dictionary and contains three keys with the following default values.
+
+```json
+{
+    "prefix": "FALCON_",
+    "id_name": "CLIENT_ID",
+    "secret_name": "CLIENT_SECRET"
+}
+```
+
+Any or all of these values may be overriden.
+
+> Both variables specified must be defined in the enviroment before Environment Authentication will be attempted.
 > If both environment variables are present, and only one of these values exists within the `creds` dictionary,
 > then the missing value will be replaced with the value stored within the environment.
 
@@ -300,6 +314,42 @@ from falconpy import APIHarnessV2
 # and both environment variables are present, the missing value
 # is retrieved from the environment.
 uber = APIHarnessV2(client_id=CLIENT_ID)
+
+print(uber.command("QueryDevicesByFilterScroll"))
+```
+
+To change which values are used, provide the `environment` keyword. This example changes the detected keys to `CROWDSTRIKE_CLIENT_ID` and `CROWDSTRIKE_CLIENT_SECRET`.
+
+```python
+from falconpy import Hosts
+
+# Create a dictionary that specifies a new prefix.
+environment = {
+    "prefix": "CROWDSTRIKE_"
+}
+
+# Provide this dictionary to the constructor argument.
+hosts = Hosts(environment=environment)
+
+print(hosts.query_devices_by_filter_scroll())
+```
+
+This example changes the keys to be `API_CLIENT_ID` and `API_CLIENT_SECRET`. Instead of using a prefix, we specify the key and secret variable names directly and tell the constructor to ignore prefix altogether.
+
+```python
+from falconpy import APIHarnessV2
+
+# Note we provide an empty string for prefix in this example.
+# If you do not specify it, it will default to "FALCON_"
+# and search for an incorrectly named variable.
+environment = {
+    "prefix": "",
+    "id_name": "API_CLIENT_ID",
+    "secret_name": "API_CLIENT_SECRET"
+}
+
+# Provide the dictionary to the constructor keyword like our previous example.
+uber = APIHarnessV2(environment=environment)
 
 print(uber.command("QueryDevicesByFilterScroll"))
 ```

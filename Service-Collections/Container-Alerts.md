@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -32,14 +32,16 @@ Get Container Alert counts by severity.
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  `cid`, `container_id`, `last_seen` |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.container_alerts import ContainerAlerts
+from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -54,6 +56,7 @@ print(response)
 ```python
 from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -68,6 +71,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -95,14 +99,16 @@ Search Container Alerts by the provided search criteria
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  cid,last_seen |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.container_alerts import ContainerAlerts
+from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -117,6 +123,7 @@ print(response)
 ```python
 from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -131,6 +138,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -160,6 +168,7 @@ Search Container Alerts by the provided search criteria
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Container Alerts using a query in Falcon Query Language (FQL). Supported filters:  cid,container_id,last_seen,name,severity |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
 
 #### Usage
@@ -167,8 +176,9 @@ Search Container Alerts by the provided search criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.container_alerts import ContainerAlerts
+from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -186,6 +196,7 @@ print(response)
 ```python
 from falconpy import ContainerAlerts
 
+# Do not hardcode API credentials!
 falcon = ContainerAlerts(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -203,6 +214,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

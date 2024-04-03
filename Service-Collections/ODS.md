@@ -34,6 +34,7 @@
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
+
 ### aggregate_query_scan_host_metadata
 Get aggregates on ODS scan-hosts data.
 

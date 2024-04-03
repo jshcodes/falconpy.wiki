@@ -22,6 +22,7 @@
 | <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hosts_v2](#query_iot_hosts_v2)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts_v2](#query_iot_hosts_v2)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 #### Passing credentials
@@ -785,4 +786,103 @@ response = falcon.command("query_logins",
                           )
 print(response)
 
+```
+
+
+### query_iot_hosts_v2
+Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
+
+#### PEP8 method name
+*query_iot_hosts_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/discover/queries/iot-hosts/v2` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Filter assets using a [FQL query](Falcon-Query-Language). <BR/><BR/>A complete list of available filters can be found [here](#available-fql-filters-3). |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The number of IoT asset IDs to return in this response (Max: __100__, Default: __100__).<BR/><BR/> Use with the `offset` parameter to manage pagination of results. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | An offset used with the `limit` parameter to manage pagination of results. On your first request, don’t provide an `offset`. On subsequent requests, provide the `offset` from the previous response to continue from that place in the results. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Sort IoT assets by their properties. A single sort field is allowed. Common sort options include:  <ul><li>hostname\|asc</li><li>product_type_desc\|desc</li></ul> |
+
+##### Available FQL Filters
+The following table lists acceptable values for the filter keyword described above.
+
+| | |
+| :---- | :---- |
+| agent_version | local_ips_count |
+| aid | mac_addresses |
+| bios_manufacturer | machine_domain |
+| bios_version | network_id |
+| business_criticality | network_interfaces |
+| cid | network_interfaces.interface_alias |
+| city | network_interfaces.interface_description |
+| claroty_id | network_interfaces.local_ip |
+| confidence | network_interfaces.mac_address |
+| country | network_interfaces.network_prefix |
+| current_local_ip | number_of_disk_drives |
+| data_providers | os_is_eol |
+| data_providers_count | os_version |
+| device_class | ou |
+| device_family | physical_core_count |
+| device_type | platform_name |
+| discoverer_count | processor_package_count |
+| discoverer_product_type_descs | product_type_desc |
+| discoverer_tags | protocols |
+| entity_type | purdue_level |
+| external_ip | reduced_functionality_mode |
+| first_seen_timestamp | site_name |
+| groups | subnet |
+| hostname | system_manufacturer |
+| ics_id | system_product_name |
+| id | system_serial_number |
+| internet_exposure | tags |
+| kernel_version | virtual_zone |
+| last_seen_timestamp | vlan |
+| local_ip_addresses | &nbsp; |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import Discover
+
+# Do not hardcode API credentials!
+falcon = Discover(client_id=CLIENT_ID,
+                  client_secret=CLIENT_SECRET
+                  )
+
+response = falcon.query_iot_hosts_v2(offset=integer,
+                                     limit=integer,
+                                     sort="string",
+                                     filter="string"
+                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("query_iot_hosts_v2",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string"
+                          )
+print(response)
 ```

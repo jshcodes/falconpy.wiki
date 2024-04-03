@@ -4,9 +4,9 @@
 # All Operations by Service Collection
 
 ![Total Service Collections](https://img.shields.io/badge/collections-68-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-740-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-755-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
@@ -66,8 +66,11 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
-| <a href='Cloud-Snapshots#createinventory' title='CreateInventory'>CreateInventory</a> | Create inventory from data received from a snapshot. |
+| <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | Launch a snapshot scan for a given cloud asset. |
+| <a href='Cloud-Snapshots#readdeploymentscombined' title='ReadDeploymentsCombined'>ReadDeploymentsCombined</a> | Search for snapshot jobs identified by the provided filter. |
+| <a href='Cloud-Snapshots#readdeploymentsentities' title='ReadDeploymentsEntities'>ReadDeploymentsEntities</a> | Retrieve snapshot jobs identified by the provided IDs. |
 | <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | Register an account for snapshot scanning. |
+| <a href='Cloud-Snapshots#getscanreport' title='GetScanReport'>GetScanReport</a> | Retrieve the scan report for an instance. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -98,6 +101,7 @@
 ## Container Detections
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Container-Detections#getruntimedetectionscombinedv2' title='GetRuntimeDetectionsCombinedV2'>GetRuntimeDetectionsCombinedV2</a> | Retrieve image assessment detections identified by the provided filter criteria. |
 | <a href='Container-Detections#readdetectionscountbyseverity' title='ReadDetectionsCountBySeverity'>ReadDetectionsCountBySeverity</a> | Aggregate counts of detections by severity |
 | <a href='Container-Detections#readdetectionscountbytype' title='ReadDetectionsCountByType'>ReadDetectionsCountByType</a> | Aggregate counts of detections by detection type |
 | <a href='Container-Detections#readdetectionscount' title='ReadDetectionsCount'>ReadDetectionsCount</a> | Aggregate count of detections |
@@ -179,6 +183,7 @@
 | <a href='CSPM-Registration#getcspmscanschedule' title='GetCSPMScanSchedule'>GetCSPMScanSchedule</a> | Returns scan schedule configuration for one or more cloud platforms. |
 | <a href='CSPM-Registration#updatecspmscanschedule' title='UpdateCSPMScanSchedule'>UpdateCSPMScanSchedule</a> | Updates scan schedule configuration for one or more cloud platforms. |
 | <a href='CSPM-Registration#getcspmazuremanagementgroup' title='GetCSPMAzureManagementGroup'>GetCSPMAzureManagementGroup</a> | Return information about Azure management group registration |
+| <a href='CSPM-Registration#deletecspmazuremanagementgroup' title='DeleteCSPMAzureManagementGroup'>DeleteCSPMAzureManagementGroup</a> | Deletes Azure management groups from the system. |
 | <a href='CSPM-Registration#createcspmazuremanagementgroup' title='CreateCSPMAzureManagementGroup'>CreateCSPMAzureManagementGroup</a> | Creates a new management group in our system for a customer. |
 | <a href='CSPM-Registration#getcspmcgpaccount' title='GetCSPMCGPAccount'>GetCSPMCGPAccount</a> | Returns information about the current status of an GCP account. |
 | <a href='CSPM-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
@@ -187,6 +192,8 @@
 | <a href='CSPM-Registration#connectcspmgcpaccount' title='ConnectCSPMGCPAccount'>ConnectCSPMGCPAccount</a> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
 | <a href='CSPM-Registration#getcspmgcpserviceaccountsext' title='GetCSPMGCPServiceAccountsExt'>GetCSPMGCPServiceAccountsExt</a> | Returns the service account id and client email for external clients. |
 | <a href='CSPM-Registration#getcspmgcpuserscriptsattachment' title='GetCSPMGCPUserScriptsAttachment'>GetCSPMGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <a href='CSPM-Registration#getcspmgcpvalidateaccountsext' title='GetCSPMGCPValidateAccountsExt'>GetCSPMGCPValidateAccountsExt</a> | Run a synchronous health check. |
+| <a href='CSPM-Registration#validatecspmgcpserviceaccountext' title='ValidateCSPMGCPServiceAccountExt'>ValidateCSPMGCPServiceAccountExt</a> | Validates credentials for a service account |
 
 
 > Back to [Table of Contents](#table-of-contents)
@@ -297,6 +304,7 @@
 | <a href='Discover#query_applications' title='query_applications'>query_applications</a> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of applications IDs which match the filter criteria. |
 | <a href='Discover#query_hosts' title='query_hosts'>query_hosts</a> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_iot_hosts' title='query_iot_hosts'>query_iot_hosts</a> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <a href='Discover#query_iot_hosts_v2' title='query_iot_hosts_v2'>query_iot_hosts_v2</a> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_logins' title='query_logins'>query_logins</a> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 > Back to [Table of Contents](#table-of-contents)
@@ -337,6 +345,9 @@
 | <a href='Falcon-Complete-Dashboard#aggregateescalations' title='AggregateEscalations'>AggregateEscalations</a> | Retrieve aggregate escalation ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatefcincidents' title='AggregateFCIncidents'>AggregateFCIncidents</a> | Retrieve aggregate incident values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateremediations' title='AggregateRemediations'>AggregateRemediations</a> | Retrieve aggregate remediation ticket values based on the matched filter |
+| <a href='Falcon-Complete-Dashboard#aggregatepreventionpolicy' title='AggregatePreventionPolicy'>AggregatePreventionPolicy</a> | Retrieve aggregate prevention policy values based on the matched filter |
+| <a href='Falcon-Complete-Dashboard#aggregatesensorupdatepolicy' title='AggregateSensorUpdatePolicy'>AggregateSensorUpdatePolicy</a> | Retrieve aggregate sensor update policy values based on the matched filter |
+| <a href='Falcon-Complete-Dashboard#aggregatesupportissues' title='AggregateSupportIssues'>AggregateSupport Issues</a> | Retrieve aggregate support issue values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#queryalertidsbyfilter' title='QueryAlertIdsByFilter'>QueryAlertIdsByFilter</a> | Retrieve alert IDs that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
@@ -473,6 +484,7 @@
 | :--- | :--- |
 | <a href="Foundry-LogScale#listreposv1" title="ListReposV1">ListReposV1</a> | Lists available repositories and views. |
 | <a href="Foundry-LogScale#ingestdatav1" title="IngestDataV1">IngestDataV1</a> | Ingest data into the application repository. |
+| <a href="Foundry-LogScale#ingestdataasyncv1" title="IngestDataAsyncV1">IngestDataAsyncV1</a> | Ingest data into the application repository asynchronously. |
 | <a href="Foundry-LogScale#createsavedsearchesdynamicexecutev1" title="CreateSavedSearchesDynamicExecuteV1">CreateSavedSearchesDynamicExecuteV1</a> | Execute a dynamic saved search. |
 | <a href="Foundry-LogScale#getsavedsearchesexecutev1" title="GetSavedSearchesExecuteV1">GetSavedSearchesExecuteV1</a> | Get the results of a saved search. |
 | <a href="Foundry-LogScale#createsavedsearchesexecutev1" title="CreateSavedSearchesExecuteV1">CreateSavedSearchesExecuteV1</a> | Execute a saved search. |
@@ -580,6 +592,7 @@
 | <a href='Intel#queryintelreportentities' title='QueryIntelReportEntities'>QueryIntelReportEntities</a> | Get info about reports that match provided FQL filters. |
 | <a href='Intel#getintelactorentities' title='GetIntelActorEntities'>GetIntelActorEntities</a> | Retrieve specific actors using their actor IDs. |
 | <a href='Intel#getintelindicatorentities' title='GetIntelIndicatorEntities'>GetIntelIndicatorEntities</a> | Retrieve specific indicators using their indicator IDs. |
+| <a href='Intel#getmalwareentities' title='GetMalwareEntities'>GetMalwareEntities</a> | Get malware entities for specified IDs. |
 | <a href='Intel#getmitrereport' title='GetMitreReport'>GetMitreReport</a> | Export Mitre ATT&CK information for a given actor. |
 | <a href='Intel#postmitreattacks' title='PostMitreAttacks'>PostMitreAttacks</a> | Retrieves report and observable IDs associated with the given actor and attacks. |
 | <a href='Intel#getintelreportpdf' title='GetIntelReportPDF'>GetIntelReportPDF</a> | Return a Report PDF attachment |
@@ -589,6 +602,8 @@
 | <a href='Intel#getintelruleentities' title='GetIntelRuleEntities'>GetIntelRuleEntities</a> | Retrieve details for rule sets for the specified ids. |
 | <a href='Intel#getvulnerabilities' title='GetVulnerabilities'>GetVulnerabilities</a> | Get vulnerabilities |
 | <a href='Intel#queryintelactorids' title='QueryIntelActorIds'>QueryIntelActorIds</a> | Get actor IDs that match provided FQL filters. |
+| <a href='Intel#querymalware' title='QueryMalware'>QueryMalware</a> | Get malware family names that match provided FQL filters. |
+| <a href='Intel#querymitreattacksformalware' title='QueryMitreAttacksForMalware'>QueryMitreAttacksForMalware</a> | Gets MITRE tactics and techniques for the given malware. |
 | <a href='Intel#querymitreattacks' title='QueryMitreAttacks'>QueryMitreAttacks</a> | Gets MITRE tactics and techniques for the given actor. |
 | <a href='Intel#queryintelindicatorids' title='QueryIntelIndicatorIds'>QueryIntelIndicatorIds</a> | Get indicators IDs that match provided FQL filters. |
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | Get report IDs that match provided FQL filters. |
@@ -1030,10 +1045,14 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyquery' title='GetCombinedSensorInstallersByQuery'>GetCombinedSensorInstallersByQuery</a> | Get sensor installer details by provided query |
+| <a href='Sensor-Download#getcombinedsensorinstallersbyqueryv2' title='GetCombinedSensorInstallersByQueryV2'>GetCombinedSensorInstallersByQueryV2</a> | Get sensor installer details by provided query |
 | <a href='Sensor-Download#downloadsensorinstallerbyid' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | Download sensor installer by SHA256 ID |
+| <a href='Sensor-Download#downloadsensorinstallerbyidv2' title='DownloadSensorInstallerByIdV2'>DownloadSensorInstallerByIdV2</a> | Download sensor installer by SHA256 ID |
 | <a href='Sensor-Download#getsensorinstallersentities' title='GetSensorInstallersEntities'>GetSensorInstallersEntities</a> | Get sensor installer details by provided SHA256 IDs |
+| <a href='Sensor-Download#getsensorinstallersentitiesv2' title='GetSensorInstallersEntitiesV2'>GetSensorInstallersEntitiesV2</a> | Get sensor installer details by provided SHA256 IDs |
 | <a href='Sensor-Download#getsensorinstallersccidbyquery' title='GetSensorInstallersCCIDByQuery'>GetSensorInstallersCCIDByQuery</a> | Get CCID to use with sensor installers |
 | <a href='Sensor-Download#getsensorinstallersbyquery' title='GetSensorInstallersByQuery'>GetSensorInstallersByQuery</a> | Get sensor installer IDs by provided query |
+| <a href='Sensor-Download#getsensorinstallersbyqueryv2' title='GetSensorInstallersByQueryV2'>GetSensorInstallersByQueryV2</a> | Get sensor installer IDs by provided query |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1144,6 +1163,8 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | Operation ID | Description |
 | :--- | :--- |
 | <a href="Workflows#workflowexecute" title="WorkflowExecute">WorkflowExecute</a> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s). |
+| <a href="Workflows#workflowexecuteinternal" title="WorkflowExecuteInternal">WorkflowExecuteInternal</a> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s). |
+| <a href="Workflows#workflowmockexecute" title="WorkflowMockExecute">WorkflowMockExecute</a> | Executes an on-demand Workflow with mocks. |
 | <a href="Workflows#workflowexecutionsaction" title="WorkflowExecutionsAction">WorkflowExecutionsAction</a> | Allows a user to resume/retry a failed workflow execution. |
 | <a href="Workflows#workflowexecutionresults" title="WorkflowExecutionResults">WorkflowExecutionResults</a> | Get execution result of a given execution. |
 | <a href="Workflows#workflowsystemdefinitionsdeprovision" title="WorkflowSystemDefinitionsDeProvision">WorkflowSystemDefinitionsDeProvision</a> | Deprovisions a system definition that was previously provisioned on the target CID. |

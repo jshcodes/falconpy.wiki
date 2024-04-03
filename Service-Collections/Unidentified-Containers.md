@@ -39,8 +39,9 @@ Returns the count of Unidentified Containers over the last 7 days
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.unidentified_containers import UnidentifiedContainers
+from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -55,6 +56,7 @@ print(response)
 ```python
 from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -69,6 +71,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -102,8 +105,9 @@ Returns the total count of Unidentified Containers over a time period
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.unidentified_containers import UnidentifiedContainers
+from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -118,6 +122,7 @@ print(response)
 ```python
 from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -132,6 +137,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -168,8 +174,9 @@ Search Unidentified Containers by the provided search criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.unidentified_containers import UnidentifiedContainers
+from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -187,6 +194,7 @@ print(response)
 ```python
 from falconpy import UnidentifiedContainers
 
+# Do not hardcode API credentials!
 falcon = UnidentifiedContainers(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -204,6 +212,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )

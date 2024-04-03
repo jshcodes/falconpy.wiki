@@ -5,15 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page%20Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page%20Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetCredentialsMixin0](#getcredentialsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentialsmixin0)</td></tr></table> | Gets the registry credentials. |
-| <table><tr><td colspan='2'>__[CreateInventory](#createinventory)__</td></tr><tr><td>PEP 8</td><td>[create_inventory](#createinventory)</td></tr></table> | Create inventory from data received from snapshot. |
+| <table><tr><td colspan='2'>__[ReadDeploymentsCombined](#readdeploymentscombined)__</td></tr><tr><td>PEP8</td><td>[search_scan_jobs](#readdeploymentscombined)</td></tr></table> | Search for snapshot jobs identified by the provided filter. |
 | <table><tr><td colspan='2'>__[RegisterCspmSnapshotAccount](#registercspmsnapshotaccount)__</td></tr><tr><td>PEP 8</td><td>[register_account](#registercspmsnapshotaccount)</td></tr></table> | Register a cloud account for snapshot scanning. |
+| <table><tr><td colspan='2'>__[ReadDeploymentsEntities](#readdeploymentsentities)__</td></tr><tr><td>PEP8</td><td>[get_scan_jobs](#readdeploymentsentities)</td></tr></table> | Retrieve snapshot jobs identified by the provided IDs. |
+| <table><tr><td colspan='2'>__[CreateDeploymentEntity](#createdeploymententity)__</td></tr><tr><td>PEP8</td><td>[launch_scan_job](#createdeploymententity)</td></tr></table> | Launch a snapshot scan for a given cloud asset. |
+| <table><tr><td colspan='2'>__[GetCredentialsMixin0](#getcredentialsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentialsmixin0)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[GetScanReport](#getscanreport)__</td></tr><tr><td>PEP8</td><td>[get_scan_reports](#getscanreport)</td></tr></table> | Retrieve the scan report for an instance. |
+<!---| <table><tr><td colspan='2'>__[CreateInventory](#createinventory)__</td></tr><tr><td>PEP 8</td><td>[create_inventory](#createinventory)</td></tr></table> | Create inventory from data received from snapshot. |--->
+
 
 #### Passing credentials
 > **WARNING**
@@ -21,6 +26,352 @@
 > `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+### ReadDeploymentsCombined
+Search for snapshot jobs identified by the provided filter.
+
+#### PEP8 method name
+*search_scan_jobs*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/snapshots/combined/deployments/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Search snapshot jobs using a query in Falcon Query Language (FQL). Supported filters:  account_id,asset_identifier,cloud_provider,region,status |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset from where to begin. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The fields to sort the records on. Supported columns:  [account_id asset_identifier cloud_provider instance_type last_updated_timestamp region status] |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshot(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+response = falcon.search_scan_jobs(filter="string",
+                                   limit=integer,
+                                   offset=integer,
+                                   sort="string"
+                                   )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshot(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+response = falcon.ReadDeploymentsCombined(filter="string",
+                                          limit=integer,
+                                          offset=integer,
+                                          sort="string"
+                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ReadDeploymentsCombined",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### RegisterCspmSnapshotAccount
+Register a cloud account for snapshot scanning.
+
+#### PEP8 method name
+*register_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-PATCH-af0) | `/snapshots/entities/accounts/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __aws_accounts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of dictionaries_ | Complete list of AWS accounts to register. |
+| __account_number__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | AWS account number. Overriden if `aws_accounts` keyword is provided. |
+| __batch_regions__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Region the batch is executed within. Overriden if `aws_accounts` keyword is provided. |
+| __iam_external_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The external ID of the IAM account used. Overriden if `aws_accounts` keyword is provided. |
+| __iam_role_arn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The AWS ARN for the IAM account used. Overriden if `aws_accounts` keyword is provided. |
+| __kms_alias__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The KMS alias for the IAM account used. Overriden if `aws_accounts` keyword is provided. |
+| __processing_account__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The ID of the processing account. Overriden if `aws_accounts` keyword is provided. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CLoudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.register_account(account_number="string",
+                                   batch_regions="string",
+                                   iam_external_id="string",
+                                   iam_role_arn="string",
+                                   kms_alias="string",
+                                   processing_account="string"
+                                   )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.RegisterCspmSnapshotAccount(account_number="string",
+                                              batch_regions="string",
+                                              iam_external_id="string",
+                                              iam_role_arn="string",
+                                              kms_alias="string",
+                                              processing_account="string"
+                                              )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "aws_accounts": [
+        {
+            "account_number": "string",
+            "batch_regions": [
+                {
+                    "job_definition_name": "string",
+                    "job_queue": "string",
+                    "region": "string"
+                }
+            ],
+            "iam_external_id": "string",
+            "iam_role_arn": "string",
+            "kms_alias": "string",
+            "processing_account": "string"
+        }
+    ]
+}
+
+response = falcon.command("RegisterCspmSnapshotAccount", body=body_payload)
+
+print(response)
+```
+
+### ReadDeploymentsEntities
+Retrieve snapshot jobs identified by the provided IDs.
+
+#### PEP8 method name
+*get_scan_jobs*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/snapshots/entities/deployments/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Search snapshot jobs by ids - The maximum amount is 100 IDs |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_scan_jobs(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.ReadDeploymentsEntities(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("ReadDeploymentsEntities", ids=id_list)
+
+print(response)
+```
+
+### CreateDeploymentEntity
+Launch a snapshot scan for a given cloud asset.
+
+#### PEP8 method name
+*launch_scan_job*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/snapshots/entities/deployments/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __account_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Cloud provider account ID. |
+| __asset_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Asset ID. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Cloud provider. |
+| __region__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Cloud provider region. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.launch_scan_job(account_id="string",
+                                  asset_id="string",
+                                  cloud_provider="string",
+                                  region="string"
+                                  )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.CreateDeploymentEntity(account_id="string",
+                                         asset_id="string",
+                                         cloud_provider="string",
+                                         region="string"
+                                         )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "account_id": "string",
+            "asset_identifier": "string",
+            "cloud_provider": "string",
+            "region": "string"
+        }
+    ]
+}
+
+response = falcon.command("CreateDeploymentEntity", body=body_payload)
+
+print(response)
+```
 
 ### GetCredentialsMixin0
 Gets the registry credentials
@@ -44,31 +395,31 @@ No keywords or arguments accepted.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import FalconContainer
+from falconpy import CloudSnapshots
 
 # Do not hardcode API credentials!
-falcon = FalconContainer(client_id=CLIENT_ID,
-                         client_secret=CLIENT_SECRET
-                         )
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
 
 response = falcon.get_credentials()
-print(response)
 
+print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import FalconContainer
+from falconpy import CloudSnapshots
 
 # Do not hardcode API credentials!
-falcon = FalconContainer(client_id=CLIENT_ID,
-                         client_secret=CLIENT_SECRET
-                         )
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
 
 response = falcon.GetCredentialsMixin0()
-print(response)
 
+print(response)
 ```
 
 ##### Uber class example
@@ -82,11 +433,81 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetCredentialsMixin0")
-print(response)
 
+print(response)
 ```
 
-### CreateInventory
+### GetScanReport
+retrieve the scan report for an instance
+
+#### PEP8 method name
+*get_scan_reports*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/snapshots/entities/scanreports/v1`|
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | the instance identifiers to fetch the report for. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_scan_reports(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetScanReport(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetScanReport", ids=id_list)
+
+print(response)
+```
+
+<!---### CreateInventory
 Create inventory from data received from a snapshot.
 
 #### PEP8 method name
@@ -104,27 +525,27 @@ Create inventory from data received from a snapshot.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
-| __cloud_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Name of the cloud provider. Overriden if `job_metadata` keyword is provided. |
-| __instance_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | ID of the instance. Overriden if `job_metadata` keyword is provided. |
-| __job_end_time__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | End time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
-| __job_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job ID. Overriden if `job_metadata` keyword is provided. |
-| __job_start_time__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Start time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
-| __message__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Message received upon job completion. Overriden if `job_metadata` keyword is provided. |
-| __scanner_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Version identifier for the scanner used. Overriden if `job_metadata` keyword is provided. |
-| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job completion status. Overriden if `job_metadata` keyword is provided. |
-| __results__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Full results payload. |
-| __os_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Operating system version. Overriden if `results` keyword is specified. |
-| __applications__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of dictionaries_ | Complete application list. Overriden if `results` keyword is specified. |
-| __major_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application major version. Overriden if `results` or `applications` keywords are specified. |
-| __package_hash__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package hash. Overriden if `results` or `applications` keywords are specified. |
-| __package_provider__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package provider. Overriden if `results` or `applications` keywords are specified. |
-| __path__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application path. Overriden if `results` or `applications` keywords are specified. |
-| __product__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application product name. Overriden if `results` or `applications` keywords are specified. |
-| __software_architecture__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Running architecture for the application. Overriden if `results` or `applications` keywords are specified. |
-| __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application type. Overriden if `results` or `applications` keywords are specified. |
-| __vendor__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application vendor. Overriden if `results` or `applications` keywords are specified. |
-| __job_metadata__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Complete job metadata. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Name of the cloud provider. Overriden if `job_metadata` keyword is provided. |
+| __instance_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | ID of the instance. Overriden if `job_metadata` keyword is provided. |
+| __job_end_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | End time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
+| __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job ID. Overriden if `job_metadata` keyword is provided. |
+| __job_start_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Start time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
+| __message__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Message received upon job completion. Overriden if `job_metadata` keyword is provided. |
+| __scanner_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Version identifier for the scanner used. Overriden if `job_metadata` keyword is provided. |
+| __status__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job completion status. Overriden if `job_metadata` keyword is provided. |
+| __results__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Full results payload. |
+| __os_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Operating system version. Overriden if `results` keyword is specified. |
+| __applications__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of dictionaries_ | Complete application list. Overriden if `results` keyword is specified. |
+| __major_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application major version. Overriden if `results` or `applications` keywords are specified. |
+| __package_hash__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package hash. Overriden if `results` or `applications` keywords are specified. |
+| __package_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package provider. Overriden if `results` or `applications` keywords are specified. |
+| __path__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application path. Overriden if `results` or `applications` keywords are specified. |
+| __product__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application product name. Overriden if `results` or `applications` keywords are specified. |
+| __software_architecture__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Running architecture for the application. Overriden if `results` or `applications` keywords are specified. |
+| __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application type. Overriden if `results` or `applications` keywords are specified. |
+| __vendor__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application vendor. Overriden if `results` or `applications` keywords are specified. |
+| __job_metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Complete job metadata. |
 
 
 #### Usage
@@ -132,11 +553,11 @@ Create inventory from data received from a snapshot.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.filevantage import FileVantage
+from falconpy import CLoudSnapshots
 
-falcon = FileVantage(client_id=CLIENT_ID,
-                     client_secret=CLIENT_SECRET
-                     )
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
 
 response = falcon.create_inventory(cloud_provider="string",
                                    instance_id="string",
@@ -162,7 +583,7 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import FileVantage
+from falconpy import CloudSnapshots
 
 falcon = FileVantage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
@@ -230,104 +651,5 @@ body_payload = {
 response = falcon.command("updateScheduledExclusions", body=body_payload)
 
 print(response)
-```
+```--->
 
-### RegisterCspmSnapshotAccount
-Register a cloud account for snapshot scanning.
-
-#### PEP8 method name
-*register_account*
-
-#### Endpoint
-| Method | Route |
-| :-: | :-- |
-| ![POST](https://img.shields.io/badge/-PATCH-af0) | `/snapshots/entities/accounts/v1`|
-
-#### Content-Type
-- Consumes: _application/json_
-- Produces: _application/json_
-
-#### Keyword Arguments
-| Name | Service | Uber | Type  | Data type | Description |
-| :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
-| __aws_accounts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of dictionaries_ | Complete list of AWS accounts to register. |
-| __account_number__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | AWS account number. Overriden if `aws_accounts` keyword is provided. |
-| __batch_regions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Region the batch is executed within. Overriden if `aws_accounts` keyword is provided. |
-| __iam_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The external ID of the IAM account used. Overriden if `aws_accounts` keyword is provided. |
-| __iam_role_arn__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The AWS ARN for the IAM account used. Overriden if `aws_accounts` keyword is provided. |
-| __kms_alias__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The KMS alias for the IAM account used. Overriden if `aws_accounts` keyword is provided. |
-| __processing_account__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The ID of the processing account. Overriden if `aws_accounts` keyword is provided. |
-
-#### Usage
-
-##### Service class example (PEP8 syntax)
-
-```python
-from falconpy.filevantage import FileVantage
-
-falcon = FileVantage(client_id=CLIENT_ID,
-                     client_secret=CLIENT_SECRET
-                     )
-
-response = falcon.register_account(account_number="string",
-                                   batch_regions="string",
-                                   iam_external_id="string",
-                                   iam_role_arn="string",
-                                   kms_alias="string",
-                                   processing_account="string"
-                                   )
-print(response)
-```
-
-##### Service class example (Operation ID syntax)
-
-```python
-from falconpy import FileVantage
-
-falcon = FileVantage(client_id=CLIENT_ID,
-                     client_secret=CLIENT_SECRET
-                     )
-
-response = falcon.RegisterCspmSnapshotAccount(account_number="string",
-                                              batch_regions="string",
-                                              iam_external_id="string",
-                                              iam_role_arn="string",
-                                              kms_alias="string",
-                                              processing_account="string"
-                                              )
-print(response)
-```
-
-##### Uber class example
-
-```python
-from falconpy import APIHarnessV2
-
-falcon = APIHarnessV2(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
-body_payload = {
-    "aws_accounts": [
-        {
-            "account_number": "string",
-            "batch_regions": [
-                {
-                    "job_definition_name": "string",
-                    "job_queue": "string",
-                    "region": "string"
-                }
-            ],
-            "iam_external_id": "string",
-            "iam_role_arn": "string",
-            "kms_alias": "string",
-            "processing_account": "string"
-        }
-    ]
-}
-
-response = falcon.command("RegisterCspmSnapshotAccount", body=body_payload)
-
-print(response)
-```

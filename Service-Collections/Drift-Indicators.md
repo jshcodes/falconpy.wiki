@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -42,8 +42,9 @@ Returns the count of Drift Indicators by the date. by default it's for 7 days.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.drift_indicators import DriftIndicators
+from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -58,6 +59,7 @@ print(response)
 ```python
 from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -72,6 +74,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -107,8 +110,9 @@ Returns the total count of Drift indicators over a time period
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.drift_indicators import DriftIndicators
+from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -123,6 +127,7 @@ print(response)
 ```python
 from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -137,6 +142,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -173,8 +179,9 @@ Retrieve Drift Indicators by the provided search criteria
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.drift_indicators import DriftIndicators
+from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -192,6 +199,7 @@ print(response)
 ```python
 from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -209,6 +217,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -246,8 +255,9 @@ Retrieve Drift Indicator entities identified by the provided IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.drift_indicators import DriftIndicators
+from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -264,6 +274,7 @@ print(response)
 ```python
 from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -280,6 +291,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -318,8 +330,9 @@ Retrieve all drift indicators that match the given query
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.drift_indicators import DriftIndicators
+from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -337,6 +350,7 @@ print(response)
 ```python
 from falconpy import DriftIndicators
 
+# Do not hardcode API credentials!
 falcon = DriftIndicators(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -354,6 +368,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
