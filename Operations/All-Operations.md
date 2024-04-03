@@ -308,7 +308,7 @@
 | <a href='Malquery#getmalquerymetadatav1' title='GetMalQueryMetadataV1'>GetMalQueryMetadataV1</a> | [MalQuery](MalQuery) | Retrieve indexed files metadata by their hash |
 | <a href='Malquery#getmalqueryquotasv1' title='GetMalQueryQuotasV1'>GetMalQueryQuotasV1</a> | [MalQuery](MalQuery) | Get information about search and download quotas in your environment |
 | <a href='Malquery#getmalqueryrequestv1' title='GetMalQueryRequestV1'>GetMalQueryRequestV1</a> | [MalQuery](MalQuery) | Check the status and results of an asynchronous request, such as hunt or exact-search. Supports a single request id at this time. |
-| <a href='Intel#getmalwareentities' title='GetMalwareEntities'>GetMalwareEntities</a> | Get malware entities for specified IDs. |
+| <a href='Intel#getmalwareentities' title='GetMalwareEntities'>GetMalwareEntities</a> | [Intel](Intel) | Get malware entities for specified IDs. |
 | <a href='Falconx-Sandbox#getmemorydump' title='GetMemoryDump'>GetMemoryDump</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get memory dump content, as binary |
 | <a href='Falconx-Sandbox#getmemorydumpextractedstrings' title='GetMemoryDumpExtractedStrings'>GetMemoryDumpExtractedStrings</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get extracted strings from a memory dump |
 | <a href='Falconx-Sandbox#getmemorydumphexdump' title='GetMemoryDumpHexDump'>GetMemoryDumpHexDump</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get hex view of a memory dump |
@@ -497,8 +497,8 @@
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | [Intel](Intel) | Get report IDs that match provided FQL filters. |
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | [Intel](Intel) | Search for rule IDs that match provided filter criteria. |
 | <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Search for IOA exclusions. |
-| <a href='Intel#querymalware' title='QueryMalware'>QueryMalware</a> | Get malware family names that match provided FQL filters. |
-| <a href='Intel#querymitreattacksformalware' title='QueryMitreAttacksForMalware'>QueryMitreAttacksForMalware</a> | Gets MITRE tactics and techniques for the given malware. |
+| <a href='Intel#querymalware' title='QueryMalware'>QueryMalware</a> | [Intel](Intel) | Get malware family names that match provided FQL filters. |
+| <a href='Intel#querymitreattacksformalware' title='QueryMitreAttacksForMalware'>QueryMitreAttacksForMalware</a> | [Intel](Intel) | Gets MITRE tactics and techniques for the given malware. |
 | <a href='Intel#querymitreattacks' title='QueryMitreAttacks'>QueryMitreAttacks</a> | [Intel](Intel) | Gets MITRE tactics and techniques for the given actor, returning concatenation of id and tactic and technique ids, example: fancy-bear_TA0011_T1071 |
 | <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Search for ML exclusions. |
 | <a href='Recon#querynotificationsexposeddatarecordsv1' title='QueryNotificationsExposedDataRecordsV1'>QueryNotificationsExposedDataRecordsV1</a> | [Recon](Recon) | Query notifications exposed data records based on provided criteria. Use the IDs from this response to get the notification +entities on GET /entities/notifications-exposed-data-records/v1 |
