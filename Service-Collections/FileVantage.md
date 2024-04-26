@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -1179,6 +1179,10 @@ Creates a new rule configuration within the specified rule group.
 | __exclude_users__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific users will __not__ be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
 | __include_processes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific processes will be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
 | __exclude_processes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific processes will __not__ be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
+| __content_files__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The files whose content will be monitored. Listed files must match the file include pattern and not match the file exclude pattern. |
+| __content_registry_values__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The registry values whose content will be monitored. Listed registry values must match the registry include pattern and not match the registry exclude pattern. |
+| __enable_content_capture__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Enable content capturing. |
+| __enable_hash_capture__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Enable hash capturing. |
 | __watch_create_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
 | __watch_delete_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
 | __watch_rename_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
@@ -1222,6 +1226,10 @@ response = falcon.create_rule(depth="string",
                               precedence=integer,
                               rule_group_id="string",
                               severity="string",
+                              content_files="string",
+                              content_registry_values="string",
+                              enable_content_capture=boolean,
+                              enable_hash_capture=boolean,
                               watch_attributes_directory_changes=boolean,
                               watch_attributes_file_changes=boolean,
                               watch_create_directory_changes=boolean,
@@ -1264,6 +1272,10 @@ response = falcon.createRules(depth="string",
                               precedence=integer,
                               rule_group_id="string",
                               severity="string",
+                              content_files="string",
+                              content_registry_values="string",
+                              enable_content_capture=boolean,
+                              enable_hash_capture=boolean,
                               watch_attributes_directory_changes=boolean,
                               watch_attributes_file_changes=boolean,
                               watch_create_directory_changes=boolean,
@@ -1307,6 +1319,10 @@ body_payload = {
     "precedence": 0,
     "rule_group_id": "string",
     "severity": "string",
+    "content_files": "string",
+    "content_registry_values": "string",
+    "enable_content_capture": boolean,
+    "enable_hash_capture": boolean,
     "watch_attributes_directory_changes": boolean,
     "watch_attributes_file_changes": boolean,
     "watch_create_directory_changes": boolean,
@@ -1439,6 +1455,10 @@ Updates the provided rule configuration within the specified rule group.
 | __exclude_users__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific users will __not__ be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
 | __include_processes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific processes will be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
 | __exclude_processes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The changes performed by these specific processes will __not__ be monitored. Allowed rule group configuration is based on the type of rule the rule group is added to.<BR><BR>_Falcon GLOB syntax is supported_<BR><BR>_**MacOS is not supported at this time**_ |
+| __content_files__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The files whose content will be monitored. Listed files must match the file include pattern and not match the file exclude pattern. |
+| __content_registry_values__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | The registry values whose content will be monitored. Listed registry values must match the registry include pattern and not match the registry exclude pattern. |
+| __enable_content_capture__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Enable content capturing. |
+| __enable_hash_capture__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | Enable hash capturing. |
 | __watch_create_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
 | __watch_delete_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
 | __watch_rename_directory_changes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _boolean_ | File system directory monitoring. |
@@ -1482,6 +1502,10 @@ response = falcon.update_rule(depth="string",
                               precedence=integer,
                               rule_group_id="string",
                               severity="string",
+                              content_files="string",
+                              content_registry_values="string",
+                              enable_content_capture=boolean,
+                              enable_hash_capture=boolean,
                               watch_attributes_directory_changes=boolean,
                               watch_attributes_file_changes=boolean,
                               watch_create_directory_changes=boolean,
@@ -1525,6 +1549,10 @@ response = falcon.updateRules(depth="string",
                               precedence=integer,
                               rule_group_id="string",
                               severity="string",
+                              content_files="string",
+                              content_registry_values="string",
+                              enable_content_capture=boolean,
+                              enable_hash_capture=boolean,
                               watch_attributes_directory_changes=boolean,
                               watch_attributes_file_changes=boolean,
                               watch_create_directory_changes=boolean,
@@ -1569,6 +1597,10 @@ body_payload = {
     "precedence": 0,
     "rule_group_id": "string",
     "severity": "string",
+    "content_files": "string",
+    "content_registry_values": "string",
+    "enable_content_capture": boolean,
+    "enable_hash_capture": boolean,
     "watch_attributes_directory_changes": boolean,
     "watch_attributes_file_changes": boolean,
     "watch_create_directory_changes": boolean,

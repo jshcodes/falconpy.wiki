@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
 
 [![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](ioc)
 
@@ -35,6 +35,7 @@
 | <table><tr><td colspan='2'>__[DeleteD4CGCPAccount](#deleted4cgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deleted4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes a GCP account from the system. |
 | <table><tr><td colspan='2'>__[ConnectD4CGCPAccount](#connectd4cgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectd4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
 | <table><tr><td colspan='2'>__[GetD4CGCPServiceAccountsExt](#getd4cgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getd4cgcpserviceaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[UpdateD4CGCPServiceAccountsExt](#updated4cgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updated4cgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
 | <table><tr><td colspan='2'>__[GetD4CGCPUserScriptsAttachment](#getd4cgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getd4cgcpuserscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 
 #### Passing credentials
@@ -1835,6 +1836,140 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetD4CGCPServiceAccountsExt", id="string")
+
+print(response)
+```
+
+### UpdateD4CGCPServiceAccountsExt
+Updates an existing GCP service account.
+
+#### PEP8 method name
+*update_gcp_service_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-gcp/entities/service-accounts/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __client_email__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Client email associated with the account. |
+| __client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP Client ID. |
+| __private_key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key. |
+| __private_key_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key ID. |
+| __project_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP project ID. |
+| __service_account_conditions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | GCP service account conditions. |
+| __service_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | GCP service account ID. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+conditions = [
+    {
+        "feature": "string",
+        "is_visible": boolean,
+        "last_transition": "UTC date string",
+        "message": "string",
+        "reason": "string",
+        "status": "string",
+        "type": "string"
+    }
+]
+
+response = falcon.update_gcp_service_account(client_email="string",
+                                             client_id="string",
+                                             private_key="string",
+                                             private_key_id="string",
+                                             project_id="string",
+                                             service_account_conditions=conditions,
+                                             service_account_id=integer
+                                             )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+# Do not hardcode API credentials!
+falcon = D4CRegistration(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+conditions = [
+    {
+        "feature": "string",
+        "is_visible": boolean,
+        "last_transition": "UTC date string",
+        "message": "string",
+        "reason": "string",
+        "status": "string",
+        "type": "string"
+    }
+]
+
+response = falcon.UpdateD4CGCPServiceAccountsExt(client_email="string",
+                                                 client_id="string",
+                                                 private_key="string",
+                                                 private_key_id="string",
+                                                 project_id="string",
+                                                 service_account_conditions=conditions,
+                                                 service_account_id=integer
+                                                 )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "client_email": "string",
+            "client_id": "string",
+            "private_key": "string",
+            "private_key_id": "string",
+            "project_id": "string",
+            "service_account_conditions": [
+                {
+                    "feature": "string",
+                    "is_visible": boolean,
+                    "last_transition": "UTC date string",
+                    "message": "string",
+                    "reason": "string",
+                    "status": "string",
+                    "type": "string"
+                }
+            ],
+            "service_account_id": integer
+        }
+    ]
+}
+
+response = falcon.command("UpdateD4CGCPServiceAccountsExt", body=body_payload)
 
 print(response)
 ```

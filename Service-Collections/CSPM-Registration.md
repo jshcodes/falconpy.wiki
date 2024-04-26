@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/cspm_registration)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/cspm_registration) posted to the repository.
@@ -45,6 +45,7 @@
 | <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
 | <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
 | <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPServiceAccountsExt](#updatecspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updatecspmgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
 | <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> | Run a synchronous health check. |
 | <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> | Validates credentials for a service account |
@@ -3225,6 +3226,140 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetCSPMGCPServiceAccountsExt", id="string")
+
+print(response)
+```
+
+### UpdateCSPMGCPServiceAccountsExt
+Updates an existing GCP service account.
+
+#### PEP8 method name
+*update_gcp_service_account*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-connect-cspm-gcp/entities/service-accounts/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __client_email__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Client email associated with the account. |
+| __client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP Client ID. |
+| __private_key__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key. |
+| __private_key_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP private key ID. |
+| __project_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | GCP project ID. |
+| __service_account_conditions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | GCP service account conditions. |
+| __service_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | GCP service account ID. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+conditions = [
+    {
+        "feature": "string",
+        "is_visible": boolean,
+        "last_transition": "UTC date string",
+        "message": "string",
+        "reason": "string",
+        "status": "string",
+        "type": "string"
+    }
+]
+
+response = falcon.update_gcp_service_account(client_email="string",
+                                             client_id="string",
+                                             private_key="string",
+                                             private_key_id="string",
+                                             project_id="string",
+                                             service_account_conditions=conditions,
+                                             service_account_id=integer
+                                             )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CSPMRegistration
+
+# Do not hardcode API credentials!
+falcon = CSPMRegistration(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+conditions = [
+    {
+        "feature": "string",
+        "is_visible": boolean,
+        "last_transition": "UTC date string",
+        "message": "string",
+        "reason": "string",
+        "status": "string",
+        "type": "string"
+    }
+]
+
+response = falcon.UpdateCSPMGCPServiceAccountExt(client_email="string",
+                                                 client_id="string",
+                                                 private_key="string",
+                                                 private_key_id="string",
+                                                 project_id="string",
+                                                 service_account_conditions=conditions,
+                                                 service_account_id=integer
+                                                 )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "resources": [
+        {
+            "client_email": "string",
+            "client_id": "string",
+            "private_key": "string",
+            "private_key_id": "string",
+            "project_id": "string",
+            "service_account_conditions": [
+                {
+                    "feature": "string",
+                    "is_visible": boolean,
+                    "last_transition": "UTC date string",
+                    "message": "string",
+                    "reason": "string",
+                    "status": "string",
+                    "type": "string"
+                }
+            ],
+            "service_account_id": integer
+        }
+    ]
+}
+
+response = falcon.command("UpdateCSPMGCPServiceAccountsExt", body=body_payload)
 
 print(response)
 ```

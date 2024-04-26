@@ -12,8 +12,9 @@ FalconPy is designed to make authentication and token management easy and suppor
 * [Direct Authentication](#direct-authentication)
 * [Credential Authentication](#credential-authentication)
 * [Object Authentication](#object-authentication)
+* [Context Authentication](#context-authentication)
 * [Environment Authentication](#environment-authentication)
-* [Legacy Authentication](#legacy-authentication)
+* [Token (Legacy) Authentication](#token-legacy-authentication)
 
 #### Passing credentials
 > **WARNING**
@@ -263,8 +264,63 @@ print(hosts.query_devices_by_filter_scroll())
 
 ---
 
+## Context Authentication
+Context Authentication is a variation of [Token Authentication](#token-legacy-authentication) that leverages a predefined object stored as a Python [Context Variable](https://docs.python.org/3/library/contextvars.html) to provide the bearer token and CrowdStrike [cloud region](Usage/Environment-Configuration.html#base-url) used for authorization. This object must exist within the current running context prior to instantiating an instance of a FalconPy class via the constructor. Constructor keyword arguments are supported but not required when constructing an instance of a FalconPy class while using Context Authentication.
+
+The Context Variable object must contain an attribute or property named `access_token` in order for Context Authentication to be successful. CrowdStrike cloud region may be specified by including an attribute or property named `cs_cloud`. When the `cs_cloud` attribute / property is not present, the value of the `base_url` constructor keyword argument is used (or the default). [Cloud Region autodiscovery](Environment-Configuration.html#cloud-region-autodiscovery) is not supported when using Context Authentication.
+
+### Example (Hosts Service class)
+The following example demonstrates basic Context Authentication using the Hosts Service Class.
+
+```python
+from dataclasses import field, dataclass
+from falconpy import Hosts
+
+@dataclass
+class ContextRequest:
+    """A simple structure to hold our context data."""
+    access_token: str = field(default="")
+    cs_cloud: str = field(default="")
+
+
+# The provided Context Variable can have any name.
+request_context = ContextVar("request", default=ContextRequest())
+req: ContextRequest = request_context.get()
+req.access_token = "BEARER TOKEN GOES HERE"
+req.cs_cloud = "REGION SHORTNAME OR BASE URL GOES HERE"
+context_token = request_context.set(req)
+# Construct an instance of the Service Class, all constructor keywords are supported
+hosts = Hosts()
+# Clear the context for example purposes
+request_context.reset(context_token)
+# Confirm authentication was successful
+assert bool(hosts.query_devices_by_filter_scroll["status_code"] == 200)
+```
+
+### Example (Uber Class)
+This functionality is supported in the Uber Class as well.
+
+```python
+from dataclasses import field, dataclass
+from falconpy import APIHarnessV2
+
+# ... as shown above
+
+context_token = request_context.set(req)
+# Construct an instance of the Uber Class
+uber = APIHarnessV2()
+# Clear the context for example purposes
+request_context.reset(context_token)
+# Confirm authentication was successful
+assert bool(uber.command("QueryDevicesByFilterScroll")["status_code"] == 200)
+```
+
+[Back to Top](#authenticating-to-the-api)
+
+---
+
 ## Environment Authentication
-This authentication mechanism is a variation of [Direct Authentication](#direct-authentication) that leverages environment variables to store the credentials used for authentication. Every other authentication mechanism supported within FalconPy takes precedence over Environment Authentication (this includes the [Legacy Authentication](#legacy-authentication) mechanism described below.)
+This authentication mechanism is a variation of [Direct Authentication](#direct-authentication) that leverages environment variables to store the credentials used for authentication. Every other authentication mechanism supported within FalconPy takes precedence over Environment Authentication (this includes the [Token (Legacy) Authentication](#token-legacy-authentication) mechanism described below.)
 
 > Environment Authentication was released in FalconPy [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0). 
 
@@ -361,7 +417,7 @@ print(uber.command("QueryDevicesByFilterScroll"))
 
 ---
 
-## Legacy Authentication
+## Token (Legacy) Authentication
 Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
 This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
 
