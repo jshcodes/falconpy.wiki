@@ -259,7 +259,7 @@
 | <a href='D4C-Registration#getdiscovercloudgcpuserscriptsattachment' title='GetDiscoverCloudGCPUserScriptsAttachment'>GetDiscoverCloudGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <a href='D4C-Registration#getdiscovercloudgcpuserscripts' title='GetDiscoverCloudGCPUserScripts'>GetDiscoverCloudGCPUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 | <a href='D4C-Registration#deleted4cgcpaccount' title='DeleteD4CGCPAccount'>DeleteD4CGCPAccount</a> | Deletes a GCP account from the system. |
-| <a href='D4C-Registration#connectd4cgcpaccount" title='ConnectD4CGCPAccount'>ConnectD4CGCPAccount</a> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <a href='D4C-Registration#connectd4cgcpaccount' title='ConnectD4CGCPAccount'>ConnectD4CGCPAccount</a> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
 | <a href='D4C-Registration#getd4cgcpserviceaccountsext' title='GetD4CGCPServiceAccountsExt'>GetD4CGCPServiceAccountsExt</a> | Returns the service account id and client email for external clients. |
 | <a href='D4C-Registration#updated4cgcpserviceaccountsext' title='UpdateD4CCPServiceAccountsExt'>UpdateD4CCPServiceAccountsExt</a> | Updates an existing GCP service account. |
 | <a href='D4C-Registration#getd4cgcpuserscriptsattachment' title='GetD4CGCPUserScriptsAttachment'>GetD4CGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
@@ -699,10 +699,7 @@
 | <a href='Kubernetes-Protection#readdeploymentsbydaterangecount' title='ReadDeploymentsByDateRangeCount'>ReadDeploymentsByDateRangeCount</a> | Retrieve deployments by date range counts |
 | <a href='Kubernetes-Protection#readdeploymentcount' title='ReadDeploymentCount'>ReadDeploymentCount</a> | Retrieve deployment counts |
 | <a href='Kubernetes-Protection#readclusterenrichment' title='ReadClusterEnrichment'>ReadClusterEnrichment</a> | Retrieve cluster enrichment data |
-<!--| <a href='Kubernetes-Protection#readcontainerenrichment' title='ReadContainerEnrichment'>ReadContainerEnrichment</a> | Retrieve container enrichment data |
-| <a href='Kubernetes-Protection#readdeploymentenrichment' title='ReadDeploymentEnrichment'>ReadDeploymentEnrichment</a> | Retrieve deployment enrichment data |-->
 | <a href='Kubernetes-Protection#readnodeenrichment' title='ReadNodeEnrichment'>ReadNodeEnrichment</a> | Retrieve node enrichment data |
-<!--| <a href='Kubernetes-Protection#readpodenrichment' title='ReadPodEnrichment'>ReadPodEnrichment</a> | Retrieve pod enrichment data |-->
 | <a href='Kubernetes-Protection#readdistinctcontainerimagecount' title='ReadDistinctContainerImageCount'>ReadDistinctContainerImageCount</a> | Retrieve count of distinct images running on containers |
 | <a href='Kubernetes-Protection#readcontainerimagesbymostused' title='ReadContainerImagesByMostUsed'>ReadContainerImagesByMostUsed</a> | Bucket container by image-digest |
 | <a href='Kubernetes-Protection#readkubernetesiombydaterange' title='ReadKubernetesIomByDateRange'>ReadKubernetesIomByDateRange</a> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
