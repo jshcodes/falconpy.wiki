@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetRuntimeDetectionsCombinedV2](#getruntimedetectionscombinedv2)__</td></tr><tr><td>PEP8</td><td>[read_detection_counts_by_severity](#getruntimedetectionscombinedv2)</td></tr></table> | Retrieve image assessment detections identified by the provided filter criteria. |
+| <table><tr><td colspan='2'>__[GetRuntimeDetectionsCombinedV2](#getruntimedetectionscombinedv2)__</td></tr><tr><td>PEP8</td><td>[search_runtime_detections](#getruntimedetectionscombinedv2)</td></tr></table> | Retrieve image assessment detections identified by the provided filter criteria. |
 | <table><tr><td colspan='2'>__[ReadDetectionsCountBySeverity](#readdetectionscountbyseverity)__</td></tr><tr><td>PEP8</td><td>[read_detection_counts_by_severity](#readdetectionscountbyseverity)</td></tr></table> | Aggregate counts of detections by severity. |
 | <table><tr><td colspan='2'>__[ReadDetectionsCountByType](#readdetectionscountbytype)__</td></tr><tr><td>PEP8</td><td>[read_detections_count_by_type](#readdetectionscountbytype)</td></tr></table> | Aggregate counts of detections by detection type. |
 | <table><tr><td colspan='2'>__[ReadDetectionsCount](#readdetectionscount)__</td></tr><tr><td>PEP8</td><td>[read_detections_count](#readdetectionscount)</td></tr></table> | Aggregate count of detections. |
