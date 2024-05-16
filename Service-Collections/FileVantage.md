@@ -180,11 +180,6 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-PARAMS = {
-    "policy_id": "string",
-    "action": "string"
-}
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("updatePolicyHostGroups",
