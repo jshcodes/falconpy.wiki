@@ -511,7 +511,7 @@ Perform actions on alerts identified by alert ID(s) in request.
 | __assign_to_user_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Assign 1 or more alert(s) to a user identified by user id (eg: user1@example.com). |
 | __assign_to_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | A user ID (_Ex: user@somewhere.com_) to assign the alert to. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="260"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the alerts to update, which you can find with the[`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
+| __composite_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Composite ID(s) of the alerts to update, which you can find with the[`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
 | __include_hidden__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Allows previously hidden alerts to be retrieved. |
 | __new_behavior_processed__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Adds a newly processed behavior to 1 or more alert(s). | 
 | __remove_tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Remove a tag from 1 or more alert(s). | 
@@ -539,7 +539,7 @@ response = falcon.update_alerts_v3(add_tag="string",
                                    assign_to_name="string",
                                    assign_to_user_id="string",
                                    assign_to_uuid="string",
-                                   ids=id_list,
+                                   composite_ids=id_list,
                                    include_hidden=boolean,
                                    new_behavior_processed="string",
                                    remove_tag="string",
@@ -568,7 +568,7 @@ response = falcon.PatchEntitiesAlertsV3(add_tag="string",
                                         assign_to_name="string",
                                         assign_to_user_id="string",
                                         assign_to_uuid="string",
-                                        ids=id_list,
+                                        composite_ids=id_list,
                                         include_hidden=boolean,
                                         new_behavior_processed="string",
                                         remove_tag="string",
@@ -578,7 +578,6 @@ response = falcon.PatchEntitiesAlertsV3(add_tag="string",
                                         update_status="string"
                                         )
 print(response)
-
 ```
 
 ##### Uber class example
@@ -594,7 +593,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 id_list = ['ID1', 'ID2', 'ID3']
 
 BODY = {
-    "ids": id_list,
+    "composite_ids": id_list,
     "request": {
         "action_parameters": [
             {
