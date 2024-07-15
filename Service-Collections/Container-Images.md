@@ -21,6 +21,12 @@
 | <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
 | <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### AggregateImageAssessmentHistory
 Image assessment history

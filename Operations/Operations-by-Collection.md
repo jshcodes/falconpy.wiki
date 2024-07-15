@@ -3,31 +3,32 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-68-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-757-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-71-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-790-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |  [Cloud Snapshots](#cloud-snapshots) |  [Configuration Assessment](#configuration-assessment) |
-| [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) | [Container Images](#container-images) |
-| [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
-| [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Detects](#detects) | [Device Control Policies](#device-control-policies) |
-| [Discover](#discover) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
-| [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#fdr) | [FileVantage](#filevantage) |
-| [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) |
-| [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies)| [Incidents](#incidents) |
-| [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) | [IOC](#ioc) |
-| [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) | [Message Center](#message-center) |
-| [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) |
-| [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) |
-| [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) |
-| [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) |
-| [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) |
-| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [Unidentified Containers](#unidentified-containers) |
-| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
+| [Alerts](#alerts) | [API Integrations](#api-integrations) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud Snapshots](#cloud-snapshots) |
+| [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
+| [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) | [CSPM Registration](#cspm-registration) |
+| [Custom IOA](#custom-ioa) | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Detects](#detects) |
+| [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) |
+| [Exposure Management](#exposure-management) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
+| [FDR](#fdr) | [FileVantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) |
+| [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) |
+| [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) |
+| [IOA Exclusions](#ioa-exclusions) | [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) |
+| [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) |
+| [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) |
+| [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) |
+| [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) |
+| [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
+| [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) |
+| [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
+| [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
 
 ## Alerts
@@ -43,6 +44,15 @@
 | <a href='Alerts#getqueriesalertsv2' title='GetQueriesAlertsV2'>GetQueriesAlertsV2</a> | retrieves all Alerts ids that match a given query |
 
 > Back to [Table of Contents](#table-of-contents)
+
+## API Integrations
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='API-Integrations#getcombinedpluginconfigs' title='GetCombinedPluginConfigs'>GetCombinedPluginConfigs</a> | Queries for config resources and returns details |
+| <a href='API-Integrations#executecommand' title='ExecuteCommand'>ExecuteCommand</a> | Execute a command. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ## Cloud Connect AWS
 > ![Deprecated](https://img.shields.io/badge/-deprecated-red)
@@ -214,6 +224,7 @@
 | <a href='Custom-IOA#create_rule' title='create_rule'>create_rule</a> | Create a rule within a rule group. Returns the rule. |
 | <a href='Custom-IOA#delete_rules' title='delete_rules'>delete_rules</a> | Delete rules from a rule group by ID. |
 | <a href='Custom-IOA#update_rules' title='update_rules'>update_rules</a> | Update rules within a rule group. Return the updated rules. |
+| <a href='Custom-IOA#update_rules_v2' title='update_rules_v2'>update_rules_v2</a> | Update name, description, enabled or field_values for individual rules within a rule group. The v1 flavor of this call requires the caller to specify the complete state for all the rules in the rule group, instead the v2 flavor will accept the subset of rules in the rule group and apply the attribute updates to the subset of rules in the rule group. Returns the updated rules. |
 | <a href='Custom-IOA#validate' title='validate'>validate</a> | Validates field values and checks for matches if a test string is provided. |
 | <a href='Custom-IOA#query_patterns' title='query_patterns'>query_patterns</a> | Get all pattern severity IDs. |
 | <a href='Custom-IOA#query_platformsmixin0' title='query_platformsMixin0'>query_platformsMixin0</a> | Get all platform IDs. |
@@ -327,6 +338,18 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Exposure Management
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Exposure-Management#aggregate_external_assets' title='aggregate_external_assets'>aggregate_external_assets</a> | Returns external assets aggregates. |
+| <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a> | Download the entire contents of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
+| <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> | Download a preview of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
+| <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> | Get details on external assets by providing one or more IDs. |
+| <a href='Exposure-Management#patch_external_assets' title='patch_external_assets'>patch_external_assets</a> | Update the details of external assets. |
+| <a href='Exposure-Management#query_external_assets' title='query_external_assets'>query_external_assets</a> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a>, <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> and <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> endpoints |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Falcon Container
 | Operation ID | Description |
 | :--- | :--- |
@@ -404,6 +427,9 @@
 ## FileVantage
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='FileVantage#getactionsmixin0' title='getActionsMixin0'>getActionsMixin0</a> | Retrieve the processing results for one or more actions. |
+| <a href='FileVantage#startactions' title='startActions'>startActions</a> | Initiates the specified action on the provided change IDs. |
+| <a href='FileVantage#getcontents' title='getContents'>getContents</a> | Retrieves the content captured for the provided change ID. |
 | <a href='FileVantage#getchanges' title='getChanges'>getChanges</a> | Retrieve information on changes. |
 | <a href='FileVantage#querychanges' title='queryChanges'>queryChanges</a> | Returns one or more change IDs. |
 | <a href='FileVantage#updatepolicyhostgroups' title='updatePolicyHostGroups'>updatePolicyHostGroups</a> | Manage host groups assigned to a policy. |
@@ -426,7 +452,9 @@
 | <a href='FileVantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | Creates a new rule group of the specified type. |
 | <a href='FileVantage#deleterulegroups' title='deleteRuleGroups'>deleteRuleGroups</a> | Deletes one or more rule groups |
 | <a href='FileVantage#updaterulegroups' title='updateRuleGroups'>updateRuleGroups</a> | Updates the provided rule group. |
+| <a href='FileVantage#signalchangesexternal' title='signalChangesExternal'>signalChangesExternal</a> | Initiates workflows for the provided change IDs. |
 | <a href='FileVantage#highvolumequerychanges' title='highVolumeQueryChanges'>highVolumeQueryChanges</a> | Returns a list of Falcon FileVantage change IDs filtered, sorted and limited by the query parameters provided. It can retrieve an unlimited number of results using multiple requests. |
+| <a href='FileVantage#queryactionsmixin0' title='queryActionsMixin0'>queryActionsMixin0</a> | Returns one or more action IDs. |
 | <a href='FileVantage#queryrulegroups' title='queryRulesGroups'>queryRulesGroups</a> | Retrieve the IDs of all rule groups that are of the provided rule group type. |
 | <a href='FileVantage#queryscheduledexclusions' title='queryScheduledExclusions'>queryScheduledExclusions</a> | Retrieve the IDs of all scheduled exclusions contained within the provided policy ID. |
 | <a href='FileVantage#querypolicies' title='queryPolicies'>queryPolicies</a> | Retrieve the ids of all policies that are assigned the provided policy type. |
@@ -787,6 +815,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Mobile-Enrollment#requestdeviceenrollmentv3' title='RequestDeviceEnrollmentV3'>RequestDeviceEnrollmentV3</a> | Trigger on-boarding process for a mobile device. |
+| <a href='Mobile-Enrollment#requestdeviceenrollmentv4' title='RequestDeviceEnrollmentV4'>RequestDeviceEnrollmentV4</a> | Trigger on-boarding process for a mobile device. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1129,6 +1158,18 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 
 > Back to [Table of Contents](#table-of-contents)
 
+## ThreatGraph
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='ThreatGraph#combined_edges_get' title='combined_edges_get'>combined_edges_get</a> | Retrieve edges for a given vertex id.  One edge type must be specified |
+| <a href='ThreatGraph#combined_ran_on_get' title='combined_ran_on_get'>combined_ran_on_get</a> | Look up instances of indicators such as hashes, domain names, and ip addresses that have been seen on devices in your environment. |
+| <a href='ThreatGraph#combined_summary_get' title='combined_summary_get'>combined_summary_get</a> | Retrieve summary for a given vertex ID |
+| <a href='ThreatGraph#entities_vertices_get' title='entities_vertices_get'>entities_vertices_get</a> | Retrieve metadata for a given vertex ID |
+| <a href='ThreatGraph#entities_vertices_getv2' title='entities_vertices_getv2'>entities_vertices_getv2</a> | Retrieve metadata for a given vertex ID |
+| <a href='ThreatGraph#queries_edgetypes_get' title='queries_edgetypes_get'>queries_edgetypes_get</a> | Show all available edge types |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Unidentified Containers
 | Operation ID | Description |
 | :--- | :--- |
@@ -1177,8 +1218,10 @@ This method is deprecated in favor of `/archives/entities/archives/v2` |
 | <a href="Workflows#workflowsystemdefinitionsdeprovision" title="WorkflowSystemDefinitionsDeProvision">WorkflowSystemDefinitionsDeProvision</a> | Deprovisions a system definition that was previously provisioned on the target CID. |
 | <a href="Workflows#workflowsystemdefinitionspromote" title="WorkflowSystemDefinitionsPromote">WorkflowSystemDefinitionsPromote</a> | Promote a version of a system definition. |
 | <a href="Workflows#workflowsystemdefinitionsprovision" title="WorkflowSystemDefinitionsProvision">WorkflowSystemDefinitionsProvision</a> | Provisions a system definition onto the target CID by using the template and provided parameters. |
+| <a href='Workflows#workflowactivitiescombined' title='WorkflowActivitiesCombined'>WorkflowActivitiesCombined</a> | Search workflow activities based on the provided filter |
 | <a href='Workflows#workflowdefinitionscombined' title='WorkflowDefinitionsCombined'>WorkflowDefinitionsCombined</a> | Search workflow definitions based on the provided filter |
 | <a href='Workflows#workflowexecutionscombined' title='WorkflowExecutionsCombined'>WorkflowExecutionsCombined</a> | Search workflow executions based on the provided filter |
+| <a href='Workflows#workflowtriggerscombined' title='WorkflowTriggersCombined'>WorkflowTriggersCombined</a> | Search workflow triggers based on the provided filter |
 | <a href='Workflows#workflowdefinitionsexport' title='WorkflowDefinitionsExport'>WorkflowDefinitionsExport</a> | Exports a workflow definition for the given definition ID |
 | <a href='Workflows#workflowdefinitionsimport' title='WorkflowDefinitionsImport'>WorkflowDefinitionsImport</a> | Imports a workflow definition based on the provided model |
 | <a href='Workflows#workflowdefinitionsupdate' title='WorkflowDefinitionsUpdate'>WorkflowDefinitionsUpdate</a> | Updates a workflow definition based on the provided model. |

@@ -5,11 +5,14 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[getActionsMixin0](#getactionsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_actions](#getactionsmixin0)</td></tr></table> | Retrieves the processing results for one or more actions. |
+| <table><tr><td colspan='2'>__[startActions](#startactions)__</td></tr><tr><td>PEP8</td><td>[start_actions](#startactions)</td></tr></table> | Initiates the specified action on the provided change IDs. |
+| <table><tr><td colspan='2'>__[getContents](#getcontents)__</td></tr><tr><td>PEP8</td><td>[get_contents](#getcontents)</td></tr></table> | Retrieves the content captured for the provided change ID. |
 | <table><tr><td colspan='2'>__[getChanges](#getchanges)__</td></tr><tr><td>PEP8</td><td>[get_changes](#getchanges)</td></tr></table> | Retrieve information on changes |
 | <table><tr><td colspan='2'>__[updatePolicyHostGroups](#updatepolicyhostgroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_host_groups](#updatepolicyhostgroups)</td></tr></table> | Manage host groups assigned to a policy. |
 | <table><tr><td colspan='2'>__[updatePolicyPrecedence](#updatepolicyprecedence)__</td></tr><tr><td>PEP8</td><td>[update_policy_precedence](#updatepolicyprecedence)</td></tr></table> | Updates the policy precedence for all policies of a specific type. |
@@ -31,12 +34,246 @@
 | <table><tr><td colspan='2'>__[createRuleGroups](#createrulegroups)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#createrulegroups)</td></tr></table> | Creates a new rule group of the specified type. |
 | <table><tr><td colspan='2'>__[deleteRuleGroups](#deleterulegroups)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#deleterulegroups)</td></tr></table> | Deletes 1 or more rule groups  |
 | <table><tr><td colspan='2'>__[updateRuleGroups](#updaterulegroups)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#updaterulegroups)</td></tr></table> | Updates the provided rule group. |
+| <table><tr><td colspan='2'>__[signalChangesExternal](#signalchangesexternal)__</td></tr><tr><td>PEP8</td><td>[signal_changes](#signalchangesexternal)</td></tr></table> | Initiates a workflow for the provided change IDs. |
+| <table><tr><td colspan='2'>__[queryActionsMixin0](#queryactionsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_actions](#queryactionsmixin0)</td></tr></table> | Returns 1 or more action ids |
 | <table><tr><td colspan='2'>__[queryChanges](#querychanges)__</td></tr><tr><td>PEP8</td><td>[query_changes](#querychanges)</td></tr></table> | Returns 1 or more change ids |
 | <table><tr><td colspan='2'>__[highVolumeQueryChanges](#highvolumequerychanges)__</td></tr><tr><td>PEP8</td><td>[query_changes_scroll](#highvolumequerychanges)</td></tr></table> | Returns 1 or more change ids |
 | <table><tr><td colspan='2'>__[queryPolicies](#querypolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#querypolicies)</td></tr></table> | Retrieve the ids of all policies that are assigned the provided policy type. |
 | <table><tr><td colspan='2'>__[queryScheduledExclusions](#queryscheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[query_scheduled_exclusions](#queryscheduledexclusions)</td></tr></table> | Retrieve the ids of all scheduled exclusions contained within the provided policy id. |
 | <table><tr><td colspan='2'>__[queryRuleGroups](#queryrulegroups)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#queryrulegroups)</td></tr></table> | Retrieve the ids of all rule groups that are of the provided rule group type. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+### getActionsMixin0
+Retrieves the processing results for one or more actions
+
+#### PEP8 method name
+*get_actions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/filevantage/entities/actions/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more change ids. The maximum number of ids that can be requested at once is `500`. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_actions(ids=id_list)
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.getActionsMixin0(ids=id_list)
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("getActionsMixin0", ids=id_list)
+print(response)
+```
+
+### startActions
+Initiates the specified action on the provided change IDs.
+
+#### PEP8 method name
+*start_actions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/filevantage/entities/actions/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __change_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ or _list of strings_ | The IDs of the changes the operation will perform. Maximum of __100__ IDs per action. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Optional comment to describe reason for action. |
+| __operation__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Operation to perform. Must be one of:<ul><li>`suppress`</li><li>`unsuppress`</li><li>`purge`</li></ul> |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+change_id_list = "ID1,ID2,ID3"  # Can also pass a list here ["ID1", "ID2", "ID3"]
+
+response = falcon.start_actions(change_ids=change_id_list,
+                                comment="string",
+                                operation="string"
+                                )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+change_id_list = "ID1,ID2,ID3"  # Can also pass a list here ["ID1", "ID2", "ID3"]
+
+response = falcon.startActions(change_ids=change_id_list,
+                               comment="string",
+                               operation="string"
+                               )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+change_id_list = "ID1,ID2,ID3"  # Can also pass a list here ["ID1", "ID2", "ID3"]
+
+body_payload = {
+  "change_ids": change_id_list,
+  "comment": "string",
+  "operation": "string"
+}
+
+response = falcon.command("startActions", body=body_payload)
+
+print(response)
+```
+
+### getContents
+Retrieves the content captured for the provided change ID.
+
+#### PEP8 method name
+*get_contents*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/filevantage/entities/change-content/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __compress__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Compress the response using gzip. Defaults to __False__. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | ID of the change. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+response = falcon.get_contents(compress=boolean, id="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+response = falcon.getContents(compress=boolean, id="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("getActionsMixin0", compress=boolean, ids="string")
+
+print(response)
+```
 
 ### getChanges
 Retrieve information on changes
@@ -56,7 +293,7 @@ Retrieve information on changes
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more change ids. The maximum number of ids that can be requested at once is `500`. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more change ids. The maximum number of ids that can be requested at once is `500`. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -131,7 +368,7 @@ Manage host groups assigned to a policy.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The id of the policy for which to perform the action. |
 | __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The action to perform with the provided ids, must be one of: `assign` or `unassign`. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more host group ids. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more host group ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -208,7 +445,7 @@ Updates the policy precedence for all policies of a specific type.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | Precedence of the policies for the provided type. Precedence is determined by element position within the provided list. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Precedence of the policies for the provided type. Precedence is determined by element position within the provided list. |
 | __type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The policy type for which to set the precedence order, must be one of `Windows`, `Linux` or `Mac`. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -284,7 +521,7 @@ Manage the rule groups assigned to the policy or set the rule group precedence f
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The id of the policy for which to perform the action. |
 | __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The action to perform with the provided ids, must be one of: `assign`, `unassign`, or `precedence`. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more rule group ids. Note, for the precedence action, precedence is controlled by the order of the ids as they are specified in the request. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more rule group ids. Note, for the precedence action, precedence is controlled by the order of the ids as they are specified in the request. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -362,7 +599,7 @@ Retrieves the configuration for 1 or more policies.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) policy IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) policy IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -515,7 +752,7 @@ Deletes 1 or more policies.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) policy IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) policy IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -674,7 +911,7 @@ Retrieves the configuration of 1 or more scheduled exclusions from the provided 
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The id of the policy to retrieve the scheduled exclusion configurations. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) scheduled exclusion IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) scheduled exclusion IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -844,7 +1081,7 @@ Deletes 1 or more scheduled exclusions from the provided policy id.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __policy_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | ID of the policy to delete the scheduled exclusions from. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) scheduled exclusion IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) scheduled exclusion IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1019,7 +1256,7 @@ Updates the rule precedence for all rules in the identified rule group.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __rule_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Rule group from which to set the precedence. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) rule group IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) rule group IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1090,7 +1327,7 @@ Retrieves the configuration for 1 or more rules.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __rule_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Rule group from which to retrieve the rule configuration. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) rule IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) rule IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1359,7 +1596,7 @@ Deletes 1 or more rules from the specified rule group.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __rule_group_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The id of the rule group from which the rules will be deleted. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) rule IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) rule IDs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1636,7 +1873,7 @@ Retrieves the rule group details for 1 or more rule groups.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) rule group ids. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) rule group ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1786,7 +2023,7 @@ Deletes 1 or more rule groups
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | One or more (up to 500) rule group ids. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more (up to 500) rule group ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1923,6 +2160,160 @@ body_payload = {
 response = falcon.command("updateRuleGroups", body=body_payload)
 print(response)
 
+```
+
+### signalChangesExternal
+Initiates workflows for the provided change IDs.
+
+#### PEP8 method name
+*signal_changes*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/filevantage/entities/workflow/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Change IDs to initiate the workflows, limited to __100__ IDs per request. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Hosts
+
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.signal_changes(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Hosts
+
+# Do not hardcode API credentials!
+falcon = Hosts(client_id=CLIENT_ID,
+               client_secret=CLIENT_SECRET
+               )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.signalChangesExternal(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("signalChangesExternal", ids=id_list)
+
+print(response)
+```
+
+### queryActionsMixin0
+Returns one or more action IDs.
+
+#### PEP8 method name
+*query_actions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/filevantage/queries/actions/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. Defaults to `0` if not specified. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of ids to return. Defaults to `100` if not specified. The maximum number of results that can be returned in a single call is `500`. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort results using options like:  - `created_date` (timestamp of the change occurrence)   Sort either `asc` (ascending) or `desc` (descending). For example: `created_date\|asc`. The full list of allowed sorting options can be reviewed in our API documentation. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter changes using a query in Falcon Query Language (FQL).   Common filter options include:   - `status`  - `operation_type`   The full list of allowed filter parameters can be reviewed in our API documentation. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+response = falcon.query_actions(offset=integer,
+                                limit=integer,
+                                sort="string",
+                                filter="string"
+                                )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FileVantage
+
+# Do not hardcode API credentials!
+falcon = FileVantage(client_id=CLIENT_ID,
+                     client_secret=CLIENT_SECRET
+                     )
+
+response = falcon.queryActionsMixin0(offset=integer,
+                                     limit=integer,
+                                     sort="string",
+                                     filter="string"
+                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("queryActionsMixin0",
+                          offset=integer,
+                          limit=integer,
+                          sort="string",
+                          filter="string"
+                          )
+print(response)
 ```
 
 ### queryChanges

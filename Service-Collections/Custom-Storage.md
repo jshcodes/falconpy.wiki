@@ -17,6 +17,12 @@
 | <table><tr><td colspan='2'>__[DeleteObject](#deleteobject)__</td></tr><tr><td>PEP8</td><td>[delete](#deleteobject)</td></tr></table> | Delete the specified object |
 | <table><tr><td colspan='2'>__[GetObjectMetadata](#getobjectmetadata)__</td></tr><tr><td>PEP8</td><td>[metadata](#getobjectmetadata)</td></tr></table> | Get the metadata for the specified object |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### ListObjects
 List the object keys in the specified collection in alphabetical order

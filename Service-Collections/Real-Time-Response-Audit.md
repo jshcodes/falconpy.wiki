@@ -13,6 +13,12 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[RTRAuditSessions](#rtrauditsessions)__</td></tr><tr><td>PEP8</td><td>[audit_sessions](#rtrauditsessions)</td></tr></table> | Get all the RTR sessions created for a customer in a specified duration |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### RTRAuditSessions
 Get all the RTR sessions created for a customer in a specified duration

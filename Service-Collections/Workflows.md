@@ -5,11 +5,12 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
+| <table><tr><td colspan='2'>__[WorkflowActivitiesCombined](#workflowactivitiescombined)__</td></tr><tr><td>PEP8</td><td>[search_activities](#workflowactivitiescombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
 | <table><tr><td colspan='2'>__[WorkflowExecute](#workflowexecute)__</td></tr><tr><td>PEP8</td><td>[execute](#workflowexecute)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
 | <table><tr><td colspan='2'>__[WorkflowExecuteInternal](#workflowexecuteinternal)__</td></tr><tr><td>PEP8</td><td>[execute_internal](#workflowexecuteinternal)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
 | <table><tr><td colspan='2'>__[WorkflowMockExecute](#workflowmockexecute)__</td></tr><tr><td>PEP8</td><td>[mock_execute](#workflowmockexecute)</td></tr></table> | Executes an on-demand Workflow with mocks |
@@ -19,6 +20,7 @@
 | <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsPromote](#workflowsystemdefinitionspromote)__</td></tr><tr><td>PEP8</td><td>[promote](#workflowsystemdefinitionspromote)</td></tr></table> | Promote a version of a system definition |
 | <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsProvision](#workflowsystemdefinitionsprovision)__</td></tr><tr><td>PEP8</td><td>[provision](#workflowsystemdefinitionsprovision)</td></tr></table> | Provisions a system definition onto the target CID by using the template and provided parameters |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsCombined](#workflowdefinitionscombined)__</td></tr><tr><td>PEP8</td><td>[search_definitions](#workflowdefinitionscombined)</td></tr></table> | Search workflow definitions based on the provided filter |
+| <table><tr><td colspan='2'>__[WorkflowTriggersCombined](#workflowtriggerscombined)__</td></tr><tr><td>PEP8</td><td>[search_triggers](#workflowtriggerscombined)</td></tr></table> | Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, or `FalconAudit/Detection/Status`. Returns all triggers if no filter is specified. |
 | <table><tr><td colspan='2'>__[WorkflowExecutionsCombined](#workflowexecutionscombined)__</td></tr><tr><td>PEP8</td><td>[search_executions](#workflowexecutionscombined)</td></tr></table> | Search workflow executions based on the provided filter |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsExport](#workflowdefinitionsexport)__</td></tr><tr><td>PEP8</td><td>[export_definition](#workflowdefinitionsexport)</td></tr></table> | Exports a workflow definition for the given definition ID |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsImport](#workflowdefinitionsimport)__</td></tr><tr><td>PEP8</td><td>[import_definition](#workflowdefinitionsimport)</td></tr></table> | Imports a workflow definition based on the provided model |
@@ -32,6 +34,87 @@
 > `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
 >
 > CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+### WorkflowActivitiesCombined
+Search for activities by name. Returns all supported activities if no filter is specified.
+
+#### PEP8 method name
+*search_activities*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/workflows/combined/activities/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query specifying filter parameters. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Starting pagination offset of records to return. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort items by providing a comma separated list of property and direction (eg name.desc, time.asc). If direction is omitted, defaults to descending. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.search_activities(filter="string",
+                                    offset="string",
+                                    limit=integer,
+                                    sort="string"
+                                    )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.WorkflowActivitiesCombined(filter="string",
+                                             offset="string",
+                                             limit=integer,
+                                             sort="string"
+                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("WorkflowActivitiesCombined",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
+print(response)
+```
 
 ### WorkflowExecute
 Execute an on-demand workflow. Response will contain the execution ID.
@@ -1153,6 +1236,74 @@ response = falcon.command("WorkflowExecutionsCombined",
                           limit=integer,
                           sort="string"
                           )
+print(response)
+```
+
+### WorkflowTriggersCombined
+Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, or `FalconAudit/Detection/Status`. Returns all triggers if no filter is specified.
+
+#### PEP8 method name
+*search_triggers*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/workflows/combined/triggers/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query specifying filter parameters. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.search_activities(filter="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.WorkflowActivitiesCombined(filter="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("WorkflowActivitiesCombined", filter="string")
+
 print(response)
 ```
 

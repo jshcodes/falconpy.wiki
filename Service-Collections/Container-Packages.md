@@ -16,6 +16,12 @@
 | <table><tr><td colspan='2'>__[ReadPackagesCombinedExport](#readpackagescombinedexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readpackagescombinedexport)</td></tr></table> | Retrieve packages identified by the provided filter criteria for the purpose of export |
 | <table><tr><td colspan='2'>__[ReadPackagesCombined](#readpackagescombined)__</td></tr><tr><td>PEP8</td><td>[read_combined](#readpackagescombined)</td></tr></table> | Retrieve packages identified by the provided filter criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### ReadPackagesCountByZeroDay
 Retrieve packages count affected by zero day vulnerabilities

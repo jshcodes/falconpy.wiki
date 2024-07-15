@@ -14,6 +14,13 @@
 | <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria. |
 | <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 ### ReadContainerAlertsCountBySeverity
 Get Container Alert counts by severity.
 

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
 
 [![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](ioc)
 
@@ -430,8 +430,16 @@ This operation has been superseded by the [GetCSPMAwsAccountScriptsAttachment](C
 #### Parameters
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS account ID(s). |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format, not required when using other keywords. |
+| __accounts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | List of accounts to register. |
+| __aws_profile__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The AWS profile to be used during registration. |
+| __behavior_assessment_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable behavior assessment. Allowed values: `true` or `false` |
+| __custom_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The custom IAM role to be used during registration. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS account ID(s) to retrieve script attachments. |
+| __organization_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS organization ID to be registered. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload as a dictionary. |
+| __sensor_management_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable sensor management. Allowed values: `true` or `false` |
+| __template__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Template to be rendered. Allowed values: `aws-bash` or `aws-terraform` |
+| __use_existing_cloudtrail__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Use the existing cloudtrail log. Allowed values: `true` or `false` |
 
 #### Usage
 
@@ -444,10 +452,20 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
+org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
 
-response = falcon.get_aws_account_scripts(ids=id_list)
-
+response = falcon.get_aws_account_scripts(accounts=account_list,
+                                          aws_profile="string",
+                                          behavior_assessment_enabled="string",
+                                          custom_role_name="string",
+                                          ids=id_list,
+                                          organization_id=org_id_list,
+                                          sensor_management_enabled="string",
+                                          template="string",
+                                          use_existing_cloudtrail="string"
+                                          )
 print(response)
 ```
 
@@ -460,9 +478,20 @@ falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
+org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
 
-response = falcon.GetD4CAWSAccountScriptsAttachment(ids=id_list)
+response = falcon.GetD4CAWSAccountScriptsAttachment(accounts=account_list,
+                                                    aws_profile="string",
+                                                    behavior_assessment_enabled="string",
+                                                    custom_role_name="string",
+                                                    ids=id_list,
+                                                    organization_id=org_id_list,
+                                                    sensor_management_enabled="string",
+                                                    template="string",
+                                                    use_existing_cloudtrail="string"
+                                                    )
 
 print(response)
 ```
@@ -476,10 +505,21 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
+id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
+org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
 
-response = falcon.command("GetD4CAWSAccountScriptsAttachment", ids=id_list)
-
+response = falcon.command("GetD4CAWSAccountScriptsAttachment",
+                          accounts=account_list,
+                          aws_profile="string",
+                          behavior_assessment_enabled="string",
+                          custom_role_name="string",
+                          ids=id_list,
+                          organization_id=org_id_list,
+                          sensor_management_enabled="string",
+                          template="string",
+                          use_existing_cloudtrail="string"
+                          )
 print(response)
 ```
 

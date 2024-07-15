@@ -14,6 +14,12 @@
 | <table><tr><td colspan='2'>__[ReadUnidentifiedContainersCount](#readunidentifiedcontainerscount)__</td></tr><tr><td>PEP8</td><td>[read_count](#readunidentifiedcontainerscount)</td></tr></table> | Returns the total count of Unidentified Containers over a time period |
 | <table><tr><td colspan='2'>__[SearchAndReadUnidentifiedContainers](#searchandreadunidentifiedcontainers)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadunidentifiedcontainers)</td></tr></table> | Search Unidentified Containers by the provided search criteria |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### ReadUnidentifiedContainersByDateRangeCount
 Returns the count of Unidentified Containers over the last 7 days

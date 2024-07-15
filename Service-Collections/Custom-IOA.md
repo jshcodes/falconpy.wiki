@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/custom_ioa)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/custom_ioa) posted to the repository.
@@ -25,6 +25,7 @@
 | <table><tr><td colspan='2'>__[create_rule](#create_rule)__</td></tr><tr><td>PEP 8</td><td>[create_rule](#create_rule)</td></tr></table> | Create a rule within a rule group. Returns the rule. |
 | <table><tr><td colspan='2'>__[delete_rules](#delete_rules)__</td></tr><tr><td>PEP 8</td><td>[delete_rules](#delete_rules)</td></tr></table> | Delete rules from a rule group by ID. |
 | <table><tr><td colspan='2'>__[update_rules](#update_rules)__</td></tr><tr><td>PEP 8</td><td>[update_rules](#update_rules)</td></tr></table> | Update rules within a rule group. Return the updated rules. |
+| <table><tr><td colspan='2'>__[update_rules_v2](#update_rules_v2)__</td></tr><tr><td>PEP 8</td><td>[update_rules_v2](#update_rules_v2)</td></tr></table> | Update name, description, enabled or field_values for individual rules within a rule group. The v1 flavor of this call requires the caller to specify the complete state for all the rules in the rule group, instead the v2 flavor will accept the subset of rules in the rule group and apply the attribute updates to the subset of rules in the rule group. Returns the updated rules. |
 | <table><tr><td colspan='2'>__[validate](#validate)__</td></tr><tr><td>PEP 8</td><td>[validate](#validate)</td></tr></table> | Validates field values and checks for matches if a test string is provided. |
 | <table><tr><td colspan='2'>__[query_patterns](#query_patterns)__</td></tr><tr><td>PEP 8</td><td>[query_patterns](#query_patterns)</td></tr></table> | Get all pattern severity IDs. |
 | <table><tr><td colspan='2'>__[query_platformsMixin0](#query_platformsmixin0)__</td></tr><tr><td>PEP 8</td><td>[query_platforms](#query_platformsmixin0)</td></tr></table> | Get all platform IDs. |
@@ -1121,6 +1122,165 @@ BODY = {
 response = falcon.command("update_rules", body=BODY)
 print(response)
 
+```
+
+### update_rules_v2
+Update name, description, enabled or field_values for individual rules within a rule group. The v1 flavor of this call requires the caller to specify the complete state for all the rules in the rule group, instead the v2 flavor will accept the subset of rules in the rule group and apply the attribute updates to the subset of rules in the rule group. Returns the updated rules.
+
+#### PEP8 method name
+*update_rules_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/ioarules/entities/rules/v2` |
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Comment to associate with this rule. |
+| __rule_updates__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Dictionary representing the rule updates to perfrom. |
+| __rulegroup_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the Rule group to associate this rule to. |
+| __rulegroup_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Rule group version. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CustomIOA
+
+# Do not hardcode API credentials!
+falcon = CustomIOA(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+rule_update = {
+    "description": "string",
+    "disposition_id": integer,
+    "enabled": boolean,
+    "field_values": [
+        {
+            "final_value": "string",
+            "label": "string",
+            "name": "string",
+            "type": "string",
+            "value": "string",
+            "values": [
+                {
+                    "label": "string",
+                    "value": "string"
+                }
+            ]
+        }
+    ],
+    "instance_id": "string",
+    "name": "string",
+    "pattern_severity": "string",
+    "rulegroup_version": integer
+}
+
+response = falcon.update_rules(comment="string",
+                               rule_updates=rule_update,
+                               rulegroup_id="string",
+                               rulegroup_version=integer
+                               )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CustomIOA
+
+# Do not hardcode API credentials!
+falcon = CustomIOA(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+rule_update = {
+    "description": "string",
+    "disposition_id": integer,
+    "enabled": boolean,
+    "field_values": [
+        {
+            "final_value": "string",
+            "label": "string",
+            "name": "string",
+            "type": "string",
+            "value": "string",
+            "values": [
+                {
+                    "label": "string",
+                    "value": "string"
+                }
+            ]
+        }
+    ],
+    "instance_id": "string",
+    "name": "string",
+    "pattern_severity": "string",
+    "rulegroup_version": integer
+}
+
+response = falcon.update_rules(comment="string",
+                               rule_updates=rule_update,
+                               rulegroup_id="string",
+                               rulegroup_version=integer
+                               )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "comment": "string",
+    "rule_updates": [
+        {
+            "description": "string",
+            "disposition_id": integer,
+            "enabled": boolean,
+            "field_values": [
+                {
+                    "final_value": "string",
+                    "label": "string",
+                    "name": "string",
+                    "type": "string",
+                    "value": "string",
+                    "values": [
+                        {
+                            "label": "string",
+                            "value": "string"
+                        }
+                    ]
+                }
+            ],
+            "instance_id": "string",
+            "name": "string",
+            "pattern_severity": "string",
+            "rulegroup_version": integer
+        }
+    ],
+    "rulegroup_id": "string",
+    "rulegroup_version": integer
+}
+
+response = falcon.command("update_rules", body=BODY)
+
+print(response)
 ```
 
 ### validate

@@ -12,6 +12,12 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[getEvaluationLogicMixin0](#getevaluationlogicmixin0)__</td></tr><tr><td>PEP8</td><td>[get_evaluation_logic](#getevaluationlogicmixin0)</td></tr></table> | Get details on evaluation logic items by providing one or more finding IDs. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### getEvaluationLogicMixin0
 Get details on evaluation logic items by providing one or more finding IDs.

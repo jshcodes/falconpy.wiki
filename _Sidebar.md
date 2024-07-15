@@ -19,6 +19,7 @@
     + [Operations by Collection](Operations-by-Collection)
 * __Service Collections__
     + [Alerts](Alerts)
+    + [API Integrations](API-Integrations)
     + [Cloud Connect AWS](Cloud-Connect-AWS) <small>_(deprecated)_</small>
     + [Cloud Snapshots](Cloud-Snapshots)
     + [Configuration Assessment](Configuration-Assessment)
@@ -37,6 +38,7 @@
     + [Discover](Discover)
     + [Drift Indicators](Drift-Indicators)
     + [Event Streams](Event-Streams)
+    + [Exposure Management](Exposure-Management)
     + [Falcon Complete Dashboard](Falcon-Complete-Dashboard)
     + [Falcon Container](Falcon-Container)
     + [Falcon Intelligence Sandbox](FalconX-Sandbox)
@@ -81,6 +83,7 @@
     + [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic)
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [Tailored Intelligence](Tailored-Intelligence)
+    + [ThreatGraph](ThreatGraph)
     + [Unidentified Containers](Unidentified-Containers)
     + [User Management](User-Management)
     + [Workflows](Workflows)

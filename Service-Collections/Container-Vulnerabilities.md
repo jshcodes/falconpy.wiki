@@ -21,6 +21,12 @@
 | <table><tr><td colspan='2'>__[ReadCombinedVulnerabilitiesInfo](#readcombinedvulnerabilitiesinfo)__</td></tr><tr><td>PEP8</td><td>[read_combined_vulnerabilities_info](#readcombinedvulnerabilitiesinfo)</td></tr></table> | Retrieve vulnerability and package related info for this customer |
 | <table><tr><td colspan='2'>__[ReadCombinedVulnerabilities](#readcombinedvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_combined_vulnerabilities](#readcombinedvulnerabilities)</td></tr></table> | Retrieve vulnerability and aggregate data filtered by the provided FQL |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### ReadVulnerabilityCountByActivelyExploited
 Aggregate count of vulnerabilities grouped by actively exploited

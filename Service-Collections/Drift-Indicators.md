@@ -15,6 +15,12 @@
 | <table><tr><td colspan='2'>__[SearchAndReadDriftIndicatorEntities](#searchandreaddriftindicatorentities)__</td></tr><tr><td>PEP8</td><td>[search_and_read_drift_indicators](#searchandreaddriftindicatorentities)</td></tr></table> | Retrieve Drift Indicators by the provided search criteria |
 | <table><tr><td colspan='2'>__[SearchDriftIndicators](#searchdriftindicators)__</td></tr><tr><td>PEP8</td><td>[search_drift_indicators](#searchdriftindicators)</td></tr></table> | Retrieve all drift indicators that match the given query |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
 
 ### GetDriftIndicatorsValuesByDate
 Returns the count of Drift Indicators by the date. by default it's for 7 days.
