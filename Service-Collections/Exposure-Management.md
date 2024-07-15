@@ -524,8 +524,8 @@ Get a list of external asset IDs that match the provided filter conditions. Use 
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload as a dictionary. Not required when using other keywords. |
 
 ##### Available filters (Exact Match)
-| | | | |
-| :-- | :-- | :-- | :-- |
+| | |
+| :-- | :-- |
 | `asset_id` | `asset_type` |
 | `confidence` | `connectivity_status` |
 | `criticality` | `criticality_description` |
@@ -571,8 +571,8 @@ Get a list of external asset IDs that match the provided filter conditions. Use 
 | `triage.updated_by` | `triage.updated_timestamp` |
 
 ##### Available filter fields that support wildcard (*)
-| | | | |
-| :-- | :-- | :-- | :-- |
+| | |
+| :-- | :-- |
 | `asset_id` | `asset_type` | 
 | `confidence` | `connectivity_status` |
 | `criticality` | `criticality_username` |
@@ -614,8 +614,8 @@ Get a list of external asset IDs that match the provided filter conditions. Use 
 | `triage.status` | `triage.updated_by` |
 
 ###### Available filter fields that support lists ([v1, v2])
-| | | | |
-| :-- | :-- | :-- | :-- |
+| | |
+| :-- | :-- |
 | `asset_id` | `asset_type` |
 | `confidence` | `connectivity_status` |
 | `criticality` | `criticality_username` |
@@ -655,8 +655,8 @@ Get a list of external asset IDs that match the provided filter conditions. Use 
 | `triage.updated_by` | &nbsp; |
 
 ###### Available filter fields that support range comparisons (>, <, >=, <=)
-| | | | |
-| :-- | :-- | :-- | :-- |
+| | |
+| :-- | :-- |
 | `criticality_timestamp` | `dns_domain.resolved_ips` |
 | `dns_domain.services.first_seen` | `dns_domain.services.last_seen` |
 | `dns_domain.services.port` | `dns_domain.services.status_code` |
