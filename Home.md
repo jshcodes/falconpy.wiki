@@ -32,6 +32,7 @@ There are currently 66 Service Classes defined that provide an interface to indi
 | Service Collection | Service Class Name | Functional API Scope |
 | :---- | :--- | :--- |
 | Alerts | [Alerts](Alerts) | CrowdStrike Falcon Alerts |
+| API Integrations | [APIIntegrations](API-Integrations) | CrowdStrike Falcon API Integrations |
 | Cloud Connect AWS <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-Aws) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | Cloud Snapshots | [Cloud Snapshots](Cloud-Snapshots) | CrowdStrike Falcon Horizon Cloud Snapshots |
 | Configuration Assessment | [ConfigurationAssessment](Configuration-Assessment) | CrowdStrike Falcon Configuration Assessment |
@@ -50,6 +51,7 @@ There are currently 66 Service Classes defined that provide an interface to indi
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
 | Drift Indicators | [DriftIndicators](Drift-Indicators) | CrowdStrike Falcon Drift Indicators |
 | Event Streams | [EventStreams](Event-Streams) | CrowdStrike Falcon Event Streams |
+| Exposure Management | [ExposureManagement](Exposure-Management) | CrowdStrike Falcon Exposure Management |
 | Falcon Complete Dashboard | [FalconCompleteDashboard](Falcon-Complete-Dashboard) | CrowdStrike Falcon Complete Dashboard |
 | Falcon Container | [FalconContainer](Falcon-Container) | CrowdStrike Falcon Container |
 | Falcon Intelligence Sandbox | [FalconXSandbox](Falconx-Sandbox) | CrowdStrike Falcon Intelligence Sandbox |
@@ -94,6 +96,7 @@ There are currently 66 Service Classes defined that provide an interface to indi
 | Spotlight Evaluation Logic | [SpotlightEvaluationLogic](Spotlight-Evaluation-Logic) | CrowdStrike Falcon Spotlight Evaluation Logic |
 | Spotlight Vulnerabilities | [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Falcon Spotlight |
 | Tailored Intelligence | [TailoredIntelligence](Tailored-Intelligence) | CrowdStrike Falcon Tailored Intelligence |
+| ThreatGraph | [ThreatGraph](ThreatGraph) | CrowdStrike Falcon ThreatGraph |
 | Unidentified Containers | [UnidentifiedContainers](Unidentified-Containers) | CrowdStrike Falcon Unidentified Containers |
 | User Management | [UserManagement](User-Management) | CrowdStrike Falcon User and Roles |
 | Workflows | [Workflows](Workflows) | CrowdStrike Falcon Workflows |
