@@ -236,7 +236,7 @@ falcon = PreventionPolicy(client_id=CLIENT_ID,
                           )
 
 response = falcon.perform_policies_action(action_name="string",
-                                          group_id="HOST_GROUP_ID",
+                                          rule_group_id="HOST_GROUP_ID",
                                           ids="ID_TO_UPDATE"
                                           )
 print(response)
@@ -253,7 +253,7 @@ falcon = PreventionPolicy(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
 
-# Can also be provided as the keyword `group_id`
+# Can also be provided as the keyword `rule_group_id`
 act_params = [{
     "name": "rule_group_id",
     "value": "HOST_GROUP_ID"
@@ -283,7 +283,7 @@ PARAMS = {
 }
 
 act_params = [{
-    "name": "group_id",
+    "name": "rule_group_id",
     "value": "HOST_GROUP_ID"
 }]
 
