@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.5-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -284,6 +284,7 @@ Update the sensor visibility exclusions
 | __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | String comment describing why the exclusions was created. |
 | __groups__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _list of strings_ | Group ID(s) impacted by the exclusion. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | The ID of the exclusion to update. |
+| __is_descendent_process__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _boolean_ | Flag indicating if this is a descendent process. |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Value to match for the exclusion. |
 
 #### Usage
@@ -303,7 +304,8 @@ group_list = ['ID1', 'ID2', 'ID3']
 response = falcon.update_exclusions(comment="string",
                                     groups=group_list,
                                     value="string",
-                                    id="string"
+                                    id="string",
+                                    is_descendent_process=boolean
                                     )
 print(response)
 ```
@@ -323,7 +325,8 @@ group_list = ['ID1', 'ID2', 'ID3']
 response = falcon.updateSensorVisibilityExclusionsV1(comment="string",
                                                      groups=group_list,
                                                      value="string",
-                                                     id="string"
+                                                     id="string",
+                                                     is_descendent_process=boolean
                                                      )
 print(response)
 ```
@@ -344,6 +347,7 @@ BODY = {
     "comment": "string",
     "groups": group_list,
     "id": "string",
+    "is_descendent_process": boolean
     "value": "string"
 }
 
