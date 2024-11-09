@@ -203,6 +203,8 @@ response = falcon.command("HostMigrationAggregatesV1", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### MigrationAggregatesV1
 Get migration aggregates as specified via json in request body.
 
@@ -384,6 +386,8 @@ response = falcon.command("MigrationAggregatesV1", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### HostMigrationsActionsV1
 Perform an action on host migrations.
 
@@ -495,6 +499,9 @@ response = falcon.command("HostMigrationsActionsV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### GetHostMigrationsV1
 Get host migration details.
 
@@ -565,6 +572,9 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("GetHostMigrationsV1", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### GetMigrationDestinationsV1
 Get destinations for a migration.
@@ -642,6 +652,9 @@ body_payload = {
 response = falcon.command("GetMigrationDestinationsV1", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### MigrationsActionsV1
 Perform an action on a migration job.
@@ -742,6 +755,9 @@ body_payload = {
 response = falcon.command("MigrationsActionsV1", action_name="string", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### GetMigrationsV1
 Get migration job details.
@@ -905,6 +921,9 @@ response = falcon.command("CreateMigrationV1", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### GetHostMigrationIDsV1
 Query host migration IDs.
 
@@ -991,6 +1010,9 @@ response = falcon.command("GetHostMigrationIDsV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### GetMigrationIDsV1
 Query migration jobs.
 
@@ -1071,4 +1093,7 @@ response = falcon.command("GetMigrationIDsV1",
                           )
 print(response)
 ```
+
+
+> Back to [Table of Contents](#table-of-contents)
 
