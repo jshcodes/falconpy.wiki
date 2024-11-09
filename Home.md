@@ -62,6 +62,7 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | Flight Control | [FlightControl](FlightControl) | CrowdStrike Falcon Flight Control |
 | Foundry LogScale | [FoundryLogScale](Foundry-LogScale) | CrowdStrike Falcon Foundry LogScale |
 | Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
+| Host Migration| [HostMigration](Host-Migration) | CrowdStrike Falcon Host Migration |
 | Hosts | [Hosts](Hosts) | CrowdStrike Falcon Hosts |
 | Identity Protection | [IdentityProtection](Identity-Protection) | CrowdStrike Falcon Identity Protection |
 | Image Assessment Policies | [ImageAssessmentPolicies](Image-Assessment-Policies) | CrowdStrike Image Assessment Policies |

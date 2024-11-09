@@ -48,6 +48,7 @@
     + [Firewall Policies](Firewall-Policies)
     + [Foundry LogScale](Foundry-LogScale)
     + [Host Group](Host-Group)
+    + [Host Migration](Host-Migration)
     + [Hosts](Hosts)
     + [Identity Protection](Identity-Protection)
     + [Image Assessment Policies](Image-Assessment-Policies)
