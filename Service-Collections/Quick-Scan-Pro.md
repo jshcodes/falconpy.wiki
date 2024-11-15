@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -101,6 +101,8 @@ with open(scan_file, "rb") as upload_file:
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteFile
 Deletes file by its SHA256 identifier.
 
@@ -174,6 +176,9 @@ response = falcon.command("DeleteFile", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### GetScanResult
 Gets the result of an QuickScan Pro scan.
 
@@ -246,6 +251,9 @@ response = falcon.command("GetScanResult", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### LaunchScan
 Starts scanning a file uploaded through '/quickscanpro/entities/files/v1'.
@@ -321,6 +329,9 @@ response = falcon.command("LaunchScan", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### DeleteScanResult
 Deletes the result of an QuickScan Pro scan.
 
@@ -393,6 +404,9 @@ response = falcon.command("DeleteScanResult", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### QueryScanResults
 Gets QuickScan Pro scan jobs for a given FQL filter.
@@ -473,4 +487,6 @@ response = falcon.command("QueryScanResults",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
