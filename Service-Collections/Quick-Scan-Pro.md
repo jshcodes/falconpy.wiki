@@ -22,7 +22,7 @@
 Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days.
 
 #### PEP8 method name
-*UploadFileMixin0Mixin93*
+*upload_file*
 
 #### Endpoint
 | Method | Route |
@@ -56,7 +56,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as upload_file:
-    response = falcon.UploadFileMixin0Mixin93(file=file_upload.read(), scan=boolean)
+    response = falcon.upload_file(file=file_upload.read(), scan=boolean)
 
 print(response)
 ```
