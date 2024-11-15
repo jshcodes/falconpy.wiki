@@ -68,7 +68,7 @@ Get host migration aggregates as specified via json in request body.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -251,7 +251,7 @@ Get migration aggregates as specified via json in request body.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -422,7 +422,7 @@ Perform an action on host migrations.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -531,7 +531,7 @@ Get host migration details.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -606,7 +606,7 @@ Get destinations for a migration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -689,7 +689,7 @@ Perform an action on a migration job.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -788,7 +788,7 @@ Get migration job details.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -865,7 +865,7 @@ Create a device migration job.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -958,7 +958,7 @@ Query host migration IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
@@ -1045,7 +1045,7 @@ Query migration jobs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.host_migration import HostMigration
+from falconpy import HostMigration
 
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
