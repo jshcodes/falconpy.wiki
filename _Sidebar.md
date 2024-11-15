@@ -70,6 +70,7 @@
     + [Prevention Policy](Prevention-Policy)
     + [Quarantine](Quarantine)
     + [Quick Scan](Quick-Scan)
+    + [Quick Scan Pro](Quick-Scan-Pro)
     + [Real Time Response](Real-Time-Response)
     + [Real Time Response Admin](Real-Time-Response-Admin)
     + [Real Time Response Audit](Real-Time-Response-Audit)
