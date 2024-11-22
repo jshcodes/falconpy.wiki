@@ -30,7 +30,7 @@
 | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
 | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
-<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions-->
+<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments-->
 
 ## Alerts
 | Operation ID | Description |
@@ -93,6 +93,23 @@
 | <a href='Cloud-Snapshots#readdeploymentsentities' title='ReadDeploymentsEntities'>ReadDeploymentsEntities</a> | Retrieve snapshot jobs identified by the provided IDs. |
 | <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | Register an account for snapshot scanning. |
 | <a href='Cloud-Snapshots#getscanreport' title='GetScanReport'>GetScanReport</a> | Retrieve the scan report for an instance. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Compliance Assessments
+| Operation ID | Description |
+| :-- | :-- |
+| <a href='Compliance-Assessments#extaggregateclusterassessments' title='extAggregateClusterAssessments'>extAggregateClusterAssessments</a> | Get the assessments for each cluster. |
+| <a href='Compliance-Assessments#extaggregateimageassessments' title='extAggregateImageAssessments'>extAggregateImageAssessments</a> | Get the assessments for each image. |
+| <a href='Compliance-Assessments#extaggregaterulesassessments' title='extAggregateRulesAssessments'>extAggregateRulesAssessments</a> | Get the assessments for each rule. |
+| <a href='Compliance-Assessments#extaggregatefailedcontainersbyrulespath' title='extAggregateFailedContainersByRulesPath'>extAggregateFailedContainersByRulesPath</a> | Get the containers grouped into rules on which they failed. |
+| <a href='Compliance-Assessments#extaggregatefailedcontainerscountbyseverity' title='extAggregateFailedContainersCountBySeverity'>extAggregateFailedContainersCountBySeverity</a> | Get the failed containers count grouped into severity levels. |
+| <a href='Compliance-Assessments#extaggregatefailedimagesbyrulespath' title='extAggregateFailedImagesByRulesPath'>extAggregateFailedImagesByRulesPath</a> | Get the images grouped into rules on which they failed. |
+| <a href='Compliance-Assessments#extaggregatefailedimagescountbyseverity' title='extAggregateFailedImagesCountBySeverity'>extAggregateFailedImagesCountBySeverity</a> | Get the failed images count grouped into severity levels. |
+| <a href='Compliance-Assessments#extaggregatefailedrulesbyclusters' title='extAggregateFailedRulesByClusters'>extAggregateFailedRulesByClusters</a> | Get the failed rules for each cluster grouped into severity levels. |
+| <a href='Compliance-Assessments#extaggregatefailedrulesbyimages' title='extAggregateFailedRulesByImages'>extAggregateFailedRulesByImages</a> | Get images with failed rules, rule count grouped by severity for each image. |
+| <a href='Compliance-Assessments#extaggregatefailedrulescountbyseverity' title='extAggregateFailedRulesCountBySeverity'>extAggregateFailedRulesCountBySeverity</a> | Get the failed rules count grouped into severity levels. |
+| <a href='Compliance-Assessments#extaggregaterulesbystatus' title='extAggregateRulesByStatus'>extAggregateRulesByStatus</a> | Get the rules grouped by their statuses. |
 
 > Back to [Table of Contents](#table-of-contents)
 
