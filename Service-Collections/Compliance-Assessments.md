@@ -99,6 +99,9 @@ response = falcon.command("extAggregateClusterAssessments", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateImageAssessments
 Get the assessments for each image.
 
@@ -193,6 +196,9 @@ response = falcon.command("extAggregateImageAssessments",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateRulesAssessments
 Get the assessments for each rule.
 
@@ -279,6 +285,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("extAggregateRulesAssessments", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### extAggregateFailedContainersByRulesPath
 Get the containers grouped into rules on which they failed.
@@ -369,6 +378,9 @@ response = falcon.command("extAggregateFailedContainersByRulesPath", filter="str
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateFailedContainersCountBySeverity
 Get the failed containers count grouped into severity levels.
 
@@ -456,6 +468,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("extAggregateFailedContainersCountBySeverity", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### extAggregateFailedImagesByRulesPath
 Get the images grouped into rules on which they failed.
@@ -545,6 +560,9 @@ response = falcon.command("extAggregateFailedImagesByRulesPath", filter="string"
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateFailedImagesCountBySeverity
 Get the failed images count grouped into severity levels.
 
@@ -632,6 +650,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("extAggregateFailedImagesCountBySeverity", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### extAggregateFailedRulesByClusters
 Get the failed rules for each cluster grouped into severity levels.
@@ -721,6 +742,9 @@ response = falcon.command("extAggregateFailedRulesByClusters", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateFailedRulesByImages
 Get images with failed rules, rule count grouped by severity for each image.
 
@@ -807,6 +831,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("extAggregateFailedRulesByImages", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ### extAggregateFailedRulesCountBySeverity
 Get the failed rules count grouped into severity levels.
@@ -895,6 +922,9 @@ response = falcon.command("extAggregateFailedRulesCountBySeverity", filter="stri
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
+
 ### extAggregateRulesByStatus
 Get the rules grouped by their statuses.
 
@@ -981,4 +1011,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("extAggregateRulesByStatus", filter="string")
 print(response)
 ```
+
+
+> Back to [Table of Contents](#table-of-contents)
 
