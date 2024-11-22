@@ -11,7 +11,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[extAggregateClusterAssessments](#extaggregateclusterassessments)__</td></tr><tr><td>PEP8</td><td>[aggregate_cluster_assessments](#extaggregateclusterassessments)</td></tr></table> | Get the assessments for each cluster. |
-| <table><tr><td colspan='2'>__[extAggregateImageAssessments](#extaggregateimageassessments)__</td></tr><tr><td>PEP8</td><td>[Keepitemptyforthedefaultnumberof10000.String.](#extaggregateimageassessments)</td></tr></table> | Get the assessments for each image. |
+| <table><tr><td colspan='2'>__[extAggregateImageAssessments](#extaggregateimageassessments)__</td></tr><tr><td>PEP8</td><td>[aggregate_image_assessments](#extaggregateimageassessments)</td></tr></table> | Get the assessments for each image. |
 | <table><tr><td colspan='2'>__[extAggregateRulesAssessments](#extaggregaterulesassessments)__</td></tr><tr><td>PEP8</td><td>[aggregate_rules_assessments](#extaggregaterulesassessments)</td></tr></table> | Get the assessments for each rule. |
 | <table><tr><td colspan='2'>__[extAggregateFailedContainersByRulesPath](#extaggregatefailedcontainersbyrulespath)__</td></tr><tr><td>PEP8</td><td>[aggregate_failed_containers_by_rules](#extaggregatefailedcontainersbyrulespath)</td></tr></table> | Get the containers grouped into rules on which they failed. |
 | <table><tr><td colspan='2'>__[extAggregateFailedContainersCountBySeverity](#extaggregatefailedcontainerscountbyseverity)__</td></tr><tr><td>PEP8</td><td>[aggregate_failed_containers_count_by_severity](#extaggregatefailedcontainerscountbyseverity)</td></tr></table> | Get the failed containers count grouped into severity levels. |
