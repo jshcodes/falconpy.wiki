@@ -146,7 +146,7 @@ Get the assessments for each image.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -237,7 +237,7 @@ Get the assessments for each rule.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -325,7 +325,7 @@ Get the containers grouped into rules on which they failed.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -414,7 +414,7 @@ Get the failed containers count grouped into severity levels.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -502,7 +502,7 @@ Get the images grouped into rules on which they failed.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -590,7 +590,7 @@ Get the failed images count grouped into severity levels.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -677,7 +677,7 @@ Get the failed rules for each cluster grouped into severity levels.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -765,7 +765,7 @@ Get images with failed rules, rule count grouped by severity for each image.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -852,7 +852,7 @@ Get the failed rules count grouped into severity levels.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -939,7 +939,7 @@ Get the rules grouped by their statuses.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity (available values: `4`, `3`, `2`, `1`) | (4: _critical_, 3: _high_, 2: _medium_, 1: _low_) |
+| severity | (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
