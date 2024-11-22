@@ -33,6 +33,7 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | :---- | :--- | :--- |
 | Alerts | [Alerts](Alerts) | CrowdStrike Falcon Alerts |
 | API Integrations | [APIIntegrations](API-Integrations) | CrowdStrike Falcon API Integrations |
+| Certificate Based Exclusions | [CertificateBasedExclusions](Certificate-Based-Exclusions) | CrowdStrike Falcon Certificate Based Exclusions |
 | Cloud Connect AWS <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-Aws) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | Cloud Snapshots | [Cloud Snapshots](Cloud-Snapshots) | CrowdStrike Falcon Horizon Cloud Snapshots |
 | Compliance Assessments | [ComplianceAssessments](Compliance-Assessments) | CrowdStrike Falcon Compliance Assessments |
