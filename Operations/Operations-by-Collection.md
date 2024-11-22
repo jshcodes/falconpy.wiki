@@ -30,7 +30,7 @@
 | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
 | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
-<!-- To be added to TOC: Host Migration -->
+<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions-->
 
 ## Alerts
 | Operation ID | Description |
@@ -54,6 +54,17 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Certificate Based Exclusions
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_get_v1' title='cb_exclusions_get_v1'>cb_exclusions_get_v1</a>) | Find all exclusion IDs matching the query with filter |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_create_v1' title='cb_exclusions_create_v1'>cb_exclusions_create_v1</a> | Create new Certificate Based Exclusions. |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_delete_v1' title='cb_exclusions_delete_v1'>cb_exclusions_delete_v1</a> | Delete the exclusions by id |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_update_v1' title='cb_exclusions_update_v1'>cb_exclusions_update_v1</a> | Updates existing Certificate Based Exclusions |
+| <a href='Certificate-Based-Exclusions#certificates_get_v1' title='certificates_get_v1'>certificates_get_v1</a> | Retrieves certificate signing information for a file |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_query_v1' title='cb_exclusions_query_v1'>cb_exclusions_query_v1</a> | Search for cert-based exclusions. |
+
+> Back to [Table of Contents](#table-of-contents)
 
 ## Cloud Connect AWS
 > ![Deprecated](https://img.shields.io/badge/-deprecated-red)
@@ -950,6 +961,18 @@
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#scansamples' title='ScanSamples'>ScanSamples</a> | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Quick Scan Pro
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Quick-Scan-Pro#uploadfilemixin0mixin93' title='UploadFileMixin0Mixin93'>UploadFileMixin0Mixin93</a> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <a href='Quick-Scan-Pro#deletefile' title='DeleteFile'>DeleteFile</a> | Deletes file by its sha256 identifier. |
+| <a href='Quick-Scan-Pro#getscanresult' title='GetScanResult'>GetScanResult</a> | Gets the result of an QuickScan Pro scan. |
+| <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | Starts scanning a file uploaded through [UploadFileMixin0Mixin93](Quick-Scan-Pro#uploadfilemixin0mixin93). |
+| <a href='Quick-Scan-Pro#deletescanresult' title='DeleteScanResult'>DeleteScanResult</a> | Deletes the result of an QuickScan Pro scan. |
+| <a href='Quick-Scan-Pro#queryscanresults' title='QueryScanResults'>QueryScanResults</a> | Gets QuickScan Pro scan jobs for a given FQL filter. |
 
 > Back to [Table of Contents](#table-of-contents)
 

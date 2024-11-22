@@ -20,6 +20,7 @@
 * __Service Collections__
     + [Alerts](Alerts)
     + [API Integrations](API-Integrations)
+    + [Certificate Based Exclusions](Certificate-Based-Exclusions)
     + [Cloud Connect AWS](Cloud-Connect-AWS) <small>_(deprecated)_</small>
     + [Cloud Snapshots](Cloud-Snapshots)
     + [Configuration Assessment](Configuration-Assessment)
