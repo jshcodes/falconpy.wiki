@@ -48,10 +48,12 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | Custom IOA | [CustomIOA](Custom-IOA) | CrowdStrike Falcon Custom Indicators of Attack |
 | Custom Storage | [CustomStorage](Custom-Storage) | CrowdStrike Falcon Custom Storage |
 | D4C Registration <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [D4CRegistration](D4C-Registration) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (Azure / GCP) |
+| DataScanner | [DataScanner](DataScanner) | CrowdStrike Falcon DataScanner |
 | Delivery Settings | [Delivery Settings](Delivery-Settings) | CrowdStrike Falcon Delivery Settings |
 | Detects | [Detects](Detects) | CrowdStrike Falcon Detections |
 | Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
+| Downloads | [Downloads](Downloads) | CrowdStrike Falcon Downloads |
 | Drift Indicators | [DriftIndicators](Drift-Indicators) | CrowdStrike Falcon Drift Indicators |
 | Event Streams | [EventStreams](Event-Streams) | CrowdStrike Falcon Event Streams |
 | Exposure Management | [ExposureManagement](Exposure-Management) | CrowdStrike Falcon Exposure Management |

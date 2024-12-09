@@ -35,10 +35,12 @@
     + [Custom IOAs](Custom-IOA)
     + [Custom Storage](Custom-Storage)
     + [D4C Registration](D4C-Registration) <small>_(deprecated)_</small>
+    + [DataScanner](DataScanner)
     + [Delivery Settings](Delivery-Settings)
     + [Detects](Detects)
     + [Device Control Policies](Device-Control-Policies)
     + [Discover](Discover)
+    + [Downloads](Downloads)
     + [Drift Indicators](Drift-Indicators)
     + [Event Streams](Event-Streams)
     + [Exposure Management](Exposure-Management)

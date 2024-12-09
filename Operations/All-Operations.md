@@ -198,6 +198,7 @@
 | <a href='Iocs#devicescount' title='DevicesCount'>DevicesCount</a> | [IOCs](IOCs) | Number of hosts in your customer account that have observed a given custom IOC |
 | <a href='Iocs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | [IOCs](IOCs) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <a href='D4C-Registration#discovercloudazuredownloadcertificate' title='DiscoverCloudAzureDownloadCertificate'>DiscoverCloudAzureDownloadCertificate</a> | [D4C Registration](D4C-Registration) | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
+| <a href='Downloads#downloadfile' title='DownloadFile'>DownloadFile</a> | [Downloads](Downloads) | Retrieve a pre-signed URL for the requested file. |
 | <a href='Sensor-Download#downloadsensorinstallerbyid' title='DownloadSensorInstallerById'>DownloadSensorInstallerById</a> | [Sensor Download](Sensor-Download) | Download sensor installer by SHA256 ID |
 | <a href='Sensor-Download#downloadsensorinstallerbyidv2' title='DownloadSensorInstallerByIdV2'>DownloadSensorInstallerByIdV2</a> | [Sensor Download](Sensor-Download) | Download sensor installer by SHA256 ID |
 | <a href='Hosts#entities_perform_action' title='entities_perform_action'>entities_perform_action</a> | [Hosts](Hosts) | Performs the specified action on the provided group IDs. |
@@ -205,6 +206,7 @@
 | <a href='ThreatGraph#entities_vertices_get' title='entities_vertices_get'>entities_vertices_get</a> | [ThreatGraph](ThreatGraph) | Retrieve metadata for a given vertex ID |
 | <a href='ThreatGraph#entities_vertices_getv2' title='entities_vertices_getv2'>entities_vertices_getv2</a> | [ThreatGraph](ThreatGraph) | Retrieve metadata for a given vertex ID |
 | <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | [User Management](User-Management) | Get info about a role |
+| <a href='Downloads#enumeratefile' title='EnumerateFile'>EnumerateFile</a> | [Downloads](Downloads) | Enumerate a list of files available for CID. |
 | <a href='API-Integrations#executecommand' title='ExecuteCommand'>ExecuteCommand</a> | [API Integrations](API-Integrations) | Execute a command. |
 | <a href='API-Integrations#executecommandproxy' title='ExecuteCommandProxy'>ExecuteCommandProxy</a> | [API Integrations](API-Integrations) | Execute a command and proxy the response directly. |
 | <a href='Compliance-Assessments#extaggregateclusterassessments' title='extAggregateClusterAssessments'>extAggregateClusterAssessments</a> | [Compliance Assessments](Compliance-Assessments) | Get the assessments for each cluster. |
@@ -230,9 +232,11 @@
 | <a href='Kubernetes-Protection#findcontainerscountaffectedbyzerodayvulnerabilities' title='FindContainersCountAffectedByZeroDayVulnerabilities'>FindContainersCountAffectedByZeroDayVulnerabilities</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve containers count affected by zero day vulnerabilities |
 | <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | [Discover](Discover) | Get details on accounts by providing one or more IDs. |
 | <a href='Discover#get_applications' title='get_applications'>get_applications</a> | [Discover](Discover) | Get details on applications by providing one or more IDs. |
+| <a href='DataScanner#get_data_scanner_tasks' title='get_data_scanner_tasks'>get_data_scanner_tasks</a> | [DataScanner](DataScanner) | Retrieve pending tasks. |
 | <a href='Firewall-Management#get_events' title='get_events'>get_events</a> | [Firewall Management](Firewall-Management) | Get events entities by ID and optionally version |
 | <a href='Firewall-Management#get_firewall_fields' title='get_firewall_fields'>get_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specifications by ID |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | [Discover](Discover) | Get details on assets by providing one or more IDs. |
+| <a href='DataScanner#get_image_registry_credentials' title='get_image_registry_credentials'>get_image_registry_credentials</a> | [DataScanner](DataScanner) | Retrieves image registry credentials. |
 | <a href='Discover-Iot#get_iot_hosts' title='get_iot_hosts'>get_iot_hosts</a> | [Discover](Discover) | Get details on IoT assets by providing one or more IDs. |
 | <a href='Discover#get_logins' title='get_logins'>get_logins</a> | [Discover](Discover) | Get details on logins by providing one or more IDs. |
 | <a href='ODS#get_malicious_files_by_ids' title='get_malicious_files_by_ids'>get_malicious_files_by_ids</a> | [ODS](Ods) | Get malicious files by ids. |
@@ -425,6 +429,7 @@
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | [Spotlight Vulnerabilities](Spotlight-Vulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
 | <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | [User Management](User-Management) | Deprecated : Please use POST /user-management/entities/user-role-actions/v1. Assign one or more roles to a user |
 | <a href='Kubernetes-Protection#groupcontainersbymanaged' title='GroupContainersByManaged'>GroupContainersByManaged</a> | [Kubernetes Protection](Kubernetes-Protection) | Group the containers by Managed |
+| <a href='DataScanner#handle' title='handle'>handle</a> | [DataScanner](DataScanner) | Produces the input message into the corresponding Kafka topic. |
 | <a href='Filevantage#highvolumequerychanges' title='highVolumeQueryChanges'>highVolumeQueryChanges</a> | [Filevantage](Filevantage) | Returns 1 or more change ids |
 | <a href='Host-Migration#hostmigrationsactionsv1' title='HostMigrationsActionsV1'>HostMigrationsActionsV1</a> | [Host Migration](Host-Migration) | Perform an action on host migrations. |
 | <a href='Host-Migration#hostmigrationaggregatesv1' title='HostMigrationAggregatesV1'>HostMigrationAggregatesV1</a> | [Host Migration](Host-Migration) | Get host migration aggregates as specified via json in request body. |
@@ -615,6 +620,7 @@
 | <a href='Kubernetes-Protection#readcontainercount' title='ReadContainerCount'>ReadContainerCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve container counts |
 | <a href='Kubernetes-Protection#readcontainercountbyregistry' title='ReadContainerCountByRegistry'>ReadContainerCountByRegistry</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve top container image registries |
 | <a href='Kubernetes-Protection#readcontainerimagedetectionscountbydate' title='ReadContainerImageDetectionsCountByDate'>ReadContainerImageDetectionsCountByDate</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve count of image assessment detections on running containers over a period of time |
+| <a href='Kubernetes-Protection#readcontainerenrichment' title='ReadContainerEnrichment'>ReadContainerEnrichment</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve container enrichment data |
 | <a href='Kubernetes-Protection#readcontainerimagesbymostused' title='ReadContainerImagesByMostUsed'>ReadContainerImagesByMostUsed</a> | [Kubernetes Protection](Kubernetes-Protection) | Bucket container by image-digest |
 | <a href='Kubernetes-Protection#readcontainerimagesbystate' title='ReadContainerImagesByState'>ReadContainerImagesByState</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve count of image states running on containers |
 | <a href='Kubernetes-Protection#readcontainersbydaterangecount' title='ReadContainersByDateRangeCount'>ReadContainersByDateRangeCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve containers by date range counts |
@@ -623,6 +629,7 @@
 | <a href='Kubernetes-Protection#readdeploymentcombined' title='ReadDeploymentCombined'>ReadDeploymentCombined</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve kubernetes deployments identified by the provided filter criteria |
 | <a href='Cloud-Snapshots#readdeploymentscombined' title='ReadDeploymentsCombined'>ReadDeploymentsCombined</a> | [Cloud Snapshots](Cloud-Snapshots) | Search for snapshot jobs identified by the provided filter. |
 | <a href='Kubernetes-Protection#readdeploymentcount' title='ReadDeploymentCount'>ReadDeploymentCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve deployment counts |
+| <a href='Kubernetes-Protection#readdeploymentenrichment' title='ReadDeploymentEnrichment'>ReadDeploymentEnrichment</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve deployment enrichment data |
 | <a href='Cloud-Snapshots#readdeploymentsentities' title='ReadDeploymentsEntities'>ReadDeploymentsEntities</a> | [Cloud Snapshots](Cloud-Snapshots) | Retrieve snapshot jobs identified by the provided IDs. |
 | <a href='Kubernetes-Protection#readdeploymentsbydaterangecount' title='ReadDeploymentsByDateRangeCount'>ReadDeploymentsByDateRangeCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve deployments by date range counts |
 | <a href='Container-Detections#readdetections' title='ReadDetections'>ReadDetections</a> | [Container Detections](Container-Detections) | Retrieve image assessment detection entities identified by the provided filter criteria |
@@ -636,6 +643,8 @@
 | <a href='Kubernetes-Protection#readkubernetesiombydaterange' title='ReadKubernetesIomByDateRange'>ReadKubernetesIomByDateRange</a> | [Kubernetes Protection](Kubernetes-Protection) | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
 | <a href='Kubernetes-Protection#readkubernetesiomcount' title='ReadKubernetesIomCount'>ReadKubernetesIomCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Returns the total count of Kubernetes IOMs over the past seven days |
 | <a href='Kubernetes-Protection#readkubernetesiomentities' title='ReadKubernetesIomEntities'>ReadKubernetesIomEntities</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve Kubernetes IOM entities identified by the provided IDs |
+| <a href='Kubernetes-Protection#readnamespacecount' title='ReadNamespaceCount'>ReadNamespaceCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve namespace counts |
+| <a href='Kubernetes-Protection#readnamespacesbydaterangecount' title='ReadNamespacesByDateRangeCount'>ReadNamespacesByDateRangeCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve namespaces by date range counts |
 | <a href='Kubernetes-Protection#readnodecombined' title='ReadNodeCombined'>ReadNodeCombined</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve kubernetes nodes identified by the provided filter criteria |
 | <a href='Kubernetes-Protection#readnodecount' title='ReadNodeCount'>ReadNodeCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve node counts |
 | <a href='Kubernetes-Protection#readnodeenrichment' title='ReadNodeEnrichment'>ReadNodeEnrichment</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve node enrichment data |
@@ -647,6 +656,7 @@
 | <a href='Container-Packages#readpackagescombined' title='ReadPackagesCombined'>ReadPackagesCombined</a> | [Container Packages](Container-Packages) | Retrieve packages identified by the provided filter criteria |
 | <a href='Container-Packages#readpackagescombinedexport' title='ReadPackagesCombinedExport'>ReadPackagesCombinedExport</a> | [Container Packages](Container-Packages) | Retrieve packages identified by the provided filter criteria for the purpose of export |
 | <a href='Container-Packages#readpackagescountbyzeroday' title='ReadPackagesCountByZeroDay'>ReadPackagesCountByZeroDay</a> | [Container Packages](Container-Packages) | Retrieve packages count affected by zero day vulnerabilities |
+| <a href='Kubernetes-Protection#readpodenrichment' title='ReadPodEnrichment'>ReadPodEnrichment</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve pod enrichment data |
 | <a href='Image-Assessment-Policies#readpolicies' title='ReadPolicies'>ReadPolicies</a> | [Image Assessment Policies](Image-Assessment-Policies) | Get all Image Assessment policies |
 | <a href='Image-Assessment-Policies#readpolicyexclusions' title='ReadPolicyExclusions'>ReadPolicyExclusions</a> | [Image Assessment Policies](Image-Assessment-Policies) | Retrieve Image Assessment Policy Exclusion entities |
 | <a href='Image-Assessment-Policies#readpolicygroups' title='ReadPolicyGroups'>ReadPolicyGroups</a> | [Image Assessment Policies](Image-Assessment-Policies) | Retrieve Image Assessment Policy Group entities |
@@ -749,6 +759,7 @@
 | <a href='Firewall-Management#update_network_locations_precedence' title='update_network_locations_precedence'>update_network_locations_precedence</a> | [Firewall Management](Firewall-Management) | Updates the network locations precedence according to the list of ids provided. |
 | <a href='Firewall-Management#update_policy_container' title='update_policy_container'>update_policy_container</a> | [Firewall Management](Firewall-Management) | Update an identified policy container, including local logging functionality. |
 | <a href='Firewall-Management#update_policy_container_v1' title='update_policy_container_v1'>update_policy_container_v1</a> | [Firewall Management](Firewall-Management) | Update an identified policy container. WARNING: This endpoint is deprecated in favor of v2, using this endpoint could disable your local logging setting. |
+| <a href='DataScanner#update_data_scanner_tasks' title='update_data_scanner_tasks'>update_data_scanner_tasks</a> | [DataScanner](DataScanner) | Reports back on task status. |
 | <a href='Firewall-Management#update_rule_group' title='update_rule_group'>update_rule_group</a> | [Firewall Management](Firewall-Management) | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <a href='Firewall-Management#update_rule_group_validation' title='update_rule_group_validation'>update_rule_group_validation</a> | [Firewall Management](Firewall-Management) | Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <a href='Custom-IOA#update_rule_groupmixin0' title='update_rule_groupMixin0'>update_rule_groupMixin0</a> | [Custom IOA](Custom-IOA) | Update a rule group. The following properties can be modified: name, description, enabled. |

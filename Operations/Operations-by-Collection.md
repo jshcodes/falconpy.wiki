@@ -30,7 +30,8 @@
 | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
 | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
-<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments, Sensor Usage, Delivery Settings-->
+<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments, Sensor Usage, Delivery Settings, Downloads
+     DataScanner, ASPM -->
 
 ## Alerts
 | Operation ID | Description |
@@ -317,6 +318,16 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Data Scanner
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='DataScanner#get_image_registry_credentials' title='get_image_registry_credentials'>get_image_registry_credentials</a> | Retrieves image registry credentials. |
+| <a href='DataScanner#get_data_scanner_tasks' title='get_data_scanner_tasks'>get_data_scanner_tasks</a> | Retrieve pending tasks. |
+| <a href='DataScanner#update_data_scanner_tasks' title='update_data_scanner_tasks'>update_data_scanner_tasks</a> | Reports back on task status. |
+| <a href='DataScanner#handle' title='handle'>handle</a> | Produces the input message into the corresponding Kafka topic. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Delivery Settings
 | Operation ID | Description |
 | :--- | :--- |
@@ -369,6 +380,14 @@
 | <a href='Discover#query_iot_hosts' title='query_iot_hosts'>query_iot_hosts</a> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_iot_hosts_v2' title='query_iot_hosts_v2'>query_iot_hosts_v2</a> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 | <a href='Discover#query_logins' title='query_logins'>query_logins</a> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Downloads
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Downloads#downloadfile' title='DownloadFile'>DownloadFile</a> | Retrieve a pre-signed URL for the requested file. |
+| <a href='Downloads#enumeratefile' title='EnumerateFile'>EnumerateFile</a> | Enumerate a list of files available for CID. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -801,6 +820,11 @@
 | <a href='Kubernetes-Protection#readdeploymentsbydaterangecount' title='ReadDeploymentsByDateRangeCount'>ReadDeploymentsByDateRangeCount</a> | Retrieve deployments by date range counts |
 | <a href='Kubernetes-Protection#readdeploymentcount' title='ReadDeploymentCount'>ReadDeploymentCount</a> | Retrieve deployment counts |
 | <a href='Kubernetes-Protection#readclusterenrichment' title='ReadClusterEnrichment'>ReadClusterEnrichment</a> | Retrieve cluster enrichment data |
+| <a href='Kubernetes-Protection#readcontainerenrichment' title='ReadContainerEnrichment'>ReadContainerEnrichment</a> | Retrieve container enrichment data |
+| <a href='Kubernetes-Protection#readdeploymentenrichment' title='ReadDeploymentEnrichment'>ReadDeploymentEnrichment</a> | Retrieve deployment enrichment data |
+| <a href='Kubernetes-Protection#readpodenrichment' title='ReadPodEnrichment'>ReadPodEnrichment</a> | Retrieve pod enrichment data |
+| <a href='Kubernetes-Protection#readnamespacesbydaterangecount' title='ReadNamespacesByDateRangeCount'>ReadNamespacesByDateRangeCount</a> | Retrieve namespaces by date range counts |
+| <a href='Kubernetes-Protection#readnamespacecount' title='ReadNamespaceCount'>ReadNamespaceCount</a> | Retrieve namespace counts |
 | <a href='Kubernetes-Protection#readnodeenrichment' title='ReadNodeEnrichment'>ReadNodeEnrichment</a> | Retrieve node enrichment data |
 | <a href='Kubernetes-Protection#readdistinctcontainerimagecount' title='ReadDistinctContainerImageCount'>ReadDistinctContainerImageCount</a> | Retrieve count of distinct images running on containers |
 | <a href='Kubernetes-Protection#readcontainerimagesbymostused' title='ReadContainerImagesByMostUsed'>ReadContainerImagesByMostUsed</a> | Bucket container by image-digest |
