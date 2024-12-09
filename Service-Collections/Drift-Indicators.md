@@ -13,6 +13,7 @@
 | <table><tr><td colspan='2'>__[GetDriftIndicatorsValuesByDate](#getdriftindicatorsvaluesbydate)__</td></tr><tr><td>PEP8</td><td>[get_drift_indicators_by_date](#getdriftindicatorsvaluesbydate)</td></tr></table> | Returns the count of Drift Indicators by the date. by default it's for 7 days. |
 | <table><tr><td colspan='2'>__[ReadDriftIndicatorsCount](#readdriftindicatorscount)__</td></tr><tr><td>PEP8</td><td>[read_drift_indicator_counts](#readdriftindicatorscount)</td></tr></table> | Returns the total count of Drift indicators over a time period |
 | <table><tr><td colspan='2'>__[SearchAndReadDriftIndicatorEntities](#searchandreaddriftindicatorentities)__</td></tr><tr><td>PEP8</td><td>[search_and_read_drift_indicators](#searchandreaddriftindicatorentities)</td></tr></table> | Retrieve Drift Indicators by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadDriftIndicatorEntities](#readdriftindicatorentities)__</td></tr><tr><td>PEP8</td><td>[read_drift_indicator_entities](#readdriftindicatorentities)</td></tr></table> | Retrieve Drift Indicator entities identified by the provided IDs |
 | <table><tr><td colspan='2'>__[SearchDriftIndicators](#searchdriftindicators)__</td></tr><tr><td>PEP8</td><td>[search_drift_indicators](#searchdriftindicators)</td></tr></table> | Retrieve all drift indicators that match the given query |
 
 #### Passing credentials
@@ -44,6 +45,7 @@ Returns the count of Drift Indicators by the date. by default it's for 7 days.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter drift indicators using a query in Falcon Query Language (FQL). Supported filters: cid,cloud_name,command_line,container_id,file_name,file_sha256,host_id,indicator_process_id,namespace,occurred_at,parent_process_id,pod_name,prevented,scheduler_name,severity,worker_node_name |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -115,6 +117,7 @@ Returns the total count of Drift indicators over a time period
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  cid,cloud_name,command_line,container_id,file_name,file_sha256,host_id,indicator_process_id,namespace,occurred_at,parent_process_id,pod_name,prevented,scheduler_name,severity,worker_node_name |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -186,6 +189,7 @@ Retrieve Drift Indicators by the provided search criteria
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Drift Indicators using a query in Falcon Query Language (FQL). Supported filters:  cid, cloud_name, command_line, container_id, file_name, file_sha256, host_id, indicator_process_id, namespace, occurred_at, parent_process_id, pod_name, prevented, scheduler_name, severity, worker_node_name |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
 
 #### Usage
@@ -245,12 +249,12 @@ response = falcon.command("SearchAndReadDriftIndicatorEntities",
 print(response)
 ```
 
-<!--
+
 ### ReadDriftIndicatorEntities
 Retrieve Drift Indicator entities identified by the provided IDs
 
 #### PEP8 method name
-*read_drift_indicators*
+*read_drift_indicators_entities*
 
 #### Endpoint
 | Method | Route |
@@ -264,6 +268,7 @@ Retrieve Drift Indicator entities identified by the provided IDs
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | Search Drift Indicators by ids - The maximum amount is 100 IDs |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -317,7 +322,6 @@ response = falcon.command("ReadDriftIndicatorEntities", ids=id_list)
 
 print(response)
 ```
--->
 
 ### SearchDriftIndicators
 Retrieve all drift indicators that match the given query
@@ -342,6 +346,7 @@ Retrieve all drift indicators that match the given query
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Drift Indicators using a query in Falcon Query Language (FQL). Supported filters:  cid, cloud_name, command_line, container_id, file_name, file_sha256, host_id, indicator_process_id, namespace, occurred_at, parent_process_id, pod_name, prevented, scheduler_name, severity, worker_node_name |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
 
 #### Usage

@@ -10,13 +10,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[PostAggregatesAlertsV1](#postaggregatesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts_v1](#postaggregatesalertsv1)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
+| <table><tr><td colspan='2'>__[PostAggregatesAlertsV1](#postaggregatesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts_v1](#postaggregatesalertsv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve aggregates for alerts across all CIDs. |
 | <table><tr><td colspan='2'>__[PostAggregatesAlertsV2](#postaggregatesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts_v2](#postaggregatesalertsv2)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
-| <table><tr><td colspan='2'>__[PatchEntitiesAlertsV2](#patchentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[update_alerts_v2](#patchentitiesalertsv2)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
+| <table><tr><td colspan='2'>__[PatchEntitiesAlertsV2](#patchentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[update_alerts_v2](#patchentitiesalertsv2)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PatchEntitiesAlertsV3](#patchentitiesalertsv3)__</td></tr><tr><td>PEP 8</td><td>[update_alerts_v3](#patchentitiesalertsv3)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
-| <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts_v1](#postentitiesalertsv1)</td></tr></table> | Retrieve all alerts given their IDs. |
+| <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts_v1](#postentitiesalertsv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve all alerts given their IDs. |
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV2](#postentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[get_alerts_v2](#postentitiesalertsv2)</td></tr></table> | Retrieve all alerts given their IDs. |
-| <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts_v1](#getqueriesalertsv1)</td></tr></table> | Search for alert IDs that match a given query. |
+| <table><tr><td colspan='2'>__[GetQueriesAlertsV1](#getqueriesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[query_alerts_v1](#getqueriesalertsv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Search for alert IDs that match a given query. |
 | <table><tr><td colspan='2'>__[GetQueriesAlertsV2](#getqueriesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[query_alerts_v2](#getqueriesalertsv2)</td></tr></table> | Search for alert IDs that match a given query. |
 
 #### Passing credentials
@@ -29,6 +29,9 @@
 
 ### PostAggregatesAlertsV1
 Get alert aggregates as specified via json in request body.
+
+#### Deprecated operation
+This operation has been superseded by the [PostAggregatesAlertsV2](#postaggregatesalertsv2) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *get_aggregate_alerts_v1* (or *get_aggregate_alerts*)
@@ -375,6 +378,9 @@ print(response)
 ### PatchEntitiesAlertsV2
 Perform actions on alerts identified by alert ID(s) in request.
 
+#### Deprecated operation
+This operation has been superseded by the [PatchEntitiesAlertsV3](#patchentitiesalertsv3) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *update_alerts_v2* (or *update_alerts*)
 
@@ -624,6 +630,9 @@ print(response)
 ### PostEntitiesAlertsV1
 Retrieve all Alerts given their IDs.
 
+#### Deprecated operation
+This operation has been superseded by the [PostEntitiesAlertsV2](#postentitiesalertsv2) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
 *get_alerts_v1* (or *get_alerts*)
 
@@ -783,6 +792,9 @@ print(response)
 
 ### GetQueriesAlertsV1
 Search for alert IDs that match a given query.
+
+#### Deprecated operation
+This operation has been superseded by the [GetQueriesAlertsV2](#getqueriesalertsv2) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
 
 #### PEP8 method name
 *query_alerts_v1* (or *query_alerts*)

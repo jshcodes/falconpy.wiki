@@ -14,6 +14,10 @@
 | <table><tr><td colspan='2'>__[GetSensorDetails](#getsensordetails)__</td></tr><tr><td>PEP 8</td><td>[get_sensor_details](#getsensordetails)</td></tr></table> | Get details on one or more sensors by providing device IDs in a POST body. Supports up to a maximum of 5000 IDs. |
 | <table><tr><td colspan='2'>__[QuerySensorsByFilter](#querysensorsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_sensors](#querysensorsbyfilter)</td></tr></table> | Search for sensors in your environment by hostname, IP, and other criteria. |
 | <table><tr><td colspan='2'>__[api_preempt_proxy_post_graphql](#api_preempt_proxy_post_graphql)__</td></tr><tr><td>PEP 8</td><td>[graphql](#api_preempt_proxy_post_graphql)</td></tr></table> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
+| <table><tr><td colspan='2'>__[get_policy_rules](#get_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[get_policy_rules](#get_policy_rules)</td></tr></table> | Get policy rules. |
+| <table><tr><td colspan='2'>__[post_policy_rules](#post_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[create_policy_rules](#post_policy_rules)</td></tr></table> | Create policy rules. |
+| <table><tr><td colspan='2'>__[delete_policy_rules](#delete_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[delete_policy_rules](#delete_policy_rules)</td></tr></table> | Delete policy rules. |
+| <table><tr><td colspan='2'>__[get_policy_rules_query](#get_policy_rules_query)__</td></tr><tr><td>PEP 8</td><td>[query_policy_rules](#get_policy_rules_query)</td></tr></table> | Query policy rule IDs. |
 
 #### Passing credentials
 > **WARNING**
@@ -32,6 +36,9 @@ Get sensor aggregates as specified via json in request body.
 | Method | Route |
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `/identity-protection/aggregates/devices/GET/v1` |
+
+#### Required Scope 
+![identity-protection-entities:read](https://img.shields.io/badge/Identity_Protection_Entities-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 
 #### Content-Type
 - Consumes: _application/json_
@@ -65,12 +72,12 @@ Get sensor aggregates as specified via json in request body.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import Alerts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Alerts(client_id=CLIENT_ID,
-                client_secret=CLIENT_SECRET
-                )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 date_range = {
     "from": "string",
@@ -105,12 +112,12 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import Alerts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Alerts(client_id=CLIENT_ID,
-                client_secret=CLIENT_SECRET
-                )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 date_range = {
     "from": "string",
@@ -200,6 +207,9 @@ Get details on one or more sensors by providing device IDs in a POST body. Suppo
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `​/identity-protection​/entities​/devices​/GET​/v1` |
 
+#### Required Scope 
+![identity-protection-entities:read](https://img.shields.io/badge/Identity_Protection_Entities-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -214,12 +224,12 @@ Get details on one or more sensors by providing device IDs in a POST body. Suppo
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -231,12 +241,12 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
@@ -273,6 +283,9 @@ Search for sensors in your environment by hostname, IP, and other criteria.
 | :-: | :-- |
 | ![GET](https://img.shields.io/badge/-GET-green) | `/identity-protection/queries/devices/v1` |
 
+#### Required Scope 
+![identity-protection-entities:read](https://img.shields.io/badge/Identity_Protection_Entities-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
 #### Content-Type
 - Produces: _application/json_
 
@@ -290,38 +303,36 @@ Search for sensors in your environment by hostname, IP, and other criteria.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 response = falcon.query_sensors(offset=integer,
                                 limit=integer,
                                 sort="string",
                                 filter="string"
                                 )
-
 print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import IdentityProtection
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
 
 response = falcon.QuerySensorsByFilter(offset=integer,
                                        limit=integer,
                                        sort="string",
                                        filter="string"
                                        )
-
 print(response)
 ```
 
@@ -341,7 +352,6 @@ response = falcon.command("QuerySensorsByFilter",
                           sort="string",
                           filter="string"
                           )
-
 print(response)
 ```
 
@@ -355,6 +365,9 @@ Identity Protection GraphQL API. Allows to retrieve entities, timeline activitie
 | Method | Route |
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `/identity-protection/combined/graphql/v1` |
+
+#### Required Scope 
+![identity-protection-graphql:write](https://img.shields.io/badge/Identity_Protection_GraphQL-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 
 #### Content-Type
 - Consumes: _application/json_
@@ -492,3 +505,477 @@ print(response)
 
 ```
 
+
+### get_policy_rules
+Get policy rules.
+
+#### PEP8 method name
+*get_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/identity-protection/entities/policy-rules/v1` |
+
+#### Required Scope 
+![identity-protection-policy-rules:read](https://img.shields.io/badge/Identity_Protection_Policy_Rules-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The policy rule IDs used to get details on. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_policy_rules(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("get_policy_rules", ids=id_list)
+
+print(response)
+```
+
+### post_policy_rules
+Create policy rules.
+
+#### PEP8 method name
+*create_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/identity-protection/entities/policy-rules/v1` |
+
+#### Required Scope 
+![identity-protection-policy-rules:write](https://img.shields.io/badge/Identity_Protection_Policy_Rules-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __destination__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _dictionary_ | Activity destination. |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _boolean_ | Flag indicating if the policy rule is enabled. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Name of the policy rule. |
+| __simulation_mode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _boolean_ | Simulate the policy action instead of actually taking action. |
+| __source_endpoint__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _dictionary_ | Source endpoint details. |
+| __source_user__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _dictionary_ | Source user details. |
+| __trigger__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Policy rule trigger. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+dest_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+endpoint_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+user_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+
+response = falcon.create_policy_rules(destination=dest_dictionary,
+                                      enabled=boolean,
+                                      name="string",
+                                      simulation_mode=boolean,
+                                      source_endpoint=endpoint_dictionary,
+                                      source_user=user_dictionary,
+                                      trigger="string"
+                                      )
+print(response)
+```
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+dest_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+endpoint_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+user_dictionary = {
+    "entityId": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    },
+    "groupMembership": {
+        "exclude": [
+            "string"
+        ],
+        "include": [
+            "string"
+        ]
+    }
+}
+
+response = falcon.post_policy_rules(destination=dest_dictionary,
+                                    enabled=boolean,
+                                    name="string",
+                                    simulation_mode=boolean,
+                                    source_endpoint=endpoint_dictionary,
+                                    source_user=user_dictionary,
+                                    trigger="string"
+                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "action": "string",
+    "activity": {
+        "accessType": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        },
+        "accessTypeCustom": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        }
+    },
+    "destination": {
+        "entityId": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        },
+        "groupMembership": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        }
+    },
+    "enabled": boolean,
+    "name": "string",
+    "simulationMode": boolean,
+    "sourceEndpoint": {
+        "entityId": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        },
+        "groupMembership": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        }
+    },
+    "sourceUser": {
+        "entityId": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        },
+        "groupMembership": {
+            "exclude": [
+                "string"
+            ],
+            "include": [
+                "string"
+            ]
+        }
+    },
+    "trigger": "string"
+}
+
+response = falcon.command("post_policy_rules", body=body_payload)
+print(response)
+```
+
+### delete_policy_rules
+Delete policy rules.
+
+#### PEP8 method name
+*delete_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/identity-protection/entities/policy-rules/v1` |
+
+#### Required Scope 
+![identity-protection-policy-rules:write](https://img.shields.io/badge/Identity_Protection_Policy_Rules-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :--- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The policy rule IDs to delete. |
+
+#### Usage
+
+##### Service class example (PEP8 / Operation ID syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_policy_rules(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("delete_policy_rules", ids=id_list)
+
+print(response)
+```
+
+### get_policy_rules_query
+Query policy rule IDs.
+
+#### PEP8 method name
+*query_policy_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/identity-protection/entities/policy-rules/v1` |
+
+#### Required Scope 
+![identity-protection-policy-rules:read](https://img.shields.io/badge/Identity_Protection_Policy_Rules-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if the rule is enabled. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __simulation_mode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if the rule is in simulation mode. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Rule name |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+response = falcon.query_policy_rules(enabled=boolean,
+                                     simulation_mode=boolean,
+                                     name="string"
+                                     )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import IdentityProtection
+
+# Do not hardcode API credentials!
+falcon = IdentityProtection(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                            )
+
+response = falcon.get_policy_rules_query(enabled=boolean,
+                                         simulation_mode=boolean,
+                                         name="string"
+                                         )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("QuerySensorsByFilter",
+                          enabled=boolean,
+                          simulation_mode=boolean,
+                          name="string"
+                          )
+print(response)
+```

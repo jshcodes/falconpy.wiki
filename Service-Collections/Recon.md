@@ -2402,6 +2402,7 @@ Query monitoring rules based on provided criteria. Use the IDs from this respons
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
 | __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. |
+| __secondary_sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The secondary property to sort by. `secondarySort` is also accepted as this keyword. Available fields: `created_timestamp`, `last_updated_timestamp` |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 
@@ -2420,6 +2421,7 @@ falcon = Recon(client_id=CLIENT_ID,
 response = falcon.query_rules(offset="string",
                               limit=integer,
                               sort="string",
+                              secondary_sort="string",
                               filter="string",
                               q="string"
                               )
@@ -2440,6 +2442,7 @@ falcon = Recon(client_id=CLIENT_ID,
 response = falcon.QueryRulesV1(offset="string",
                                limit=integer,
                                sort="string",
+                               secondary_sort="string",
                                filter="string",
                                q="string"
                                )
@@ -2461,6 +2464,7 @@ response = falcon.command("QueryRulesV1",
                           offset="string",
                           limit=integer,
                           sort="string",
+                          secondary_sort="string",
                           filter="string",
                           q="string"
                           )

@@ -422,7 +422,9 @@ Search for IOA exclusions.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cl_regex__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Command line regular expression. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Falcon-Query-Language).<BR><BR/>Available filters:<ul><li>name</li><li>pattern_id</li><li>pattern_name</li><li>applied_globally</li><li>created_on</li><li>created_by</li><li>last_modified</li><li>modified_by</li></ul> |
+| __ifn_regex__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="50"> | body | _string_ | Indicator file name regular expression. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of records to return. [1-500] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -440,13 +442,14 @@ falcon = IOAExclusions(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.query_exclusions(filter="string",
+response = falcon.query_exclusions(cl_regex="string",
+                                   filter="string",
                                    offset=integer,
+                                   ifn_regex="string",
                                    limit=integer,
                                    sort="string"
                                    )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -459,13 +462,14 @@ falcon = IOAExclusions(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.queryIOAExclusionsV1(filter="string",
+response = falcon.queryIOAExclusionsV1(cl_regex="string",
+                                       filter="string",
                                        offset=integer,
+                                       ifn_regex="string",
                                        limit=integer,
                                        sort="string"
                                        )
 print(response)
-
 ```
 
 ##### Uber class example
@@ -479,12 +483,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("queryIOAExclusionsV1",
+                          cl_regex="string",
                           filter="string",
                           offset=integer,
+                          ifn_regex="string",
                           limit=integer,
                           sort="string"
                           )
 print(response)
-
 ```
 

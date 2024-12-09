@@ -30,7 +30,7 @@
 | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
 | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
-<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments-->
+<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments, Sensor Usage, Delivery Settings-->
 
 ## Alerts
 | Operation ID | Description |
@@ -50,6 +50,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='API-Integrations#getcombinedpluginconfigs' title='GetCombinedPluginConfigs'>GetCombinedPluginConfigs</a> | Queries for config resources and returns details |
+| <a href='API-Integrations#executecommandproxy' title='ExecuteCommandProxy'>ExecuteCommandProxy</a> | Execute a command and proxy the response directly. |
 | <a href='API-Integrations#executecommand' title='ExecuteCommand'>ExecuteCommand</a> | Execute a command. |
 
 > Back to [Table of Contents](#table-of-contents)
@@ -88,6 +89,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
+| <a href='Cloud-Snapshots#getcredentialsiac' title='GetCredentialsIAC'>GetCredentialsIAC</a> | Retrieve the registry credentials (external endpoint). |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | Launch a snapshot scan for a given cloud asset. |
 | <a href='Cloud-Snapshots#readdeploymentscombined' title='ReadDeploymentsCombined'>ReadDeploymentsCombined</a> | Search for snapshot jobs identified by the provided filter. |
 | <a href='Cloud-Snapshots#readdeploymentsentities' title='ReadDeploymentsEntities'>ReadDeploymentsEntities</a> | Retrieve snapshot jobs identified by the provided IDs. |
@@ -157,12 +159,15 @@
 | <a href='Container-Images#aggregateimagecountbybaseos' title='AggregateImageCountByBaseOS'>AggregateImageCountByBaseOS</a> | Aggregate count of images grouped by Base OS distribution |
 | <a href='Container-Images#aggregateimagecountbystate' title='AggregateImageCountByState'>AggregateImageCountByState</a> | Aggregate count of images grouped by state |
 | <a href='Container-Images#aggregateimagecount' title='AggregateImageCount'>AggregateImageCount</a> | Aggregate count of images |
+| <a href='Container-Images#combinedbaseimages' title='CombinedBaseImages'>CombinedBaseImages</a> | Retrieve base images identified by the provided filter criteria |
 | <a href='Container-Images#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | Get image assessment results by providing an FQL filter and paging details |
 | <a href='Container-Images#combinedimagebyvulnerabilitycount' title='CombinedImageByVulnerabilityCount'>CombinedImageByVulnerabilityCount</a> | Retrieve top x images with the most vulnerabilities |
 | <a href='Container-Images#combinedimagedetail' title='CombinedImageDetail'>CombinedImageDetail</a> | Retrieve image entities identified by the provided filter criteria |
 | <a href='Container-Images#readcombinedimagesexport' title='ReadCombinedImagesExport'>ReadCombinedImagesExport</a> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
 | <a href='Container-Images#combinedimageissuessummary' title='CombinedImageIssuesSummary'>CombinedImageIssuesSummary</a> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
 | <a href='Container-Images#combinedimagevulnerabilitysummary' title='CombinedImageVulnerabilitySummary'>CombinedImageVulnerabilitySummary</a> | aggregates information about vulnerabilities for an image |
+| <a href='Container-Images#createbaseimagesentities' title='CreateBaseImagesEntities'>CreateBaseImagesEntities</a> | Creates base images using the provided details |
+| <a href='Container-Images#deletebaseimages' title='DeleteBaseImages'>DeleteBaseImages</a> | Deletes base images by base image UUID |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -273,6 +278,12 @@
 | <a href="Custom-Storage#putobject" title="PutObject">PutObject</a> | Put the specified new object at the given key or overwrite an existing object at the given key. |
 | <a href="Custom-Storage#deleteobject" title="DeleteObject">DeleteObject</a> | Delete the specified object. |
 | <a href="Custom-Storage#getobjectmetadata" title="GetObjectMetadata">GetObjectMetadata</a> | Get the metadata for the specified object. |
+| <a href="Custom-Storage#listobjectsbyversion" title="ListObjectsByVersion">ListObjectsByVersion</a> | List the object keys in the specified collection in alphabetical order. |
+| <a href="Custom-Storage#searchobjectsbyversion" title="SearchObjectsByVersion">SearchObjectsByVersion</a> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
+| <a href="Custom-Storage#getversionedobject" title="GetVersionedObject">GetVersionedObject</a> | Get the bytes for the specified object. |
+| <a href="Custom-Storage#putobjectbyversion" title="PutObjectByVersion">PutObjectByVersion</a> | Put the specified new object at the given key or overwrite an existing object at the given key. |
+| <a href="Custom-Storage#deleteversionedobject" title="DeleteVersionedObject">DeleteVersionedObject</a> | Delete the specified versioned object. |
+| <a href="Custom-Storage#getversionedobjectmetadata" title="GetVersionedObjectMetadata">GetVersionedObjectMetadata</a> | Get the metadata for the specified object. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -303,6 +314,14 @@
 | <a href='D4C-Registration#getd4cgcpserviceaccountsext' title='GetD4CGCPServiceAccountsExt'>GetD4CGCPServiceAccountsExt</a> | Returns the service account id and client email for external clients. |
 | <a href='D4C-Registration#updated4cgcpserviceaccountsext' title='UpdateD4CCPServiceAccountsExt'>UpdateD4CCPServiceAccountsExt</a> | Updates an existing GCP service account. |
 | <a href='D4C-Registration#getd4cgcpuserscriptsattachment' title='GetD4CGCPUserScriptsAttachment'>GetD4CGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Delivery Settings
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Delivery-Settings#getdeliverysettings' title='GetDeliverySettings'>GetDeliverySettings</a> | Get Delivery Settings. |
+| <a href='Delivery-Settings#postdeliverysettings' title='PostDeliverySettings'>PostDeliverySettings</a> | Create Delivery Settings. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -337,6 +356,8 @@
 ## Discover
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Discover#combined_applications' title='combined_applications'>combined_applications</a> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on applications which match the filter criteria. |
+| <a href='Discover#combined_hosts' title='combined_hosts'>combined_hosts</a> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria. |
 | <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | Get details on accounts by providing one or more IDs. |
 | <a href='Discover#get_applications' title='get_applications'>get_applications</a> | Get details on applications by providing one or more IDs. |
 | <a href='Discover#get_hosts' title='get_hosts'>get_hosts</a> | Get details on assets by providing one or more IDs. |
@@ -357,6 +378,7 @@
 | <a href='Drift-Indicators#getdriftindicatorsvaluesbydate' title='GetDriftIndicatorsValuesByDate'>GetDriftIndicatorsValuesByDate</a> | Returns the count of Drift Indicators by the date. by default it's for 7 days. |
 | <a href='Drift-Indicators#readdriftindicatorscount' title='ReadDriftIndicatorsCount'>ReadDriftIndicatorsCount</a> | Returns the total count of Drift indicators over a time period |
 | <a href='Drift-Indicators#searchandreaddriftindicatorentities' title='SearchAndReadDriftIndicatorEntities'>SearchAndReadDriftIndicatorEntities</a> | Retrieve Drift Indicators by the provided search criteria |
+| <a href='Drift-Indicators#readdriftindicatorentities' title='ReadDriftIndicatorEntities'>ReadDriftIndicatorEntities</a> | Retrieve Drift Indicator entities identified by the provided IDs |
 | <a href='Drift-Indicators#searchdriftindicators' title='SearchDriftIndicators'>SearchDriftIndicators</a> | Retrieve all drift indicators that match the given query |
 
 > Back to [Table of Contents](#table-of-contents)
@@ -376,6 +398,7 @@
 | <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a> | Download the entire contents of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
 | <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> | Download a preview of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
 | <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> | Get details on external assets by providing one or more IDs. |
+| <a href='Exposure-Management#delete_external_assets' title='delete_external_assets'>delete_external_assets</a> | Delete multiple external assets. |
 | <a href='Exposure-Management#patch_external_assets' title='patch_external_assets'>patch_external_assets</a> | Update the details of external assets. |
 | <a href='Exposure-Management#query_external_assets' title='query_external_assets'>query_external_assets</a> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a>, <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> and <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> endpoints |
 
@@ -622,6 +645,10 @@
 | <a href='Identity-Protection#getsensordetails' title='GetSensorDetails'>GetSensorDetails</a> | Get details on one or more sensors by provdiing device IDs in a POST body. Supports up to a maximum of 5000 IDs. |
 | <a href='Identity-Protection#querysensorsbyfilter' title='QuerySensorsByFilter'>QuerySensorsByFilter</a> | Search for sensors in your environment by hostname, IP, or other criteria. |
 | <a href='Identity-Protection#api_preempt_proxy_post_graphql' title='api_preempt_proxy_post_graphql'>api_preempt_proxy_post_graphql</a> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
+| <a href='Identity-Protection#get_policy_rules' title='get_policy_rules'>get_policy_rules</a> | Get policy rules. |
+| <a href='Identity-Protection#post_policy_rules' title='post_policy_rules'>post_policy_rules</a> | Create policy rules. |
+| <a href='Identity-Protection#delete_policy_rules' title='delete_policy_rules'>delete_policy_rules</a> | Delete policy rules. |
+| <a href='Identity-Protection#get_policy_rules_query' title='get_policy_rules_query'>get_policy_rules_query</a> | Query policy rule IDs. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1171,6 +1198,13 @@
 | <a href='Sensor-Update-Policy#querysensorupdatekernelsdistinct' title='querySensorUpdateKernelsDistinct'>querySensorUpdateKernelsDistinct</a> | Retrieve kernel compatibility info for Sensor Update Builds |
 | <a href='Sensor-Update-Policy#querysensorupdatepolicymembers' title='querySensorUpdatePolicyMembers'>querySensorUpdatePolicyMembers</a> | Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Sensor-Update-Policy#querysensorupdatepolicies' title='querySensorUpdatePolicies'>querySensorUpdatePolicies</a> | Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Sensor Usage
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Sensor-Usage#getsensorusageweekly' title='GetSensorUsageWeekly'>GetSensorUsageWeekly</a> | Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days. |
 
 > Back to [Table of Contents](#table-of-contents)
 

@@ -115,6 +115,7 @@ Ingest data into the application repository asynchronously
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data_content__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | JSON data to ingest. |
 | __data_file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _file_ | Data file to ingest. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __repo__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Repository name to ingest data into. (If not part of a Foundry application.) |
@@ -139,7 +140,8 @@ with open("file_name.ext", "rb") as upload_file:
                                         tag_source="string",
                                         test_data=boolean,
                                         repo="string",
-                                        data_file=upload_file.read()
+                                        data_file=upload_file.read(),
+                                        data_content="string"
                                         )
 print(response)
 ```
@@ -159,7 +161,8 @@ with open("file_name.ext", "rb") as upload_file:
                                         tag_source="string",
                                         test_data=boolean,
                                         repo="string",
-                                        data_file=upload_file.read()
+                                        data_file=upload_file.read(),
+                                        data_content="string"
                                         )
 print(response)
 ```
@@ -180,7 +183,8 @@ with open("file_name.ext", "rb") as upload_file:
                               tag_source="string",
                               test_data=boolean,
                               repo="string",
-                              data_file=upload_file.read()
+                              data_file=upload_file.read(),
+                              data_content="string"
                               )
 print(response)
 ```
@@ -206,6 +210,7 @@ Ingest data into the application repository
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data_content__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | JSON data to ingest. |
 | __data_file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _file_ | Data file to ingest. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ or _list of strings_ | Custom tag for ingested data in the form tag:value. |
@@ -228,7 +233,8 @@ with open("file_name.ext", "rb") as upload_file:
     response = falcon.ingest_data(tag="string",
                                   tag_source="string",
                                   test_data=boolean,
-                                  data_file=upload_file.read()
+                                  data_file=upload_file.read(),
+                                  data_content="string"
                                   )
 print(response)
 ```
@@ -247,7 +253,8 @@ with open("file_name.ext", "rb") as upload_file:
     response = falcon.IngestDataV1(tag="string",
                                    tag_source="string",
                                    test_data=boolean,
-                                   data_file=upload_file.read()
+                                   data_file=upload_file.read(),
+                                   data_content="string"
                                    )
 print(response)
 ```
@@ -267,7 +274,8 @@ with open("file_name.ext", "rb") as upload_file:
                               tag="string",
                               tag_source="string",
                               test_data=boolean,
-                              data_file=upload_file.read()
+                              data_file=upload_file.read(),
+                              data_content="string"
                               )
 print(response)
 ```
@@ -415,6 +423,7 @@ Get the results of a saved search
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
 | __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Job ID for a previously executed async query |
+| __job_status_only__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | If set to true, result rows are dropped from the response and only the job status is returned |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of records to return. |
 | __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
 | __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
@@ -437,6 +446,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
 
 response = falcon.get_search_results(app_id="string",
                                      job_id="string",
+                                     job_status_only=boolean,
                                      limit="string",
                                      infer_json_types=boolean,
                                      match_response_schema=boolean,
@@ -459,6 +469,7 @@ falcon = FoundryLogScale(client_id=CLIENT_ID,
 
 response = falcon.GetSavedSearchesExecuteV1(app_id="string",
                                             job_id="string",
+                                            job_status_only=boolean,
                                             limit="string",
                                             infer_json_types=boolean,
                                             match_response_schema=boolean,
@@ -482,6 +493,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("GetSavedSearchesExecuteV1",
                           app_id="string",
                           job_id="string",
+                          job_status_only=boolean,
                           limit="string",
                           infer_json_types=boolean,
                           match_response_schema=boolean,

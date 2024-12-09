@@ -658,13 +658,15 @@ Submit an uploaded file or a URL for sandbox analysis. Time required for analysi
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __action_script__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Runtime script for sandbox analysis.<BR/><BR/>Accepted values:<ul><li>default</li><li>default_randomtheme</li><li>default_maxantievasion</li><li>default_openie</li><li>default_randomfiles |
+| __action_script__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Runtime script for sandbox analysis.<BR/><BR/>Accepted values:<ul><li>default</li><li>default_randomtheme</li><li>default_maxantievasion</li><li>default_openie</li><li>default_randomfiles</li></ul> |
+| __aid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Device AID. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="200"> | body | _dictionary_ | Full body payload in JSON format. |
 | __command_line__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Command line script passed to the submitted file at runtime. Max length: __2048 characters__ |
 | __document_password__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Auto-filled for Adobe or Office files that prompt for a password. Max length: __32 characters__ |
 | __enable_tor__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Deprecated, please use network_settings instead. If true, sandbox analysis routes network traffic via TOR. |
-| __environment_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Specifies the sandbox environment used for analysis.<BR/><BR/>Accepted values:<ul><li>`400` - macOS Catalina 10.15</li><li>`300` - Linux Ubuntu 16.04, 64-bit</li><li>`200` - Android (static analysis)</li><li>`160` - Windows 10, 64-bit</li><li>`110` - Windows 7, 64-bit</li><li>`100` - Windows 7, 32-bit</li></ul> |
+| __environment_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Specifies the sandbox environment used for analysis.<BR/><BR/>Accepted values:<ul><li>`410` - macOS Sonoma ARM 64 bit</li><li>`400` - macOS Catalina 10.15</li><li>`300` - Linux Ubuntu 16.04, 64-bit</li><li>`200` - Android (static analysis)</li><li>`160` - Windows 10, 64-bit</li><li>`140` - Windows 11, 64-bit</li><li>`110` - Windows 7, 64-bit</li><li>`100` - Windows 7, 32-bit</li></ul> |
 | __network_settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Specifies the sandbox network_settings used for analysis.<BR/><BR/>Accepted values:<ul><li>`default` - Fully operating network</li><li>`tor` - Route network traffic via TOR</li><li>`simulated` - Simulate network traffic</li><li>`offline` - No network traffic</li></ul> |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __send_email_notification__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Boolean indicating if an email notification should be sent. |
 | __sha256__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the sample, which is a SHA256 hash value. Find a sample ID from the response when uploading a malware sample or search with `query_sample`.<BR/><BR/>The `url` keyword must be unset if this keyword is used. |
 | __submit_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the malware sample that's used for file type detection and analysis. |
@@ -688,6 +690,7 @@ falcon = FalconXSandbox(client_id=CLIENT_ID,
 tags = ['TAG1', 'TAG2', 'TAG3']
 
 response = falcon.submit(action_script="string",
+                         aid="string",
                          command_line="string",
                          document_password="string",
                          enable_tor=boolean,
@@ -718,6 +721,7 @@ falcon = FalconXSandbox(client_id=CLIENT_ID,
 tags = ['TAG1', 'TAG2', 'TAG3']
 
 response = falcon.Submit(action_script="string",
+                         aid="string",
                          command_line="string",
                          document_password="string",
                          enable_tor=boolean,
@@ -767,7 +771,7 @@ BODY = {
     "user_tags": tags
 }
 
-response = falcon.command("Submit", body=BODY)
+response = falcon.command("Submit", aid="string", body=BODY)
 print(response)
 
 ```

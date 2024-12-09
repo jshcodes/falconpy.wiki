@@ -529,6 +529,7 @@ Return a URL for customer to visit in their cloud environment to grant us access
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS account ID(s) to retrieve setup URLs. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Region |
+| __template__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Template to be rendered.  Available values: `aws-url`, `aws-iom-url`, `aws-ioa-url`, `aws-sensor-management-url`, `aws-dspm-url`, `aws-idp-url` |
 | __use_existing_cloudtrail__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Boolean flag indicating if the CloudTrail be used. (Accepted values: `true` or `false`) |
 
 #### Usage
@@ -547,10 +548,10 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_aws_console_setup_urls(ids=id_list,
                                              region="string",
+                                             template="string",
                                              use_existing_cloudtrail="boolean string"
                                              )
 print(response)
-
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -567,10 +568,10 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.GetCSPMAwsConsoleSetupURLs(ids=id_list,
                                              region="string",
+                                             template="string",
                                              use_existing_cloudtrail="boolean string"
                                              )
 print(response)
-
 ```
 
 ##### Uber class example
@@ -588,10 +589,10 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("GetCSPMAwsConsoleSetupURLs",
                           ids=id_list,
                           region="string",
+                          template="string",
                           use_existing_cloudtrail="boolean string"
                           )
 print(response)
-
 ```
 
 > Back to [Table of Contents](#table-of-contents)
@@ -617,9 +618,13 @@ Return a script for customer to run in their cloud environment to grant us acces
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __accounts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | List of accounts to register. |
+| __account_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The account type (`commercial` or `gov`). |
 | __aws_profile__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The AWS profile to be used during registration. |
 | __behavior_assessment_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable behavior assessment. Allowed values: `true` or `false` |
 | __custom_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The custom IAM role to be used during registration. |
+| __dspm_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable DSPM. Allowed values: `true` or `false` |
+| __dspm_regions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | DSPM regions. |
+| __dspm_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM role. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS account ID(s) to retrieve script attachments. |
 | __organization_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The AWS organization ID to be registered. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload as a dictionary. |
@@ -642,11 +647,16 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
 org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
+dspm_region_list = "REGION1" # Can also pass a list or comma delimited string here.
 
 response = falcon.get_aws_account_scripts_attachment(accounts=account_list,
+                                                     account_type="string",
                                                      aws_profile="string",
                                                      behavior_assessment_enabled="string",
                                                      custom_role_name="string",
+                                                     dspm_enabled="string",
+                                                     dspm_regions=dspm_region_list,
+                                                     dspm_role="string",
                                                      ids=id_list,
                                                      organization_id=org_id_list,
                                                      sensor_management_enabled="string",
@@ -670,11 +680,16 @@ falcon = CSPMRegistration(client_id=CLIENT_ID,
 account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
 org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
+dspm_region_list = "REGION1" # Can also pass a list or comma delimited string here.
 
 response = falcon.GetCSPMAwsAccountScriptsAttachment(accounts=account_list,
+                                                     account_type="string",
                                                      aws_profile="string",
                                                      behavior_assessment_enabled="string",
                                                      custom_role_name="string",
+                                                     dspm_enabled="string",
+                                                     dspm_regions=dspm_region_list,
+                                                     dspm_role="string",
                                                      ids=id_list,
                                                      organization_id=org_id_list,
                                                      sensor_management_enabled="string",
@@ -698,12 +713,17 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 account_list = "AC1,AC2,AC3"  # Can also pass a list here: ["AC1", "AC2", "AC3"]
 id_list = "ID1,ID2,ID3"  # Can also pass a list here: ["ID1", "ID2", "ID3"]
 org_id_list = "ORG1" # Can also pass a list or comma delimited string here.
+dspm_region_list = "REGION1" # Can also pass a list or comma delimited string here.
 
 response = falcon.command("GetCSPMAwsAccountScriptsAttachment", 
                           accounts=account_list,
+                          account_type="string",
                           aws_profile="string",
                           behavior_assessment_enabled="string",
                           custom_role_name="string",
+                          dspm_enabled="string",
+                          dspm_regions=dspm_region_list,
+                          dspm_role="string",
                           ids=id_list,
                           organization_id=org_id_list,
                           sensor_management_enabled="string",
