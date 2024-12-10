@@ -42,7 +42,7 @@ No keywords or arguments accepted.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.datascanner import DataScanner
+from falconpy import DataScanner
 
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
@@ -94,7 +94,7 @@ Retrieve pending tasks.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.datascanner import DataScanner
+from falconpy import DataScanner
 
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
@@ -148,7 +148,7 @@ Reports back on task status.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.datascanner import DataScanner
+from falconpy import DataScanner
 
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
@@ -197,7 +197,7 @@ No keywords or arguments accepted.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.handle import borked
+from falconpy import DataScanner
 
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET

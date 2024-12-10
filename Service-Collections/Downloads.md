@@ -44,7 +44,7 @@ Gets pre-signed URL for the file.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.downloads_api import Downloads
+from falconpy import Downloads
 
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
@@ -111,7 +111,7 @@ Enumerates a list of files available for CID
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.downloads_api import Downloads
+from falconpy import Downloads
 
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET

@@ -39,7 +39,7 @@ No keywords or arguments accepted.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.delivery_settings import DeliverySettings
+from falconpy import DeliverySettings
 
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -104,7 +104,7 @@ Create Delivery Settings
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.delivery_settings import DeliverySettings
+from falconpy import DeliverySettings
 
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET

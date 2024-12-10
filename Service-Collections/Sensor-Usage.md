@@ -48,7 +48,7 @@ Fetches weekly average. Each data point represents the average of how many uniqu
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sensor_usage_api import SensorUsage
+from falconpy import SensorUsage
 
 falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
