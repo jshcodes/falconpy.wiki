@@ -98,7 +98,7 @@ falcon.logout()
 ```
 
 ### Context Authentication
-Context Authentication enables the retrieval of the bearer token from the current running context. When present, this token is leveraged for all requests to the API. This authenticaton mechanism is primarily used in Fusion workflow actions. FalconPy service classes that have authenticated using Context Authentication do not have access to API credentials and cannot automatically renew the bearer token.
+Context Authentication enables the retrieval of the bearer token from the current running context. When present, this token is leveraged for all requests to the API. This authenticaton mechanism is primarily used in Fusion workflow actions. FalconPy classes that have authenticated using Context Authentication do not have access to API credentials and cannot automatically renew the bearer token.
 
 > You must be running FalconPy v1.4.3 or greater in order to take advantage of Context Authentication.
 
