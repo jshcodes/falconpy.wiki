@@ -11,27 +11,27 @@
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [API Integrations](#api-integrations) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud Snapshots](#cloud-snapshots) |
-| [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
-| [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) | [CSPM Registration](#cspm-registration) |
-| [Custom IOA](#custom-ioa) | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Detects](#detects) |
-| [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) |
-| [Exposure Management](#exposure-management) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
-| [FDR](#fdr) | [FileVantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) |
-| [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Hosts](#hosts) | [Identity Protection](#identity-protection) |
-| [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) |
-| [IOA Exclusions](#ioa-exclusions) | [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) |
-| [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) |
-| [MSSP (Flight Control)](#mssp-flight-control) | [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) |
-| [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Real Time Response](#real-time-response) |
+| [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [Certificate Based Exclusions](#certificate-based-exclusions) |
+| [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud Snapshots](#cloud-snapshots) | [Compliance Assessments](#compliance-assessments) | [Configuration Assessment](#configuration-assessment) |
+| [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) | [Container Images](#container-images) |
+| [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
+| [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](#data-scanner) | [Delivery Settings](#delivery-settings) |
+| [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) | [Downloads](#downloads) |
+| [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Exposure Management](#exposure-management) | [Falcon Complete Dashboard](#falcon-complete-dashboard) |
+| [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) | [FDR](#fdr) | [FileVantage](#filevantage) |
+| [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) |
+| [Host Migration](#host-migration) | [Hosts](#hosts) | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies) |
+| [Incidents](#incidents) | [Installation Tokens](#installation-tokens) | [Intel](#intel) | [IOA Exclusions](#ioa-exclusions) |
+| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) |
+| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
+| [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | | [Prevention Policies](#prevention-policies) |
+| [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) |
 | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) |
 | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
-| [Sensor Update Policies](#sensor-update-policies) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) |
-| [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
-| [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
+| [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
+| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
-<!-- To be added to TOC: Host Migration, Quick Scan Pro, Certificate Based Exclusions, Compliance Assessments, Sensor Usage, Delivery Settings, Downloads
-     DataScanner, ASPM -->
 
 ## Alerts
 | Operation ID | Description |
@@ -53,6 +53,35 @@
 | <a href='API-Integrations#getcombinedpluginconfigs' title='GetCombinedPluginConfigs'>GetCombinedPluginConfigs</a> | Queries for config resources and returns details |
 | <a href='API-Integrations#executecommandproxy' title='ExecuteCommandProxy'>ExecuteCommandProxy</a> | Execute a command and proxy the response directly. |
 | <a href='API-Integrations#executecommand' title='ExecuteCommand'>ExecuteCommand</a> | Execute a command. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## ASPM
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='ASPM#upsertbusinessapplications' title='UpsertBusinessApplications'>UpsertBusinessApplications</a> | Create or Update Business Applications |
+| <a href='ASPM#getexecutornodes' title='GetExecutorNodes'>GetExecutorNodes</a> | Get all the relay nodes |
+| <a href='ASPM#updateexecutornode' title='UpdateExecutorNode'>UpdateExecutorNode</a> | Update an existing relay node |
+| <a href='ASPM#createexecutornode' title='CreateExecutorNode'>CreateExecutorNode</a> | Create a new relay node |
+| <a href='ASPM#deleteexecutornode' title='DeleteExecutorNode'>DeleteExecutorNode</a> | Delete a relay node |
+| <a href='ASPM#getintegrationtasks' title='GetIntegrationTasks'>GetIntegrationTasks</a> | Get all the integration tasks |
+| <a href='ASPM#createintegrationtask' title='CreateIntegrationTask'>CreateIntegrationTask</a> | Create new integration task. |
+| <a href='ASPM#updateintegrationtask' title='UpdateIntegrationTask'>UpdateIntegrationTask</a> | Update an existing integration task by its ID |
+| <a href='ASPM#deleteintegrationtask' title='DeleteIntegrationTask'>DeleteIntegrationTask</a> | Delete an existing integration task by its ID |
+| <a href='ASPM#runintegrationtask' title='RunIntegrationTask'>RunIntegrationTask</a> | Run an integration task by its ID |
+| <a href='ASPM#getintegrationtypes' title='GetIntegrationTypes'>GetIntegrationTypes</a> | Get all the integration types |
+| <a href='ASPM#getintegrations' title='GetIntegrations'>GetIntegrations</a> | Get a list of all the integrations |
+| <a href='ASPM#createintegration' title='CreateIntegration'>CreateIntegration</a> | Create a new integration |
+| <a href='ASPM#updateintegration' title='UpdateIntegration'>UpdateIntegration</a> | Update an existing integration by its ID |
+| <a href='ASPM#deleteintegration' title='DeleteIntegration'>DeleteIntegration</a> | Delete an existing integration by its ID |
+| <a href='ASPM#executequery' title='ExecuteQuery'>ExecuteQuery</a> | Execute a query. The syntax used is identical to that of the query page. |
+| <a href='ASPM#servicenowgetdeployments' title='ServiceNowGetDeployments'>ServiceNowGetDeployments</a> | Get ServiceNow deployments. |
+| <a href='ASPM#servicenowgetservices' title='ServiceNowGetServices'>ServiceNowGetServices</a> | Get ServiceNow services. |
+| <a href='ASPM#getservicescount' title='GetServicesCount'>GetServicesCount</a> | Get the total amount of existing services |
+| <a href='ASPM#getserviceviolationtypes' title='GetServiceViolationTypes'>GetServiceViolationTypes</a> | Get the different types of violation |
+| <a href='ASPM#gettags' title='GetTags'>GetTags</a> | Get all tags |
+| <a href='ASPM#upserttags' title='UpsertTags'>UpsertTags</a> | Create new or update existing tag. You can update unique tags table or regular tags table. |
+| <a href='ASPM#deletetags' title='DeleteTags'>DeleteTags</a> | Remove existing tags |
 
 > Back to [Table of Contents](#table-of-contents)
 
