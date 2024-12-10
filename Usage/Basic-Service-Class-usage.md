@@ -4,7 +4,7 @@
 # Using Service Classes
 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
 
 A _Service Class_ provides a one-to-one interface to a single CrowdStrike API [service collection](Terminology#service-collection) with methods defined for every operation that exists within that [service collection](Terminology#service-collection).
 

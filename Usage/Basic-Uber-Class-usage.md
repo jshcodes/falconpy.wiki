@@ -4,7 +4,7 @@
 # Using the Uber Class
 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
 
 Both an [interface](Extensibility) and a [derivative](Extensibility) class, the _Uber Class_ provides an all-in-one interface to every [service collection](Operations-by-Collection) within the CrowdStrike API.
 
