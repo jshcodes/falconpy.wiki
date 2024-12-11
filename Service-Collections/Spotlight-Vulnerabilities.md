@@ -328,32 +328,8 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 | closed_timestamp | Date and time a vulnerability was set to a status of CLOSED<BR/><BR/>Get vulnerabilities that were marked as closed after June 25, 2021 at 10:32 UTC:<BR/><BR/>`filter=closed_timestamp:>'2021-06-25T10:32'`<BR/><BR/>Get vulnerabilities that were marked as closed before October 18, 2021:<BR/><BR/>`filter=closed_timestamp:<'2021-10-18'` |
 | confidence | Whether or not the vulnerability has been confirmed:<BR/><BR/>`confirmed`<BR/>`potential`<BR/><BR/>Get vulnerabilities with a potential confidence level:<BR/><BR/>`filter=confidence:<'potential'` |
 | created_timestamp | Date and time when this vulnerability was found in your environment.<BR/><BR/>Tip: Use this filter to get only the vulnerabilities created after the timestamp you last pulled data on.<BR/><BR/>Get vulnerabilities created before September 30, 2021 at 13:22 UTC:<BR/><BR/>`filter=created_timestamp:<'2021-09-25T13:22'`<BR/><BR/>Get vulnerabilities created after February 12, 2021:<BR/><BR/>`filter=created_timestamp:>'2021-02-12'` |
-
-<!--
-cve.cwes
-Unique identifier for a vulnerability from the Common Weakness Enumeration (CWE) list
-filter=cve.cwes:>['CWE-787','CWE-699']
-cve.exploit_status
-
-Numeric value of the most severe known exploit. This filter supports multiple values and negation.
-
-Possible values:
-
-0 : Unproven. No known exploits.
-30 : Available - Medium. At least one known piece of code developed to take advantage of the vulnerability.
-60 : Easily accessible - High. An exploit that is packaged and easily available in an exploit framework.
-90 : Actively used - Critical. An exploit that has been used in at least one attack.
-Get vulnerabilities with an exploit status of 60:
-
-filter=cve.exploit_status:'60'
-
-Get vulnerabilities with an exploit status of 30, 60, or 90:
-
-filter=cve.exploit_status:!'0'
-
-or
-
-filter=cve.exploit_status:['30','60','90']
+| cve.cwes | Unique identifier for a vulnerability from the Common Weakness Enumeration (CWE) list<BR/><BR/>`filter=cve.cwes:>['CWE-787','CWE-699']` |
+| cve.exploit_status | Numeric value of the most severe known exploit. This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`0` : Unproven. No known exploits.</li><li>`30` : Available - Medium. At least one known piece of code developed to take advantage of the vulnerability.</li><li>`60` : Easily accessible - High. An exploit that is packaged and easily available in an exploit framework.</li><li>`90` : Actively used - Critical. An exploit that has been used in at least one attack.</li></ul>Get vulnerabilities with an exploit status of 60:<BR/><BR/>`filter=cve.exploit_status:'60'`<BR/><BR/>Get vulnerabilities with an exploit status of 30, 60, or 90:<BR/><BR/>`filter=cve.exploit_status:!'0'`<BR/><BR/>or<BR/><BR/>`filter=cve.exploit_status:['30','60','90']` |
 
 cve.exprt_rating
 
@@ -755,7 +731,7 @@ filter=vulnerability_id:['CVE-2022-1234','CVE-2023-4321']
 Get vulnerabilities that do not contain either of 2 specific CVE IDs:
 
 filter=vulnerability_id:!['CVE-2022-1234','CVE-2023-4321']
--->
+
 
 <!--
 | aid | The unique agent identifier (agent ID) of a sensor.<BR/><BR/>Get all vulnerabilities for a specific agent ID:<BR/>`filter=aid:'abcde6b9a3427d8c4a1af416424d6231'` |
