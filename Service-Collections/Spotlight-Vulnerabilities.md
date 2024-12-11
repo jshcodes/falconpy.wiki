@@ -319,6 +319,445 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 ##### Available filters
 | Name | Description |
 | :--- | :--- |
+
+| Name | Description | Example |
+| :--- | :--- | :--- |
+| aid | Unique agent identifier (AID) of the sensor where the vulnerability was found. For assets without a Falcon sensor installed, this field matches the asset ID field in asset management. For more info, see Asset Management APIs. | Get vulnerabilities for a specific AID:<BR/><BR/>filter=aid:'abcde6b9a3427d8c4a1af416424d6231' |
+| apps.remediation.ids | Unique identifier of a remediation. This filter supports multiple values and negation. | Get the vulnerability ID for a specific remediation ID:<BR/><BR/>filter=apps.remediation.ids:'7bba2e543744a92962be7afeb6484858'<BR/><BR/>Get vulnerabilities for multiple remediation IDs:<BR/><BR/>filter=apps.remediation.ids:['ID1','ID2','ID3'] |
+| cid | Unique system-generated customer identifier (CID) of the account. | In multi-CID environments:<BR/><BR/>You can filter by both parent and child CIDs.<BR/>If you're in a parent CID and leave this filter empty, the response includes data about the parent CID and all its child CIDs.<BR/>If you're in a parent CID and use this filter, the response includes data for only the CIDs you filtered by.<BR/>If you're in a non-parent CID, this property only shows data for that CID.<BR/><BR/>Get vulnerabilities for a specific CID:<BR/><BR/>filter=cid:'0123456789ABCDEFGHIJKLMNOPQRSTUV' |
+| closed_timestamp | Date and time a vulnerability was set to a status of CLOSED | Get vulnerabilities that were marked as closed after June 25, 2021 at 10:32 UTC:<BR/><BR/>filter=closed_timestamp:>'2021-06-25T10:32'<BR/><BR/>Get vulnerabilities that were marked as closed before October 18, 2021:<BR/><BR/>filter=closed_timestamp:<'2021-10-18' |
+| confidence | Whether or not the vulnerability has been confirmed:<BR/><BR/>`confirmed`<BR/>`potential` |Get vulnerabilities with a potential confidence level:<BR/><BR/>filter=confidence:<'potential' |
+| created_timestamp | Date and time when this vulnerability was found in your environment.<BR/><BR/>Tip: Use this filter to get only the vulnerabilities created after the timestamp you last pulled data on. | Get vulnerabilities created before September 30, 2021 at 13:22 UTC:<BR/><BR/>filter=created_timestamp:<'2021-09-25T13:22'<BR/><BR/>Get vulnerabilities created after February 12, 2021:<BR/><BR/>filter=created_timestamp:>'2021-02-12' |
+
+<!--
+cve.cwes
+Unique identifier for a vulnerability from the Common Weakness Enumeration (CWE) list
+filter=cve.cwes:>['CWE-787','CWE-699']
+cve.exploit_status
+
+Numeric value of the most severe known exploit. This filter supports multiple values and negation.
+
+Possible values:
+
+0 : Unproven. No known exploits.
+30 : Available - Medium. At least one known piece of code developed to take advantage of the vulnerability.
+60 : Easily accessible - High. An exploit that is packaged and easily available in an exploit framework.
+90 : Actively used - Critical. An exploit that has been used in at least one attack.
+Get vulnerabilities with an exploit status of 60:
+
+filter=cve.exploit_status:'60'
+
+Get vulnerabilities with an exploit status of 30, 60, or 90:
+
+filter=cve.exploit_status:!'0'
+
+or
+
+filter=cve.exploit_status:['30','60','90']
+
+cve.exprt_rating
+
+ExPRT rating assigned by CrowdStrike's predictive AI rating system. The value must be entered in all caps. This filter supports multiple values and negation.
+
+Possible values:
+
+UNKNOWN : The CVE Metadata lacks some required properties or a technical/temporary problem.
+LOW : Score is < ~50% Percentile OR it does not have an Exploit prediction.
+MEDIUM : Score is > ~50% percentile.
+HIGH : Exploit Status = Easily Accessible Exploit OR it fits in the ~[80,95]% ExPRT Scores.
+CRITICAL : Exploit Status = Actively Used Exploit OR it fits in the top 5% ExpRT Scores.
+Get vulnerabilities with an ExPRT rating of high:
+
+filter=cve.exprt_rating:'HIGH'
+
+Get vulnerabilities with an ExPRT rating of high or critical:
+
+filter=cve.exprt_rating:['HIGH','CRITICAL']
+
+Get vulnerabilities with any ExPRT rating other than unknown:
+
+filter=cve.exprt_rating:!'UNKNOWN'
+
+cve.id
+
+Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.
+
+Unique identifier for a vulnerability as cataloged in the National Vulnerability Database (NVD). This filter supports multiple values and negation.
+
+Note: All values must be enclosed in brackets, including single values.
+
+Get vulnerabilities with a specific single CVE ID:
+
+filter=cve.id:['CVE-2022-1234']
+
+Get vulnerabilities for multiple CVE IDs:
+
+filter=cve.id:['CVE-2022-1234','CVE-2023-1234']
+
+Get vulnerabilities that do not contain either of 2 specific CVE IDs:
+
+filter=cve.id:!['CVE-2022-1234','CVE-2023-1234']
+
+cve.is_cisa_kev
+
+Filter for vulnerabilities that are in the CISA Known Exploited Vulnerabilities (KEV) catalog: true or false
+
+This filter supports negation.
+
+Get vulnerabilities that are in the CISA KEV catalog:
+
+filter=cve.is_cisa_kev:true
+
+cve.remediation_level
+
+CVSS remediation level of the vulnerability.
+
+This filter supports multiple values and negation.
+
+Get vulnerabilities with an official fix:
+
+filter=cve.remediation_level:'O'
+
+Get vulnerabilities no available fix:
+
+filter=cve.remediation_level:'U'
+
+cve.severity
+
+CVSS severity rating of the vulnerability. The value must be entered in all caps. This filter supports multiple values and negation.
+
+Possible values:
+
+UNKNOWN : A severity that’s not defined
+NONE : No severity provided
+LOW : A low severity computed out of the base score
+MEDIUM : A medium severity computed out of the base score
+HIGH : A high severity computed out of the base score
+CRITICAL : a critical severity computed out of the base score
+Get vulnerabilities with a CVE severity of LOW:
+
+filter=cve.severity:'LOW'
+
+Get vulnerabilities with any CVE severity but UNKNOWN:
+
+filter=cve.severity:!'UNKNOWN'
+
+Get vulnerabilities with a CVE severity of LOW and MEDIUM:
+
+filter=cve.severity:['LOW','MEDIUM']
+
+cve.types
+Vulnerability type:
+Vulnerability
+Misconfiguration
+Unsupported software
+filter=cve.types:!'Misconfiguration'
+data_providers.ports
+
+Ports on the host where the vulnerability was found by the third-party provider
+
+Get vulnerabilities found on port 53:
+
+data_providers.ports:'53'
+
+Get vulnerabilities found on any port:
+
+filter=data_providers.ports:!'0'
+
+data_providers.provider
+
+Name of the data provider
+
+Get vulnerabilities for a specific third-party provider:
+
+filter=data_providers.provider:'{provider name}'
+
+data_providers.rating
+
+Possible values:
+
+UNKNOWN : A severity that’s not defined
+NONE : No severity provided
+LOW : A low severity computed out of the base score
+MEDIUM : A medium severity computed out of the base score
+HIGH : A high severity computed out of the base score
+CRITICAL : a critical severity computed out of the base score
+Get vulnerabilities with a third-party rating of CRITICAL:
+
+filter=data_providers.rating:'CRITICAL'
+
+data_providers.scan_time
+
+UTC date and time when the vulnerability was most recently identified by the third-party provider
+
+Get vulnerabilities scanned by a third-party provider after August 3, 2023:
+
+filter=data_providers.scan_time:>'023-08-03'
+
+data_providers.scanner_id
+
+ID of the third-party scanner that identified the vulnerability
+
+Get vulnerabilities found by a specific scanner:
+
+filter=data_providers.scanner_id:'{scanner id}'
+
+host_info.asset_criticality
+
+Assigned criticality level of the asset
+
+Possible values:
+
+Critical
+High
+Noncritical
+Unassigned
+Get vulnerabilities on hosts with high and critical levels of asset criticality:
+
+filter=host_info.asset_criticality:['Critical','High']
+
+Get vulnerabilities on hosts without an assigned asset criticality level:
+
+filter=host_info.asset_criticality:!'Unassigned'
+
+host_info.groups
+
+Unique system-assigned ID of a host group. Retrieve the host group ID from Host Group APIs. For more info, see Host and Host Group Management APIs.
+
+This filter supports multiple values and negation.
+
+Note: All values must be enclosed in brackets, including single values.
+
+Get vulnerabilities on hosts in a specific host group ID:
+
+filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7']
+
+Get vulnerabilities on hosts in all host groups except a specific host group ID:
+
+filter=host_info.groups:!['03f0b54af2692e99c4cec945818fbef7']
+
+Get vulnerabilities on hosts in multiple host group IDs:
+
+filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7','1676624bb307f5054406a3c343d40212']
+
+host_info.has_run_container
+Whether or not the host is running Kubernetes containers: true or false
+Get vulnerabilities on hosts running Kubernetes containers:
+
+filter=host_info.has_run_container:'true'
+
+host_info.internet_exposure
+
+Whether or not the asset is internet-facing:
+Yes
+No
+Pending
+Get vulnerabilities on internet-exposed hosts:
+
+filter=host_info.internet_exposure:'Yes'
+
+host_info.managed_by
+
+Indicates if the asset has the Falcon sensor installed:
+
+Falcon sensor
+Unmanaged
+This filter supports multiple values and negation.
+
+Get vulnerabilities on assets without a Falcon sensor installed:
+
+filter=host_info.managed_by:'Unmanaged'
+
+host_info.platform_name
+
+Operating system platform. This filter supports negation.
+
+Possible values:
+
+Windows
+Mac
+Linux
+Get Windows OS vulnerabilities:
+
+filter=host_info.platform_name:'Windows'
+
+Get Windows OS and macOS vulnerabilities:
+
+filter=host_info.platform_name:!'Linux'
+
+host_info.product_type_desc
+
+Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.
+
+Type of host a sensor is running on. This filter supports multiple values and negation. Enter values as shown with the first letter capitalized.
+
+Possible values:
+
+Workstation
+Server
+Domain Controller
+Get vulnerabilities on workstation hosts:
+
+filter=host_info.product_type_desc:'Workstation'
+
+Get vulnerabilities on server and domain controller hosts:
+
+filter=host_info.product_type_desc:!'Workstation'
+
+or
+
+filter=host_info.product_type_desc:['Domain Controller','Server']
+
+host_info.tags
+
+Name of a tag assigned to a host. Retrieve tags from Host Tags APIs. For more info, see Host and Host Group Management APIs.
+
+This filter supports multiple values and negation.
+
+Note: All values must be enclosed in brackets, including single values.
+
+Get vulnerabilities on hosts tagged with “ephemeral”:
+
+filter=host_info.tags:['ephemeral']
+
+Get vulnerabilities on hosts with any tag but “search” or “ephemeral”:
+
+filter=host_info.tags:!['search','ephemeral']
+
+Get vulnerabilities on hosts tagged with “workstation” or “main”:
+
+filter=host_info.tags:['workstation','main']
+
+host_info.third_party_asset_ids
+
+Asset IDs assigned to the host by third-party providers in the format:
+
+{data_provider}: {data_provider_asset_id}
+
+This filter supports multiple values and negation.
+
+Get vulnerabilities for a specific third-party asset:
+
+filter=host_info.third_party_asset_ids:'{data_provider}: {data_provider_asset_id}'
+
+last_seen_within
+
+Filter for vulnerabilities based on the number of days since a host last connected to Falcon. Enter a numeric value from 3 to 45 to indicate the number of days you want to look back. All active hosts seen up to the specified number of days are returned with a host_last_seen_timestamp response field populated as follows:
+
+A UTC timestamp of the most recent connection displays for hosts that were last seen online more than 3 days ago
+Null for hosts that have been online in the last 3 days
+Possible values:
+
+Integer, from 3–45
+Note: Values less than 3 and greater than 45 are not supported and will result in an error.
+
+Get vulnerabilities for hosts that last connected to Falcon within the last 10 days:
+
+filter=last_seen_within:'10'
+
+The host_last_seen_timestamp in the response shows:
+
+A timestamp for last host activity detected on days 4-10
+Null for last host activity detected on days 1-3
+services.port
+Port on the host where a vulnerability was found by Falcon EASM or a third-party provider
+filter=services.port:'443'
+services.protocol
+Network protocols recognized by Falcon EASM
+filter=services.protocol:'pop3'
+services.transport
+Transport methods recognized by Falcon EASM
+filter=services.transport:'tcp'
+status
+
+Status of a vulnerability. The value must be entered in all lowercase letters. This filter supports multiple values and negation.
+
+Possible values:
+
+open: Vulnerabilities that are currently open. A vulnerability is automatically assigned the open status upon creation.
+closed: Vulnerabilities that are closed. You can close a vulnerability from the open or reopen status.
+reopen: Vulnerabilities that are currently reopened after previously being closed.
+expired: Vulnerabilities on decommissioned hosts that are set to be deleted. The expired status appears 3 days before a vulnerability is deleted from the system. Note that vulnerabilities in the expired status are visible only through the API. They do not appear in the Falcon console or in reports.
+Get vulnerabilities with a status of open:
+
+filter=status:'open'
+
+Get vulnerabilities with any status except closed:
+
+filter=status:!'closed'
+
+Get vulnerabilities with a status of open or reopen:
+
+filter=status:['open','reopen']
+
+or
+
+filter=status:!['closed','expired']
+
+suppression_info.is_suppressed
+
+Indicates if the vulnerability is suppressed by a suppression rule or not
+
+Get suppressed vulnerabilities:
+
+filter=suppression_info.is_suppressed:true
+
+suppression_info.reason
+
+Attribute assigned to a suppression rule. One of ACCEPT_RISK, COMPENSATING_CONTROL, or FALSE_POSITIVE.
+
+This filter supports multiple values and negation.
+
+Note: All values must be enclosed in brackets, including single values.
+
+Get suppressed vulnerabilities where the reason for the rule is “accept risk”:
+
+filter=suppression_info.reason:['ACCEPT_RISK']
+
+Get suppressed vulnerabilities where the reason for the rule is anything except “false positive”:
+
+filter=suppression_info.reason:!['FALSE_POSITIVE']
+
+Get suppressed vulnerabilities where the reason for the rule is “compensating control” or “false positive”:
+
+filter=suppression_info.reason:['COMPENSATING_CONTROL','FALSE_POSITIVE']
+
+updated_timestamp
+
+UTC date and time of the last update made on a vulnerability
+
+Get vulnerabilities that were last updated before October 20, 2021 at 10:36 PM UTC:
+
+filter=updated_timestamp:<'2021-10-20T22:36'
+
+Get vulnerabilities that were last updated after September 15, 2021:
+
+filter=updated_timestamp:>'2021-09-15'
+
+vulnerability_id
+
+Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.
+
+CVE ID of the vulnerability. If there’s no CVE ID, this is the CrowdStrike or third-party ID of the vulnerability
+
+For more info, see Asset Management APIs.
+
+This filter supports multiple values and negation.
+
+Get vulnerabilities with a specific single CVE ID:
+
+filter=vulnerability_id:['CVE-2022-1234']
+
+Get vulnerabilities for multiple CVE IDs:
+
+filter=vulnerability_id:['CVE-2022-1234','CVE-2023-4321']
+
+Get vulnerabilities that do not contain either of 2 specific CVE IDs:
+
+filter=vulnerability_id:!['CVE-2022-1234','CVE-2023-4321']
+-->
+
+<!--
 | aid | The unique agent identifier (agent ID) of a sensor.<BR/><BR/>Get all vulnerabilities for a specific agent ID:<BR/>`filter=aid:'abcde6b9a3427d8c4a1af416424d6231'` |
 | apps_remediation | The unique identifier of a remediation. This filter supports multiple values and negation.<BR/><BR/>Get the vulnerability ID for a specific remediation ID:<BR/>`filter=apps_remediation:['7bba2e543744a92962be7afeb6484858']`<BR/><BR/>Get vulnerabilities for specified remediation IDs:<BR/>`filter=apps_remediation.ids:['ID1','ID2','ID3']` |
 | closed_timestamp | The date and time a vulnerability was set to a status of “closed.”<BR/><BR/>Get vulnerabilities that were marked as closed after June 25, 2021 at 10:32 UTC:<BR/>`filter=closed_timestamp:>'2021-06-25T10:32'`<BR/><BR/>Get vulnerabilities that were marked as closed before October 18, 2021:<BR/>`filter=closed_timestamp:<'2021-10-18'` |
@@ -334,6 +773,8 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 | last_seen_within | Filter for vulnerabilities based on the number of days since a host last connected to Falcon. Enter a numeric value from 3 to 45 to indicate the number of days you want to look back. All active hosts seen up to the specified number of days are returned with a host_last_seen_timestamp response field populated as follows:<ul><li>A UTC timestamp of the most recent connection displays for hosts that were last seen online more than 3 days ago</li><li>Null for hosts that have been online in the last 3 days</li></ul>__Possible values__:<ul><li>Integer, from 3–45<BR/><BR/>Note: Values less than 3 and greater than 45 are not supported and will result in error.</li></ul>Get vulnerabilities for hosts that last connected to Falcon within the last 10 days:<BR/>`filter=last_seen_within:'10'`<BR/><BR/>The host_last_seen_timestamp in the response shows:<ul><li>A timestamp for last host activity detected on days 4-10</li><li>Null for last host activity detected on days 1-3</li></ul> |
 | status | The status of a vulnerability. The value must be entered in all lowercase letters. This filter supports multiple values and negation.<BR/><BR/>__Possible values__:<ul><li>open: Vulnerabilities that are currently open. A vulnerability is automatically assigned the open status upon creation.</li><li>closed: Vulnerabilities that are closed. You can close a vulnerability from the open or reopen status.</li><li>reopen: Vulnerabilities that are currently reopened after previously being closed.</li><li>expired: Vulnerabilities on decommissioned hosts that are set to be deleted. The expired status appears 3 days before a vulnerability is deleted from Spotlight. Note that vulnerabilities in the expired status are visible only through the API. They do not appear in the Falcon console or in reports.</li></ul>Get vulnerabilities with a status of open:<BR/>`filter=status:'open'`<BR/><BR/>Get vulnerabilities with any status except closed:<BR/>`filter=status:!'closed'`<BR/><BR/>Get vulnerabilities with a status of open or reopen:<BR/>`filter=status:['open','reopen']`_OR_`filter=status:!['closed']` |
 | updated_timestamp | The UTC date and time of the last update made on a vulnerability.<BR/><BR/>Get vulnerabilities that were last updated before October 20, 2021 at 10:36 PM UTC:<BR/>`filter=updated_timestamp:<'2021-10-20T22:36'`<BR/><BR/>Get vulnerabilities that were last updated after September 15, 2021:<BR/>`filter=updated_timestamp:>'2021-09-15'` |
+
+-->
 
 #### Usage
 You must provide a value for _filter_ to make use of this operation, either by using the `filter` keyword or as part of your `parameters` payload.
