@@ -330,75 +330,11 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 | created_timestamp | Date and time when this vulnerability was found in your environment.<BR/><BR/>Tip: Use this filter to get only the vulnerabilities created after the timestamp you last pulled data on.<BR/><BR/>Get vulnerabilities created before September 30, 2021 at 13:22 UTC:<BR/><BR/>`filter=created_timestamp:<'2021-09-25T13:22'`<BR/><BR/>Get vulnerabilities created after February 12, 2021:<BR/><BR/>`filter=created_timestamp:>'2021-02-12'` |
 | cve.cwes | Unique identifier for a vulnerability from the Common Weakness Enumeration (CWE) list<BR/><BR/>`filter=cve.cwes:>['CWE-787','CWE-699']` |
 | cve.exploit_status | Numeric value of the most severe known exploit. This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`0`: Unproven. No known exploits.</li><li>`30`: Available - Medium. At least one known piece of code developed to take advantage of the vulnerability.</li><li>`60`: Easily accessible - High. An exploit that is packaged and easily available in an exploit framework.</li><li>`90`: Actively used - Critical. An exploit that has been used in at least one attack.</li></ul>Get vulnerabilities with an exploit status of 60:<BR/><BR/>`filter=cve.exploit_status:'60'`<BR/><BR/>Get vulnerabilities with an exploit status of 30, 60, or 90:<BR/><BR/>`filter=cve.exploit_status:!'0'`<BR/><BR/>or<BR/><BR/>`filter=cve.exploit_status:['30','60','90']` |
-| cve.exprt_rating | ExPRT rating assigned by CrowdStrike's predictive AI rating system. The value must be entered in all caps. This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`UNKNOWN`: The CVE Metadata lacks some required properties or a technical/temporary problem.</li><li>`LOW`: Score is < ~50% Percentile OR it does not have an Exploit prediction.</li><li>`MEDIUM`: Score is > ~50% percentile.</li><li>`HIGH`: Exploit Status = Easily Accessible Exploit OR it fits in the ~[80,95]% ExPRT Scores.</li><li>`CRITICAL`: Exploit Status = Actively Used Exploit OR it fits in the top 5% ExpRT Scores.</li></ul>Get vulnerabilities with an ExPRT rating of high:<BR/><BR/>`filter=cve.exprt_rating:'HIGH'`<BR/><BR/>Get vulnerabilities with an ExPRT rating of high or critical:<BR/><BR/>`filter=cve.exprt_rating:['HIGH','CRITICAL']`<BR/><BR/>Get vulnerabilities with any ExPRT rating other than unknown:<BR/><BR/>`filter=cve.exprt_rating:!'UNKNOWN'` |
-
-cve.id
-
-Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.
-
-Unique identifier for a vulnerability as cataloged in the National Vulnerability Database (NVD). This filter supports multiple values and negation.
-
-Note: All values must be enclosed in brackets, including single values.
-
-Get vulnerabilities with a specific single CVE ID:
-
-filter=cve.id:['CVE-2022-1234']
-
-Get vulnerabilities for multiple CVE IDs:
-
-filter=cve.id:['CVE-2022-1234','CVE-2023-1234']
-
-Get vulnerabilities that do not contain either of 2 specific CVE IDs:
-
-filter=cve.id:!['CVE-2022-1234','CVE-2023-1234']
-
-cve.is_cisa_kev
-
-Filter for vulnerabilities that are in the CISA Known Exploited Vulnerabilities (KEV) catalog: true or false
-
-This filter supports negation.
-
-Get vulnerabilities that are in the CISA KEV catalog:
-
-filter=cve.is_cisa_kev:true
-
-cve.remediation_level
-
-CVSS remediation level of the vulnerability.
-
-This filter supports multiple values and negation.
-
-Get vulnerabilities with an official fix:
-
-filter=cve.remediation_level:'O'
-
-Get vulnerabilities no available fix:
-
-filter=cve.remediation_level:'U'
-
-cve.severity
-
-CVSS severity rating of the vulnerability. The value must be entered in all caps. This filter supports multiple values and negation.
-
-Possible values:
-
-UNKNOWN : A severity that’s not defined
-NONE : No severity provided
-LOW : A low severity computed out of the base score
-MEDIUM : A medium severity computed out of the base score
-HIGH : A high severity computed out of the base score
-CRITICAL : a critical severity computed out of the base score
-Get vulnerabilities with a CVE severity of LOW:
-
-filter=cve.severity:'LOW'
-
-Get vulnerabilities with any CVE severity but UNKNOWN:
-
-filter=cve.severity:!'UNKNOWN'
-
-Get vulnerabilities with a CVE severity of LOW and MEDIUM:
-
-filter=cve.severity:['LOW','MEDIUM']
+| cve.exprt_rating | ExPRT rating assigned by CrowdStrike's predictive AI rating system. The value must be entered in all caps. This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`UNKNOWN`: The CVE Metadata lacks some required properties or a technical/temporary problem.</li><li>`LOW`: Score is < ~50% Percentile OR it does not have an Exploit prediction.</li><li>`MEDIUM`: Score is > ~50% percentile.</li><li>`HIGH`: Exploit Status = Easily Accessible Exploit OR it fits in the ~80-95% ExPRT Scores.</li><li>`CRITICAL`: Exploit Status = Actively Used Exploit OR it fits in the top 5% ExpRT Scores.</li></ul>Get vulnerabilities with an ExPRT rating of high:<BR/><BR/>`filter=cve.exprt_rating:'HIGH'`<BR/><BR/>Get vulnerabilities with an ExPRT rating of high or critical:<BR/><BR/>`filter=cve.exprt_rating:['HIGH','CRITICAL']`<BR/><BR/>Get vulnerabilities with any ExPRT rating other than unknown:<BR/><BR/>`filter=cve.exprt_rating:!'UNKNOWN'` |
+| cve.id | Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.<BR/><BR/>Unique identifier for a vulnerability as cataloged in the National Vulnerability Database (NVD). This filter supports multiple values and negation.<BR/><BR/>Note: All values must be enclosed in brackets, including single values.<BR/><BR/>Get vulnerabilities with a specific single CVE ID:<BR/><BR/>`filter=cve.id:['CVE-2022-1234']`<BR/><BR/>Get vulnerabilities for multiple CVE IDs:<BR/><BR/>`filter=cve.id:['CVE-2022-1234','CVE-2023-1234']`<BR/><BR/>Get vulnerabilities that do not contain either of 2 specific CVE IDs:<BR/><BR/>`filter=cve.id:!['CVE-2022-1234','CVE-2023-1234']` |
+| cve.is_cisa_kev | Filter for vulnerabilities that are in the CISA Known Exploited Vulnerabilities (KEV) catalog: `true` or `false`<BR/><BR/>This filter supports negation.<BR/><BR/>Get vulnerabilities that are in the CISA KEV catalog:<BR/><BR/>`filter=cve.is_cisa_kev:true` |
+| cve.remediation_level | CVSS remediation level of the vulnerability.<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Get vulnerabilities with an official fix:<BR/><BR/>`filter=cve.remediation_level:'O'`Get vulnerabilities no available fix:<BR/><BR/>`filter=cve.remediation_level:'U'` |
+| cve.severity | CVSS severity rating of the vulnerability. The value must be entered in all caps. This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`UNKNOWN`: A severity that’s not defined</li><li>`NONE`: No severity provided</li><li>`LOW`: A low severity computed out of the base score</li><li>`MEDIUM`: A medium severity computed out of the base score</li><li>`HIGH`: A high severity computed out of the base score</li><li>`CRITICAL`: a critical severity computed out of the base score</li></ul>Get vulnerabilities with a CVE severity of LOW:<BR/><BR/>`filter=cve.severity:'LOW'`<BR/><BR/>Get vulnerabilities with any CVE severity but UNKNOWN:<BR/><BR/>`filter=cve.severity:!'UNKNOWN'`<BR/><BR/>Get vulnerabilities with a CVE severity of LOW and MEDIUM:<BR/><BR/>`filter=cve.severity:['LOW','MEDIUM']` |
 
 cve.types
 Vulnerability type:
