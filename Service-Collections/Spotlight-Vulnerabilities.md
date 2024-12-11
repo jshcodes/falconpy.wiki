@@ -347,81 +347,11 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 | host_info.internet_exposure | Whether or not the asset is internet-facing:<ul><li>`Yes`</li><li>`No`</li><li>`Pending`</li></ul>Get vulnerabilities on internet-exposed hosts:<BR/><BR/>`filter=host_info.internet_exposure:'Yes'` |
 | host_info.managed_by | Indicates if the asset has the Falcon sensor installed:<ul><li>`Falcon sensor`</li><li>`Unmanaged`</li></ul>This filter supports multiple values and negation.<BR/><BR/>Get vulnerabilities on assets without a Falcon sensor installed:<BR/><BR/>`filter=host_info.managed_by:'Unmanaged'` |
 | host_info.platform_name | Operating system platform.<BR/><BR/>This filter supports negation.<BR/><BR/>Possible values:<ul><li>`Windows`</li><li>`Mac`</li><li>`Linux`</li></ul>Get Windows OS vulnerabilities:<BR/><BR/>`filter=host_info.platform_name:'Windows'`<BR/><BR/>Get Windows OS and macOS vulnerabilities:<BR/><BR/>`filter=host_info.platform_name:!'Linux'` |
+| host_info.product_type_desc | Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.<BR/><BR/>Type of host a sensor is running on. This filter supports multiple values and negation. Enter values as shown with the first letter capitalized.<BR/><BR/>Possible values:<ul><li>`Workstation`</li><li>`Server`</li><li>`Domain Controller`</li></ul>Get vulnerabilities on workstation hosts:<BR/><BR/>`filter=host_info.product_type_desc:'Workstation'`<BR/><BR/>Get vulnerabilities on server and domain controller hosts:<BR/><BR/>`filter=host_info.product_type_desc:!'Workstation'`<BR/><BR/>or<BR/><BR/>`filter=host_info.product_type_desc:['Domain Controller','Server']` |
+| host_info.tags | Name of a tag assigned to a host. Retrieve tags from Host Tags APIs. For more info, see Host and Host Group Management APIs.<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Note: All values must be enclosed in brackets, including single values.<BR/><BR/>Get vulnerabilities on hosts tagged with “ephemeral”:<BR/><BR/>`filter=host_info.tags:['ephemeral']`<BR/><BR/>Get vulnerabilities on hosts with any tag but “search” or “ephemeral”:<BR/><BR/>`filter=host_info.tags:!['search','ephemeral']`<BR/><BR/>Get vulnerabilities on hosts tagged with “workstation” or “main”:<BR/><BR/>`filter=host_info.tags:['workstation','main']` |
+| host_info.third_party_asset_ids | Asset IDs assigned to the host by third-party providers in the format:<BR/><BR/>{data_provider}: {data_provider_asset_id}<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Get vulnerabilities for a specific third-party asset:<BR/><BR/>`filter=host_info.third_party_asset_ids:'{data_provider}: {data_provider_asset_id}'` |
+| last_seen_within | Filter for vulnerabilities based on the number of days since a host last connected to Falcon. Enter a numeric value from 3 to 45 to indicate the number of days you want to look back. All active hosts seen up to the specified number of days are returned with a host_last_seen_timestamp response field populated as follows:<BR/><BR/>A UTC timestamp of the most recent connection displays for hosts that were last seen online more than 3 days ago<BR/><BR/>Null for hosts that have been online in the last 3 days<BR/><BR/>Possible values: Integer, from 3–45<BR/><BR/>Note: Values less than 3 and greater than 45 are not supported and will result in an error.<BR/><BR/>Get vulnerabilities for hosts that last connected to Falcon within the last 10 days:<BR/><BR/>`filter=last_seen_within:'10'`<BR/><BR/>The host_last_seen_timestamp in the response shows:<BR/><BR/>A timestamp for last host activity detected on days 4-10<BR/><BR/>Null for last host activity detected on days 1-3 |
 
-host_info.product_type_desc
-
-Tip: For case-insensitive filtering, add .insensitive to the field name in the filter parameters.
-
-Type of host a sensor is running on. This filter supports multiple values and negation. Enter values as shown with the first letter capitalized.
-
-Possible values:
-
-Workstation
-Server
-Domain Controller
-Get vulnerabilities on workstation hosts:
-
-filter=host_info.product_type_desc:'Workstation'
-
-Get vulnerabilities on server and domain controller hosts:
-
-filter=host_info.product_type_desc:!'Workstation'
-
-or
-
-filter=host_info.product_type_desc:['Domain Controller','Server']
-
-host_info.tags
-
-Name of a tag assigned to a host. Retrieve tags from Host Tags APIs. For more info, see Host and Host Group Management APIs.
-
-This filter supports multiple values and negation.
-
-Note: All values must be enclosed in brackets, including single values.
-
-Get vulnerabilities on hosts tagged with “ephemeral”:
-
-filter=host_info.tags:['ephemeral']
-
-Get vulnerabilities on hosts with any tag but “search” or “ephemeral”:
-
-filter=host_info.tags:!['search','ephemeral']
-
-Get vulnerabilities on hosts tagged with “workstation” or “main”:
-
-filter=host_info.tags:['workstation','main']
-
-host_info.third_party_asset_ids
-
-Asset IDs assigned to the host by third-party providers in the format:
-
-{data_provider}: {data_provider_asset_id}
-
-This filter supports multiple values and negation.
-
-Get vulnerabilities for a specific third-party asset:
-
-filter=host_info.third_party_asset_ids:'{data_provider}: {data_provider_asset_id}'
-
-last_seen_within
-
-Filter for vulnerabilities based on the number of days since a host last connected to Falcon. Enter a numeric value from 3 to 45 to indicate the number of days you want to look back. All active hosts seen up to the specified number of days are returned with a host_last_seen_timestamp response field populated as follows:
-
-A UTC timestamp of the most recent connection displays for hosts that were last seen online more than 3 days ago
-Null for hosts that have been online in the last 3 days
-Possible values:
-
-Integer, from 3–45
-Note: Values less than 3 and greater than 45 are not supported and will result in an error.
-
-Get vulnerabilities for hosts that last connected to Falcon within the last 10 days:
-
-filter=last_seen_within:'10'
-
-The host_last_seen_timestamp in the response shows:
-
-A timestamp for last host activity detected on days 4-10
-Null for last host activity detected on days 1-3
 services.port
 Port on the host where a vulnerability was found by Falcon EASM or a third-party provider
 filter=services.port:'443'
