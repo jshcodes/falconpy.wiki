@@ -319,9 +319,6 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 ##### Available filters
 | Name | Description |
 | :--- | :--- |
-
-| Name | Description |
-| :--- | :--- |
 | **aid** | Unique agent identifier (AID) of the sensor where the vulnerability was found. For assets without a Falcon sensor installed, this field matches the asset ID field in asset management. For more info, see Asset Management APIs.<BR/><BR/>Get vulnerabilities for a specific AID:<BR/><BR/>`filter="aid:'abcde6b9a3427d8c4a1af416424d6231'"` |
 | **apps.remediation.ids** | Unique identifier of a remediation. This filter supports multiple values and negation.<BR/><BR/>Get the vulnerability ID for a specific remediation ID:<BR/><BR/>`filter="apps.remediation.ids:'7bba2e543744a92962be7afeb6484858'"`<BR/><BR/>Get vulnerabilities for multiple remediation IDs:<BR/><BR/>`filter="apps.remediation.ids:['ID1','ID2','ID3']"` |
 | **cid** | Unique system-generated customer identifier (CID) of the account.<BR/><BR/>In multi-CID environments:<ul><li>You can filter by both parent and child CIDs.</li><li>If you're in a parent CID and leave this filter empty, the response includes data about the parent CID and all its child CIDs.</li><li>If you're in a parent CID and use this filter, the response includes data for only the CIDs you filtered by.</li><li>If you're in a non-parent CID, this property only shows data for that CID.</li></ul>Get vulnerabilities for a specific CID:<BR/><BR/>`filter="cid:'0123456789ABCDEFGHIJKLMNOPQRSTUV'"` |
