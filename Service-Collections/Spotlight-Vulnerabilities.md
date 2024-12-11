@@ -336,139 +336,17 @@ Search for Vulnerabilities in your environment by providing a FQL filter and pag
 | cve.remediation_level | CVSS remediation level of the vulnerability.<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Get vulnerabilities with an official fix:<BR/><BR/>`filter=cve.remediation_level:'O'`<BR/><BR/>Get vulnerabilities no available fix:<BR/><BR/>`filter=cve.remediation_level:'U'` |
 | cve.severity | CVSS severity rating of the vulnerability. The value must be entered in all caps.<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Possible values:<ul><li>`UNKNOWN`: A severity that’s not defined</li><li>`NONE`: No severity provided</li><li>`LOW`: A low severity computed out of the base score</li><li>`MEDIUM`: A medium severity computed out of the base score</li><li>`HIGH`: A high severity computed out of the base score</li><li>`CRITICAL`: a critical severity computed out of the base score</li></ul>Get vulnerabilities with a CVE severity of LOW:<BR/><BR/>`filter=cve.severity:'LOW'`<BR/><BR/>Get vulnerabilities with any CVE severity but UNKNOWN:<BR/><BR/>`filter=cve.severity:!'UNKNOWN'`<BR/><BR/>Get vulnerabilities with a CVE severity of LOW and MEDIUM:<BR/><BR/>`filter=cve.severity:['LOW','MEDIUM']` |
 | cve.types | Vulnerability type:<ul><li>`Vulnerability`</li><li>`Misconfiguration`</li><li>`Unsupported software`</li></ul>`filter=cve.types:!'Misconfiguration'` |
-
-data_providers.ports
-
-Ports on the host where the vulnerability was found by the third-party provider
-
-Get vulnerabilities found on port 53:
-
-data_providers.ports:'53'
-
-Get vulnerabilities found on any port:
-
-filter=data_providers.ports:!'0'
-
-data_providers.provider
-
-Name of the data provider
-
-Get vulnerabilities for a specific third-party provider:
-
-filter=data_providers.provider:'{provider name}'
-
-data_providers.rating
-
-Possible values:
-
-UNKNOWN : A severity that’s not defined
-NONE : No severity provided
-LOW : A low severity computed out of the base score
-MEDIUM : A medium severity computed out of the base score
-HIGH : A high severity computed out of the base score
-CRITICAL : a critical severity computed out of the base score
-Get vulnerabilities with a third-party rating of CRITICAL:
-
-filter=data_providers.rating:'CRITICAL'
-
-data_providers.scan_time
-
-UTC date and time when the vulnerability was most recently identified by the third-party provider
-
-Get vulnerabilities scanned by a third-party provider after August 3, 2023:
-
-filter=data_providers.scan_time:>'023-08-03'
-
-data_providers.scanner_id
-
-ID of the third-party scanner that identified the vulnerability
-
-Get vulnerabilities found by a specific scanner:
-
-filter=data_providers.scanner_id:'{scanner id}'
-
-host_info.asset_criticality
-
-Assigned criticality level of the asset
-
-Possible values:
-
-Critical
-High
-Noncritical
-Unassigned
-Get vulnerabilities on hosts with high and critical levels of asset criticality:
-
-filter=host_info.asset_criticality:['Critical','High']
-
-Get vulnerabilities on hosts without an assigned asset criticality level:
-
-filter=host_info.asset_criticality:!'Unassigned'
-
-host_info.groups
-
-Unique system-assigned ID of a host group. Retrieve the host group ID from Host Group APIs. For more info, see Host and Host Group Management APIs.
-
-This filter supports multiple values and negation.
-
-Note: All values must be enclosed in brackets, including single values.
-
-Get vulnerabilities on hosts in a specific host group ID:
-
-filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7']
-
-Get vulnerabilities on hosts in all host groups except a specific host group ID:
-
-filter=host_info.groups:!['03f0b54af2692e99c4cec945818fbef7']
-
-Get vulnerabilities on hosts in multiple host group IDs:
-
-filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7','1676624bb307f5054406a3c343d40212']
-
-host_info.has_run_container
-Whether or not the host is running Kubernetes containers: true or false
-Get vulnerabilities on hosts running Kubernetes containers:
-
-filter=host_info.has_run_container:'true'
-
-host_info.internet_exposure
-
-Whether or not the asset is internet-facing:
-Yes
-No
-Pending
-Get vulnerabilities on internet-exposed hosts:
-
-filter=host_info.internet_exposure:'Yes'
-
-host_info.managed_by
-
-Indicates if the asset has the Falcon sensor installed:
-
-Falcon sensor
-Unmanaged
-This filter supports multiple values and negation.
-
-Get vulnerabilities on assets without a Falcon sensor installed:
-
-filter=host_info.managed_by:'Unmanaged'
-
-host_info.platform_name
-
-Operating system platform. This filter supports negation.
-
-Possible values:
-
-Windows
-Mac
-Linux
-Get Windows OS vulnerabilities:
-
-filter=host_info.platform_name:'Windows'
-
-Get Windows OS and macOS vulnerabilities:
-
-filter=host_info.platform_name:!'Linux'
+| data_providers.ports | Ports on the host where the vulnerability was found by the third-party provider<BR/><BR/>Get vulnerabilities found on port 53:<BR/><BR/>`data_providers.ports:'53'`<BR/><BR/>Get vulnerabilities found on any port:<BR/><BR/>`filter=data_providers.ports:!'0'`<BR/><BR/> |
+| data_providers.provider | Name of the data provider<BR/><BR/>Get vulnerabilities for a specific third-party provider:<BR/><BR/>`filter=data_providers.provider:'{provider name}'` |
+| data_providers.rating | Possible values:<ul><li>`UNKNOWN`: A severity that’s not defined</li><li>`NONE`: No severity provided</li><li>`LOW`: A low severity computed out of the base score</li><li>`MEDIUM`: A medium severity computed out of the base score</li><li>`HIGH`: A high severity computed out of the base score</li><li>`CRITICAL`: a critical severity computed out of the base score</li></ul>Get vulnerabilities with a third-party rating of CRITICAL:<BR/><BR/>`filter=data_providers.rating:'CRITICAL'` |
+| data_providers.scan_time | UTC date and time when the vulnerability was most recently identified by the third-party provider<BR/><BR/>Get vulnerabilities scanned by a third-party provider after August 3, 2023:<BR/><BR/>`filter=data_providers.scan_time:>'023-08-03'` |
+| data_providers.scanner_id | ID of the third-party scanner that identified the vulnerability<BR/><BR/>Get vulnerabilities found by a specific scanner:<BR/><BR/>`filter=data_providers.scanner_id:'{scanner id}'` |
+| host_info.asset_criticality | Assigned criticality level of the asset<BR/><BR/>Possible values:<ul><li>`Critical`</li><li>`High`</li><li>`Noncritical`</li><li>`Unassigned`</li></ul>Get vulnerabilities on hosts with high and critical levels of asset criticality:<BR/><BR/>`filter=host_info.asset_criticality:['Critical','High']`<BR/><BR/>Get vulnerabilities on hosts without an assigned asset criticality level:<BR/><BR/>`filter=host_info.asset_criticality:!'Unassigned'` |
+| host_info.groups | Unique system-assigned ID of a host group. Retrieve the host group ID from Host Group APIs. For more info, see Host and Host Group Management APIs.<BR/><BR/>This filter supports multiple values and negation.<BR/><BR/>Note: All values must be enclosed in brackets, including single values.<BR/><BR/>Get vulnerabilities on hosts in a specific host group ID:<BR/><BR/>`filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7']`<BR/><BR/>Get vulnerabilities on hosts in all host groups except a specific host group ID:<BR/><BR/>`filter=host_info.groups:!['03f0b54af2692e99c4cec945818fbef7']`<BR/><BR/>Get vulnerabilities on hosts in multiple host group IDs:<BR/><BR/>`filter=host_info.groups:['03f0b54af2692e99c4cec945818fbef7','1676624bb307f5054406a3c343d40212']` |
+| host_info.has_run_container | Whether or not the host is running Kubernetes containers: `true` or `false`<BR/><BR/>Get vulnerabilities on hosts running Kubernetes containers:<BR/><BR/>`filter=host_info.has_run_container:'true'` |
+| host_info.internet_exposure | Whether or not the asset is internet-facing:<ul><li>`Yes`</li><li>`No`</li><li>`Pending`</li></ul>Get vulnerabilities on internet-exposed hosts:<BR/><BR/>`filter=host_info.internet_exposure:'Yes'` |
+| host_info.managed_by | Indicates if the asset has the Falcon sensor installed:<ul><li>`Falcon sensor`</li><li>`Unmanaged`</li></ul>This filter supports multiple values and negation.<BR/><BR/>Get vulnerabilities on assets without a Falcon sensor installed:<BR/><BR/>`filter=host_info.managed_by:'Unmanaged'` |
+| host_info.platform_name | Operating system platform.<BR/><BR/>This filter supports negation.<BR/><BR/>Possible values:<ul><li>`Windows`</li><li>`Mac`</li><li>`Linux`</li></ul>Get Windows OS vulnerabilities:<BR/><BR/>`filter=host_info.platform_name:'Windows'`<BR/><BR/>Get Windows OS and macOS vulnerabilities:<BR/><BR/>`filter=host_info.platform_name:!'Linux'` |
 
 host_info.product_type_desc
 
