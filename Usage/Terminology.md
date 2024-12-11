@@ -11,7 +11,6 @@
   <img alt="CrowdStrike" src="https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png">
 </picture>
 
-
 [![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
 # Glossary of Terms
@@ -39,11 +38,6 @@ The following terms have specific definitions for usage within this documentatio
 
 
 
-
-
-
-
-
 ## Definitions
 The following definitions are utilized for the terms listed above.
 
@@ -66,6 +60,7 @@ Solution used to perform authentication to the CrowdStrike API. The FalconPy SDK
 | [`Credential Authentication`](Authenticating-to-the-API#credential-authentication) | Credentials are provided as a dictionary containing the keys `client_id` and `client_secret` to the class using the `creds` keyword. |
 | [`Direct Authentication`](Authenticating-to-the-API#direct-authentication) | Credentials are provided directly to the class as the keywords `client_id` and `client_secret`. |
 | [`Environment Authentication`](Authenticating-to-the-API#environment-authentication) | Credentials are retrieved from the environment at runtime from the `FALCON_CLIENT_ID` and `FALCON_CLIENT_SECRET` variables. |
+| [`Context Authentication`](Authenticating-to-the-API#context-authentication) | The Bearer token is discovered as part of the current running context and used for all subsequent requests to the API.<BR/><BR/>_This mechanism does not support automatic token refresh._  | 
 | [`Legacy Authentication`](Authenticating-to-the-API#legacy-authentication)<BR/><img width="300px" height="0px">| A token is generated using the [`OAuth2`](OAuth2) Service Class or the Uber Class and then provided to the new class using the `access_token` keyword.<BR/><BR/>_This mechanism does not support automatic token refresh._ |
 | [`Object Authentication`](Authenticating-to-the-API#object-authentication) | The `auth_object` from a previously authenticated instance of a Service Class or the Uber Class itself is leveraged to share authentication between classes. |
 
