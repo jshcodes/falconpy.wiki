@@ -14,7 +14,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[GetRoles](#getroles)__</td></tr><tr><td>PEP 8</td><td>[get_roles](#getroles)</td></tr></table> | Get info about a role. |
-| <table><tr><td colspan='2'>__[combinedUserRolesV1](#combineduserrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants](#combinedUserRolesV1)</td></tr></table> | This operation lists both direct as well as flight control grants between a User and a Customer. |
+| <table><tr><td colspan='2'>__[combinedUserRolesV1](#combineduserrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants](#combineduserrolesv1)</td></tr></table> | This operation lists both direct as well as flight control grants between a User and a Customer. |
 | <table><tr><td colspan='2'>__[entitiesRolesV1](#entitiesrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_roles_mssp](#entitiesrolesv1)</td></tr></table> | Get info about a role, supports Flight Control. |
 | <table><tr><td colspan='2'>__[userActionV1](#useractionv1)__</td></tr><tr><td>PEP 8</td><td>[user_action](#useractionv1)</td></tr></table> | Apply actions to one or more users. |
 | <table><tr><td colspan='2'>__[userRolesActionV1](#userrolesactionv1)__</td></tr><tr><td>PEP 8</td><td>[user_roles_action](#userrolesactionv1)</td></tr></table> | Grant or Revoke one or more role(s) to a user against a CID. |
