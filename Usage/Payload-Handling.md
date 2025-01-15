@@ -5,11 +5,11 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
 
-There are multiple types of payloads that are consumed by CrowdStrike API endpoints.
+There are multiple types of parameters and payloads that are consumed by CrowdStrike API endpoints.
 
 + [Body](#body-payloads)
     - [Body Payload Abstraction](#body-payload-abstraction)
-+ [Query string](#query-string-payloads)
++ [Query string](#query-string-parameters)
     - [Parameter Abstraction](#parameter-abstraction)
 + [Form data](#form-data-payloads)
 + [File data](#file-data-payloads)
@@ -62,10 +62,10 @@ print(response)
 
 > Body Payload Abstraction functionality is __*only*__ available in Service Classes.
 
-## Query string payloads
-Query string payloads are typically used for __GET__ or __DELETE__ operations, but this is not a hard restriction. Query string payloads are typically JSON formatted.
+## Query string parameters
+Query string parameters are typically used for __GET__ or __DELETE__ operations, but this is not a hard restriction. Query string parameters are key / value pairs that are provided as part of the URL used for the request.
 
-Query string payloads can be specified individually as keywords (Parameter Abstraction), or as a singular JSON dictionary using the `parameters` keyword.
+Query string parameters can be specified individually as keywords (Parameter Abstraction), or as a singular JSON dictionary using the `parameters` keyword.
 
 #### Example
 ```python
