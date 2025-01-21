@@ -21,7 +21,7 @@
 | <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
 | <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
 | <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
-| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | aggregates information about vulnerabilities for an image |
+| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | Creates base images using the provided details |
 | <table><tr><td colspan='2'>__[DeleteBaseImages](#deletebaseimages)__</td></tr><tr><td>PEP8</td><td>[delete_base_images](#deletebaseimages)</td></tr></table> | Delete base images by base image UUID |
 
 #### Passing credentials
