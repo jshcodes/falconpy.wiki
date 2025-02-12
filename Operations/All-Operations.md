@@ -461,7 +461,7 @@
 | <a href='Foundry-Logscale#ingestdatav1' title='IngestDataV1'>IngestDataV1</a> | [Foundry Logscale](Foundry-Logscale) | Ingest data into the application repository |
 | <a href='Foundry-Logscale#ingestdataasyncv1' title='IngestDataAsyncV1'>IngestDataAsyncV1</a> | [Foundry Logscale](Foundry-Logscale) | Ingest data into the application repository asynchronously |
 | <a href='Ioc#ioc_type_query_v1' title='ioc_type_query_v1'>ioc_type_query_v1</a> | [IOC](IOC) | Query IOC Types. |
-| <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | [Quick Scan Pro](Quick-Scan-Pro) | Starts scanning a file uploaded through [UploadFileMixin0Mixin93](Quick-Scan-Pro#uploadfilemixin0mixin93). |
+| <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | [Quick Scan Pro](Quick-Scan-Pro) | Starts scanning a file uploaded through [UploadFileQuickScanPro](Quick-Scan-Pro#uploadfilequickscanpro). |
 | <a href='Event-Streams#listavailablestreamsoauth2' title='listAvailableStreamsOAuth2'>listAvailableStreamsOAuth2</a> | [Event Streams](Event-Streams) | Discover all event streams in your environment |
 | <a href='Kubernetes-Protection#listazureaccounts' title='ListAzureAccounts'>ListAzureAccounts</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the azure subscriptions registered to Kubernetes Protection |
 | <a href='Custom-Storage#listobjects' title='ListObjects'>ListObjects</a> | [Custom Storage](Custom-Storage) | List the object keys in the specified collection in alphabetical order |

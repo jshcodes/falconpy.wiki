@@ -1064,7 +1064,7 @@
 ## Quick Scan Pro
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Quick-Scan-Pro#uploadfilemixin0mixin93' title='UploadFileMixin0Mixin93'>UploadFileMixin0Mixin93</a> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <a href='Quick-Scan-Pro#uploadfilequickscanpro' title='UploadFileQuickScanPro'>UploadFileQuickScanPro</a> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
 | <a href='Quick-Scan-Pro#deletefile' title='DeleteFile'>DeleteFile</a> | Deletes file by its sha256 identifier. |
 | <a href='Quick-Scan-Pro#getscanresult' title='GetScanResult'>GetScanResult</a> | Gets the result of an QuickScan Pro scan. |
 | <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | Starts scanning a file uploaded through [UploadFileMixin0Mixin93](Quick-Scan-Pro#uploadfilemixin0mixin93). |
