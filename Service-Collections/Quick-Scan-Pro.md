@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[UploadFileMixin0Mixin93](#uploadfilemixin0mixin93)__</td></tr><tr><td>PEP8</td><td>[upload_file](#uploadfilemixin0mixin93)</td></tr></table> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <table><tr><td colspan='2'>__[UploadFileQuickScanPro](#uploadfilequickscanpro)__</td></tr><tr><td>PEP8</td><td>[upload_file](#uploadfilequickscanpro)</td></tr></table> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
 | <table><tr><td colspan='2'>__[DeleteFile](#deletefile)__</td></tr><tr><td>PEP8</td><td>[delete_file](#deletefile)</td></tr></table> | Deletes file by its sha256 identifier. |
 | <table><tr><td colspan='2'>__[GetScanResult](#getscanresult)__</td></tr><tr><td>PEP8</td><td>[get_scan_result](#getscanresult)</td></tr></table> | Gets the result of an QuickScan Pro scan. |
 | <table><tr><td colspan='2'>__[LaunchScan](#launchscan)__</td></tr><tr><td>PEP8</td><td>[launch_scan](#launchscan)</td></tr></table> | Starts scanning a file uploaded through [UploadFileMixin0Mixin93](#uploadfilemixin0mixin93). |
@@ -18,7 +18,7 @@
 | <table><tr><td colspan='2'>__[QueryScanResults](#queryscanresults)__</td></tr><tr><td>PEP8</td><td>[query_scan_results](#queryscanresults)</td></tr></table> | Gets QuickScan Pro scan jobs for a given FQL filter. |
 
 
-### UploadFileMixin0Mixin93
+### UploadFileQuickScanPro
 Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days.
 
 #### PEP8 method name
