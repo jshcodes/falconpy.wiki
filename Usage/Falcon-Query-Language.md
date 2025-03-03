@@ -106,6 +106,16 @@ property_name:'STRING_VALUE*'
 
 > Note: In some APIs, you may only have one wildcard character per FQL property present within a FQL statement.
 
+#### Wildcard hints
+Some APIs require a wildcard hint to inform the preprocessor that a wildcard is being provided.
+This hint is provided _before_ the first single quote that encapsulates the string.
+
+```python
+property_name:*'STRING_VALUE*'
+```
+
+> Note: This is not a requirement for all APIs.
+
 #### Exact matches
 If we had wanted to force an exact match to our search string, we could achieve this using square brackets.
 
