@@ -50,7 +50,7 @@ Find all rules matching the query and filter.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -130,7 +130,7 @@ Retrieve rules by IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -215,7 +215,7 @@ Create a correlation rule.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -417,7 +417,7 @@ Delete rules by IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -503,7 +503,7 @@ Update a correlation rule.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
@@ -713,7 +713,7 @@ Find all rule IDs matching the query and filter.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
