@@ -75,6 +75,7 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | Incidents | [Incidents](Incidents) | CrowdStrike Falcon Incidents and Detection Monitoring |
 | Installation Tokens | [InstallationTokens](Installation-Tokens) | CrowdStrike Falcon Installation Tokens |
 | Intel | [Intel](Intel) | CrowdStrike Falcon Threat Intel |
+| Intelligence Feeds | [Intelligence Feeds](Intelligence-Feeds) | CrowdStrike Falcon Intelligence Feeds |
 | IOA Exclusions | [IOAExclusions](IOA-Exclusions) | CrowdStrike Falcon Indicators of Attack Exclusions |
 | IOC | [IOC](IOC) | CrowdStrike Falcon Custom Indicators of Compromise v2 |
 | IOCs &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Custom Indicators of Compromise |

@@ -61,6 +61,7 @@
     + [Incidents](Incidents)
     + [Installation Tokens](Installation-Tokens)
     + [Intel](Intel)
+    + [Intelligence Feeds](Intelligence-Feeds)
     + [IOA Exclusions](IOA-Exclusions)
     + [IOC](IOC)
     + [IOCs](IOCs) <small>_(deprecated)_</small>
