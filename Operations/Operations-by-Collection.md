@@ -32,7 +32,7 @@
 | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
 | [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
-<!-- Intelligence Feeds -->
+<!-- Correlation Rules, Intelligence Feeds -->
 
 ## Alerts
 | Operation ID | Description |
@@ -226,6 +226,18 @@
 | <a href='Container-Vulnerabilities#readcombinedvulnerabilitiesdetails' title='ReadCombinedVulnerabilitiesDetails'>ReadCombinedVulnerabilitiesDetails</a> | Retrieve vulnerability details related to an image |
 | <a href='Container-Vulnerabilities#readcombinedvulnerabilitiesinfo' title='ReadCombinedVulnerabilitiesInfo'>ReadCombinedVulnerabilitiesInfo</a> | Retrieve vulnerability and package related info for this customer |
 | <a href='Container-Vulnerabilities#readcombinedvulnerabilities' title='ReadCombinedVulnerabilities'>ReadCombinedVulnerabilities</a> | Retrieve vulnerability and aggregate data filtered by the provided FQL |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Correlation Rules
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Correlation-Rules#combined_rules_get_v1' title='combined_rules_get_v1'>combined_rules_get_v1</a> | Find all rules matching the query and filter. |
+| <a href='Correlation-Rules#entities_rules_get_v1' title='entities_rules_get_v1'>entities_rules_get_v1</a> | Retrieve rules by IDs. |
+| <a href='Correlation-Rules#entities_rules_post_v1' title='entities_rules_post_v1'>entities_rules_post_v1</a> | Create a correlation rule. |
+| <a href='Correlation-Rules#entities_rules_delete_v1' title='entities_rules_delete_v1'>entities_rules_delete_v1</a> | Delete rules by IDs. |
+| <a href='Correlation-Rules#entities_rules_patch_v1' title='entities_rules_patch_v1'>entities_rules_patch_v1</a> | Update a correlation rule. |
+| <a href='Correlation-Rules#queries_rules_get_v1' title='queries_rules_get_v1'>queries_rules_get_v1</a> | Find all rule IDs matching the query and filter. |
 
 > Back to [Table of Contents](#table-of-contents)
 

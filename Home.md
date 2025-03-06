@@ -45,6 +45,7 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | Container Images | [ContainerImages](Container-Images) | CrowdStrike Falcon Container Images |
 | Container Packages | [ContainerPackages](Container-Packages) | CrowdStrike Falcon Container Packages |
 | Container Vulnerabilities | [ContainerVulnerabilities](Container-Vulnerabilities) | CrowdStrike Falcon Container Vulnerabilities |
+| Correlation Rules | [CorrelationRules](Correlation-Rules) | CrowdStrike Falcon Correlation Rules |
 | CSPM Registration| [CSPMRegistration](CSPM-Registration) | CrowdStrike Falcon Horizon |
 | Custom IOA | [CustomIOA](Custom-IOA) | CrowdStrike Falcon Custom Indicators of Attack |
 | Custom Storage | [CustomStorage](Custom-Storage) | CrowdStrike Falcon Custom Storage |

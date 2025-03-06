@@ -32,6 +32,7 @@
     + [Container Images](Container-Images)
     + [Container Packages](Container-Packages)
     + [Container Vulnerabilities](Container-Vulnerabilities)
+    + [Correlation Rules](Correlation-Rules)
     + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
     + [Custom Storage](Custom-Storage)
