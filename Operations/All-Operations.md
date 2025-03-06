@@ -373,6 +373,9 @@
 | <a href='IOA-Exclusions#getioaexclusionsv1' title='getIOAExclusionsV1'>getIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Get a set of IOA Exclusions by specifying their IDs |
 | <a href='Intel#getlatestintelrulefile' title='GetLatestIntelRuleFile'>GetLatestIntelRuleFile</a> | [Intel](Intel) | Download the latest rule set. |
 | <a href='Kubernetes-Protection#getlocations' title='GetLocations'>GetLocations</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the cloud locations acknowledged by the Kubernetes Protection service |
+| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | [NGSIEM](NGSIEM) | Download lookup file from NGSIEM. |
+| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | [NGSIEM](NGSIEM) | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | [NGSIEM](NGSIEM) | Download lookup file in package from NGSIEM. |
 | <a href='Malquery#getmalquerydownloadv1' title='GetMalQueryDownloadV1'>GetMalQueryDownloadV1</a> | [MalQuery](MalQuery) | Download a file indexed by MalQuery. Specify the file using its SHA256. Only one file is supported at this time |
 | <a href='Malquery#getmalqueryentitiessamplesfetchv1' title='GetMalQueryEntitiesSamplesFetchV1'>GetMalQueryEntitiesSamplesFetchV1</a> | [MalQuery](MalQuery) | Fetch a zip archive with password 'infected' containing the samples. Call this once the /entities/samples-multidownload request has finished processing |
 | <a href='Malquery#getmalquerymetadatav1' title='GetMalQueryMetadataV1'>GetMalQueryMetadataV1</a> | [MalQuery](MalQuery) | Retrieve indexed files metadata by their hash |
@@ -423,6 +426,7 @@
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | [Quick Scan](Quick-Scan) | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#getscansaggregates' title='GetScansAggregates'>GetScansAggregates</a> | [Quick Scan](Quick-Scan) | Get scans aggregations as specified via json in request body. |
 | <a href='Cloud-Snapshots#getscanreport' title='GetScanReport'>GetScanReport</a> | [Cloud Snapshots](Cloud-Snapshots) | Retrieve the scan report for an instance. |
+| <a href='NGSIEM#getsearchstatusv1' title='GetSearchStatusV1'>GetSearchStatusV1</a> | [NGSIEM](NGSIEM) | Get status of a NGSIEM search. |
 | <a href='Filevantage#getscheduledexclusions' title='getScheduledExclusions'>getScheduledExclusions</a> | [Filevantage](Filevantage) | Retrieves the configuration of 1 or more scheduled exclusions from the provided policy id. |
 | <a href='Identity-Entities#getsensoraggregates' title='GetSensorAggregates'>GetSensorAggregates</a> | [Identity Entities](Identity-Entities) | Get sensor aggregates as specified via json in request body. |
 | <a href='Identity-Entities#getsensordetails' title='GetSensorDetails'>GetSensorDetails</a> | [Identity Entities](Identity-Entities) | Get details on one or more sensors by providing device IDs in a POST body. Supports up to a maximum of 5000 IDs. |
@@ -774,6 +778,8 @@
 | <a href='Ioc#severity_query_v1' title='severity_query_v1'>severity_query_v1</a> | [IOC](IOC) | Query Severities. |
 | <a href='FileVantage#signalchangesexternal' title='signalChangesExternal'>signalChangesExternal</a> | [FileVantage](FileVantage) | Initiates workflows for the provided change IDs. |
 | <a href='FileVantage#startactions' title='startActions'>startActions</a> | [FileVantage](FileVantage) | Initiates the specified action on the provided change IDs. |
+| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | [NGSIEM](NGSIEM) | Initiate a NGSIEM search. |
+| <a href='NGSIEM#stopsearchv1' title='StopSearchV1'>StopSearchV1</a> | [NGSIEM](NGSIEM) | Stop a NGSIEM search. |
 | <a href='Falconx-Sandbox#submit' title='Submit'>Submit</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
 | <a href='Installation-Tokens#tokens_create' title='tokens_create'>tokens_create</a> | [Installation Tokens](Installation-Tokens) | Creates a token. |
 | <a href='Installation-Tokens#tokens_delete' title='tokens_delete'>tokens_delete</a> | [Installation Tokens](Installation-Tokens) | Deletes a token immediately. To revoke a token, use PATCH /installation-tokens/entities/tokens/v1 instead. |
@@ -841,6 +847,7 @@
 | <a href='MSSP#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | [MSSP (Flight Control)](MSSP) | Update existing user group(s). User group ID is expected for each user group definition provided in request body. Name is a required field but description is an optional field. Empty description will override existing value. User group member(s) remain unaffected. |
 | <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | [User Management](User-Management) | Modify an existing user's first or last name. |
 | <a href='Quick-Scan-Pro#uploadfilemixin0mixin93' title='UploadFileMixin0Mixin93'>UploadFileMixin0Mixin93</a> | [Quick Scan Pro](Quick-Scan-Pro) | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | [NGSIEM](NGSIEM) | Upload a lookup file to NGSIEM. |
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | [Sample Uploads](Sample-Uploads) | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <a href='Firewall-Management#upsert_network_locations' title='upsert_network_locations'>upsert_network_locations</a> | [Firewall Management](Firewall-Management) | Updates the network locations provided, and return the ID. |

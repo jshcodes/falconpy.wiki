@@ -85,6 +85,7 @@ There are currently 71 Service Classes defined that provide an interface to indi
 | Message Center | [MessageCenter](Message-Center) | CrowdStrike Message Center |
 | ML Exclusions | [MLExclusions](Ml-Exclusions) | CrowdStrike Falcon ML Exclusions |
 | Mobile Enrollment | [MobileEnrollment](Mobile-Enrollment) | CrowdStrike Falcon Mobile Enrollment |
+| NGSIEM | [NGSIEM](NGSIEM) | CrowdStrike Next-Gen SIEM |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
 | On Demand Scan | [ODS](ODS) | CrowdStrike Falcon On Demand Scan |
 | Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard |

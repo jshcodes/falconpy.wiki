@@ -32,7 +32,7 @@
 | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
 | [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
-<!-- Correlation Rules, Intelligence Feeds -->
+<!-- Correlation Rules, Intelligence Feeds, NGSIEM -->
 
 ## Alerts
 | Operation ID | Description |
@@ -1001,6 +1001,19 @@
 | <a href='MSSP#queryroles' title='queryRoles'>queryRoles</a> | Query links between user groups and CID groups. At least one of CID group ID or user group ID should also be provided. Role ID is optional. |
 | <a href='MSSP#queryusergroupmembers' title='queryUserGroupMembers'>queryUserGroupMembers</a> | Query User Group member by User UUID. |
 | <a href='MSSP#queryusergroups' title='queryUserGroups'>queryUserGroups</a> | Query User Groups. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## NGSIEM
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | Upload a lookup file to NGSIEM. |
+| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | Download lookup file from NGSIEM. |
+| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | Download lookup file in package from NGSIEM. |
+| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | Initiate a NGSIEM search. |
+| <a href='NGSIEM#getsearchstatusv1' title='GetSearchStatusV1'>GetSearchStatusV1</a> | Get status of a NGSIEM search. |
+| <a href='NGSIEM#stopsearchv1' title='StopSearchV1'>StopSearchV1</a> | Stop a NGSIEM search. |
 
 > Back to [Table of Contents](#table-of-contents)
 
