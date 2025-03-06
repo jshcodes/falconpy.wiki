@@ -32,6 +32,7 @@
 | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
 | [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
+<!-- Intelligence Feeds -->
 
 ## Alerts
 | Operation ID | Description |
@@ -769,6 +770,15 @@
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | Get report IDs that match provided FQL filters. |
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | Search for rule IDs that match provided filter criteria. |
 | <a href='Intel#queryvulnerabilities' title='QueryVulnerabilities'>QueryVulnerabilities</a> | Get vulnerabilities IDs |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Intelligence Feeds
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Intelligence-Feeds#downloadfeedarchive' title='DownloadFeedArchive'>DownloadFeedArchive</a> | Downloads feed file contents as a zip archive. |
+| <a href='Intelligence-Feeds#listfeedtypes' title='ListFeedTypes'>ListFeedTypes</a> | Lists the accessible feeds for a given customer. |
+| <a href='Intelligence-Feeds#queryfeedarchives' title='QueryFeedArchives'>QueryFeedArchives</a> | Queries the accessible feeds for a customer. Returns a list of feed IDs which can be later downloaded. |
 
 > Back to [Table of Contents](#table-of-contents)
 
