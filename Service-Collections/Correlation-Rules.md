@@ -631,7 +631,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body_payload = {
+body_payload = [{
     "comment": "string",
     "customer_id": "string",
     "description": "string",
@@ -674,7 +674,7 @@ body_payload = {
     "tactic": "string",
     "technique": "string",
     "trigger_on_create": boolean
-}
+}]
 
 response = falcon.command("entities_rules_patch_v1", body=body_payload)
 
