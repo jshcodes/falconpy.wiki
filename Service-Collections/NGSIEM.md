@@ -39,6 +39,7 @@ Upload a lookup file to NGSIEM.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __lookup_file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | Location of the file object to be uploaded. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
 
 #### Usage
@@ -48,11 +49,12 @@ Upload a lookup file to NGSIEM.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.upload_file(repository="string")
+response = falcon.upload_file(lookup_file="string", repository="string")
 
 print(response)
 ```
@@ -62,11 +64,12 @@ print(response)
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.UploadLookupV1(repository="string")
+response = falcon.UploadLookupV1(lookup_file="string", repository="string")
 
 print(response)
 ```
@@ -76,11 +79,16 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("UploadLookupV1", repository="string")
+lookup_file = "string"
+
+with open(lookup_file, "rb") as upload_file:
+    file_extended = {"file": upload_file}
+    response = falcon.command("UploadLookupV1", repository="string", files=file_extended)
 
 print(response)
 ```
@@ -115,6 +123,7 @@ Download lookup file from NGSIEM.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -128,6 +137,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -141,6 +151,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -181,6 +192,7 @@ Download lookup file in namespaced package from NGSIEM.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -199,6 +211,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -213,6 +226,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -258,6 +272,7 @@ Download lookup file in package from NGSIEM.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -275,6 +290,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -292,6 +308,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -335,6 +352,7 @@ Initiate a NGSIEM search.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -349,6 +367,7 @@ print(response)
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -363,6 +382,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -403,6 +423,7 @@ Get status of a NGSIEM search.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -417,6 +438,7 @@ print(response)
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -431,6 +453,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -470,6 +493,7 @@ Stop a NGSIEM search.
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -484,6 +508,7 @@ print(response)
 ```python
 from falconpy import NGSIEM
 
+# Do not hardcode API credentials!
 falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -498,6 +523,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
