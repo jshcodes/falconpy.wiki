@@ -343,7 +343,10 @@ Initiate a NGSIEM search.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __search__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query to perform. |
+ 
 
 #### Usage
 
@@ -357,7 +360,13 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.start_search(repository="string")
+search_query = {
+    "isLive" : False,
+    "start" : "1d",
+    "queryString" : "#event_simpleName=*"
+}
+
+response = falcon.start_search(repository="string", search=search_query)
 
 print(response)
 ```
@@ -372,7 +381,13 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.StartSearchV1(repository="string")
+search_query = {
+    "isLive" : False,
+    "start" : "1d",
+    "queryString" : "#event_simpleName=*"
+}
+
+response = falcon.StartSearchV1(repository="string", search=search_query)
 
 print(response)
 ```
@@ -387,7 +402,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("StartSearchV1", repository="string")
+search_query = {
+    "isLive" : False,
+    "start" : "1d",
+    "queryString" : "#event_simpleName=*"
+}
+
+response = falcon.command("StartSearchV1", repository="string", body=search_query)
 
 print(response)
 ```
