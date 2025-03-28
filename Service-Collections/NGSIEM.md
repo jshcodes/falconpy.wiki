@@ -435,7 +435,7 @@ Get status of a NGSIEM search.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | ID of the query. |
+| __search_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | ID of the query. |
 
 #### Usage
 
@@ -449,7 +449,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.get_search_status(repository="string", id="string")
+response = falcon.get_search_status(repository="string", search_id="string")
 
 print(response)
 ```
@@ -464,7 +464,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.GetSearchStatusV1(repository="string", id="string")
+response = falcon.GetSearchStatusV1(repository="string", search_id="string")
 
 print(response)
 ```
@@ -479,7 +479,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("GetSearchStatusV1", repository="string", id="string")
+response = falcon.command("GetSearchStatusV1", repository="string", search_id="string")
 
 print(response)
 ```
