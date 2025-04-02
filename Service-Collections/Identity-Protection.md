@@ -972,7 +972,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("QuerySensorsByFilter",
+response = falcon.command("get_policy_rules_query",
                           enabled=boolean,
                           simulation_mode=boolean,
                           name="string"
