@@ -37,7 +37,7 @@
     + [Custom IOAs](Custom-IOA)
     + [Custom Storage](Custom-Storage)
     + [D4C Registration](D4C-Registration) <small>_(deprecated)_</small>
-    + [DataScanner](DataScanner)
+    + [DataScanner](DataScanner) <small>_(deprecated)_</small>
     + [Delivery Settings](Delivery-Settings)
     + [Detects](Detects)
     + [Device Control Policies](Device-Control-Policies)
