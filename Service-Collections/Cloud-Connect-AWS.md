@@ -10,7 +10,7 @@
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/discover_aws) posted to the repository.
 
-[![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](ioc)
+![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
 
 > This service collection has been superseded by the [CSPMRegistration](CSPMRegistration) service collection and is now deprecated. Developers should move code over to use the new operations available within the updated collection.
 

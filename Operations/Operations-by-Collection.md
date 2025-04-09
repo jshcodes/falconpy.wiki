@@ -361,6 +361,9 @@
 > Back to [Table of Contents](#table-of-contents)
 
 ## Data Scanner
+> ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+> This service collection has been deprecated.
+
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='DataScanner#get_image_registry_credentials' title='get_image_registry_credentials'>get_image_registry_credentials</a> | Retrieves image registry credentials. |

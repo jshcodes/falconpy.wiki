@@ -7,17 +7,22 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
 
+![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[get_image_registry_credentials](#get_image_registry_credentials)__</td></tr><tr><td>PEP8</td><td>[get_image_registry_credentials](#get_image_registry_credentials)</td></tr></table> | Retrieves image registry credentials. |
-| <table><tr><td colspan='2'>__[get_data_scanner_tasks](#get_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[get_data_scanner_tasks](#get_data_scanner_tasks)</td></tr></table> | Retrieve pending tasks. |
-| <table><tr><td colspan='2'>__[update_data_scanner_tasks](#update_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[update_data_scanner_tasks](#update_data_scanner_tasks)</td></tr></table> | Reports back on task status. |
-| <table><tr><td colspan='2'>__[handle](#handle)__</td></tr><tr><td>PEP8</td><td>[handle](#handle)</td></tr></table> | Produces the input message into the corresponding Kafka topic. |
+| <table><tr><td colspan='2'>__[get_image_registry_credentials](#get_image_registry_credentials)__</td></tr><tr><td>PEP8</td><td>[get_image_registry_credentials](#get_image_registry_credentials)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieves image registry credentials. |
+| <table><tr><td colspan='2'>__[get_data_scanner_tasks](#get_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[get_data_scanner_tasks](#get_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve pending tasks. |
+| <table><tr><td colspan='2'>__[update_data_scanner_tasks](#update_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[update_data_scanner_tasks](#update_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Reports back on task status. |
+| <table><tr><td colspan='2'>__[handle](#handle)__</td></tr><tr><td>PEP8</td><td>[handle](#handle)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Produces the input message into the corresponding Kafka topic. |
 
 
 ### get_image_registry_credentials
 Retrieves image registry credentials.
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *get_image_registry_credentials*
@@ -67,6 +72,9 @@ print(response)
 
 ### get_data_scanner_tasks
 Retrieve pending tasks.
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *get_data_scanner_tasks*
@@ -121,6 +129,9 @@ print(response)
 ### update_data_scanner_tasks
 Reports back on task status.
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### PEP8 method name
 *update_data_scanner_tasks*
 
@@ -173,6 +184,9 @@ print(response)
 
 ### handle
 Produces the input message into the corresponding Kafka topic.
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### PEP8 method name
 *handle*
