@@ -15,7 +15,7 @@
 | <table><tr><td colspan='2'>__[QuerySensorsByFilter](#querysensorsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_sensors](#querysensorsbyfilter)</td></tr></table> | Search for sensors in your environment by hostname, IP, and other criteria. |
 | <table><tr><td colspan='2'>__[api_preempt_proxy_post_graphql](#api_preempt_proxy_post_graphql)__</td></tr><tr><td>PEP 8</td><td>[graphql](#api_preempt_proxy_post_graphql)</td></tr></table> | Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents. |
 | <table><tr><td colspan='2'>__[get_policy_rules](#get_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[get_policy_rules](#get_policy_rules)</td></tr></table> | Get policy rules. |
-| <table><tr><td colspan='2'>__[post_policy_rules](#post_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[create_policy_rules](#post_policy_rules)</td></tr></table> | Create policy rules. |
+| <table><tr><td colspan='2'>__[post_policy_rules](#post_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[create_policy_rule](#post_policy_rules)</td></tr></table> | Create policy rules. |
 | <table><tr><td colspan='2'>__[delete_policy_rules](#delete_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[delete_policy_rules](#delete_policy_rules)</td></tr></table> | Delete policy rules. |
 | <table><tr><td colspan='2'>__[get_policy_rules_query](#get_policy_rules_query)__</td></tr><tr><td>PEP 8</td><td>[query_policy_rules](#get_policy_rules_query)</td></tr></table> | Query policy rule IDs. |
 
@@ -569,7 +569,7 @@ print(response)
 Create policy rules.
 
 #### PEP8 method name
-*create_policy_rules*
+*create_policy_rule*
 
 #### Endpoint
 | Method | Route |
@@ -661,14 +661,14 @@ user_dictionary = {
     }
 }
 
-response = falcon.create_policy_rules(destination=dest_dictionary,
-                                      enabled=boolean,
-                                      name="string",
-                                      simulation_mode=boolean,
-                                      source_endpoint=endpoint_dictionary,
-                                      source_user=user_dictionary,
-                                      trigger="string"
-                                      )
+response = falcon.create_policy_rule(destination=dest_dictionary,
+                                     enabled=boolean,
+                                     name="string",
+                                     simulation_mode=boolean,
+                                     source_endpoint=endpoint_dictionary,
+                                     source_user=user_dictionary,
+                                     trigger="string"
+                                     )
 print(response)
 ```
 
