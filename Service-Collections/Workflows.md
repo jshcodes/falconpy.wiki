@@ -5,12 +5,13 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[WorkflowActivitiesCombined](#workflowactivitiescombined)__</td></tr><tr><td>PEP8</td><td>[search_activities](#workflowactivitiescombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
+| <table><tr><td colspan='2'>__[WorkflowActivitiesContentCombined](#workflowactivitiescontentcombined)__</td></tr><tr><td>PEP8</td><td>[search_activities_content](#workflowactivitiescontentcombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
 | <table><tr><td colspan='2'>__[WorkflowExecute](#workflowexecute)__</td></tr><tr><td>PEP8</td><td>[execute](#workflowexecute)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
 | <table><tr><td colspan='2'>__[WorkflowExecuteInternal](#workflowexecuteinternal)__</td></tr><tr><td>PEP8</td><td>[execute_internal](#workflowexecuteinternal)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
 | <table><tr><td colspan='2'>__[WorkflowMockExecute](#workflowmockexecute)__</td></tr><tr><td>PEP8</td><td>[mock_execute](#workflowmockexecute)</td></tr></table> | Executes an on-demand Workflow with mocks |
@@ -111,6 +112,87 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("WorkflowActivitiesCombined",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### WorkflowActivitiesContentCombined
+Search for activities by name. Returns all supported activities if no filter specified.
+
+#### PEP8 method name
+*search_activities_content*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/workflows/combined/activity-content/v1`|
+
+#### Required Scope
+![workflow:read](https://img.shields.io/badge/Workflow-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query specifying filter parameters. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Starting pagination offset of records to return. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort items by providing a comma separated list of property and direction (eg name.desc,time.asc). If direction is omitted, defaults to descending. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.search_activities_content(filter="string",
+                                            offset="string",
+                                            limit=integer,
+                                            sort="string"
+                                            )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.WorkflowActivitiesContentCombined(filter="string",
+                                                    offset="string",
+                                                    limit=integer,
+                                                    sort="string"
+                                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("WorkflowActivitiesContentCombined",
                           filter="string",
                           offset="string",
                           limit=integer,

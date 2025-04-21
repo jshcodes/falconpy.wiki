@@ -22,7 +22,11 @@
     + [API Integrations](API-Integrations)
     + [ASPM](ASPM)
     + [Certificate Based Exclusions](Certificate-Based-Exclusions)
+    + [Cloud AWS Registration](Cloud-AWS-Registration)
+    + [Cloud Azure Registration](Cloud-Azure-Registration)
+    + [Cloud OCI Registration](Cloud-OCI-Registration)
     + [Cloud Connect AWS](Cloud-Connect-AWS) <small>_(deprecated)_</small>
+    + [Cloud Security Assets](Cloud-Security-Assets)
     + [Cloud Snapshots](Cloud-Snapshots)
     + [Compliance Assessments](Compliance-Assessments)
     + [Configuration Assessment](Configuration-Assessment)
@@ -32,6 +36,7 @@
     + [Container Images](Container-Images)
     + [Container Packages](Container-Packages)
     + [Container Vulnerabilities](Container-Vulnerabilities)
+    + [Content Update Policies](Content-Update-Policies)
     + [Correlation Rules](Correlation-Rules)
     + [CSPM Registration](CSPM-Registration)
     + [Custom IOAs](Custom-IOA)
@@ -39,7 +44,9 @@
     + [D4C Registration](D4C-Registration) <small>_(deprecated)_</small>
     + [DataScanner](DataScanner) <small>_(deprecated)_</small>
     + [Delivery Settings](Delivery-Settings)
+    + [Deployments](Deployments)
     + [Detects](Detects)
+    + [Device Content](Device-Content)
     + [Device Control Policies](Device-Control-Policies)
     + [Discover](Discover)
     + [Downloads](Downloads)
@@ -63,6 +70,7 @@
     + [Installation Tokens](Installation-Tokens)
     + [Intel](Intel)
     + [Intelligence Feeds](Intelligence-Feeds)
+    + [Intelligence Indicator Graph](Intelligence-Indicator-Graph)
     + [IOA Exclusions](IOA-Exclusions)
     + [IOC](IOC)
     + [IOCs](IOCs) <small>_(deprecated)_</small>
@@ -92,6 +100,7 @@
     + [Sensor Update Policy](Sensor-Update-Policy)
     + [Sensor Usage](Sensor-Usage)
     + [Sensor Visibility Exclusions](Sensor-Visibility-Exclusions)
+    + [Serverless Vulnerabilities](Serverless-Vulnerabilities)
     + [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic)
     + [Spotlight Vulnerabilities](Spotlight-Vulnerabilities)
     + [Tailored Intelligence](Tailored-Intelligence)

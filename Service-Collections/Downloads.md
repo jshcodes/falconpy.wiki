@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -101,10 +101,13 @@ Enumerates a list of files available for CID
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __file_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file name |
-| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file platform |
+| __arch__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on system architecture |
 | __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file category |
+| __file_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file name |
+| __file_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file version |
+| __os__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on operating system |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Apply filtering on file platform |
 
 #### Usage
 
@@ -117,9 +120,12 @@ falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-response = falcon.enumerate(file_name="string",
-                            platform="string",
-                            category="string"
+response = falcon.enumerate(arch="string",
+                            category="string",
+                            file_name="string",
+                            file_version="string",
+                            os="string",
+                            platform="string"
                             )
 print(response)
 ```
@@ -133,9 +139,12 @@ falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-response = falcon.EnumerateFile(file_name="string",
-                                platform="string",
-                                category="string"
+response = falcon.EnumerateFile(arch="string",
+                                category="string",
+                                file_name="string",
+                                file_version="string",
+                                os="string",
+                                platform="string"
                                 )
 print(response)
 ```
@@ -150,9 +159,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("EnumerateFile",
+                          arch="string",
+                          category="string",
                           file_name="string",
-                          platform="string",
-                          category="string"
+                          file_version="string",
+                          os="string",
+                          platform="string"
                           )
 print(response)
 ```

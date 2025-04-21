@@ -5,35 +5,869 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[UpsertBusinessApplications](#upsertbusinessapplications)__</td></tr><tr><td>PEP8</td><td>[update_business_applications](#upsertbusinessapplications)</td></tr></table> | Create or Update Business Applications |
-| <table><tr><td colspan='2'>__[GetExecutorNodes](#getexecutornodes)__</td></tr><tr><td>PEP8</td><td>[get_executor_nodes](#getexecutornodes)</td></tr></table> | Get all the relay nodes |
-| <table><tr><td colspan='2'>__[UpdateExecutorNode](#updateexecutornode)__</td></tr><tr><td>PEP8</td><td>[update_executor_node](#updateexecutornode)</td></tr></table> | Update an existing relay node |
+| <table><tr><td colspan='2'>__[ExecuteFunctionDataCount](#executefunctiondatacount)__</td></tr><tr><td>PEP8</td><td>[execute_function_data_count](#executefunctiondatacount)</td></tr></table> | A selected list of queryLanguage count queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionsCount](#executefunctionscount)__</td></tr><tr><td>PEP8</td><td>[execute_functions_count](#executefunctionscount)</td></tr></table> | A selected list of queryLanguage count queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionDataQueryCount](#executefunctiondataquerycount)__</td></tr><tr><td>PEP8</td><td>[execute_function_data_query_count](#executefunctiondataquerycount)</td></tr></table> | A selected list of queryLanguage count queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionsQueryCount](#executefunctionsquerycount)__</td></tr><tr><td>PEP8</td><td>[execute_functions_query_count](#executefunctionsquerycount)</td></tr></table> | A selected list of queryLanguage count queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionData](#executefunctiondata)__</td></tr><tr><td>PEP8</td><td>[execute_function_data](#executefunctiondata)</td></tr></table> | A selected list of queryLanguage queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionsOvertime](#executefunctionsovertime)__</td></tr><tr><td>PEP8</td><td>[execute_functions_over_time](#executefunctionsovertime)</td></tr></table> | A selected list of queryLanguage overtime queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctions](#executefunctions)__</td></tr><tr><td>PEP8</td><td>[execute_functions](#executefunctions)</td></tr></table> | A selected list of queryLanguage services queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionDataQuery](#executefunctiondataquery)__</td></tr><tr><td>PEP8</td><td>[execute_function_data_query](#executefunctiondataquery)</td></tr></table> | A selected list of queryLanguage queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionsQueryOvertime](#executefunctionsqueryovertime)__</td></tr><tr><td>PEP8</td><td>[execute_functions_query_over_time](#executefunctionsqueryovertime)</td></tr></table> | A selected list of queryLanguage overtime queries. |
+| <table><tr><td colspan='2'>__[ExecuteFunctionsQuery](#executefunctionsquery)__</td></tr><tr><td>PEP8</td><td>[execute_functions_query](#executefunctionsquery)</td></tr></table> | A selected list of queryLanguage services queries. |
+| <table><tr><td colspan='2'>__[getServiceArtifacts](#getserviceartifacts)__</td></tr><tr><td>PEP8</td><td>[get_service_artifacts](#getserviceartifacts)</td></tr></table> | Retrieve service artifacts. |
+| <table><tr><td colspan='2'>__[UpsertBusinessApplications](#upsertbusinessapplications)__</td></tr><tr><td>PEP8</td><td>[update_business_applications](#upsertbusinessapplications)</td></tr></table> | Create or Update Business Applications. |
+| <table><tr><td colspan='2'>__[GetCloudSecurityIntegrationState](#getcloudsecurityintegrationstate)__</td></tr><tr><td>PEP8</td><td>[get_cloud_security_integration_state](#getcloudsecurityintegrationstate)</td></tr></table> | Get Cloud Security integration state. |
+| <table><tr><td colspan='2'>__[SetCloudSecurityIntegrationState](#setcloudsecurityintegrationstate)__</td></tr><tr><td>PEP8</td><td>[set_cloud_security_integration_state](#setcloudsecurityintegrationstate)</td></tr></table> | Set Cloud Security integration state. |
+| <table><tr><td colspan='2'>__[GetExecutorNodes](#getexecutornodes)__</td></tr><tr><td>PEP8</td><td>[get_executor_nodes](#getexecutornodes)</td></tr></table> | Get all the relay nodes. |
+| <table><tr><td colspan='2'>__[UpdateExecutorNode](#updateexecutornode)__</td></tr><tr><td>PEP8</td><td>[update_executor_node](#updateexecutornode)</td></tr></table> | Update an existing relay node. |
 | <table><tr><td colspan='2'>__[CreateExecutorNode](#createexecutornode)__</td></tr><tr><td>PEP8</td><td>[create_executor_node](#createexecutornode)</td></tr></table> | Create a new relay node |
+| <table><tr><td colspan='2'>__[GetExecutorNodesMetadata](#getexecutornodesmetadata)__</td></tr><tr><td>PEP8</td><td>[get_executor_nodes_metadata](#getexecutornodesmetadata)</td></tr></table> | Get metadata about all executor nodes. |
 | <table><tr><td colspan='2'>__[DeleteExecutorNode](#deleteexecutornode)__</td></tr><tr><td>PEP8</td><td>[delete_node](#deleteexecutornode)</td></tr></table> | Delete a relay node |
-| <table><tr><td colspan='2'>__[GetIntegrationTasks](#getintegrationtasks)__</td></tr><tr><td>PEP8</td><td>[get_integration_tasks](#getintegrationtasks)</td></tr></table> | Get all the integration tasks |
+| <table><tr><td colspan='2'>__[RetrieveRelayInstances](#retrieverelayinstances)__</td></tr><tr><td>PEP8</td><td>[retrieve_relay_instances](#retrieverelayinstances)</td></tr></table> | Retrieve the relay instances in CSV format. |
+| <table><tr><td colspan='2'>__[GetIntegrationTasks](#getintegrationtasks)__</td></tr><tr><td>PEP8</td><td>[get_integration_tasks](#getintegrationtasks)</td></tr></table> | Get all the integration tasks. |
 | <table><tr><td colspan='2'>__[CreateIntegrationTask](#createintegrationtask)__</td></tr><tr><td>PEP8</td><td>[create_integration_task](#createintegrationtask)</td></tr></table> | Create new integration task. |
-| <table><tr><td colspan='2'>__[UpdateIntegrationTask](#updateintegrationtask)__</td></tr><tr><td>PEP8</td><td>[update_integration_task](#updateintegrationtask)</td></tr></table> | Update an existing integration task by its ID |
-| <table><tr><td colspan='2'>__[DeleteIntegrationTask](#deleteintegrationtask)__</td></tr><tr><td>PEP8</td><td>[delete_integration_task](#deleteintegrationtask)</td></tr></table> | Delete an existing integration task by its ID |
-| <table><tr><td colspan='2'>__[RunIntegrationTask](#runintegrationtask)__</td></tr><tr><td>PEP8</td><td>[run_integration_task](#runintegrationtask)</td></tr></table> | Run an integration task by its ID |
-| <table><tr><td colspan='2'>__[GetIntegrationTypes](#getintegrationtypes)__</td></tr><tr><td>PEP8</td><td>[get_integration_types](#getintegrationtypes)</td></tr></table> | Get all the integration types |
-| <table><tr><td colspan='2'>__[GetIntegrations](#getintegrations)__</td></tr><tr><td>PEP8</td><td>[get_integrations](#getintegrations)</td></tr></table> | Get a list of all the integrations |
-| <table><tr><td colspan='2'>__[CreateIntegration](#createintegration)__</td></tr><tr><td>PEP8</td><td>[create_integration](#createintegration)</td></tr></table> | Create a new integration |
-| <table><tr><td colspan='2'>__[UpdateIntegration](#updateintegration)__</td></tr><tr><td>PEP8</td><td>[update_integration](#updateintegration)</td></tr></table> | Update an existing integration by its ID |
-| <table><tr><td colspan='2'>__[DeleteIntegration](#deleteintegration)__</td></tr><tr><td>PEP8</td><td>[delete_integration](#deleteintegration)</td></tr></table> | Delete an existing integration by its ID |
+| <table><tr><td colspan='2'>__[GetIntegrationTasksMetadata](#getintegrationtasksmetadata)__</td></tr><tr><td>PEP8</td><td>[get_integration_tasks_metadata](#getintegrationtasksmetadata)</td></tr></table> | Get metadata about all integration tasks. |
+| <table><tr><td colspan='2'>__[GetIntegrationTasksV2](#getintegrationtasksv2)__</td></tr><tr><td>PEP8</td><td>[get_integration_tasks_v2](#getintegrationtasksv2)</td></tr></table> | Get all the integration tasks. |
+| <table><tr><td colspan='2'>__[UpdateIntegrationTask](#updateintegrationtask)__</td></tr><tr><td>PEP8</td><td>[update_integration_task](#updateintegrationtask)</td></tr></table> | Update an existing integration task by its ID. |
+| <table><tr><td colspan='2'>__[DeleteIntegrationTask](#deleteintegrationtask)__</td></tr><tr><td>PEP8</td><td>[delete_integration_task](#deleteintegrationtask)</td></tr></table> | Delete an existing integration task by its ID. |
+| <table><tr><td colspan='2'>__[RunIntegrationTask](#runintegrationtask)__</td></tr><tr><td>PEP8</td><td>[run_integration_task](#runintegrationtask)</td></tr></table> | Run an integration task by its ID. |
+| <table><tr><td colspan='2'>__[GetIntegrationTypes](#getintegrationtypes)__</td></tr><tr><td>PEP8</td><td>[get_integration_types](#getintegrationtypes)</td></tr></table> | Get all the integration types. |
+| <table><tr><td colspan='2'>__[GetIntegrations](#getintegrations)__</td></tr><tr><td>PEP8</td><td>[get_integrations](#getintegrations)</td></tr></table> | Get a list of all the integrations. |
+| <table><tr><td colspan='2'>__[CreateIntegration](#createintegration)__</td></tr><tr><td>PEP8</td><td>[create_integration](#createintegration)</td></tr></table> | Create a new integration. |
+| <table><tr><td colspan='2'>__[GetIntegrationsV2](#getintegrationsv2)__</td></tr><tr><td>PEP8</td><td>[get_integrations_v2](#getintegrationsv2)</td></tr></table> | Get a list of all the integrations. |
+| <table><tr><td colspan='2'>__[UpdateIntegration](#updateintegration)__</td></tr><tr><td>PEP8</td><td>[update_integration](#updateintegration)</td></tr></table> | Update an existing integration by its ID. |
+| <table><tr><td colspan='2'>__[DeleteIntegration](#deleteintegration)__</td></tr><tr><td>PEP8</td><td>[delete_integration](#deleteintegration)</td></tr></table> | Delete an existing integration by its ID. |
 | <table><tr><td colspan='2'>__[ExecuteQuery](#executequery)__</td></tr><tr><td>PEP8</td><td>[execute_query](#executequery)</td></tr></table> | Execute a query. The syntax used is identical to that of the query page. |
 | <table><tr><td colspan='2'>__[ServiceNowGetDeployments](#servicenowgetdeployments)__</td></tr><tr><td>PEP8</td><td>[get_servicenow_deployments](#servicenowgetdeployments)</td></tr></table> | Retrieve ServiceNow deployments. |
 | <table><tr><td colspan='2'>__[ServiceNowGetServices](#servicenowgetservices)__</td></tr><tr><td>PEP8</td><td>[get_servicenow_services](#servicenowgetservices)</td></tr></table> | Retrieve ServiceNow services. |
-| <table><tr><td colspan='2'>__[GetServicesCount](#getservicescount)__</td></tr><tr><td>PEP8</td><td>[get_services_count](#getservicescount)</td></tr></table> | Get the total amount of existing services |
-| <table><tr><td colspan='2'>__[GetServiceViolationTypes](#getserviceviolationtypes)__</td></tr><tr><td>PEP8</td><td>[get_service_violation_types](#getserviceviolationtypes)</td></tr></table> | Get the different types of violation |
-| <table><tr><td colspan='2'>__[GetTags](#gettags)__</td></tr><tr><td>PEP8</td><td>[get_tags](#gettags)</td></tr></table> | Get all the tags |
-| <table><tr><td colspan='2'>__[UpsertTags](#upserttags)__</td></tr><tr><td>PEP8</td><td>[update_tags](#upserttags)</td></tr></table> | Create new or update existing tag. You can update unique tags table or regular tags table |
-| <table><tr><td colspan='2'>__[DeleteTags](#deletetags)__</td></tr><tr><td>PEP8</td><td>[delete_tags](#deletetags)</td></tr></table> | Remove existing tags |
+| <table><tr><td colspan='2'>__[GetServicesCount](#getservicescount)__</td></tr><tr><td>PEP8</td><td>[get_services_count](#getservicescount)</td></tr></table> | Get the total amount of existing services. |
+| <table><tr><td colspan='2'>__[GetServiceViolationTypes](#getserviceviolationtypes)__</td></tr><tr><td>PEP8</td><td>[get_service_violation_types](#getserviceviolationtypes)</td></tr></table> | Get the different types of violation. |
+| <table><tr><td colspan='2'>__[GetTags](#gettags)__</td></tr><tr><td>PEP8</td><td>[get_tags](#gettags)</td></tr></table> | Get all the tags. |
+| <table><tr><td colspan='2'>__[UpsertTags](#upserttags)__</td></tr><tr><td>PEP8</td><td>[update_tags](#upserttags)</td></tr></table> | Create new or update existing tag. You can update unique tags table or regular tags table. |
+| <table><tr><td colspan='2'>__[DeleteTags](#deletetags)__</td></tr><tr><td>PEP8</td><td>[delete_tags](#deletetags)</td></tr></table> | Remove existing tags. |
 
+
+### ExecuteFunctionDataCount
+A selected list of queryLanguage count queries.
+
+#### PEP8 method name
+*execute_function_data_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/application-security/aggregates/function-data/count/v1`|
+
+#### Required Scope 
+![aspm-read-only:write](https://img.shields.io/badge/ASPM_Read_Only-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __aws_lambda_arn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | AWS Lambda ARN. Required for `aws` cloud provider. |
+| __azure_function_app_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Azure Function App name. Required for `azure` cloud provider. |
+| __azure_site_resource_group__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Azure site resource group. Required for `azure` cloud provider. |
+| __azure_site_subscription_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Azure site subscription ID. Required for `azure` cloud provider. |
+| __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Cloud provider ID. Allowed values: `aws`, `azure` and `gcp`. Required. |
+| __gcp_cloud_function_url__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | GCP Cloud Function URL. Required for `gcp` cloud provider. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __query_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query name. Required. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_function_data_count(aws_lambda_arn="string",
+                                              azure_function_app_name="string",
+                                              azure_site_resource_group="string",
+                                              azure_site_subscription_id="string",
+                                              cloud_provider="string",  # "string,string" and ["string"] also accepted
+                                              gcp_cloud_function_url="string",
+                                              query_name="string"
+                                              )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionDataCount(aws_lambda_arn="string",
+                                           azure_function_app_name="string",
+                                           azure_site_resource_group="string",
+                                           azure_site_subscription_id="string",
+                                           cloud_provider="string",  # "string,string" and ["string"] also accepted
+                                           gcp_cloud_function_url="string",
+                                           query_name="string"
+                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionDataCount",
+                          aws_lambda_arn="string",
+                          azure_function_app_name="string",
+                          azure_site_resource_group="string",
+                          azure_site_subscription_id="string",
+                          cloud_provider="string",  # "string,string" and ["string"] also accepted
+                          gcp_cloud_function_url="string",
+                          query_name="string"
+                          )
+print(response)
+```
+
+### ExecuteFunctionsCount
+A selected list of queryLanguage count queries.
+
+#### PEP8 method name
+*execute_functions_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/application-security/aggregates/functions/count/v1`|
+
+#### Required Scope 
+![aspm-read-only:write](https://img.shields.io/badge/ASPM_Read_Only-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Customer ID. Required for `azure` cloud provider. |
+| __cloud_account_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | AWS Cloud Account ID. Required for `aws` cloud provider. |
+| __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Cloud provider ID. Allowed values: `aws`, `azure` and `gcp`. Required. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __query_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query name. Required. |
+| __region__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | GCP Region. Required for `gcp` cloud provider. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions_count(cid="string",  # "string,string" and ["string"] also accepted
+                                          cloud_account_id="string",  # "string,string" and ["string"] also accepted
+                                          cloud_provider="string",  # "string,string" and ["string"] also accepted
+                                          query_name="string",
+                                          region="string"
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionsCount(cid="string",  # "string,string" and ["string"] also accepted
+                                        cloud_account_id="string",  # "string,string" and ["string"] also accepted
+                                        cloud_provider="string",  # "string,string" and ["string"] also accepted
+                                        query_name="string",
+                                        region="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionsCount",
+                          cid="string",  # "string,string" and ["string"] also accepted
+                          cloud_account_id="string",  # "string,string" and ["string"] also accepted
+                          cloud_provider="string",  # "string,string" and ["string"] also accepted
+                          query_name="string",
+                          region="string"
+                          )
+print(response)
+```
+
+### ExecuteFunctionDataQueryCount
+A selected list of queryLanguage count queries.
+
+#### PEP8 method name
+*execute_function_data_query_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/aggregates/query-function-data-count/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_function_data_query_count(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionDataQueryCount(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionDataQueryCount", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionsQueryCount
+A selected list of queryLanguage count queries.
+
+#### PEP8 method name
+*execute_functions_query_count*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/aggregates/query-functions-count/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions_query_count(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionsQueryCount(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionsQueryCount", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionData
+A selected list of queryLanguage queries.
+
+#### PEP8 method name
+*execute_function_data*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/function-data/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_function_data(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionData(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionData", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionsOvertime
+A selected list of queryLanguage overtime queries.
+
+#### PEP8 method name
+*execute_functions_over_time*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/functions-overtime/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions_over_time(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionsOvertime(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionsOvertime", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctions
+A selected list of queryLanguage services queries.
+
+#### PEP8 method name
+*execute_functions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/functions/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctions(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctions", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionDataQuery
+A selected list of queryLanguage queries.
+
+#### PEP8 method name
+*execute_function_data_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/query-function-data/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_function_data_query(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionDataQuery(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionDataQuery", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionsQueryOvertime
+A selected list of queryLanguage overtime queries.
+
+#### PEP8 method name
+*execute_functions_query_over_time*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/query-functions-overtime/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions_query_over_time(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionsQueryOvertime(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionsQueryOvertime", parameters=PARAMS)
+
+print(response)
+```
+
+### ExecuteFunctionsQuery
+A selected list of queryLanguage services queries.
+
+#### PEP8 method name
+*execute_functions_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/application-security/combined/query-functions/v1`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query fields. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.execute_functions_query(field="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.ExecuteFunctionsQuery(field="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExecuteFunctionsQuery", fields="string")
+
+print(response)
+```
+
+### getServiceArtifacts
+Retrieve service artifacts.
+
+#### PEP8 method name
+*get_service_artifacts*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/artifacts`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __persistent_signature__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Persistent signature. |
+| __optional_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Optional time. |
+| __revision_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Revision ID. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Upper bound for records returned. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting position of records returned. |
+| __order_by__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Sort order field(s). |
+| __direction__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort order direction. Allowed values: `asc` or `desc`. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_service_artifacts(persistent_signature="string",
+                                        optional_time="string",
+                                        revision_id="string",
+                                        limit=integer,
+                                        offset=integer,
+                                        order_by="string",  # "string,string" and ["string"] also accepted
+                                        direction="string"
+                                        )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.getServiceArtifacts(persistent_signature="string",
+                                      optional_time="string",
+                                      revision_id="string",
+                                      limit=integer,
+                                      offset=integer,
+                                      order_by="string",  # "string,string" and ["string"] also accepted
+                                      direction="string"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("getServiceArtifacts",
+                          persistent_signature="string",
+                          optional_time="string",
+                          revision_id="string",
+                          limit=integer,
+                          offset=integer,
+                          order_by="string",  # "string,string" and ["string"] also accepted
+                          direction="string"
+                          )
+print(response)
+```
 
 ### UpsertBusinessApplications
 Create or Update Business Applications
@@ -108,6 +942,143 @@ response = falcon.command("UpsertBusinessApplications", body=body_payload)
 print(response)
 ```
 
+### GetCloudSecurityIntegrationState
+Get Cloud Security integration state.
+
+#### PEP8 method name
+*get_cloud_security_integration_state*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/cloud_security_config`|
+
+#### Required Scope 
+![aspm-admin:read](https://img.shields.io/badge/ASPM_Admin-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+No keywords or arguments accepted.
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_cloud_security_integration_state()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetCloudSecurityIntegrationState()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetCloudSecurityIntegrationState")
+
+print(response)
+```
+
+### SetCloudSecurityIntegrationState
+Set Cloud Security integration state.
+
+#### PEP8 method name
+*set_cloud_security_integration_state*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/cloud_security_config`|
+
+#### Required Scope 
+![aspm-admin:write](https://img.shields.io/badge/ASPM_Admin-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload as a JSON formatted dictionary. |
+| __is_enabled__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if the state should be enabled. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.set_cloud_security_integration_state(is_enabled=boolean)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.SetCloudSecurityIntegrationState(is_enabled=boolean)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+  "isEnabled": true
+}
+
+response = falcon.command("SetCloudSecurityIntegrationState", body=body_payload)
+
+print(response)
+```
+
 ### GetExecutorNodes
 Get all the relay nodes
 
@@ -129,8 +1100,16 @@ Get all the relay nodes
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __direction__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort order direction. Allowed values: `asc` or `desc`. |
+| __executor_node_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list_of_strings_ | Executor node IDs. |
+| __executor_node_names__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list_of_strings_ | Executor node names. |
+| __executor_node_states__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list_of_strings_ | Executor node states. |
+| __executor_node_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list_of_strings_ | Executor node types. |
 | __node_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Relay node type. |
 | __integration_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration type. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting position from which to return records. |
+| __order_by__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to use for sorting results. Allowed values: `name`, `id`, `state` and `type`. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -144,7 +1123,17 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.get_executor_nodes(node_type="string", integration_type="string")
+response = falcon.get_executor_nodes(direction="string",
+                                     executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                                     executor_node_names="string",  # "string,string" or ["string"] also accepted
+                                     executor_node_states="string",  # "string,string" or ["string"] also accepted
+                                     executor_node_types="string",  # "string,string" or ["string"] also accepted
+                                     node_type="string",
+                                     integration_type="string",
+                                     limit=integer,
+                                     offset=integer,
+                                     order_by="string"
+                                     )
 print(response)
 ```
 
@@ -157,7 +1146,17 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.GetExecutorNodes(node_type="string", integration_type="string")
+response = falcon.GetExecutorNodes(direction="string",
+                                   executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                                   executor_node_names="string",  # "string,string" or ["string"] also accepted
+                                   executor_node_states="string",  # "string,string" or ["string"] also accepted
+                                   executor_node_types="string",  # "string,string" or ["string"] also accepted
+                                   node_type="string",
+                                   integration_type="string",
+                                   limit=integer,
+                                   offset=integer,
+                                   order_by="string"
+                                   )
 print(response)
 ```
 
@@ -170,7 +1169,18 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("GetExecutorNodes", node_type="string", integration_type="string")
+response = falcon.command("GetExecutorNodes",
+                          direction="string",
+                          executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                          executor_node_names="string",  # "string,string" or ["string"] also accepted
+                          executor_node_states="string",  # "string,string" or ["string"] also accepted
+                          executor_node_types="string",  # "string,string" or ["string"] also accepted
+                          node_type="string",
+                          integration_type="string",
+                          limit=integer,
+                          offset=integer,
+                          order_by="string"
+                          )
 print(response)
 ```
 
@@ -483,6 +1493,87 @@ print(response)
 
 ```
 
+### GetExecutorNodesMetadata
+Get metadata about all executor nodes.
+
+#### PEP8 method name
+*get_executor_nodes_metadata*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/executor_nodes/metadata`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| | __executor_node_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Executor node IDs. |
+| | __executor_node_names__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Executor node names. |
+| | __executor_node_states__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ or _list of integers_ | Executor node states. |
+| | __executor_node_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Executor node types. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_executor_nodes_metadata(executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                                              executor_node_names="string", # "string,string" or ["string"] also accepted
+                                              executor_node_states=integer,  # [integer] also accepted
+                                              executor_node_types="string"  # "string,string" or ["string"] also accepted
+                                              )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetExecutorNodesMetadata(executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                                           executor_node_names="string", # "string,string" or ["string"] also accepted
+                                           executor_node_states=integer,  # [integer] also accepted
+                                           executor_node_types="string"  # "string,string" or ["string"] also accepted
+                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetExecutorNodesMetadata",
+                          executor_node_ids="string",  # "string,string" or ["string"] also accepted
+                          executor_node_names="string", # "string,string" or ["string"] also accepted
+                          executor_node_states=integer,  # [integer] also accepted
+                          executor_node_types="string"  # "string,string" or ["string"] also accepted
+                          )
+print(response)
+```
+
 ### DeleteExecutorNode
 Delete a relay node
 
@@ -547,6 +1638,181 @@ response = falcon.command("DeleteExecutorNode", id=integer)
 print(response)
 ```
 
+### RetrieveRelayInstances
+Retrieve the relay instances in CSV format.
+
+#### PEP8 method name
+*retrieve_relay_instances*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/executor_nodes/{ID}/instances/csv`|
+
+#### Required Scope 
+![aspm-admin:read](https://img.shields.io/badge/ASPM_Admin-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __additional_header__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Additional header to provide. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload as a JSON formatted dictionary. |
+| __current_aws_arn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Current AWS ARN. |
+| __dashboard_url__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | URL for the related dashboard. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _integer_ | ID of the node to retrieve. |
+| __last_health_check__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Last health check. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name. |
+| __node_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Node type. |
+| __pod_settings__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Related pod settings. |
+| __proxy_address__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Address of the proxy. |
+| __status__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Current status. |
+| __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Relay type. |
+| __use_jobs__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if jobs should be used. |
+| __username__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Account username. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+pod_settings = {
+  "imageAddress": "string",
+  "imagePullSecrets": [
+    "string"
+  ],
+  "podLabels": [
+    {
+      "key": "string",
+      "value": "string"
+    }
+  ]
+}
+
+status = {
+  "State": integer,
+  "StateLastUpdated": integer,
+  "StateReason": integer
+}
+
+response = falcon.retrieve_relay_instances(additional_header="string",
+                                           current_aws_arn="string",
+                                           dashboard_url="string",
+                                           id=integer,
+                                           last_health_check=integer,
+                                           name="string",
+                                           node_type="string",
+                                           pod_settings=pod_settings,
+                                           proxy_address="string",
+                                           status=status,
+                                           type="string",
+                                           use_jobs=boolean,
+                                           username="string"
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+pod_settings = {
+  "imageAddress": "string",
+  "imagePullSecrets": [
+    "string"
+  ],
+  "podLabels": [
+    {
+      "key": "string",
+      "value": "string"
+    }
+  ]
+}
+
+status = {
+  "State": integer,
+  "StateLastUpdated": integer,
+  "StateReason": integer
+}
+
+response = falcon.RetrieveRelayInstances(additional_header="string",
+                                         current_aws_arn="string",
+                                         dashboard_url="string",
+                                         id=integer,
+                                         last_health_check=integer,
+                                         name="string",
+                                         node_type="string",
+                                         pod_settings=pod_settings,
+                                         proxy_address="string",
+                                         status=status,
+                                         type="string",
+                                         use_jobs=boolean,
+                                         username="string"
+                                         )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+  "additional_header": "string",
+  "current_aws_arn": "string",
+  "dashboard_url": "string",
+  "id": integer,
+  "last_health_check": integer,
+  "name": "string",
+  "node_type": "string",
+  "password": "string",
+  "pod_settings": {
+    "imageAddress": "string",
+    "imagePullSecrets": [
+      "string"
+    ],
+    "podLabels": [
+      {
+        "key": "string",
+        "value": "string"
+      }
+    ]
+  },
+  "proxy_address": "string",
+  "status": {
+    "State": integer,
+    "StateLastUpdated": integer,
+    "StateReason": integer
+  },
+  "type": "string",
+  "useJobs": boolean,
+  "username": "string"
+}
+
+response = falcon.command("RetrieveRelayInstances", body=body_payload)
+
+print(response)
+```
+
 ### GetIntegrationTasks
 Get all the integration tasks
 
@@ -570,6 +1836,13 @@ Get all the integration tasks
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __integration_task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task type. |
 | __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task category. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting position from which to return records. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __order_by__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to use for sorting results. |
+| __direction__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort order direction. Allowed values: `asc` or `desc`. |
+| __integration_task_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task types. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task ID to retrieve. |
+| __names__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task name. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -583,7 +1856,16 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.get_integration_tasks(integration_task_type="string", category="string")
+response = falcon.get_integration_tasks(integration_task_type=integer,
+                                        category="string",
+                                        offset=integer,
+                                        limit=integer,
+                                        orderBy="string",
+                                        direction="string",
+                                        integration_task_types=integer,
+                                        ids=integer,
+                                        names="string"
+                                        )
 print(response)
 ```
 
@@ -596,7 +1878,16 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.GetIntegrationTasks(integration_task_type="string", category="string")
+response = falcon.GetIntegrationTasks(integration_task_type=integer,
+                                      category="string",
+                                      offset=integer,
+                                      limit=integer,
+                                      orderBy="string",
+                                      direction="string",
+                                      integration_task_types=integer,
+                                      ids=integer,
+                                      names="string"
+                                      )
 print(response)
 ```
 
@@ -609,7 +1900,17 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("GetIntegrationTasks", integration_task_type="string", category="string")
+response = falcon.command("GetIntegrationTasks", 
+                          integration_task_type=integer,
+                          category="string",
+                          offset=integer,
+                          limit=integer,
+                          orderBy="string",
+                          direction="string",
+                          integration_task_types=integer,
+                          ids=integer,
+                          names="string"
+                          )
 print(response)
 ```
 
@@ -1732,6 +3033,189 @@ body_payload = {
 }
 
 response = falcon.command("CreateIntegrationTask", body=body_payload)
+print(response)
+```
+
+### GetIntegrationTasksMetadata
+Get metadata about all integration tasks.
+
+#### PEP8 method name
+*get_integration_tasks_metadata*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/integration_tasks/metadata`|
+
+#### Required Scope 
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Category. |
+| __integration_task_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task types. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task ID to retrieve. |
+| __names__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task name. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_integration_tasks_metadata(category="string",
+                                                 integration_task_types=integer,
+                                                 ids=integer,
+                                                 names="string"
+                                                 )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetIntegrationTasksMetadata(category="string",
+                                              integration_task_types=integer,
+                                              ids=integer,
+                                              names="string"
+                                              )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetIntegrationTasksMetadata",
+                          category="string",
+                          integration_task_types=integer,
+                          ids=integer,
+                          names="string"
+                          )
+print(response)
+```
+
+### GetIntegrationTasksV2
+Get all the integration tasks.
+
+#### PEP8 method name
+*get_integration_tasks_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/integration_tasks/v2`|
+
+#### Required Scope 
+![aspm-admin:read](https://img.shields.io/badge/ASPM_Admin-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __integration_task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task type. |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Category. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting position from which to return records. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __order_by__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to use for sorting results. |
+| __direction__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort order direction. Allowed values: `asc` or `desc`. |
+| __integration_task_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task types. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration task ID to retrieve. |
+| __names__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task name. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_integration_tasks_v2(integration_task_type=integer,
+                                           category="string",
+                                           offset=integer,
+                                           limit=integer,
+                                           orderBy="string",
+                                           direction="string",
+                                           integration_task_types=integer,
+                                           ids=integer,
+                                           names="string"
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetIntegrationTasksV2(integration_task_type=integer,
+                                        category="string",
+                                        offset=integer,
+                                        limit=integer,
+                                        orderBy="string",
+                                        direction="string",
+                                        integration_task_types=integer,
+                                        ids=integer,
+                                        names="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetIntegrationTasksV2",
+                          integration_task_type=integer,
+                          category="string",
+                          offset=integer,
+                          limit=integer,
+                          orderBy="string",
+                          direction="string",
+                          integration_task_types=integer,
+                          ids=integer,
+                          names="string"
+                          )
 print(response)
 ```
 
@@ -3363,6 +4847,75 @@ print(response)
 
 ```
 
+### GetIntegrationsV2
+Get a list of all the integrations.
+
+#### PEP8 method name
+*get_integrations_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/integrations/v2`|
+
+#### Required Scope 
+![aspm-admin:read](https://img.shields.io/badge/ASPM_Admin-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __integration_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Integration type. |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Category. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_integrations_v2(integration_type=integer, category="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetIntegrationsV2(integration_type=integer, category="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetIntegrationsV2", integration_type=integer, category="string")
+
+print(response)
+```
+
 ### UpdateIntegration
 Update an existing integration by its ID
 
@@ -3894,6 +5447,7 @@ Retrieve ServiceNow services.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __exclude_artifacts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Flag indicating if artifacts should be excluded. |
 | __ql_filters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Query filter. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting position of returned records. |
@@ -3912,7 +5466,8 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.get_servicenow_services(ql_filters="string",
+response = falcon.get_servicenow_services(exclude_artifacts=boolean,
+                                          ql_filters="string",
                                           limit=integer,
                                           offset=integer,
                                           order_by="string",
@@ -3930,7 +5485,8 @@ falcon = ASPM(client_id=CLIENT_ID,
               client_secret=CLIENT_SECRET
               )
 
-response = falcon.ServiceNowGetServices(ql_filters="string",
+response = falcon.ServiceNowGetServices(exclude_artifacts=boolean,
+                                        ql_filters="string",
                                         limit=integer,
                                         offset=integer,
                                         order_by="string",
@@ -3949,6 +5505,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ServiceNowGetServices",
+                          exclude_artifacts=boolean,
                           ql_filters="string",
                           limit=integer,
                           offset=integer,

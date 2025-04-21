@@ -343,9 +343,21 @@ Initiate a NGSIEM search.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __allow_event_skipping__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if event skipping is allowed. |
+| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search arguments in JSON format. |
+| __around__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search proximity arguments. |
+| __autobucket_count__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Number of events per bucket. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. |
+| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Last event limit. |
+| __ingest_end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest maximum. |
+| __ingest_start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest start. |
+| __is_live__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this is a live search. |
+| __query_string__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query string. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __search__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query to perform. |
+| __search__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search query to perform. Can be used in replace of other keywords. |
+| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search starting time range. |
+| __timezone__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Timezone applied to the search. |
+| __timezone_offset_minutes__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Timezone offset. |
  
 
 #### Usage
@@ -360,14 +372,11 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-search_query = {
-    "isLive" : False,
-    "start" : "1d",
-    "queryString" : "#event_simpleName=*"
-}
-
-response = falcon.start_search(repository="string", search=search_query)
-
+response = falcon.start_search(repository="string",
+                               is_live=False,
+                               start="1d",
+                               query_string="#event_simpleName=*"
+                               )
 print(response)
 ```
 
@@ -381,14 +390,11 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-search_query = {
-    "isLive" : False,
-    "start" : "1d",
-    "queryString" : "#event_simpleName=*"
-}
-
-response = falcon.StartSearchV1(repository="string", search=search_query)
-
+response = falcon.StartSearchV1(repository="string",
+                                is_live=False,
+                                start="1d",
+                                query_string="#event_simpleName=*"
+                                )
 print(response)
 ```
 
