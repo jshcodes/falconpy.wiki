@@ -152,7 +152,7 @@
 | <a href='Image-Assessment-Policies#createpolicies' title='CreatePolicies'>CreatePolicies</a> | [Image Assessment Policies](Image-Assessment-Policies) | Create Image Assessment policies |
 | <a href='Image-Assessment-Policies#createpolicygroups' title='CreatePolicyGroups'>CreatePolicyGroups</a> | [Image Assessment Policies](Image-Assessment-Policies) | Create Image Assessment Policy Group entities |
 | <a href='Prevention-Policies#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | [Prevention Policy](Prevention-Policy) | Create Prevention Policies by specifying details about the policy to create |
-| <a href='Falcon-Container-Image#createregistryentities' title='CreateRegistryEntities'>CreateRegistryEntities</a> | [Falcon Container Image](Falcon-Container) | Create a registry entity using the provided details |
+| <a href='Falcon-Container#createregistryentities' title='CreateRegistryEntities'>CreateRegistryEntities</a> | [Falcon Container](Falcon-Container) | Create a registry entity using the provided details |
 | <a href='Response-Policies#creatertresponsepolicies' title='createRTResponsePolicies'>createRTResponsePolicies</a> | [Response Policies](Response-Policies) | Create Response Policies by specifying details about the policy to create |
 | <a href='Filevantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | [Filevantage](Filevantage) | Creates a new rule group of the specified type. |
 | <a href='Filevantage#createrules' title='createRules'>createRules</a> | [Filevantage](Filevantage) | Creates a new rule configuration within the specified rule group. |
@@ -213,7 +213,7 @@
 | <a href='Image-Assessment-Policies#deletepolicy' title='DeletePolicy'>DeletePolicy</a> | [Image Assessment Policies](Image-Assessment-Policies) | Delete Image Assessment Policy by policy UUID |
 | <a href='Image-Assessment-Policies#deletepolicygroup' title='DeletePolicyGroup'>DeletePolicyGroup</a> | [Image Assessment Policies](Image-Assessment-Policies) | Delete Image Assessment Policy Group entities |
 | <a href='Prevention-Policies#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | [Prevention Policy](Prevention-Policy) | Delete a set of Prevention Policies by specifying their IDs |
-| <a href='Falcon-Container-Image#deleteregistryentities' title='DeleteRegistryEntities'>DeleteRegistryEntities</a> | [Falcon Container Image](Falcon-Container) | Delete the registry entity identified by the entity UUID |
+| <a href='Falcon-Container#deleteregistryentities' title='DeleteRegistryEntities'>DeleteRegistryEntities</a> | [Falcon Container](Falcon-Container) | Delete the registry entity identified by the entity UUID |
 | <a href='Falconx-Sandbox#deletereport' title='DeleteReport'>DeleteReport</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint. |
 | <a href='Response-Policies#deletertresponsepolicies' title='deleteRTResponsePolicies'>deleteRTResponsePolicies</a> | [Response Policies](Response-Policies) | Delete a set of Response Policies by specifying their IDs |
 | <a href='Filevantage#deleterulegroups' title='deleteRuleGroups'>deleteRuleGroups</a> | [Filevantage](Filevantage) | Deletes 1 or more rule groups  |
@@ -743,7 +743,7 @@
 | <a href='Drift-Indicators#readdriftindicatorscount' title='ReadDriftIndicatorsCount'>ReadDriftIndicatorsCount</a> | [Drift Indicators](Drift-Indicators) | Returns the total count of Drift indicators over a time period |
 | <a href='Drift-Indicators#readdriftindicatorentities' title='ReadDriftIndicatorEntities'>ReadDriftIndicatorEntities</a> | [Drift Indicators](Drift-Indicators) | Retrieve Drift Indicator entities identified by the provided IDs |
 | <a href='Falcon-Container#readexportjobs' title='ReadExportJobs'>ReadExportJobs</a> | [Falcon Container](Falcon-Container) | Read export jobs entities. |
-| <a href='Falcon-Container-Cli#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | [Falcon Container Cli](Falcon-Container-Cli) | Retrieve known vulnerabilities for the provided image |
+| <a href='Falcon-Container#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | [Falcon Container](Falcon-Container) | Retrieve known vulnerabilities for the provided image |
 | <a href='Kubernetes-Protection#readkubernetesiombydaterange' title='ReadKubernetesIomByDateRange'>ReadKubernetesIomByDateRange</a> | [Kubernetes Protection](Kubernetes-Protection) | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
 | <a href='Kubernetes-Protection#readkubernetesiomcount' title='ReadKubernetesIomCount'>ReadKubernetesIomCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Returns the total count of Kubernetes IOMs over the past seven days |
 | <a href='Kubernetes-Protection#readkubernetesiomentities' title='ReadKubernetesIomEntities'>ReadKubernetesIomEntities</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve Kubernetes IOM entities identified by the provided IDs |
@@ -769,8 +769,8 @@
 | <a href='Kubernetes-Protection#readpodcombined' title='ReadPodCombined'>ReadPodCombined</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve kubernetes pods identified by the provided filter criteria |
 | <a href='Kubernetes-Protection#readpodcount' title='ReadPodCount'>ReadPodCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve pod counts |
 | <a href='Kubernetes-Protection#readpodsbydaterangecount' title='ReadPodsByDateRangeCount'>ReadPodsByDateRangeCount</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve pods by date range counts |
-| <a href='Falcon-Container-Image#readregistryentities' title='ReadRegistryEntities'>ReadRegistryEntities</a> | [Falcon Container Image](Falcon-Container) | Retrieve registry entities identified by the customer id |
-| <a href='Falcon-Container-Image#readregistryentitiesbyuuid' title='ReadRegistryEntitiesByUUID'>ReadRegistryEntitiesByUUID</a> | [Falcon Container Image](Falcon-Container) | Retrieve the registry entity identified by the entity UUID |
+| <a href='Falcon-Container#readregistryentities' title='ReadRegistryEntities'>ReadRegistryEntities</a> | [Falcon Container](Falcon-Container) | Retrieve registry entities identified by the customer id |
+| <a href='Falcon-Container#readregistryentitiesbyuuid' title='ReadRegistryEntitiesByUUID'>ReadRegistryEntitiesByUUID</a> | [Falcon Container](Falcon-Container) | Retrieve the registry entity identified by the entity UUID |
 | <a href='Kubernetes-Protection#readrunningcontainerimages' title='ReadRunningContainerImages'>ReadRunningContainerImages</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve images on running containers |
 | <a href='Unidentified-Containers#readunidentifiedcontainersbydaterangecount' title='ReadUnidentifiedContainersByDateRangeCount'>ReadUnidentifiedContainersByDateRangeCount</a> | [Unidentified Containers](Unidentified-Containers) | Returns the count of Unidentified Containers over the last 7 days |
 | <a href='Unidentified-Containers#readunidentifiedcontainerscount' title='ReadUnidentifiedContainersCount'>ReadUnidentifiedContainersCount</a> | [Unidentified Containers](Unidentified-Containers) | Returns the total count of Unidentified Containers over a time period |
@@ -917,7 +917,7 @@
 | <a href='Prevention-Policies#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | [Prevention Policy](Prevention-Policy) | Update Prevention Policies by specifying the ID of the policy and details to update |
 | <a href='Quarantine#updateqfbyquery' title='UpdateQfByQuery'>UpdateQfByQuery</a> | [Quarantine](Quarantine) | Apply quarantine file actions by query. |
 | <a href='Quarantine#updatequarantineddetectsbyids' title='UpdateQuarantinedDetectsByIds'>UpdateQuarantinedDetectsByIds</a> | [Quarantine](Quarantine) | Apply action by quarantine file ids |
-| <a href='Falcon-Container-Image#updateregistryentities' title='UpdateRegistryEntities'>UpdateRegistryEntities</a> | [Falcon Container Image](Falcon-Container) | Update the registry entity, as identified by the entity UUID, using the provided details |
+| <a href='Falcon-Container#updateregistryentities' title='UpdateRegistryEntities'>UpdateRegistryEntities</a> | [Falcon Container](Falcon-Container) | Update the registry entity, as identified by the entity UUID, using the provided details |
 | <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | [Response Policies](Response-Policies) | Update Response Policies by specifying the ID of the policy and details to update |
 | <a href='Filevantage#updaterulegroupprecedence' title='updateRuleGroupPrecedence'>updateRuleGroupPrecedence</a> | [Filevantage](Filevantage) | Updates the rule precedence for all rules in the identified rule group. |
 | <a href='Filevantage#updaterulegroups' title='updateRuleGroups'>updateRuleGroups</a> | [Filevantage](Filevantage) | Updates the provided rule group. |
