@@ -33,7 +33,7 @@
     + [Configuration Assessment Evaluation Logic](Configuration-Assessment-Evaluation-Logic)
     + [Container Alerts](Container-Alerts)
     + [Container Detections](Container-Detections)
-    + [Container Image Compliance Assessments](Container-Image-Compliance)
+    + [Container Image Compliance](Container-Image-Compliance)
     + [Container Images](Container-Images)
     + [Container Packages](Container-Packages)
     + [Container Vulnerabilities](Container-Vulnerabilities)
