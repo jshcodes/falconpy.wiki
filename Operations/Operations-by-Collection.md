@@ -121,7 +121,7 @@
 ## Certificate Based Exclusions
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Certificate-Based-Exclusions#cb_exclusions_get_v1' title='cb_exclusions_get_v1'>cb_exclusions_get_v1</a>) | Find all exclusion IDs matching the query with filter |
+| <a href='Certificate-Based-Exclusions#cb_exclusions_get_v1' title='cb_exclusions_get_v1'>cb_exclusions_get_v1</a> | Find all exclusion IDs matching the query with filter |
 | <a href='Certificate-Based-Exclusions#cb_exclusions_create_v1' title='cb_exclusions_create_v1'>cb_exclusions_create_v1</a> | Create new Certificate Based Exclusions. |
 | <a href='Certificate-Based-Exclusions#cb_exclusions_delete_v1' title='cb_exclusions_delete_v1'>cb_exclusions_delete_v1</a> | Delete the exclusions by id |
 | <a href='Certificate-Based-Exclusions#cb_exclusions_update_v1' title='cb_exclusions_update_v1'>cb_exclusions_update_v1</a> | Updates existing Certificate Based Exclusions |
