@@ -4,9 +4,9 @@
 # All Operations by Service Collection
 
 ![Total Service Collections](https://img.shields.io/badge/collections-94-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-988-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-990-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.9-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
@@ -35,6 +35,7 @@
 | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
 | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; |
 
+<!--- CAO Hunting, FaaS Execution, Container Image Compliance -->
 
 ## Alerts
 | Operation ID | Description |
@@ -104,6 +105,16 @@
 | <a href='ASPM#gettags' title='GetTags'>GetTags</a> | Get all tags. |
 | <a href='ASPM#upserttags' title='UpsertTags'>UpsertTags</a> | Create new or update existing tag. You can update unique tags table or regular tags table. |
 | <a href='ASPM#deletetags' title='DeleteTags'>DeleteTags</a> | Remove existing tags. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## CAO Hunting
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='CAO-Hunting#aggregateintelligencequeries' title='AggregateIntelligenceQueries'>AggregateIntelligenceQueries</a> | Aggregate intelligence queries. |
+| <a href='CAO-Hunting#getarchiveexport' title='GetArchiveExport'>GetArchiveExport</a> | Creates an Archive Export. |
+| <a href='CAO-Hunting#getintelligencequeries' title='GetIntelligenceQueries'>GetIntelligenceQueries</a> | Retrieves a list of Intelligence queries. |
+| <a href='CAO-Hunting#searchintelligencequeries' title='SearchIntelligenceQueries'>SearchIntelligenceQueries</a> | Search intelligence queries that match the provided conditions. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -191,23 +202,6 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
-## Compliance Assessments
-| Operation ID | Description |
-| :-- | :-- |
-| <a href='Compliance-Assessments#extaggregateclusterassessments' title='extAggregateClusterAssessments'>extAggregateClusterAssessments</a> | Get the assessments for each cluster. |
-| <a href='Compliance-Assessments#extaggregateimageassessments' title='extAggregateImageAssessments'>extAggregateImageAssessments</a> | Get the assessments for each image. |
-| <a href='Compliance-Assessments#extaggregaterulesassessments' title='extAggregateRulesAssessments'>extAggregateRulesAssessments</a> | Get the assessments for each rule. |
-| <a href='Compliance-Assessments#extaggregatefailedcontainersbyrulespath' title='extAggregateFailedContainersByRulesPath'>extAggregateFailedContainersByRulesPath</a> | Get the containers grouped into rules on which they failed. |
-| <a href='Compliance-Assessments#extaggregatefailedcontainerscountbyseverity' title='extAggregateFailedContainersCountBySeverity'>extAggregateFailedContainersCountBySeverity</a> | Get the failed containers count grouped into severity levels. |
-| <a href='Compliance-Assessments#extaggregatefailedimagesbyrulespath' title='extAggregateFailedImagesByRulesPath'>extAggregateFailedImagesByRulesPath</a> | Get the images grouped into rules on which they failed. |
-| <a href='Compliance-Assessments#extaggregatefailedimagescountbyseverity' title='extAggregateFailedImagesCountBySeverity'>extAggregateFailedImagesCountBySeverity</a> | Get the failed images count grouped into severity levels. |
-| <a href='Compliance-Assessments#extaggregatefailedrulesbyclusters' title='extAggregateFailedRulesByClusters'>extAggregateFailedRulesByClusters</a> | Get the failed rules for each cluster grouped into severity levels. |
-| <a href='Compliance-Assessments#extaggregatefailedrulesbyimages' title='extAggregateFailedRulesByImages'>extAggregateFailedRulesByImages</a> | Get images with failed rules, rule count grouped by severity for each image. |
-| <a href='Compliance-Assessments#extaggregatefailedrulescountbyseverity' title='extAggregateFailedRulesCountBySeverity'>extAggregateFailedRulesCountBySeverity</a> | Get the failed rules count grouped into severity levels. |
-| <a href='Compliance-Assessments#extaggregaterulesbystatus' title='extAggregateRulesByStatus'>extAggregateRulesByStatus</a> | Get the rules grouped by their statuses. |
-
-> Back to [Table of Contents](#table-of-contents)
-
 ## Configuration Assessment
 | Operation ID | Description |
 | :--- | :--- |
@@ -242,6 +236,23 @@
 | <a href='Container-Detections#readcombineddetections' title='ReadCombinedDetections'>ReadCombinedDetections</a> | Retrieve image assessment detections identified by the provided filter criteria |
 | <a href='Container-Detections#readdetections' title='ReadDetections'>ReadDetections</a> | Retrieve image assessment detection entities identified by the provided filter criteria |
 | <a href='Container-Detections#searchdetections' title='SearchDetections'>SearchDetections</a> | Retrieve image assessment detection entities identified by the provided filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Container Image Compliance
+| Operation ID | Description |
+| :-- | :-- |
+| <a href='Container-Image-Compliance#extaggregateclusterassessments' title='extAggregateClusterAssessments'>extAggregateClusterAssessments</a> | Get the assessments for each cluster. |
+| <a href='Container-Image-Compliance#extaggregateimageassessments' title='extAggregateImageAssessments'>extAggregateImageAssessments</a> | Get the assessments for each image. |
+| <a href='Container-Image-Compliance#extaggregaterulesassessments' title='extAggregateRulesAssessments'>extAggregateRulesAssessments</a> | Get the assessments for each rule. |
+| <a href='Container-Image-Compliance#extaggregatefailedcontainersbyrulespath' title='extAggregateFailedContainersByRulesPath'>extAggregateFailedContainersByRulesPath</a> | Get the containers grouped into rules on which they failed. |
+| <a href='Container-Image-Compliance#extaggregatefailedcontainerscountbyseverity' title='extAggregateFailedContainersCountBySeverity'>extAggregateFailedContainersCountBySeverity</a> | Get the failed containers count grouped into severity levels. |
+| <a href='Container-Image-Compliance#extaggregatefailedimagesbyrulespath' title='extAggregateFailedImagesByRulesPath'>extAggregateFailedImagesByRulesPath</a> | Get the images grouped into rules on which they failed. |
+| <a href='Container-Image-Compliance#extaggregatefailedimagescountbyseverity' title='extAggregateFailedImagesCountBySeverity'>extAggregateFailedImagesCountBySeverity</a> | Get the failed images count grouped into severity levels. |
+| <a href='Container-Image-Compliance#extaggregatefailedrulesbyclusters' title='extAggregateFailedRulesByClusters'>extAggregateFailedRulesByClusters</a> | Get the failed rules for each cluster grouped into severity levels. |
+| <a href='Container-Image-Compliance#extaggregatefailedrulesbyimages' title='extAggregateFailedRulesByImages'>extAggregateFailedRulesByImages</a> | Get images with failed rules, rule count grouped by severity for each image. |
+| <a href='Container-Image-Compliance#extaggregatefailedrulescountbyseverity' title='extAggregateFailedRulesCountBySeverity'>extAggregateFailedRulesCountBySeverity</a> | Get the failed rules count grouped into severity levels. |
+| <a href='Container-Image-Compliance#extaggregaterulesbystatus' title='extAggregateRulesByStatus'>extAggregateRulesByStatus</a> | Get the rules grouped by their statuses. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -405,12 +416,18 @@
 ## Custom Storage
 | Operation ID | Description |
 | :--- | :--- |
+| <a href="Custom-Storage#listcollections" title="ListCollections">ListCollections</a> | List available collection names in alphabetical order. |
+| <a href="Custom-Storage#describecollections" title="DescribeCollections">DescribeCollections</a> | Fetch metadata about one or more existing collections. |
+| <a href="Custom-Storage#describecollection" title="DescribeCollection">DescribeCollection</a> | Fetch metadata about an existing collection. |
 | <a href="Custom-Storage#listobjects" title="ListObjects">ListObjects</a> | List the object keys in the specified collection in alphabetical order. |
 | <a href="Custom-Storage#searchobjects" title="SearchObjects">SearchObjects</a> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
 | <a href="Custom-Storage#getobject" title="GetObject">GetObject</a> | Get the bytes for the specified object. |
 | <a href="Custom-Storage#putobject" title="PutObject">PutObject</a> | Put the specified new object at the given key or overwrite an existing object at the given key. |
 | <a href="Custom-Storage#deleteobject" title="DeleteObject">DeleteObject</a> | Delete the specified object. |
 | <a href="Custom-Storage#getobjectmetadata" title="GetObjectMetadata">GetObjectMetadata</a> | Get the metadata for the specified object. |
+| <a href="Custom-Storage#listschemas" title="ListSchemas">ListSchemas</a> | Get the list of schemas for the requested collection in reverse version order (latest first). |
+| <a href="Custom-Storage#getschema" title="GetSchema">GetSchema</a> | Get the bytes of the specified schema of the requested collection. |
+| <a href="Custom-Storage#getschemametadata" title="GetSchemaMetadata">GetSchemaMetadata</a> | Get the metadata for the specified schema of the requested collection. |
 | <a href="Custom-Storage#listobjectsbyversion" title="ListObjectsByVersion">ListObjectsByVersion</a> | List the object keys in the specified collection in alphabetical order. |
 | <a href="Custom-Storage#searchobjectsbyversion" title="SearchObjectsByVersion">SearchObjectsByVersion</a> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
 | <a href="Custom-Storage#getversionedobject" title="GetVersionedObject">GetVersionedObject</a> | Get the bytes for the specified object. |
@@ -584,6 +601,13 @@
 | <a href='Exposure-Management#get_ecosystem_subsidiaries' title='get_ecosystem_subsidiaries'>get_ecosystem_subsidiaries</a> | Retrieves detailed information about ecosystem subsidiaries by ID. |
 | <a href='Exposure-Management#post_external_assets_inventory_v1' title='post_external_assets_inventory_v1'>post_external_assets_inventory_v1</a> | Add external assets for external asset scanning. |
 | <a href='Exposure-Management#query_ecosystem_subsidiaries' title='query_ecosystem_subsidiaries'>query_ecosystem_subsidiaries</a> | Retrieves a list of IDs for ecosystem subsidiaries. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## FaaS Execution
+| Operation ID | Description |
+| :--- | :--- |
+| <a href="FaaS-Execution#readrequestbody" title="ReadRequestBody">ReadRequestBody</a> | Retrieve a large request body, such as a file, that has spilled into object storage. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1024,6 +1048,7 @@
 | <a href='Kubernetes-Protection#readpodsbydaterangecount' title='ReadPodsByDateRangeCount'>ReadPodsByDateRangeCount</a> | Retrieve pods by date range counts |
 | <a href='Kubernetes-Protection#readpodcount' title='ReadPodCount'>ReadPodCount</a> | Retrieve pod counts |
 | <a href='Kubernetes-Protection#readclustercombined' title='ReadClusterCombined'>ReadClusterCombined</a> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#readclustercombinedv2' title='ReadClusterCombinedV2'>ReadClusterCombinedV2</a> | Retrieve kubernetes clusters identified by the provided filter criteria |
 | <a href='Kubernetes-Protection#readrunningcontainerimages' title='ReadRunningContainerImages'>ReadRunningContainerImages</a> | Retrieve images on running containers |
 | <a href='Kubernetes-Protection#readcontainercombined' title='ReadContainerCombined'>ReadContainerCombined</a> | Retrieve containers identified by the provided filter criteria |
 | <a href='Kubernetes-Protection#readdeploymentcombined' title='ReadDeploymentCombined'>ReadDeploymentCombined</a> | Retrieve kubernetes deployments identified by the provided filter criteria |
@@ -1505,6 +1530,7 @@
 ## User Management
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='User-Management#aggregateusersv1' title='aggregateUsersV1'>aggregateUsersV1</a> | Get user aggregates as specified via json in request body. |
 | <a href='User-Management#combineduserrolesv1' title='combinedUserRolesV1'>combinedUserRolesV1</a> | Get User Grant(s). This endpoint lists both direct as well as flight control grants between a User and a Customer. |
 | <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | Get info about a role |
 | <a href='User-Management#useractionv1' title='userActionV1'>userActionV1</a> | Apply actions to one or more User. Available action names: reset_2fa, reset_password. User UUIDs can be provided in `ids` param as part of request payload. |

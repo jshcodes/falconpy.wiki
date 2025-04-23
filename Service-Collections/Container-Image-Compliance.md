@@ -1,11 +1,13 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 [![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
-# Using the Compliance Assessments service collection
+# Using the Container Image Compliance service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.9-19F?logo=gitbook&logoColor=white)
+
+> This service collection has been renamed and is still available using the deprecated name. Legacy service collection name: **Compliance Assessments**
 
 ## Table of Contents
 | Operation ID | Description |
@@ -63,26 +65,28 @@ Get the assessments for each cluster.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_cluster_assessments(filter="string")
+
 print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateClusterAssessments(filter="string")
+
 print(response)
 ```
 
@@ -96,6 +100,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("extAggregateClusterAssessments", filter="string")
+
 print(response)
 ```
 
@@ -156,11 +161,11 @@ Get the assessments for each image.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_image_assessments(after="string", filter="string", limit="string")
 print(response)
@@ -169,11 +174,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateImageAssessments(after="string", filter="string", limit="string")
 print(response)
@@ -250,11 +255,11 @@ Get the assessments for each rule.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_rules_assessments(filter="string")
 print(response)
@@ -263,11 +268,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateRulesAssessments(filter="string")
 print(response)
@@ -341,11 +346,11 @@ Get the containers grouped into rules on which they failed.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_containers_by_rules(filter="string")
 print(response)
@@ -354,11 +359,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedContainersByRulesPath(filter="string")
 print(response)
@@ -433,11 +438,11 @@ Get the failed containers count grouped into severity levels.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_containers_count_by_severity(filter="string")
 print(response)
@@ -446,11 +451,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedContainersCountBySeverity(filter="string")
 print(response)
@@ -524,11 +529,11 @@ Get the images grouped into rules on which they failed.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_images_by_rules(filter="string")
 print(response)
@@ -537,11 +542,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedImagesByRulesPath(filter="string")
 print(response)
@@ -615,11 +620,11 @@ Get the failed images count grouped into severity levels.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_images_count_by_severity(filter="string")
 print(response)
@@ -628,11 +633,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedImagesCountBySeverity(filter="string")
 print(response)
@@ -705,11 +710,11 @@ Get the failed rules for each cluster grouped into severity levels.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_rules_by_clusters(filter="string")
 print(response)
@@ -718,11 +723,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedRulesByClusters(filter="string")
 print(response)
@@ -796,11 +801,11 @@ Get images with failed rules, rule count grouped by severity for each image.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_rules_by_image(filter="string")
 print(response)
@@ -809,11 +814,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedRulesByImages(filter="string")
 print(response)
@@ -886,11 +891,11 @@ Get the failed rules count grouped into severity levels.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_failed_rules_count_by_severity(filter="string")
 print(response)
@@ -899,11 +904,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateFailedRulesCountBySeverity(filter="string")
 print(response)
@@ -976,11 +981,11 @@ Get the rules grouped by their statuses.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.aggregate_rules_by_status(filter="string")
 print(response)
@@ -989,11 +994,11 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import ComplianceAssessments
+from falconpy import ContainerImageCompliance
 
-falcon = ComplianceAssessments(client_id=CLIENT_ID,
-                               client_secret=CLIENT_SECRET
-                               )
+falcon = ContainerImageCompliance(client_id=CLIENT_ID,
+                                  client_secret=CLIENT_SECRET
+                                  )
 
 response = falcon.extAggregateRulesByStatus(filter="string")
 print(response)
