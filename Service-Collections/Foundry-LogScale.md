@@ -177,14 +177,18 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+form_data = {
+    "tag": "string",
+    "tag_source": "string",
+    "data_content": "string",
+    "test_data": boolean,
+    "repo": "string"
+}
 with open("file_name.ext", "rb") as upload_file:
-    response = falcon.command("IngestDataAsyncV1",
-                              tag="string",
-                              tag_source="string",
-                              test_data=boolean,
-                              repo="string",
-                              data_file=upload_file.read(),
-                              data_content="string"
+    file_tuple = [("data_file", ("data_file", upload_file.read(), "application/json"))]
+    response = falcon.command("IngestDataV1",
+                              data=form_data,
+                              files=file_tuple
                               )
 print(response)
 ```
@@ -268,14 +272,17 @@ from falconpy import APIHarnessV2
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
-
+form_data = {
+    "tag": "string",
+    "tag_source": "string",
+    "data_content": "string",
+    "test_data": boolean
+}
 with open("file_name.ext", "rb") as upload_file:
+    file_tuple = [("data_file", ("data_file", upload_file.read(), "application/json"))]
     response = falcon.command("IngestDataV1",
-                              tag="string",
-                              tag_source="string",
-                              test_data=boolean,
-                              data_file=upload_file.read(),
-                              data_content="string"
+                              data=form_data,
+                              files=file_tuple
                               )
 print(response)
 ```
