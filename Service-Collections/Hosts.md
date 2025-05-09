@@ -517,7 +517,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("PostDeviceDetailsV2", ids=id_list)
 
@@ -604,6 +604,12 @@ PARAMS = {
 }
 
 BODY = {
+    "action_parameters": [
+      {
+          "name": "string",
+          "value": "string"
+      }
+    ],
     "ids": [
         "string"
     ]
@@ -1066,7 +1072,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("QueryDeviceLoginHistory", ids=id_list)
 
@@ -1147,7 +1153,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+id_list = ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("QueryDeviceLoginHistoryV2", ids=id_list)
 
@@ -1226,13 +1232,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-BODY = {
-  "ids": [
-    "string"
-  ]
-}
+id_list = ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("QueryGetNetworkAddressHistoryV1", body=BODY)
+response = falcon.command("QueryGetNetworkAddressHistoryV1", ids=id_list)
 
 print(response)
 ```
