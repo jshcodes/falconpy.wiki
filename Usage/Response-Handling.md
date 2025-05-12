@@ -57,7 +57,7 @@ with open(save_file, 'wb') as save_to:
 #### Streaming downloads
 Starting in [v1.5.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.5.0), FalconPy supports _streaming downloads_. This allows developers to implement an indicator showing progress while the file is downloaded from the API. Streaming downloads is supported in all operations that provide a binary download as a response and can be requested using the `stream` keyword when calling the operation.
 
-#### Example
+#### Service Class Example
 
 ```python
 from requests.exceptions import HTTPError
@@ -65,7 +65,7 @@ from falconpy import RealTimeResponse
 
 rtr_api = RealTimeResponse(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
 
-# ... RTR init session steps
+# ... RTR init session, and get file command steps
 
 not_ready = True
 while not_ready:
@@ -86,6 +86,43 @@ while not_ready:
             not_ready = False
     except HTTPError:
         print(f"  ➡️ Waiting for file to be moved to the CrowdStrike cloud", end="\r")
+
+print(f"💯 Download complete, {chk} bytes downloaded "
+        f"to the 7-zip archive \"{save_filename}\" "
+        )
+```
+
+#### Uber Class example
+
+```python
+from requests.exceptions import HTTPError
+from falconpy import APIHarnessV2
+
+sdk = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
+
+# ... RTR init session, and get file command steps
+
+not_ready = True
+while not_ready:
+    try:
+        print(f"{' '*58}", end="\r")
+        with sdk.command("RTR_GetExtractedFileContents",
+                            sha256=sha256,
+                            session_id=session,
+                            filename=save_filename,
+                            stream=True
+                            ) as request:
+            request.raise_for_status()
+            with open(save_filename, "wb") as save_file:
+                chk = 0
+                for chunk in request.iter_content(chunk_size=chunk_size):
+                    chk += len(chunk)
+                    save_file.write(chunk)
+                    print(f"  {chk:.0f} bytes downloaded", end=f"{' '*36}\r")
+            not_ready = False
+    except HTTPError:
+        print(f"  ➡️ Waiting for file to be moved to the CrowdStrike cloud", end="\r")
+
 
 print(f"💯 Download complete, {chk} bytes downloaded "
         f"to the 7-zip archive \"{save_filename}\" "
