@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.7-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -44,6 +44,7 @@ Download feed file contents as a zip archive.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __feed_item_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Feed object reference ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _dictionary_ | Full query parameters payload as a dictionary, not required when using other keywords. |
+| __stream__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Enable streaming download of the returned file. |
 
 #### Usage
 
@@ -57,7 +58,7 @@ falcon = IntelligenceFeeds(client_id=CLIENT_ID_HERE,
                            client_secret=CLIENT_SECRET
                            )
 
-response = falcon.device_enroll(feed_item_id="string")
+response = falcon.device_enroll(feed_item_id="string", stream=boolean)
 
 print(response)
 ```
@@ -72,7 +73,7 @@ falcon = IntelligenceFeeds(client_id=CLIENT_ID_HERE,
                            client_secret=CLIENT_SECRET
                            )
 
-response = falcon.DownloadFeedArchive(feed_item_id="string")
+response = falcon.DownloadFeedArchive(feed_item_id="string", stream=boolean)
 
 print(response)
 ```
@@ -87,7 +88,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("DownloadFeedArchive", feed_item_id="string")
+response = falcon.command("DownloadFeedArchive", feed_item_id="string", stream=boolean)
 
 print(response)
 ```

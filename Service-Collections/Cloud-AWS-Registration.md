@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -14,7 +14,7 @@
 | <table><tr><td colspan='2'>__[cloud_registration_aws_create_account](#cloud_registration_aws_create_account)__</td></tr><tr><td>PEP8</td><td>[create_account](#cloud_registration_aws_create_account)</td></tr></table> | Creates a new account in our system for a customer. |
 | <table><tr><td colspan='2'>__[cloud_registration_aws_delete_account](#cloud_registration_aws_delete_account)__</td></tr><tr><td>PEP8</td><td>[delete_account](#cloud_registration_aws_delete_account)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
 | <table><tr><td colspan='2'>__[cloud_registration_aws_update_account](#cloud_registration_aws_update_account)__</td></tr><tr><td>PEP8</td><td>[update_account](#cloud_registration_aws_update_account)</td></tr></table> | Patches a existing account in our system for a customer. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_validate_accounts](#cloud_registration_aws_validate_accounts)__</td></tr><tr><td>PEP8</td><td>[validate_accounts](#cloud_registration_aws_validate_accounts)</td></tr></table> | Validates the AWS account in our system for a provided CID. For internal clients only. |
+<!---| <table><tr><td colspan='2'>__[cloud_registration_aws_validate_accounts](#cloud_registration_aws_validate_accounts)__</td></tr><tr><td>PEP8</td><td>[validate_accounts](#cloud_registration_aws_validate_accounts)</td></tr></table> | Validates the AWS account in our system for a provided CID. For internal clients only. | --->
 | <table><tr><td colspan='2'>__[cloud_registration_aws_query_accounts](#cloud_registration_aws_query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#cloud_registration_aws_query_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
 
 
@@ -415,6 +415,7 @@ response = falcon.command("cloud_registration_aws_update_account", body=body_pay
 print(response)
 ```
 
+<!---
 ### cloud_registration_aws_validate_accounts
 Validates the AWS account in our system for a provided CID. For internal clients only.
 
@@ -504,6 +505,7 @@ response = falcon.command("cloud_registration_aws_validate_accounts",
                           )
 print(response)
 ```
+--->
 
 ### cloud_registration_aws_query_accounts
 Retrieve existing AWS accounts by account IDs

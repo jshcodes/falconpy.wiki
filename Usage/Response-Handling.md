@@ -4,7 +4,7 @@
 # Consuming responses from the CrowdStrike API
 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.3.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 The responses received from the CrowdStrike Falcon API will be in either `binary` or `JSON` format, with the bulk of these responses being JSON. All requests to the API resulting in an error will produce a JSON formatted response.
 
@@ -14,6 +14,7 @@ The default FalconPy behavior returns API results in the format they are receive
 Starting in [v1.3.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.3.0), developers are able to specify they would prefer API responses be received as Python objects when they construct an instance of the class using the `pythonic` keyword. For more detail regarding pythonic responses and how to use them please review the [Python Responses](#pythonic-responses) documentation.
 
 - [Binary Responses](#binary-responses)
+    - [Streaming downloads](#streaming-downloads)
     - [Result object expansion](#result-object-expansion)
 - [JSON Responses](#json-responses)
     - [Pagination](#paginating-json-responses)
@@ -51,6 +52,44 @@ response = falcon.get_sample(password_protected=True, ids=file_sha)
 # We can then write the response we've received from the API to a file.
 with open(save_file, 'wb') as save_to:
     save_to.write(response)
+```
+
+#### Streaming downloads
+Starting in [v1.5.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.5.0), FalconPy supports _streaming downloads_. This allows developers to indicate an indicator showing progress while the file is downloaded from the API. Streaming downloads is supported in all operations that provide a binary download as a response and can be requested using the `stream` keyword when calling the operation.
+
+#### Example
+
+```python
+from requests.exceptions import HTTPError
+from falconpy import RealTimeResponse
+
+rtr_api = RealTimeResponse(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+
+# ... RTR init session steps
+
+not_ready = True
+while not_ready:
+    try:
+        print(f"{' '*58}", end="\r")
+        with rtr_api.get_extracted_file_contents(sha256=FILE_SHA_GOES_HERE,
+                                                 session_id=session,
+                                                 filename=save_filename,
+                                                 stream=True
+                                                 ) as request:
+            request.raise_for_status()
+            with open(save_filename, "wb") as save_file:
+                chk = 0
+                for chunk in request.iter_content(chunk_size=chunk_size):
+                    chk += len(chunk)
+                    save_file.write(chunk)
+                    print(f"  {chk:.0f} bytes downloaded", end=f"{' '*36}\r")
+            not_ready = False
+    except HTTPError:
+        print(f"  ➡️ Waiting for file to be moved to the CrowdStrike cloud", end="\r")
+
+print(f"💯 Download complete, {chk} bytes downloaded "
+        f"to the 7-zip archive \"{save_filename}\" "
+        )
 ```
 
 #### Result object expansion

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -37,6 +37,8 @@
 | <table><tr><td colspan='2'>__[UpdateIntegrationTask](#updateintegrationtask)__</td></tr><tr><td>PEP8</td><td>[update_integration_task](#updateintegrationtask)</td></tr></table> | Update an existing integration task by its ID. |
 | <table><tr><td colspan='2'>__[DeleteIntegrationTask](#deleteintegrationtask)__</td></tr><tr><td>PEP8</td><td>[delete_integration_task](#deleteintegrationtask)</td></tr></table> | Delete an existing integration task by its ID. |
 | <table><tr><td colspan='2'>__[RunIntegrationTask](#runintegrationtask)__</td></tr><tr><td>PEP8</td><td>[run_integration_task](#runintegrationtask)</td></tr></table> | Run an integration task by its ID. |
+| <table><tr><td colspan='2'>__[RunIntegrationTaskAdmin](#runintegrationtaskadmin)__</td></tr><tr><td>PEP8</td><td>[run_integration_task_admin](#runintegrationtaskadmin)</td></tr></table> | Run an integration task by its ID with admin scope |
+| <table><tr><td colspan='2'>__[RunIntegrationTaskV2](#runintegrationtaskv2)__</td></tr><tr><td>PEP8</td><td>[run_integration_task_v2](#runintegrationtaskv2)</td></tr></table> | Run an integration task by its ID |
 | <table><tr><td colspan='2'>__[GetIntegrationTypes](#getintegrationtypes)__</td></tr><tr><td>PEP8</td><td>[get_integration_types](#getintegrationtypes)</td></tr></table> | Get all the integration types. |
 | <table><tr><td colspan='2'>__[GetIntegrations](#getintegrations)__</td></tr><tr><td>PEP8</td><td>[get_integrations](#getintegrations)</td></tr></table> | Get a list of all the integrations. |
 | <table><tr><td colspan='2'>__[CreateIntegration](#createintegration)__</td></tr><tr><td>PEP8</td><td>[create_integration](#createintegration)</td></tr></table> | Create a new integration. |
@@ -4504,6 +4506,199 @@ response = falcon.command("RunIntegrationTask",
                           )
 print(response)
 ```
+
+### RunIntegrationTaskAdmin
+Run an integration task by its ID with admin scope.
+
+#### PEP8 method name
+*run_integration_task_admin*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/integration_tasks/{ID}/run/admin`|
+
+#### Required Scope 
+![aspm-admin:write](https://img.shields.io/badge/ASPM_Admin-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __access_token__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Access token. |
+| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Task ID. |
+| __data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task data content. |
+| __override__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task should override other task values. |
+| __scheduled__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task is scheduled. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _dictionary_ | ID of the integration task to execute. |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task category. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.run_integration_task_admin(access_token="string",
+                                             task_id=integer,
+                                             data="string",
+                                             override=boolean,
+                                             scheduled=boolean,
+                                             id=integer,
+                                             category="string"
+                                             )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.RunIntegrationTaskAdmin(access_token="string",
+                                          task_id=integer,
+                                          data="string",
+                                          override=boolean,
+                                          scheduled=boolean,
+                                          id=integer,
+                                          category="string"
+                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+  "access_token": "string",
+  "category": "string",
+  "data": "string",
+  "override": boolean,
+  "scheduled": boolean,
+  "task_id": integer
+}
+
+response = falcon.command("RunIntegrationTaskAdmin", category="string", id=integer)
+
+print(response)
+```
+
+### RunIntegrationTaskV2
+Run an integration task by its ID
+
+#### PEP8 method name
+*run_integration_task_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/integration_tasks/{ID}/run/v2`|
+
+#### Required Scope 
+![aspm-admin:write](https://img.shields.io/badge/ASPM_Admin-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __access_token__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Access token. |
+| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Task ID. |
+| __data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task data content. |
+| __override__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task should override other task values. |
+| __scheduled__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task is scheduled. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _dictionary_ | ID of the integration task to execute. |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Integration task category. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.run_integration_task_v2(access_token="string",
+                                          task_id=integer,
+                                          data="string",
+                                          override=boolean,
+                                          scheduled=boolean,
+                                          id=integer,
+                                          category="string"
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.RunIntegrationTaskAdminV2(access_token="string",
+                                            task_id=integer,
+                                            data="string",
+                                            override=boolean,
+                                            scheduled=boolean,
+                                            id=integer,
+                                            category="string"
+                                            )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+  "access_token": "string",
+  "category": "string",
+  "data": "string",
+  "override": boolean,
+  "scheduled": boolean,
+  "task_id": integer
+}
+
+response = falcon.command("RunIntegrationTaskV2", category="string", id=integer)
+
+print(response)
+```
+
 
 ### GetIntegrationTypes
 Get all the integration types

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.7-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -113,8 +113,9 @@ Download lookup file from NGSIEM.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
 | __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the lookup file. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
 
 #### Usage
 
@@ -129,7 +130,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.get_file(repository="string", name="string"))
+    save_file.write(falcon.get_file(repository="string", name="string", stream=boolean))
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -143,7 +144,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.GetLookupV1(repository="string", name="string"))
+    save_file.write(falcon.GetLookupV1(repository="string", name="string", stream=boolean))
 ```
 
 ##### Uber class example
@@ -157,7 +158,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.command("GetLookupV1", repository="string", name="string"))
+    save_file.write(falcon.command("GetLookupV1", repository="string", name="string", stream=boolean))
 ```
 
 ### GetLookupFromPackageWithNamespaceV1
@@ -180,10 +181,11 @@ Download lookup file in namespaced package from NGSIEM.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the lookup file. |
 | __namespace__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the namespace. |
 | __package__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the package. |
-| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the lookup file. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
 
 #### Usage
 
@@ -201,7 +203,8 @@ with open("some_file.ext", "wb") as save_file:
     response = falcon.get_file_from_package_with_namespace(repository="string",
                                                            namespace="string",
                                                            package="string",
-                                                           filename="string"
+                                                           filename="string",
+                                                           stream=boolean
                                                            )
     save_file.write(response)
 ```
@@ -217,7 +220,12 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    response = falcon.GetLookupFromPackageWithNamespaceV1()
+    response = falcon.GetLookupFromPackageWithNamespaceV1(repository="string",
+                                                          namespace="string",
+                                                          package="string",
+                                                          filename="string",
+                                                          stream=boolean
+                                                          )
     save_file.write(response)
 ```
 
@@ -236,7 +244,8 @@ with open("some_file.ext", "wb") as save_file:
                               repository="string",
                               namespace="string",
                               package="string",
-                              filename="string"
+                              filename="string",
+                              stream=boolean
                               )
     save_file.write(response)
 ```
@@ -261,9 +270,10 @@ Download lookup file in package from NGSIEM.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __package__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the package. |
 | __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the lookup file. |
+| __package__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the package. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
 
 #### Usage
 
@@ -280,7 +290,8 @@ falcon = NGSIEM(client_id=CLIENT_ID,
 with open("some_file.ext", "wb") as save_file:
     response = falcon.get_file_from_package(repository="string",
                                             package="string",
-                                            filename="string"
+                                            filename="string",
+                                            stream=boolean
                                             )
     save_file.write(response)
 ```
@@ -298,7 +309,8 @@ falcon = NGSIEM(client_id=CLIENT_ID,
 with open("some_file.ext", "wb") as save_file:
     response = falcon.GetLookupFromPackageV1(repository="string",
                                              package="string",
-                                             filename="string"
+                                             filename="string",
+                                             stream=boolean
                                              )
     save_file.write(response)
 ```
@@ -317,7 +329,8 @@ with open("some_file.ext", "wb") as save_file:
     response = falcon.command("GetLookupFromPackageV1",
                               repository="string",
                               package="string",
-                              filename="string"
+                              filename="string",
+                              stream=boolean
                               )
     save_file.write(response)
 ```
