@@ -14,7 +14,6 @@
 | <table><tr><td colspan='2'>__[cloud_registration_aws_create_account](#cloud_registration_aws_create_account)__</td></tr><tr><td>PEP8</td><td>[create_account](#cloud_registration_aws_create_account)</td></tr></table> | Creates a new account in our system for a customer. |
 | <table><tr><td colspan='2'>__[cloud_registration_aws_delete_account](#cloud_registration_aws_delete_account)__</td></tr><tr><td>PEP8</td><td>[delete_account](#cloud_registration_aws_delete_account)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
 | <table><tr><td colspan='2'>__[cloud_registration_aws_update_account](#cloud_registration_aws_update_account)__</td></tr><tr><td>PEP8</td><td>[update_account](#cloud_registration_aws_update_account)</td></tr></table> | Patches a existing account in our system for a customer. |
-<!---| <table><tr><td colspan='2'>__[cloud_registration_aws_validate_accounts](#cloud_registration_aws_validate_accounts)__</td></tr><tr><td>PEP8</td><td>[validate_accounts](#cloud_registration_aws_validate_accounts)</td></tr></table> | Validates the AWS account in our system for a provided CID. For internal clients only. | --->
 | <table><tr><td colspan='2'>__[cloud_registration_aws_query_accounts](#cloud_registration_aws_query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#cloud_registration_aws_query_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
 
 
