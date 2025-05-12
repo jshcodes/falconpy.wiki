@@ -55,7 +55,7 @@ with open(save_file, 'wb') as save_to:
 ```
 
 #### Streaming downloads
-Starting in [v1.5.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.5.0), FalconPy supports _streaming downloads_. This allows developers to indicate an indicator showing progress while the file is downloaded from the API. Streaming downloads is supported in all operations that provide a binary download as a response and can be requested using the `stream` keyword when calling the operation.
+Starting in [v1.5.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.5.0), FalconPy supports _streaming downloads_. This allows developers to implement an indicator showing progress while the file is downloaded from the API. Streaming downloads is supported in all operations that provide a binary download as a response and can be requested using the `stream` keyword when calling the operation.
 
 #### Example
 
