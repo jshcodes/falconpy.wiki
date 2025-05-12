@@ -65,7 +65,7 @@ from falconpy import RealTimeResponse
 
 rtr_api = RealTimeResponse(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
 
-# ... RTR init session, and get file command steps
+# ... RTR init session and get file command steps
 
 not_ready = True
 while not_ready:
@@ -100,7 +100,7 @@ from falconpy import APIHarnessV2
 
 sdk = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
 
-# ... RTR init session, and get file command steps
+# ... RTR init session and get file command steps
 
 not_ready = True
 while not_ready:
