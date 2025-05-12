@@ -63,7 +63,7 @@ Starting in [v1.5.0](https://github.com/CrowdStrike/falconpy/releases/tag/v1.5.0
 from requests.exceptions import HTTPError
 from falconpy import RealTimeResponse
 
-rtr_api = RealTimeResponse(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
+rtr_api = RealTimeResponse(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, pythonic=True)
 
 # ... RTR init session steps
 
