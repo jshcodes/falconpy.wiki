@@ -130,7 +130,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.get_file(repository="string", name="string", stream=boolean))
+    save_file.write(falcon.get_file(repository="string", filename="string", stream=boolean))
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -144,7 +144,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.GetLookupV1(repository="string", name="string", stream=boolean))
+    save_file.write(falcon.GetLookupV1(repository="string", filename="string", stream=boolean))
 ```
 
 ##### Uber class example
@@ -158,7 +158,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.command("GetLookupV1", repository="string", name="string", stream=boolean))
+    save_file.write(falcon.command("GetLookupV1", repository="string", filename="string", stream=boolean))
 ```
 
 ### GetLookupFromPackageWithNamespaceV1

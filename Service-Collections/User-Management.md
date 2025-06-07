@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.9-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.2-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/user_management)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/user_management) posted to the repository.
@@ -15,7 +15,8 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[aggregateUsersV1](#aggregateusersv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_users](#aggregateusersv1)</td></tr></table> | Get user aggregates as specified via json in request body. |
 | <table><tr><td colspan='2'>__[GetRoles](#getroles)__</td></tr><tr><td>PEP 8</td><td>[get_roles](#getroles)</td></tr></table> | Get info about a role. |
-| <table><tr><td colspan='2'>__[combinedUserRolesV1](#combineduserrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants](#combineduserrolesv1)</td></tr></table> | This operation lists both direct as well as flight control grants between a User and a Customer. |
+| <table><tr><td colspan='2'>__[combinedUserRolesV1](#combineduserrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants_v1](#combineduserrolesv1)</td></tr></table>  ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get user grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
+| <table><tr><td colspan='2'>__[CombinedUserRolesV2](#combineduserrolesv2)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants](#combineduserrolesv2)</td></tr></table> | Get user grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
 | <table><tr><td colspan='2'>__[entitiesRolesV1](#entitiesrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_roles_mssp](#entitiesrolesv1)</td></tr></table> | Get info about a role, supports Flight Control. |
 | <table><tr><td colspan='2'>__[userActionV1](#useractionv1)__</td></tr><tr><td>PEP 8</td><td>[user_action](#useractionv1)</td></tr></table> | Apply actions to one or more users. |
 | <table><tr><td colspan='2'>__[userRolesActionV1](#userrolesactionv1)__</td></tr><tr><td>PEP 8</td><td>[user_roles_action](#userrolesactionv1)</td></tr></table> | Grant or Revoke one or more role(s) to a user against a CID. |
@@ -306,8 +307,11 @@ print(response)
 ### combinedUserRolesV1
 Get User Grant(s). This operation lists both direct as well as flight control grants between a User and a Customer.
 
+#### Deprecated operation
+This operation has been superseded by the [CombinedUserRolesV2](#combineduserrolesv2) operation and is now deprecated. Developers should move code over to this new operation as soon as time permits.
+
 #### PEP8 method name
-*get_user_grants*
+*get_user_grants_v1*
 
 #### Endpoint
 | Method | Route |
@@ -395,6 +399,100 @@ response = falcon.command("combinedUserRolesV1",
                           offset=integer,
                           sort="string",
                           user_uuid="string"
+                          )
+print(response)
+```
+
+### CombinedUserRolesV2
+Get User Grant(s). This endpoint lists both direct as well as flight control grants between a User and a Customer.
+
+#### PEP8 method name
+*get_user_grants*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/user-management/combined/user-roles/v2`|
+
+#### Required Scope 
+![user-management:read](https://img.shields.io/badge/User_Management-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Customer ID to get grants for. An empty CID value returns Role IDs for the user against the current CID in view. |
+| __direct_only__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _boolean_ | Specifies if to request direct only role grants or all role grants between user and CID (specified using `cid` keyword). |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available values: `expires_at`, `role_id`, `role_name` |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The maximum number of records to return.<BR/>Default: __100__<BR/>Maximum: __500__ |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The integer offset to start retrieving records from.<BR/>Default: __0__ |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The property to sort by. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available sort values: `cid`, `expires_at`, `role_name`, `type` |
+| __user_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | User UUID to retrieve available roles for. Must be provides as a keyword, argument or part of the `parameters` payload. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import UserManagement
+
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.CombinedUserRolesV2(user_uuid="string",
+                                      cid="string",
+                                      direct_only=boolean,
+                                      filter="string",
+                                      offset=integer,
+                                      limit=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import UserManagement
+
+falcon = UserManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.CombinedUserRolesV2(user_uuid="string",
+                                      cid="string",
+                                      direct_only=boolean,
+                                      filter="string",
+                                      offset=integer,
+                                      limit=integer,
+                                      sort="string"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("CombinedUserRolesV2",
+                          user_uuid="string",
+                          cid="string",
+                          direct_only=boolean,
+                          filter="string",
+                          offset=integer,
+                          limit=integer,
+                          sort="string"
                           )
 print(response)
 ```
@@ -500,7 +598,7 @@ List user IDs for all users in your customer account.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available values: `assigned_cids`, `cid`, `direct_assigned_cid`, `first_name`, `has_temporary_roles`, `last_name`, `name`, `status`, `uid`. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available values: `assigned_cids`, `cid`, `direct_assigned_cid`, `first_name`, `has_temporary_roles`, `last_name`, `name`, `status`, `temporarily_assigned_cids`, `uid`. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The maximum number of records to return.<BR/>Default: __0__<BR/>Maximum: __500__ |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The integer offset to start retrieving records from.<BR/>Default: __0__ |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
