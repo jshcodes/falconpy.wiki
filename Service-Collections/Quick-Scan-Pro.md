@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.7-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -55,7 +55,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 
 scan_file = "file_to_scan.ext"
 
-with open(scan_file, "rb") as upload_file:
+with open(scan_file, "rb") as file_upload:
     response = falcon.upload_file(file=file_upload.read(), scan=boolean)
 
 print(response)
@@ -72,8 +72,8 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 
 scan_file = "file_to_scan.ext"
 
-with open(scan_file, "rb") as upload_file:
-    response = falcon.UploadFileMixin0Mixin93(file=upload_file.read(), scan=boolean)
+with open(scan_file, "rb") as file_upload:
+    response = falcon.UploadFileQuickScanPro(file=file_upload.read(), scan=boolean)
 
 print(response)
 ```
@@ -93,9 +93,9 @@ form_payload = {
 
 scan_file = "file_to_scan.ext"
 
-with open(scan_file, "rb") as upload_file:
-    response = falcon.command("UploadFileMixin0Mixin93",
-                              files=[("file", ("UploadedFile", upload_file.read()))],
+with open(scan_file, "rb") as file_upload:
+    response = falcon.command("UploadFileQuickScanPro",
+                              files=[("file", ("UploadedFile", file_upload.read()))],
                               data=form_payload
                               )
 print(response)
