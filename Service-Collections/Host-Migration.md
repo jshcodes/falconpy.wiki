@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.2-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -506,7 +506,7 @@ print(response)
 Get host migration details.
 
 #### PEP8 method name
-*Eachobjectisdefinedbytheactionfield.*
+*get_host_migration_details*
 
 #### Endpoint
 | Method | Route |
@@ -539,7 +539,7 @@ falcon = HostMigration(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.Eachobjectisdefinedbytheactionfield_(ids=id_list)
+response = falcon.get_host_migration_details(ids=id_list)
 print(response)
 ```
 
