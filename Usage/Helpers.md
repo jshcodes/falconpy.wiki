@@ -3,16 +3,16 @@
 
 # Helpers
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
 FalconPy provides several helpers to assist developers with implementing frequently used functionality without having to code their own solutions, or integrate with additional third party libraries.
 
-+ [Lookup API operation](#lookup-api-operation)
++ [Lookup API operation](Lookup-API-Operation)
 + [Randomly generate a string](#randomly-generate-a-string)
-+ Simple text colorization
-+ Waiting indicator
++ [Colorizing text output]()
++ [Waiting indicator]()
 
-## Lookup API operation
+<!-- ## Lookup API operation
 > The _find_operation_ function was first introduced in FalconPy v1.5.3.
 
 This helper provides developers with a simple function to search for any currently supported CrowdStrike API operation by operation ID, route, or service collection.
@@ -271,7 +271,7 @@ result = find_operation("bad_service_collection", exact=False)
 
 ```shell
 falconpy._error._exceptions.InvalidServiceCollection: Invalid API Service Collection specified
-```
+``` -->
 
 ## Randomly generate a string
 > The _random_string_ method was first introduced in FalconPy v1.5.1.
