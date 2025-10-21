@@ -8,6 +8,7 @@
     + [Environment Configuration](Environment-Configuration)
     + [Extensibility](Extensibility)
     + [Falcon Query Language](Falcon-Query-Language)
+    + [Helpers](Helpers)
     + [Logging](Logging)
     + [Payload Handling](Payload-Handling)
     + [Response Handling](Response-Handling)
