@@ -51,7 +51,7 @@ Class attributes are returned as strings, meaning they can be interpolated direc
 
 ```python
 from falconpy import Color
-result = f"This string contains {Color.RED}red {Color.BOLD}bold text{Color.END}"
+result = f"This string contains {Color.RED}red {Color.BOLD}bold{Color.END} text"
 print(result)
 ```
 
