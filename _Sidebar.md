@@ -9,7 +9,7 @@
     + [Extensibility](Extensibility)
     + [Falcon Query Language](Falcon-Query-Language)
     + [Helpers](Helpers)
-        - [Colorize Text Output](Colorize-Text-Output)
+        - [Colorize Text Output](Colorize-Text)
         - [HTTP Event Collector](HTTP-Event-Collector)
         - [Lookup API Operation](Find-Operation)
         - [Random String](Random-String)

@@ -9,7 +9,7 @@ FalconPy provides several helpers to assist developers with implementing frequen
 
 + [Lookup API operation](Find-Operation)
 + [Randomly generate a string](Random-String)
-+ [Colorizing text output]()
++ [Colorizing text output](Colorize-Text)
 + [Waiting indicator]()
 
 <!-- ## Lookup API operation
