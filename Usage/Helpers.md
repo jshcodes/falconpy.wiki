@@ -7,8 +7,8 @@
 
 FalconPy provides several helpers to assist developers with implementing frequently used functionality without having to code their own solutions, or integrate with additional third party libraries.
 
-+ [Lookup API operation](Lookup-API-Operation)
-+ [Randomly generate a string](#randomly-generate-a-string)
++ [Lookup API operation](Find-Operation)
++ [Randomly generate a string](Random-String)
 + [Colorizing text output]()
 + [Waiting indicator]()
 
@@ -273,7 +273,7 @@ result = find_operation("bad_service_collection", exact=False)
 falconpy._error._exceptions.InvalidServiceCollection: Invalid API Service Collection specified
 ``` -->
 
-## Randomly generate a string
+<!-- ## Randomly generate a string
 > The _random_string_ method was first introduced in FalconPy v1.5.1.
 
 This helper provides developers with a simple function to randomly generate a string of letters, numbers, or characters.
@@ -360,7 +360,7 @@ result = random_string(length=25, include_specials=True)
 #### Output example
 ```shell
 0h&OLSUofllhtUwbZdwu@BymF
-```
+``` -->
 
 ## Simple text colorization
 

@@ -11,7 +11,7 @@
     + [Helpers](Helpers)
         - [Colorize Text Output](Colorize-Text-Output)
         - [HTTP Event Collector](HTTP-Event-Collector)
-        - [Lookup API Operation](Lookup-API-Operation)
+        - [Lookup API Operation](Find-Operation)
         - [Random String](Random-String)
         - [Wait Indicator](Wait-Indicator)
     + [Logging](Logging)
