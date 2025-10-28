@@ -1,0 +1,98 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
+
+# Using the HTTP Event Collector (HEC)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+
+This helper provides developers with a simple solution for ingesting data into Falcon NG-SIEM.
+
+> The _HEC_ class was first introduced in FalconPy v1.5.1.
+
++ [Basic usage](#basic-usage)
++ [Ingesting raw data](#ingesting-raw-data)
+
+## Basic usage
+
+The __HEC__ helper class leverages simple keywords to specify NG-SIEM ingestion and logging options.
+
+### Keyword arguments
+
+The following keywords are supported when creating an instance of the __HEC__ helper class.
+
+| Argument | Data type | Default | Description |
+| :-- | :-- | :-- | :-- |
+| `api_key` | _string_ | __None__ | Falcon NG-SIEM API key. |
+| `api_url_key` | _string_ | __None__ | Falcon NG-SIEM URL key. Used to craft the target URL. |
+| `debug` | _boolean_ | __False__ | Enable debugging. |
+| `ingest_format` | _string_ | __json__ | Ingest data format.<BR/><BR/>Allowed Values<UL><LI>`json`</LI><LI>`yaml`</LI><LI>`xml`</LI><LI>`csv`</LI></UL> |
+| `ingest_region` | _string_ | __us1__ | NG-SIEM ingest region. <BR/><BR/>Allowed Values<UL><LI>`us1`</LI><LI>`us2`</LI><LI>`eu1`</LI><LI>`usgov1`</LI><LI>`usgov2`</LI></UL> |
+| `ingest_timeout` | _string_ | __5__ | Ingest submission request timeout (in seconds). |
+| `raw_ingest` | _boolean_ | __False__ | Use the NG-SIEM raw ingestion endpoint. |
+| `retry_count` | _integer_ | __3__ | Number of request retries before erroring on a thread. |
+| `sanitize_log` | _boolean_ | __True__ | Sanitize bearer tokens from debug logs. |
+| `thread_count` | _integer_ | CPU count times 2, or __50__<BR/>(whichever is smaller) | Number of threads to use for asynchronous processing. |
+
+### Properties
+
+Once created, the following properties are available within an instance of the __HEC__ helper class.
+
+| Property | Data type | Mutable | Category | Description |
+| :-- | :-- | :-- | :-- | :-- |
+| `file_log` | _integer_ | __Yes__ | _**Logging**_ | Integer used to indicate if log data is being written to a file. |
+| `hec_headers` | _dictionary_ | __No__ | _**Ingest Config**_ | The authorization headers provided as part of a ingestion HTTP request. Calculated from the `ingest_key` and `ingest_format`. |
+| `ingest_base_url` | _string_ | __Yes__ | _**Ingest Config**_ | Base URL used during NG-SIEM endpoint creation. |
+| `ingest_config` | _IngestConfig_ | __Yes__ | _**Ingest Config**_ | The object used for storing ingestion configuration settings. |
+| `ingest_format` | _string_ | __Yes__ | _**Ingest Config**_ | Format for ingested data. |
+| `ingest_format_name` | _string_ | __No__ | _**Ingest Config**_ | The string used to identify the ingestion data format type. |
+| `ingest_key` | _string_ | __Yes__ | _**Ingest Config**_ | NG-SIEM API key. |
+| `ingest_timeout` | _integer_ | __Yes__ | _**Ingest Config**_ | URL request timeout. |
+| `ingest_timeunit` | _string_ | __Yes__ | _**Ingest Config**_ | Timeunits used for data ingested. |
+| `ingest_url` | _string_ | __No__ | _**Ingest Config**_ | The destination URL used for data import, calculated from the `ingest_url_key` and `ingest_base_url`. |
+| `ingest_url_key` | _string_ | __Yes__ | _**Ingest Config**_ | NG-SIEM URL key. |
+| `last_message` | _string_ | __Yes__ | _**Collector**_ | The last received HTTP status message. |
+| `last_status` | _integer_ | __Yes__ | _**Collector**_ | The last received HTTP status code. |
+| `log` | _Logger_ | __No__ | _**Logging**_ | Log object provided by the log facility. |
+| `log_facility` | _LogFacility_ | __Yes__ | _**Logging**_ | Logging facility used for API debug output. |
+| `raw_ingest` | _boolean_ | __Yes__ | _**Ingest Config**_ | Flag indicating if the raw ingestion endpoint should be used. |
+| `raw_ingest_url` | _string_ | __No__ | _**Ingest Config**_ | The destination URL used for raw data import, calculated from the `ingest_url`. |
+| `retry_count` | _integer_ | __Yes__ | _**Session Management**_ | HTTP request retry count. |
+| `sanitize_log` | _boolean_ | __Yes__ | _**Logging**_ | Flag indicating if log sanitization is enabled. |
+| `session_manager` | _SessionManager_ | __Yes__ | _**Session Management**_ | Manager object used to handle sessions during asynchronous processing. |
+| `sessions` | list of _Session_ | __Yes__ | _**Session Management**_ | Returns the list of sessions currently in use. |
+| `thread_count` | _integer_ | __Yes__ | _**Session Management**_ | Threads used in asynchronous session management. |
+
+
+### Methods
+
+
+#### send_event
+Sends a single event to Falcon NG-SIEM.
+
+##### Keyword arguments
+`evt` (_dictionary_ or _string_) 
+
+#### send_event_file
+Processes and sends a file to Falcon NG-SIEM.
+
+##### Keyword arguments
+`event_file` (_string_) 
+
+#### send_event_list
+Sends a list of events to Falcon NG-SIEM.
+
+##### Keyword arguments
+`event_list` (_list of dictionaries_ or a list of _IngestPayload_), `show_progress` (_boolean_) 
+
+#### test_connection
+Tests connectivity to the Falcon NG-SIEM endpoint.
+
+##### Keyword arguments
+__None__ 
+
+
+### Examples
+
+
+## Ingesting raw data
+
