@@ -9,15 +9,15 @@ This helper provides developers with a simple solution for ingesting data into F
 
 > The _HEC_ class was first introduced in FalconPy v1.5.1.
 
-+ [Basic usage](#basic-usage)
++ [Keyword arguments](#keyword-arguments)
++ [Properties](#properties)
++ [Methods](#methods)
++ [Usage examples](#usage-examples)
 + [Ingesting raw data](#ingesting-raw-data)
 
-## Basic usage
+## Keyword arguments
 
 The __HEC__ helper class leverages simple keywords to specify NG-SIEM ingestion and logging options.
-
-### Keyword arguments
-
 The following keywords are supported when creating an instance of the __HEC__ helper class.
 
 | Argument | Data type | Default | Description |
@@ -33,7 +33,7 @@ The following keywords are supported when creating an instance of the __HEC__ he
 | `sanitize_log` | _boolean_ | __True__ | Sanitize bearer tokens from debug logs. |
 | `thread_count` | _integer_ | CPU count times 2, or __50__<BR/>(whichever is smaller) | Number of threads to use for asynchronous processing. |
 
-### Properties
+## Properties
 
 Once created, the following properties are available within an instance of the __HEC__ helper class.
 
@@ -63,35 +63,46 @@ Once created, the following properties are available within an instance of the _
 | `thread_count` | _integer_ | __Yes__ | _**Session Management**_ | Threads used in asynchronous session management. |
 
 
-### Methods
+## Methods
+The __HEC__ helper class provides several methods for ingesting data and testing connectivity.
 
-
-#### send_event
+### send_event
 Sends a single event to Falcon NG-SIEM.
 
 ##### Keyword arguments
-`evt` (_dictionary_ or _string_) 
 
-#### send_event_file
+| Argument | Data type | Description |
+| :-- | :-- | :-- |
+| `evt` | _dictionary_ or _string_ | Event data to be consumed. |
+
+### send_event_file
 Processes and sends a file to Falcon NG-SIEM.
 
 ##### Keyword arguments
-`event_file` (_string_) 
 
-#### send_event_list
+| Argument | Data type | Description |
+| :-- | :-- | :-- |
+| `event_file` | _string_ | File location containing the event data to be consumed. |
+
+### send_event_list
 Sends a list of events to Falcon NG-SIEM.
 
 ##### Keyword arguments
-`event_list` (_list of dictionaries_ or a list of _IngestPayload_), `show_progress` (_boolean_) 
 
-#### test_connection
+| Argument | Data type | Description |
+| :-- | :-- | :-- |
+| `event_list` | _list of dictionaries_ or a list of _IngestPayload_ | List of data events to be consumed. |
+| `show_progress` | _boolean_ | Flag indicating if a progress indicator should be shown. |
+
+### test_connection
 Tests connectivity to the Falcon NG-SIEM endpoint.
 
 ##### Keyword arguments
+
 __None__ 
 
 
-### Examples
+## Usage examples
 
 
 ## Ingesting raw data
