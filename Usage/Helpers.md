@@ -7,10 +7,11 @@
 
 FalconPy provides several helpers to assist developers with implementing frequently used functionality without having to code their own solutions, or integrate with additional third party libraries.
 
++ [Colorizing text output](Colorize-Text)
++ [HTTP Event Collector](HTTP-Event-Collector)
 + [Lookup API operation](Find-Operation)
 + [Randomly generate a string](Random-String)
-+ [Colorizing text output](Colorize-Text)
-+ [Waiting indicator]()
++ [Wait indicator](Wait-Indicator)
 
 <!-- ## Lookup API operation
 > The _find_operation_ function was first introduced in FalconPy v1.5.3.
@@ -360,8 +361,10 @@ result = random_string(length=25, include_specials=True)
 #### Output example
 ```shell
 0h&OLSUofllhtUwbZdwu@BymF
-``` -->
+```
 
 ## Simple text colorization
 
 ## Waiting indicator
+
+-->

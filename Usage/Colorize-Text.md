@@ -41,7 +41,7 @@ This class provides the following attributes.
 | __UNDERLINE__ | `\033[4m` |
 | __END__ | `\033[0m` |
 
-> __END__ is used to close the colorized text block and should be used with all other attributes to prevent bleed.
+> To prevent bleed, __END__ is used to close the colorized text block and should always be provided.
 
 ### Adding color to text output
 
