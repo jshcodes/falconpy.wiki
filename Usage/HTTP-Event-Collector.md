@@ -103,7 +103,8 @@ __None__
 
 ## Usage examples
 
-Importing a single event.
+#### Single event import
+This example imports a single JSON formatted event.
 
 ```python
 from falconpy import HEC
@@ -121,7 +122,7 @@ hec = HEC(api_key=NGSIEM_API_KEY,
 hec.send_event(payload)
 ```
 
-Importing a single event using the context manager.
+This example imports a single JSON formatted event using the HEC context manager.
 
 ```python
 from falconpy import HEC
@@ -139,7 +140,8 @@ with HEC(api_key=NGSIEM_API_KEY,
     hec.send_event(payload)
 ```
 
-Importing a list of events.
+#### List import
+This example imports a list of JSON formatted events.
 
 ```python
 from falconpy import HEC
@@ -160,11 +162,12 @@ payload = [{
 }]    
 hec = HEC(api_key=NGSIEM_API_KEY,
           api_url_key=NGSIEM_URL_KEY
-          ) as hec:
+          )
 hec.send_event_list(payload)
 ```
 
-Importing a raw file of events.
+#### Raw import
+This example imports a raw file of JSON events.
 
 ```python
 from falconpy import HEC
@@ -172,6 +175,13 @@ from falconpy import HEC
 hec = HEC(api_key=NGSIEM_API_KEY,
           api_url_key=NGSIEM_URL_KEY,
           raw_ingest=True
-                         )
+          )
 hec.send_event_file("sample_import_file.json")
+```
+
+###### Contents of sample_import_file.json
+```json
+{"event": {"category": ["host"], "host": "IV1IDSBP", "kind": "event", "module": "crowdstrike-falconpy-hec", "timestamp": 1747771778324434944, "type": ["info"], "timeunit": "nanoseconds", "message": "VP35ya83siwOC9bThq0U"}}
+{"event": {"category": ["host"], "host": "XIHQBIOV", "kind": "event", "module": "crowdstrike-falconpy-hec", "timestamp": 1747771778324711936, "type": ["info"], "timeunit": "nanoseconds", "message": "ngZbqZroR8763eMODCWN"}}
+{"event": {"category": ["host"], "host": "6MNTM8B8", "kind": "event", "module": "crowdstrike-falconpy-hec", "timestamp": 1747771778324791808, "type": ["info"], "timeunit": "nanoseconds", "message": "S4TCr7nY6u8fALOKHAQt"}}
 ```
