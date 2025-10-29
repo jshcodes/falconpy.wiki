@@ -13,7 +13,6 @@ This helper provides developers with a simple solution for ingesting data into F
 + [Properties](#properties)
 + [Methods](#methods)
 + [Usage examples](#usage-examples)
-+ [Ingesting raw data](#ingesting-raw-data)
 
 ## Keyword arguments
 
@@ -104,6 +103,75 @@ __None__
 
 ## Usage examples
 
+Importing a single event.
 
-## Ingesting raw data
+```python
+from falconpy import HTTPEventCollector
 
+payload = {
+    "host": "sample-host",
+    "message": "Sample message",
+    "fields": {
+        "#falconpy": "Sample payload"
+    }
+}    
+hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
+                         api_url_key=NGSIEM_URL_KEY
+                         )
+hec.send_event(payload)
+```
+
+Importing a single event using the context manager.
+
+```python
+from falconpy import HTTPEventCollector
+
+payload = {
+    "host": "sample-host",
+    "message": "Sample message",
+    "fields": {
+        "#falconpy": "Sample payload"
+    }
+}    
+with HTTPEventCollector(api_key=NGSIEM_API_KEY,
+                        api_url_key=NGSIEM_URL_KEY
+                        ) as hec:
+    hec.send_event(payload)
+```
+
+Importing a list of events.
+
+```python
+from falconpy import HTTPEventCollector
+
+payload = [{
+    "host": "sample-host",
+    "message": "Sample message",
+    "fields": {
+        "#falconpy": "Sample payload"
+    }
+},
+{
+    "host": "sample-host",
+    "message": "Sample message",
+    "fields": {
+        "#falconpy": "Sample payload"
+    }
+}]    
+hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
+                         api_url_key=NGSIEM_URL_KEY
+                         ) as hec:
+hec.send_event_list(payload)
+```
+
+Importing a raw file of events.
+
+```python
+from falconpy import HTTPEventCollector
+
+hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
+                         api_url_key=NGSIEM_URL_KEY,
+                         raw_ingest=True
+                         )
+hec.send_event_file("sample_import_file.json")
+```
