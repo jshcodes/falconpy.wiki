@@ -106,7 +106,7 @@ __None__
 Importing a single event.
 
 ```python
-from falconpy import HTTPEventCollector
+from falconpy import HEC
 
 payload = {
     "host": "sample-host",
@@ -115,16 +115,16 @@ payload = {
         "#falconpy": "Sample payload"
     }
 }    
-hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
-                         api_url_key=NGSIEM_URL_KEY
-                         )
+hec = HEC(api_key=NGSIEM_API_KEY,
+          api_url_key=NGSIEM_URL_KEY
+          )
 hec.send_event(payload)
 ```
 
 Importing a single event using the context manager.
 
 ```python
-from falconpy import HTTPEventCollector
+from falconpy import HEC
 
 payload = {
     "host": "sample-host",
@@ -133,16 +133,16 @@ payload = {
         "#falconpy": "Sample payload"
     }
 }    
-with HTTPEventCollector(api_key=NGSIEM_API_KEY,
-                        api_url_key=NGSIEM_URL_KEY
-                        ) as hec:
+with HEC(api_key=NGSIEM_API_KEY,
+         api_url_key=NGSIEM_URL_KEY
+         ) as hec:
     hec.send_event(payload)
 ```
 
 Importing a list of events.
 
 ```python
-from falconpy import HTTPEventCollector
+from falconpy import HEC
 
 payload = [{
     "host": "sample-host",
@@ -158,20 +158,20 @@ payload = [{
         "#falconpy": "Sample payload"
     }
 }]    
-hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
-                         api_url_key=NGSIEM_URL_KEY
-                         ) as hec:
+hec = HEC(api_key=NGSIEM_API_KEY,
+          api_url_key=NGSIEM_URL_KEY
+          ) as hec:
 hec.send_event_list(payload)
 ```
 
 Importing a raw file of events.
 
 ```python
-from falconpy import HTTPEventCollector
+from falconpy import HEC
 
-hec = HTTPEventCollector(api_key=NGSIEM_API_KEY,
-                         api_url_key=NGSIEM_URL_KEY,
-                         raw_ingest=True
+hec = HEC(api_key=NGSIEM_API_KEY,
+          api_url_key=NGSIEM_URL_KEY,
+          raw_ingest=True
                          )
 hec.send_event_file("sample_import_file.json")
 ```
