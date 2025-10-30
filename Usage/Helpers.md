@@ -3,7 +3,7 @@
 
 # Helpers
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json) 
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
 
 FalconPy provides several helpers to assist developers with implementing frequently used functionality without having to code their own solutions, or integrate with additional third party libraries.
 
