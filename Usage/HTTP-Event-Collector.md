@@ -10,7 +10,8 @@ This helper provides developers with a simple solution for ingesting data into F
 
 > The _HEC_ class was first introduced in FalconPy v1.5.1.
 
-+ [Parsing]()
+> __PLEASE NOTE__: This helper only provides a solution for ingesting data, and does not address parsing requirements. For more detail regarding parser development and configuration refer to the [Falcon NG-SIEM documentation](https://falcon.crowdstrike.com/documentation/category/mv4e4o8e/parsers) within the Falcon console.
+
 + [Keyword arguments](#keyword-arguments)
 + [Properties](#properties)
 + [Methods](#methods)

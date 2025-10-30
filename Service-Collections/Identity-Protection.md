@@ -497,7 +497,7 @@ variables = {
 
 BODY = {
     "query": idp_query,
-    "variables" variables
+    "variables": variables
 }
 
 response = falcon.command("api_preempt_proxy_post_graphql", body=BODY)
