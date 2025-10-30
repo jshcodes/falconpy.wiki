@@ -3,7 +3,7 @@
 
 # Environment Configuration
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
 
 The following keywords can be provided to Service Classes and the Uber Class during instantiation to customize behavior to meet your specific environment requirements.
 
@@ -46,7 +46,7 @@ You may specify your base URL by using the address or the short name. Short name
 Starting in [v0.8.6](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.6), developers using the `US1`, `US2` or `EU1` regions no
 longer need to specify their `base_url` as this value is auto-discovered as part of the authentication process. 
 
-> Please note: _`USGOV1` users will still need to provide this value_.
+> Please note: _`USGOV1` and `USGOV2` users will still need to provide this value_.
 
 | Short name | Base URL | Auto discovery support? |
 | :--- | :--- | :--: |

@@ -82,6 +82,7 @@
     + [IOA Exclusions](IOA-Exclusions)
     + [IOC](IOC)
     + [IOCs](IOCs) <small>_(deprecated)_</small>
+    + [Kubernetes Container Compliance](Kubernetes-Container-Compliance)
     + [Kubernetes Protection](Kubernetes-Protection)
     + [MalQuery](MalQuery)
     + [Message Center](Message-Center)
