@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -20,7 +20,8 @@
 | <table><tr><td colspan='2'>__[delete_external_assets](#delete_external_assets)__</td></tr><tr><td>PEP8</td><td>[delete_assets](#delete_external_assets)</td></tr></table> | Delete multiple external assets. |
 | <table><tr><td colspan='2'>__[patch_external_assets](#patch_external_assets)__</td></tr><tr><td>PEP8</td><td>[update_assets](#patch_external_assets)</td></tr></table> | Update the details of external assets. |
 | <table><tr><td colspan='2'>__[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)__</td></tr><tr><td>PEP8</td><td>[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)</td></tr></table> | Retrieves a list of IDs for ecosystem subsidiaries. |
-| <table><tr><td colspan='2'>__[query_external_assets](#query_external_assets)__</td></tr><tr><td>PEP8</td><td>[query_assets](#query_external_assets)</td></tr></table> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the /entities/external-assets/v1 endpoints |
+| <table><tr><td colspan='2'>__[query_external_assets](#query_external_assets)__</td></tr><tr><td>PEP8</td><td>[query_assets_v1](#query_external_assets)</td></tr></table> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the /entities/external-assets/v1 endpoints |
+| <table><tr><td colspan='2'>__[query_external_assets_v2](#query_external_assets_v2)__</td></tr><tr><td>PEP8</td><td>[query_assets](#query_external_assets_v2)</td></tr></table> | Query external assets (v2). |
 
 #### Passing credentials
 > **WARNING**
@@ -940,7 +941,7 @@ print(response)
 Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the GET and PATCH endpoints.
 
 #### PEP8 method name
-*query_assets*
+*query_assets_v1*
 
 #### Endpoint
 | Method | Route |
@@ -1156,6 +1157,88 @@ response = falcon.command("query_external_assets",
                           sort="string",
                           filter="string"
                           )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### query_external_assets_v2
+Get a list of external asset IDs that match the provided filter conditions.
+
+#### PEP8 method name
+*query_assets*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/fem/queries/external-assets/v2`|
+
+#### Required Scope
+![assets:read](https://img.shields.io/badge/Assets-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting index of result set from which to return IDs. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Number of IDs to return. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Order by fields. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter assets using an FQL query. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ExposureManagement
+
+falcon = ExposureManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                           )
+
+response = falcon.query_assets(offset=integer,
+                               limit=integer,
+                               sort="string",
+                               filter="string"
+                               )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ExposureManagement
+
+falcon = ExposureManagement(client_id=CLIENT_ID,
+                            client_secret=CLIENT_SECRET
+                           )
+
+response = falcon.query_external_assets_v2(offset=integer,
+                                           limit=integer,
+                                           sort="string",
+                                           filter="string"
+                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("query_external_assets_v2",
+                           offset=integer,
+                           limit=integer,
+                           sort="string",
+                           filter="string"
+                           )
 print(response)
 ```
 

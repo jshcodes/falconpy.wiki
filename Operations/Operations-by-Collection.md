@@ -6,7 +6,7 @@
 ![Total Service Collections](https://img.shields.io/badge/collections-100-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Total Operations](https://img.shields.io/badge/operations-1045-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
@@ -36,7 +36,7 @@
 | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) |
 | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
 
-<!-- Kubernetes Container Compliance -->
+<!-- Kubernetes Container Compliance, IT Automation -->
 
 
 ## Alerts
@@ -148,7 +148,14 @@
 ## Cloud Azure Registration
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | Retrieve script to create resources |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_get_registration' title='cloud_registration_azure_get_registration'>cloud_registration_azure_get_registration</a> | Retrieve existing Azure registration for a tenant. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_create_registration' title='cloud_registration_azure_create_registration'>cloud_registration_azure_create_registration</a> | Create an Azure registration for a tenant. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_update_registration' title='cloud_registration_azure_update_registration'>cloud_registration_azure_update_registration</a> | Update an existing Azure registration for a tenant. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_registration' title='cloud_registration_azure_delete_registration'>cloud_registration_azure_delete_registration</a> | Deletes existing Azure registrations. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_download_azure_script' title='cloud_registration_azure_download_azure_script'>cloud_registration_azure_download_azure_script</a> | Download Azure deployment script. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | Retrieve script to create resources. |
+
+
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -348,6 +355,7 @@
 ## CSPM Registration
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='CSPM-Registration#getcloudeventids' title='GetCloudEventIds'>GetCloudEventIds</a> | Get cloud event IDs. |
 | <a href='CSPM-Registration#getcspmawsaccount' title='GetCSPMAwsAccount'>GetCSPMAwsAccount</a> | Returns information about the current status of an AWS account. |
 | <a href='CSPM-Registration#createcspmawsaccount' title='CreateCSPMAwsAccount'>CreateCSPMAwsAccount</a> | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='CSPM-Registration#deletecspmawsaccount' title='DeleteCSPMAwsAccount'>DeleteCSPMAwsAccount</a> | Deletes an existing AWS account or organization in our system. |
@@ -495,6 +503,7 @@
 ## Deployments
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> | Get entity IDs by query (v2). |
 | <a href='Deployments#combinedreleasenotesv1' title='CombinedReleaseNotesV1'>CombinedReleaseNotesV1</a> | Queries for releases resources and returns details. |
 | <a href='Deployments#combinedreleasesv1mixin0' title='CombinedReleasesV1Mixin0'>CombinedReleasesV1Mixin0</a> | Queries for releases resources and returns details. |
 | <a href='Deployments#getdeploymentsexternalv1' title='GetDeploymentsExternalV1'>GetDeploymentsExternalV1</a> | Get deployment resources by IDs. |
@@ -594,6 +603,7 @@
 ## Exposure Management
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Exposure-Management#query_external_assets_v2' title='query_external_assets_v2'>query_external_assets_V2</a> | Query external assets (v2). |
 | <a href='Exposure-Management#aggregate_external_assets' title='aggregate_external_assets'>aggregate_external_assets</a> | Returns external assets aggregates. |
 | <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a> | Download the entire contents of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
 | <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> | Download a preview of the blob. The relative link to this endpoint is returned in the <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> request. |
@@ -618,6 +628,8 @@
 ## Falcon Container
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Falcon-Container#headimagescaninventory' title='HeadImageScanInventory'>HeadImageScanInventory</a> | Get headers for POST request for image scan inventory |
+| <a href='Falcon-Container#postimagescaninventory' title='PostImageScanInventory'>PostImageScanInventory</a> | Post image scan inventory |
 | <a href='Falcon-Container#downloadexportfile' title='DownloadExportFile'>DownloadExportFile</a> | Download an export file. |
 | <a href='Falcon-Container#readexportjobs' title='ReadExportJobs'>ReadExportJobs</a> | Read export jobs entities. |
 | <a href='Falcon-Container#launchexportjob' title='LaunchExportJob'>LaunchExportJob</a> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource. |
@@ -639,6 +651,7 @@
 ## Falcon Complete Dashboard
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Falcon-Complete-Dashboard#queryalertidsbyfilterv2' title='QueryAlertIdsByFilterV2'>QueryAlertIdsByFilterV2</a> | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#aggregatealerts' title='AggregateAlerts'>AggregateAlerts</a> | Retrieve aggregate alerts values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | Retrieve aggregate blocklist ticket values based on the matched filter |
@@ -918,6 +931,7 @@
 ## Intel
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Intel#querymalwareentities' title='QueryMalwareEntities'>QueryMalwareEntities</a> | Get malware entities that match provided FQL filters. |
 | <a href='Intel#queryintelactorentities' title='QueryIntelActorEntities'>QueryIntelActorEntities</a> | Get info about actors that match provided FQL filters. |
 | <a href='Intel#queryintelindicatorentities' title='QueryIntelIndicatorEntities'>QueryIntelIndicatorEntities</a> | Get info about indicators that match provided FQL filters. |
 | <a href='Intel#queryintelreportentities' title='QueryIntelReportEntities'>QueryIntelReportEntities</a> | Get info about reports that match provided FQL filters. |
@@ -956,6 +970,7 @@
 ## Intelligence Indicator Graph
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Intelligence-Indicator-Graph#lookupindicators' title='LookupIndicators'>LookupIndicators</a> | Get indicators based on their value. |
 | <a href='Intelligence-Indicator-Graph#getindicatoraggregates' title='GetIndicatorAggregates'>GetIndicatorAggregates</a> | Get indicator aggregates as specified via json in request body. |
 | <a href='Intelligence-Indicator-Graph#searchindicators' title='SearchIndicators'>SearchIndicators</a> | Search indicators based on FQL filter. |
 
@@ -1016,6 +1031,52 @@
 | <a href='IOCs#entities_processes' title='entities_processes'>entities_processes</a> | For the provided ProcessID retrieve the process details |
 
 > Back to [Table of Contents](#table-of-contents)
+
+## IT Automation
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
+| <a href='IT-Automation#itautomationcombinedscheduledtasks' title='ITAutomationCombinedScheduledTasks'>ITAutomationCombinedScheduledTasks</a> | Returns full details of scheduled tasks matching the filter query parameter |
+| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
+| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
+| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
+| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
+| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
+| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
+| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
+| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
+| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
+| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
+| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
+| <a href='IT-Automation#itautomationcanceltaskexecution' title='ITAutomationCancelTaskExecution'>ITAutomationCancelTaskExecution</a> | Cancel a task execution |
+| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
+| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
+| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
+| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
+| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
+| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
+| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
+| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
+| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
+| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
+| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
+| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
+| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
+| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
+| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationcreatetask' title='ITAutomationCreateTask'>ITAutomationCreateTask</a> | Create a task |
+| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationdeletetask' title='ITAutomationDeleteTask'>ITAutomationDeleteTask</a> | Delete a task |
+| <a href='IT-Automation#itautomationquerypolicies' title='ITAutomationQueryPolicies'>ITAutomationQueryPolicies</a> | Query policies |
+| <a href='IT-Automation#itautomationsearchscheduledtasks' title='ITAutomationSearchScheduledTasks'>ITAutomationSearchScheduledTasks</a> | Search scheduled tasks |
+| <a href='IT-Automation#itautomationsearchtaskexecutions' title='ITAutomationSearchTaskExecutions'>ITAutomationSearchTaskExecutions</a> | Search task executions |
+| <a href='IT-Automation#itautomationsearchtaskgroups' title='ITAutomationSearchTaskGroups'>ITAutomationSearchTaskGroups</a> | Search task groups |
+| <a href='IT-Automation#itautomationsearchtasks' title='ITAutomationSearchTasks'>ITAutomationSearchTasks</a> | Search tasks |
+
+
+
+> Back to [Table of Contents](#table-of-contents)
+
 
 ## Kubernetes Protection
 | Operation ID | Description |
@@ -1324,6 +1385,7 @@
 ## Real Time Response Admin
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Real-Time-Response-Admin#rtr_getputfilecontents' title='RTR_GetPutFileContents'>RTR_GetPutFileContents</a> | Get the contents of a put-file based on the ID given. |
 | <a href='Real-Time-Response-Admin#batchadmincmd' title='BatchAdminCmd'>BatchAdminCmd</a> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
 | <a href='Real-Time-Response-Admin#rtr_checkadmincommandstatus' title='RTR_CheckAdminCommandStatus'>RTR_CheckAdminCommandStatus</a> | Get status of an executed RTR administrator command on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_executeadmincommand' title='RTR_ExecuteAdminCommand'>RTR_ExecuteAdminCommand</a> | Execute a RTR administrator command on a single host. |
