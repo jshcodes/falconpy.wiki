@@ -12,12 +12,11 @@
 | | | | |
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) |
-| [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
+| [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](https://img.shields.io/badge/-deprecated-red) |
 | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) | [Compliance Assessments](#compliance-assessments) |
-| [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
-| [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
+| [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [IT Assessment](#it-assessment) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
-| [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](#data-scanner)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) |
+| [Custom Storage](#custom-storage) | [D4C Registration](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) |
 | [Deployments](#deployments) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
 | [Downloads](#downloads) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Exposure Management](#exposure-management) |
 | [FaaS Execution](#faas-execution) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
@@ -25,16 +24,16 @@
 | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Host Migration](#host-migration) | [Hosts](#hosts) |
 | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
 | [Intel](#intel) | [Intelligence Feeds](#intelligence-feeds) | [Intelligence Indicator Graph](#intelligence-indicator-graph) | [IOA Exclusions](#ioa-exclusions) |
-| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) |
-| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
-| [NGSIEM](#ngsiem) | [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) |
-| [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) |
-| [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) |
-| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
-| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) |
-| [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) |
-| [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) |
-| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
+| [IT Automation](#it-automation) | [IOC](#ioc) | [IOCs](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) |
+| [Kubernetes Container Compliance](#kubernetes-container-compliance) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
+| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) | [OAuth2](#oauth2) |
+| [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) |
+| [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
+| [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) |
+| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) |
+| [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
+| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) |  |
 
 <!-- Kubernetes Container Compliance, IT Automation -->
 

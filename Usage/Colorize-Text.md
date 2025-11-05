@@ -16,7 +16,7 @@ This helper provides developers with a simple class that can be leveraged to add
 ### Supported colors
 This function provides support for the following ANSI colors.
 
-![Text Color List](https://raw.githubusercontent.com/wiki/jshcodes/falconpy/image/text-output-colors.png)
+![Text Color List](https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/text-output-colors.png)
 
 Support for __BOLD__ and <u>UNDERLINE</u> is also provided.
 
@@ -57,5 +57,5 @@ print(result)
 
 #### Output example
 
-![Red Bold text example](https://raw.githubusercontent.com/wiki/jshcodes/falconpy/image/red-bold-text-example.png)
+![Red Bold text example](https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/red-bold-text-example.png)
 

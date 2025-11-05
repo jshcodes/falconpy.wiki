@@ -17,11 +17,11 @@ This helper provides developers with a simple class for adding a wait indicator 
 
 | Indicator | Example |
 | :-- | :-- |
-| __clock__ | |
-| __cylon__ | |
-| __kitt__ | |
-| __thinking__ | |
-| __moon__ | |
+| __clock__ | <img src="https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/clock.gif" height=25> |
+| __cylon__ | <img src="https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/cylon.gif" width=100> |
+| __kitt__ | <img src="https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/kitt.gif" width=100> |
+| __thinking__ | <img src="https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/thinking.gif" height=25> |
+| __moon__ | <img src="https://raw.githubusercontent.com/wiki/CrowdStrike/falconpy/image/moon.gif" height=25> |
 
 ### Properties
 This class provides the following properties.
