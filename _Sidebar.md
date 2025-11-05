@@ -52,7 +52,7 @@
     + [DataScanner](DataScanner) <small>_(deprecated)_</small>
     + [Delivery Settings](Delivery-Settings)
     + [Deployments](Deployments)
-    + [Detects](Detects)
+    + [Detects](Detects) <small>_(deprecated)_</small>
     + [Device Content](Device-Content)
     + [Device Control Policies](Device-Control-Policies)
     + [Discover](Discover)

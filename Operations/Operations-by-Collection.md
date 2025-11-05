@@ -18,7 +18,7 @@
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
 | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](#data-scanner)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) |
-| [Deployments](#deployments) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
+| [Deployments](#deployments) | [Detects](#detects)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
 | [Downloads](#downloads) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Exposure Management](#exposure-management) |
 | [FaaS Execution](#faas-execution) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
 | [FDR](#fdr) | [FileVantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) |
@@ -511,6 +511,9 @@
 > Back to [Table of Contents](#table-of-contents)
 
 ## Detects
+> ![Deprecated](https://img.shields.io/badge/-deprecated-red)
+> This service collection has been deprecated.
+
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a> | Get detect aggregates as specified via json in request body. |

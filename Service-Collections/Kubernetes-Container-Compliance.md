@@ -21,6 +21,13 @@
 | <table><tr><td colspan='2'>__[CombinedNodesFindings](#combinednodesfindings)__</td></tr><tr><td>PEP8</td><td>[node_findings](#combinednodesfindings)</td></tr></table> | Returns detailed compliance assessment results for kubernetes nodes, providing the information needed to identify compliance violations. |
 | <table><tr><td colspan='2'>__[getRulesMetadataByID](#getrulesmetadatabyid)__</td></tr><tr><td>PEP8</td><td>[get_rules_metadata](#getrulesmetadatabyid)</td></tr></table> | Retrieve detailed compliance rule information by ID. Includes descriptions, remediation steps, and audit procedures by specifying rule identifiers. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregateAssessmentsGroupedByClustersV2
 Returns cluster details along with aggregated assessment results organized by cluster, including pass/fail assessment counts for various asset types.
