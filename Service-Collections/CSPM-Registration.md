@@ -43,15 +43,15 @@
 | <table><tr><td colspan='2'>__[DeleteCSPMAzureManagementGroup](#deletecspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[delete_azure_management_group](#deletecspmazuremanagementgroup)</td></tr></table> | Deletes Azure management groups from the system. |
 | <table><tr><td colspan='2'>__[CreateCSPMAzureManagementGroup](#createcspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[default_subscription_id--IDofthedefaultazuresubscription.String.](#createcspmazuremanagementgroup)</td></tr></table> | Creates a new management group in our system for a customer. |
 | <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
-| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
-| <table><tr><td colspan='2'>__[DeleteCSPMGCPAccount](#deletecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deletecspmgcpaccount)</td></tr></table> | Deletes a GCP account from the system. |
-| <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
-| <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
-| <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> | Returns the service account id and client email for external clients. |
-| <table><tr><td colspan='2'>__[UpdateCSPMGCPServiceAccountsExt](#updatecspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updatecspmgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
-| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> | Run a synchronous health check. |
-| <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> | Validates credentials for a service account |
+| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteCSPMGCPAccount](#deletecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deletecspmgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes a GCP account from the system. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Patches a existing account in our system for a customer. |
+| <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPServiceAccountsExt](#updatecspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updatecspmgcpserviceaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Updates an existing GCP service account. |
+| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Run a synchronous health check. |
+| <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Validates credentials for a service account |
 
 #### Passing credentials
 > **WARNING**
@@ -3119,6 +3119,9 @@ Creates a new account and generates a new service account to add access to your 
 #### PEP8 method name
 *create_gcp_account*
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
@@ -3200,6 +3203,9 @@ Deletes a GCP account from the system.
 #### PEP8 method name
 *delete_gcp_account*
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
@@ -3276,6 +3282,9 @@ Updates an existing GCP account.
 
 #### PEP8 method name
 *update_gcp_account*
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -3357,6 +3366,9 @@ Creates a new GCP account with newly-uploaded service account or connects with e
 
 #### PEP8 method name
 *connect_gcp_account*
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -3537,6 +3549,9 @@ Updates an existing GCP service account.
 #### PEP8 method name
 *update_gcp_service_account*
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
@@ -3674,6 +3689,9 @@ Return a script for customer to run in their cloud environment to grant us acces
 #### PEP8 method name
 *get_gcp_user_scripts_attachment*
 
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
+
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
@@ -3751,6 +3769,9 @@ Run a synchronous health check.
 
 #### PEP8 method name
 *validate_gcp_account*
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -3834,6 +3855,9 @@ Validates credentials for a service account
 
 #### PEP8 method name
 *validate_gcp_service_account*
+
+#### Deprecated operation
+This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
