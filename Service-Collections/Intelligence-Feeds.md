@@ -58,7 +58,7 @@ falcon = IntelligenceFeeds(client_id=CLIENT_ID_HERE,
                            client_secret=CLIENT_SECRET
                            )
 
-response = falcon.device_enroll(feed_item_id="string", stream=boolean)
+response = falcon.download_feed(feed_item_id="string", stream=boolean)
 
 print(response)
 ```
