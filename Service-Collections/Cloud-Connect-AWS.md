@@ -14,6 +14,8 @@
 
 > This service collection has been superseded by the [CSPMRegistration](CSPMRegistration) service collection and is now deprecated. Developers should move code over to use the new operations available within the updated collection.
 
+> **DEPRECATED**: This entire service collection is deprecated.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
@@ -122,6 +124,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetAWSSettings
 Retrieve a set of Global Settings which are applicable to all provisioned AWS accounts
 
@@ -189,6 +193,8 @@ response = falcon.command("GetAWSSettings")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetAWSAccounts
 Retrieve a set of AWS Accounts by specifying their IDs
@@ -266,6 +272,8 @@ response = falcon.command("GetAWSAccounts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ProvisionAWSAccounts
 Provision AWS Accounts by specifying details about the accounts to provision
@@ -374,6 +382,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteAWSAccounts
 Delete a set of AWS Accounts by specifying their IDs
 
@@ -450,6 +460,8 @@ response = falcon.command("DeleteAWSAccounts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateAWSAccounts
 Update AWS Accounts by specifying the ID of the account and details to update
@@ -556,6 +568,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateOrUpdateAWSSettings
 Create or update Global Settings which are applicable to all provisioned AWS accounts
 
@@ -641,6 +655,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### VerifyAWSAccountAccess
 Performs an Access Verification check on the specified AWS Account IDs
 
@@ -717,6 +733,8 @@ response = falcon.command("VerifyAWSAccountAccess", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryAWSAccountsForIDs
 Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria
@@ -802,3 +820,4 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)

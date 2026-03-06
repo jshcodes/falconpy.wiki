@@ -194,6 +194,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetScans
 Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
 
@@ -269,6 +271,8 @@ response = falcon.command("GetScans", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ScanSamples
 Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute
@@ -432,7 +436,8 @@ response = falcon.command("QuerySubmissionsMixin0",
                           limit=integer,
                           sort="string"
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

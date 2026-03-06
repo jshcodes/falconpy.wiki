@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Gets the registry credentials |
-| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV4](#requestdeviceenrollmentv4)__</td></tr><tr><td>PEP 8</td><td>[device_enroll_v4](#requestdeviceenrollmentv4)</td></tr></table> | Gets the registry credentials |
+| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Trigger on-boarding process for a mobile device |
+| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV4](#requestdeviceenrollmentv4)__</td></tr><tr><td>PEP 8</td><td>[device_enroll_v4](#requestdeviceenrollmentv4)</td></tr></table> | Trigger on-boarding process for a mobile device |
 
 #### Passing credentials
 > **WARNING**
@@ -42,7 +42,7 @@ Trigger on-boarding process for a mobile device.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Action to perform.<BR/>Allowed values: `enroll`, `re-enroll`. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
 | __email_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
 | __expires_at__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Expiration date for the enrollment. UTC date format. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | [FQL formatted](Usage/Falcon-Query-Language) filter. |
@@ -115,6 +115,8 @@ response = falcon.command("RequestDeviceEnrollmentV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RequestDeviceEnrollmentV4
 Trigger on-boarding process for a mobile device.
 
@@ -124,7 +126,7 @@ Trigger on-boarding process for a mobile device.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/enrollments/entities/details/v3` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/enrollments/entities/details/v4` |
 
 #### Required Scope 
 ![mobile-enrollment:write](https://img.shields.io/badge/Mobile_Enrollment-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -136,7 +138,7 @@ Trigger on-boarding process for a mobile device.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Action to perform.<BR/>Allowed values: `enroll`, `re-enroll`. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
 | __email_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
 | __enrollment_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Type of mobile enrollment. |
 | __expires_at__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Expiration date for the enrollment. UTC date format. |
@@ -213,3 +215,4 @@ response = falcon.command("RequestDeviceEnrollmentV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

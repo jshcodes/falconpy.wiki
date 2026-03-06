@@ -5,20 +5,20 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/detects)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/detects) posted to the repository.
 
-![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+> **DEPRECATED**: This entire service collection is deprecated. Developers should leverage operations from the [Alerts](Alerts) service collection instead. These endpoints will be decommissioned on September 30, 2025.
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetAggregateDetects](#getaggregatedetects)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_detects](#getaggregatedetects)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get detect aggregates as specified via json in request body. |
-| <table><tr><td colspan='2'>__[UpdateDetectsByIdsV2](#updatedetectsbyidsv2)__</td></tr><tr><td>PEP 8</td><td>[update_detects_by_ids](#updatedetectsbyidsv2)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Modify the state, assignee, and visibility of detections |
-| <table><tr><td colspan='2'>__[GetDetectSummaries](#getdetectsummaries)__</td></tr><tr><td>PEP 8</td><td>[get_detect_summaries](#getdetectsummaries)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | View information about detections |
-| <table><tr><td colspan='2'>__[QueryDetects](#querydetects)__</td></tr><tr><td>PEP 8</td><td>[query_detects](#querydetects)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Search for detection IDs that match a given query |
+| <table><tr><td colspan='2'>__[GetAggregateDetects](#getaggregatedetects)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_detects](#getaggregatedetects)</td></tr></table> | Get detect aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[UpdateDetectsByIdsV2](#updatedetectsbyidsv2)__</td></tr><tr><td>PEP 8</td><td>[update_detects_by_ids](#updatedetectsbyidsv2)</td></tr></table> | Modify the state, assignee, and visibility of detections |
+| <table><tr><td colspan='2'>__[GetDetectSummaries](#getdetectsummaries)__</td></tr><tr><td>PEP 8</td><td>[get_detect_summaries](#getdetectsummaries)</td></tr></table> | View information about detections |
+| <table><tr><td colspan='2'>__[QueryDetects](#querydetects)__</td></tr><tr><td>PEP 8</td><td>[query_detects](#querydetects)</td></tr></table> | Search for detection IDs that match a given query |
 
 #### Passing credentials
 > **WARNING**
@@ -33,9 +33,6 @@ Get detect aggregates as specified via json in request body.
 
 #### PEP8 method name
 *get_aggregate_detects*
-
-#### Deprecated operation
-This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -194,7 +191,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -204,14 +201,13 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateDetectsByIdsV2
 Modify the state, assignee, and visibility of detections. You can update one or more attributes of one or more detections with a single request.
 
 #### PEP8 method name
 *update_detects_by_ids*
-
-#### Deprecated operation
-This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -231,10 +227,10 @@ This operation has been deprecated and will be removed from the SDK when this en
 | __assigned_to_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | A user UID (_Ex: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx_) to assign the detection to. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="260"> | body | _dictionary_ | Full body payload in JSON format. |
 | __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Optional comment to add to the detection. Comments are displayed with the detection in Falcon and are usually used to provide context or notes for other Falcon users. A detection can have multiple comments over time. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the detection to update, which you can find with the[`QueryDetects`](#querydetects) operation, the Falcon console, or the Streaming API. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the detection to update, which you can find with the [`QueryDetects`](#querydetects) operation, the Falcon console, or the Streaming API. |
 | __new_behaviors_processed__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | New behaviors processed. |
 | __show_in_ui__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Boolean determining if this detection is displayed in the Falcon console. <ul><li>`true`: This detection is displayed in Falcon</li><li>`false`: This detection is not displayed in Falcon. Most commonly used together with the `status` key's `false_positive` value.</li></ul> |
-| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Current status of the detection. <BR/><BR/>Allowed values:<ul><li>ignored</li><li>new</li><li>in_progress</li><li>true_positive</li><li>false_positive |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Current status of the detection. <BR/><BR/>Allowed values:<ul><li>ignored</li><li>new</li><li>in_progress</li><li>true_positive</li><li>false_positive</ul> |
 
 #### Usage
 
@@ -275,6 +271,9 @@ falcon = Detects(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+behaviors = ['B1','B2','B3']
+
+
 response = falcon.UpdateDetectsByIdsV2(assigned_to_uuid="string",
                                        comment="string",
                                        ids=id_list,
@@ -313,14 +312,13 @@ response = falcon.command("UpdateDetectsByIdsV2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDetectSummaries
 View information about detections
 
 #### PEP8 method name
 *get_detect_summaries*
-
-#### Deprecated operation
-This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -398,14 +396,13 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryDetects
 Search for detection IDs that match a given query
 
 #### PEP8 method name
 *query_detects*
-
-#### Deprecated operation
-This operation has been deprecated and will be removed from the SDK when this endpoint is decommissioned.
 
 #### Endpoint
 | Method | Route |
@@ -455,7 +452,7 @@ _Example: behaviors.ioc_type_
 | behavior_id | objective | tactic |
 | cmdline | parent_details.parent_cmdline | technique |
 | confidence | parent_details.parent_md5 | timestamp |
-| contral_graph_id | parent_details.parent_process_id | triggering_process_id |
+| control_graph_id | parent_details.parent_process_id | triggering_process_id |
 | device_id | parent_details.parent_process_graph_id | triggering_process_graph_id |
 | filename | parent_details.parent_sha256 | user_id |
 | ioc_source | pattern_disposition | user_name |
@@ -549,6 +546,6 @@ response = falcon.command("QueryDetects",
                           q="string"
                           )
 print(response)
-
 ```
 
+> Back to [Table of Contents](#table-of-contents)

@@ -5,24 +5,25 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
-| <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
-| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[FalconQueryLanguagesortstringdefiningtheexportsort.](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
-| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
-| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP 8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
+| <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP 8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
+| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP 8</td><td>[launch_export_job](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
+| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP 8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
+| <table><tr><td colspan='2'>__[PolicyChecks](#policychecks)__</td></tr><tr><td>PEP 8</td><td>[check_prevention_policies](#policychecks)</td></tr></table> | Perform policy checks against container configurations |
+| <table><tr><td colspan='2'>__[GetReportByReference](#getreportbyreference)__</td></tr><tr><td>PEP 8</td><td>[get_report_by_reference](#getreportbyreference)</td></tr></table> | Retrieve a report by its reference |
+| <table><tr><td colspan='2'>__[GetReportByScanID](#getreportbyscanid)__</td></tr><tr><td>PEP 8</td><td>[get_report_by_id](#getreportbyscanid)</td></tr></table> | Retrieve a report by scan ID |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Retrieve registry entities identified by the customer ID. |
 | <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
+| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP 8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
 | <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
 | <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP 8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
-
-
+| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP 8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
 | <table><tr><td colspan='2'>__[ReadImageVulnerabilities](#readimagevulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_image_vulnerabilities](#readimagevulnerabilities)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <table><tr><td colspan='2'>__[ReadRegistryEntities](#readregistryentities)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities](#readregistryentities)</td></tr></table> | Retrieve registry entities associated with the client ID. |
 | <table><tr><td colspan='2'>__[ReadRegistryEntitiesByUUID](#readregistryentitiesbyuuid)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities_by_uuid](#readregistryentitiesbyuuid)</td></tr></table> | Retrieve registry entities associated with a specific UUID. |
@@ -41,7 +42,7 @@
 Download an export file
 
 #### PEP8 method name
-*DownloadExportFile*
+*download_export_file*
 
 #### Endpoint
 | Method | Route |
@@ -57,7 +58,6 @@ Download an export file
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| :white_check_mark: | __id__ | query | _string_ | Export job ID. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Export Job ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -68,11 +68,12 @@ Download an export file
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.DownloadExportFile(id="string")
+response = falcon.download_export_file(id="string")
 
 print(response)
 ```
@@ -82,6 +83,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -96,6 +98,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -137,6 +140,7 @@ Read export jobs entities.
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -153,6 +157,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -169,6 +174,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -206,7 +212,7 @@ Launch an export job of a Container Security resource. Maximum of 1 job in progr
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __format__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Export job format. |
 | __fql__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Falcon Query Language string defining the export job. |
-| __resource__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Resource to run the export job against. Supported resources: `assets.clusters`, `assets.containers`, `assets.deployments`, `assets.images`, `assets.namespaces`, `assets.nodes`, `assets.pods`, `images.images-assessment-detections-expanded`, `images.images-assessment-expanded`, `images.images-assessment-vulnerabilities-expanded`, `images.images-assessment`, `images.images-detections`, `images.packages`, `images.vulnerabilities`, `investigate.container-alerts`, `investigate.drift-indicators`, `investigate.kubernetes-ioms`, `investigate.runtime-detections`, `investigate.unidentified-containers`, `network.events`, and `policies.exclusions`|
+| __resource__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Resource to run the export job against. Supported resources: `assets.clusters`, `assets.containers`, `assets.deployments`, `assets.images`, `assets.namespaces`, `assets.nodes`, `assets.pods`, `images.images-assessment-detections-expanded`, `images.images-assessment-expanded`, `images.images-assessment-vulnerabilities-expanded`, `images.images-assessment`, `images.images-detections`, `images.packages`, `images.vulnerabilities`, `investigate.container-alerts`, `investigate.drift-indicators`, `investigate.kubernetes-ioms`, `investigate.runtime-detections`, `investigate.unidentified-containers`, and `policies.exclusions`|
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Falcon Query Language sort string defining the sort used for the export. |
 
 
@@ -217,6 +223,7 @@ Launch an export job of a Container Security resource. Maximum of 1 job in progr
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -234,6 +241,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -248,6 +256,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -286,7 +295,7 @@ Query export jobs entities
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| | __filter__ | query | _string_ | Filter exports using a query in Falcon Query Language (FQL). Only the last 100 jobs are returned. Supported filter fields: `resource` and `status` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter exports using a query in Falcon Query Language (FQL). Only the last 100 jobs are returned. Supported filter fields: `resource` and `status` |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -296,6 +305,7 @@ Query export jobs entities
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -310,6 +320,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -324,6 +335,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -357,21 +369,21 @@ Get image assessment results by providing an FQL filter and paging details.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-200] |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-100] |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL).<BR/><BR/>Supported filters:<ul><li>`container_running_status`</li><li>`cve_id`</li><li>`first_seen`</li><li>`image_digest`</li><li>`image_id`</li><li>`registry`</li><li>`repository`</li><li>`tag`</li><li>`vulnerability_severity`</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL).<BR/><BR/>Supported filters:<ul><li>`container_running_status`</li><li>`cve_id`</li><li>`first_seen`</li><li>`registry`</li><li>`repository`</li><li>`tag`</li><li>`vulnerability_severity`</li></ul> |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import FalconContainer
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
 
 response = falcon.get_combined_images(offset=integer,
                                       limit=integer,
@@ -384,12 +396,12 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import FalconContainer
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
 
 response = falcon.GetCombinedImages(offset=integer,
                                     limit=integer,
@@ -417,6 +429,8 @@ response = falcon.command("GetCombinedImages",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCredentials
 Gets the registry credentials
@@ -591,6 +605,7 @@ This operation does not accept any parameters.
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -604,6 +619,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -617,6 +633,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -748,6 +765,7 @@ Post image scan inventory
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -794,6 +812,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -840,6 +859,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -951,7 +971,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 ### ReadImageVulnerabilities
-Check if an image matches a policy by specifying repository and tag.
+Retrieve known vulnerabilities by specifying repository and tag.
 
 #### PEP8 method name
 *read_image_vulnerabilities*
@@ -971,7 +991,7 @@ Check if an image matches a policy by specifying repository and tag.
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __applicationPackages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of application packages for the image. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __osversion__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Operating system version for the image to be read. |
 | __packages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of packages to review. |
 
@@ -997,7 +1017,7 @@ app_packages = [
           "LayerIndex": integer,
           "License": "string",
           "Name": "string",
-          "Path": "string",
+          "query": "string",
           "Version": "string"
         }
       ],
@@ -1046,7 +1066,7 @@ app_packages = [
           "LayerIndex": integer,
           "License": "string",
           "Name": "string",
-          "Path": "string",
+          "query": "string",
           "Version": "string"
         }
       ],
@@ -1097,13 +1117,13 @@ BODY = {
             "LayerIndex": integer,
             "License": "string",
             "Name": "string",
-            "Path": "string",
+            "query": "string",
             "Version": "string"
             }
         ],
         "type": "string"
         }
-    ]
+    ],
     "osversion": "string",
     "packages": [
         {
@@ -1386,7 +1406,7 @@ Create registry entities using the provided detail.
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
 | __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
 | __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
 | __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
@@ -1573,7 +1593,7 @@ Update the registry entity, as identified by the entity UUID, using the provided
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/entities/registries/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/container-security/entities/registries/v1` |
 
 #### Required Scope
 ![falcon-container-image:write](https://img.shields.io/badge/Falcon_Container_Image-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1586,7 +1606,7 @@ Update the registry entity, as identified by the entity UUID, using the provided
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
 | __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
 | __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
 | __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
@@ -1766,6 +1786,231 @@ body_payload = {
 }
 
 response = falcon.command("UpdateRegistryEntities", body=body_payload)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### PolicyChecks
+Check image prevention policies
+
+#### PEP8 method name
+*check_prevention_policies*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/image-assessment/entities/policy-checks/v2`|
+
+#### Required Scope
+![falcon-container-image:write](https://img.shields.io/badge/Falcon_Container_Image-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __registry__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Registry |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Repository |
+| __tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Tag |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.check_prevention_policies(repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.PolicyChecks(repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("PolicyChecks", repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetReportByReference
+Get image assessment scan report by image reference (v2)
+
+#### PEP8 method name
+*get_report_by_reference*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/image-assessment/entities/reports/v2`|
+
+#### Required Scope
+![falcon-container-image:read](https://img.shields.io/badge/Falcon_Container_Image-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __registry__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Registry |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Repository |
+| __tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image Tag |
+| __image_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image ID |
+| __digest__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Image digest |
+| __report_format__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Specify image-assessment scan report format |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_report_by_reference(repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.GetReportByReference(repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetReportByReference", repository="my-repo", tag="latest", registry="my-registry")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetReportByScanID
+Get image assessment scan report by scan UUID (v2)
+
+#### PEP8 method name
+*get_report_by_id*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/image-assessment/entities/reports/v2/{uuid}`|
+
+#### Required Scope
+![falcon-container-image:read](https://img.shields.io/badge/Falcon_Container_Image-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Scan UUID |
+| __report_format__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Specify image-assessment scan report format |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.get_report_by_id(uuid="scan-uuid-123")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import FalconContainer
+
+# Do not hardcode API credentials!
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
+
+response = falcon.GetReportByScanID(uuid="scan-uuid-123")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetReportByScanID", uuid="scan-uuid-123")
 
 print(response)
 ```

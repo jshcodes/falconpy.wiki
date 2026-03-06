@@ -10,16 +10,16 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[HostMigrationAggregatesV1](#hostmigrationaggregatesv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_host_migration](#hostmigrationaggregatesv1)</td></tr></table> | Get host migration aggregates as specified via json in request body. |
-| <table><tr><td colspan='2'>__[MigrationAggregatesV1](#migrationaggregatesv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_migration](#migrationaggregatesv1)</td></tr></table> | Get migration aggregates as specified via json in request body. |
-| <table><tr><td colspan='2'>__[HostMigrationsActionsV1](#hostmigrationsactionsv1)__</td></tr><tr><td>PEP8</td><td>[perform_host_migration_action](#hostmigrationsactionsv1)</td></tr></table> | Perform an action on host migrations. |
-| <table><tr><td colspan='2'>__[GetHostMigrationsV1](#gethostmigrationsv1)__</td></tr><tr><td>PEP8</td><td>[get_host_migration_details](#gethostmigrationsv1)</td></tr></table> | Get host migration details. |
-| <table><tr><td colspan='2'>__[GetMigrationDestinationsV1](#getmigrationdestinationsv1)__</td></tr><tr><td>PEP8</td><td>[get_migration_destination](#getmigrationdestinationsv1)</td></tr></table> | Get destinations for a migration. |
-| <table><tr><td colspan='2'>__[MigrationsActionsV1](#migrationsactionsv1)__</td></tr><tr><td>PEP8</td><td>[perform_migration_job_action](#migrationsactionsv1)</td></tr></table> | Perform an action on a migration job. |
-| <table><tr><td colspan='2'>__[GetMigrationsV1](#getmigrationsv1)__</td></tr><tr><td>PEP8</td><td>[get_migration_job_details](#getmigrationsv1)</td></tr></table> | Get migration job details. |
-| <table><tr><td colspan='2'>__[CreateMigrationV1](#createmigrationv1)__</td></tr><tr><td>PEP8</td><td>[create_migration](#createmigrationv1)</td></tr></table> | Create a device migration job. |
-| <table><tr><td colspan='2'>__[GetHostMigrationIDsV1](#gethostmigrationidsv1)__</td></tr><tr><td>PEP8</td><td>[query_host_migration_ids](#gethostmigrationidsv1)</td></tr></table> | Query host migration IDs. |
-| <table><tr><td colspan='2'>__[GetMigrationIDsV1](#getmigrationidsv1)__</td></tr><tr><td>PEP8</td><td>[query_migration_jobs](#getmigrationidsv1)</td></tr></table> | Query migration jobs. |
+| <table><tr><td colspan='2'>__[HostMigrationAggregatesV1](#hostmigrationaggregatesv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_host_migration](#hostmigrationaggregatesv1)</td></tr></table> | Get host migration aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[MigrationAggregatesV1](#migrationaggregatesv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_migration](#migrationaggregatesv1)</td></tr></table> | Get migration aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[HostMigrationsActionsV1](#hostmigrationsactionsv1)__</td></tr><tr><td>PEP 8</td><td>[perform_host_migration_action](#hostmigrationsactionsv1)</td></tr></table> | Perform an action on host migrations. |
+| <table><tr><td colspan='2'>__[GetHostMigrationsV1](#gethostmigrationsv1)__</td></tr><tr><td>PEP 8</td><td>[get_host_migration_details](#gethostmigrationsv1)</td></tr></table> | Get host migration details. |
+| <table><tr><td colspan='2'>__[GetMigrationDestinationsV1](#getmigrationdestinationsv1)__</td></tr><tr><td>PEP 8</td><td>[get_migration_destination](#getmigrationdestinationsv1)</td></tr></table> | Get destinations for a migration. |
+| <table><tr><td colspan='2'>__[MigrationsActionsV1](#migrationsactionsv1)__</td></tr><tr><td>PEP 8</td><td>[perform_migration_job_action](#migrationsactionsv1)</td></tr></table> | Perform an action on a migration job. |
+| <table><tr><td colspan='2'>__[GetMigrationsV1](#getmigrationsv1)__</td></tr><tr><td>PEP 8</td><td>[get_migration_job_details](#getmigrationsv1)</td></tr></table> | Get migration job details. |
+| <table><tr><td colspan='2'>__[CreateMigrationV1](#createmigrationv1)__</td></tr><tr><td>PEP 8</td><td>[create_migration](#createmigrationv1)</td></tr></table> | Create a device migration job. |
+| <table><tr><td colspan='2'>__[GetHostMigrationIDsV1](#gethostmigrationidsv1)__</td></tr><tr><td>PEP 8</td><td>[query_host_migration_ids](#gethostmigrationidsv1)</td></tr></table> | Query host migration IDs. |
+| <table><tr><td colspan='2'>__[GetMigrationIDsV1](#getmigrationidsv1)__</td></tr><tr><td>PEP 8</td><td>[query_migration_jobs](#getmigrationidsv1)</td></tr></table> | Query migration jobs. |
 
 #### Passing credentials
 > **WARNING**
@@ -77,6 +77,7 @@ Get host migration aggregates as specified via json in request body.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -121,6 +122,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -165,6 +167,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -260,6 +263,7 @@ Get migration aggregates as specified via json in request body.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -304,6 +308,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -348,6 +353,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -431,6 +437,7 @@ Perform an action on host migrations.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -456,6 +463,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -481,6 +489,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -540,6 +549,7 @@ Get host migration details.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -555,6 +565,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -570,6 +581,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -615,6 +627,7 @@ Get destinations for a migration.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -630,6 +643,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -645,6 +659,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -698,6 +713,7 @@ Perform an action on a migration job.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -720,6 +736,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -742,6 +759,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -797,6 +815,7 @@ Get migration job details.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -812,6 +831,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -827,6 +847,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -836,6 +857,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("GetMigrationsV1", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateMigrationV1
 Create a device migration job.
@@ -861,7 +884,7 @@ Create a device migration job.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload as a JSON formatted dictionary. Not required if using other keyword arguments. |
-| __device_ids__ | | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Device ID for the migration. |
+| __device_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Device ID for the migration. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | FQL formatted filter to identify devices for the migration. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the migration job. |
 | __target_cid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | CID the migration job targets. |
@@ -874,6 +897,7 @@ Create a device migration job.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -893,6 +917,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -911,6 +936,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -957,7 +983,7 @@ Query host migration IDs.
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [1-10000] |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Available fields: `source_cid`, `id`, `created_time`, `static_host_group`, `hostname`, `status`, `target_cid`, `groups`, `hostgroups`, `migration_id`, and `host_migration_id` |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Available fields: `source_cid`, `id`, `created_time`, `static_host_groups`, `hostname`, `status`, `target_cid`, `groups`, `hostgroups`, `migration_id`, and `host_migration_id` |
 
 
 #### Usage
@@ -967,6 +993,7 @@ Query host migration IDs.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -985,6 +1012,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1003,6 +1031,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1054,6 +1083,7 @@ Query migration jobs.
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1071,6 +1101,7 @@ print(response)
 ```python
 from falconpy import HostMigration
 
+# Do not hardcode API credentials!
 falcon = HostMigration(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1088,6 +1119,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1100,7 +1132,6 @@ response = falcon.command("GetMigrationIDsV1",
                           )
 print(response)
 ```
-
 
 > Back to [Table of Contents](#table-of-contents)
 

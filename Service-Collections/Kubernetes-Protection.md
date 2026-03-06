@@ -5,58 +5,58 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadClustersByDateRangeCount](#readclustersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_date_range](#readclustersbydaterangecount)</td></tr></table> | Retrieve clusters by date range counts |
-| <table><tr><td colspan='2'>__[ReadClustersByKubernetesVersionCount](#readclustersbykubernetesversioncount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_version](#readclustersbykubernetesversioncount)</td></tr></table> | Bucket clusters by kubernetes version |
-| <table><tr><td colspan='2'>__[ReadClustersByStatusCount](#readclustersbystatuscount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_status](#readclustersbystatuscount)</td></tr></table> | Bucket clusters by status |
-| <table><tr><td colspan='2'>__[ReadClusterCount](#readclustercount)__</td></tr><tr><td>PEP8</td><td>[read_cluster_count](#readclustercount)</td></tr></table> | Retrieve cluster counts |
-| <table><tr><td colspan='2'>__[ReadContainersByDateRangeCount](#readcontainersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_date_range](#readcontainersbydaterangecount)</td></tr></table> | Retrieve containers by date range counts |
-| <table><tr><td colspan='2'>__[ReadContainerCountByRegistry](#readcontainercountbyregistry)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_registry](#readcontainercountbyregistry)</td></tr></table> | Retrieve top container image registries |
-| <table><tr><td colspan='2'>__[FindContainersCountAffectedByZeroDayVulnerabilities](#findcontainerscountaffectedbyzerodayvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_zero_day_affected_counts](#findcontainerscountaffectedbyzerodayvulnerabilities)</td></tr></table> | Retrieve containers count affected by zero day vulnerabilities |
-| <table><tr><td colspan='2'>__[ReadVulnerableContainerImageCount](#readvulnerablecontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerable_container_count](#readvulnerablecontainerimagecount)</td></tr></table> | Retrieve count of vulnerable images running on containers |
-| <table><tr><td colspan='2'>__[ReadContainerCount](#readcontainercount)__</td></tr><tr><td>PEP8</td><td>[read_container_counts](#readcontainercount)</td></tr></table> | Retrieve container counts |
-| <table><tr><td colspan='2'>__[FindContainersByContainerRunTimeVersion](#findcontainersbycontainerruntimeversion)__</td></tr><tr><td>PEP8</td><td>[find_containers_by_runtime_version](#findcontainersbycontainerruntimeversion)</td></tr></table> | Retrieve containers by container_runtime_version |
-| <table><tr><td colspan='2'>__[GroupContainersByManaged](#groupcontainersbymanaged)__</td></tr><tr><td>PEP8</td><td>[group_managed_containers](#groupcontainersbymanaged)</td></tr></table> | Group the containers by Managed |
-| <table><tr><td colspan='2'>__[ReadContainerImageDetectionsCountByDate](#readcontainerimagedetectionscountbydate)__</td></tr><tr><td>PEP8</td><td>[read_detections_count_by_date](#readcontainerimagedetectionscountbydate)</td></tr></table> | Retrieve count of image assessment detections on running containers over a period of time |
-| <table><tr><td colspan='2'>__[ReadContainerImagesByState](#readcontainerimagesbystate)__</td></tr><tr><td>PEP8</td><td>[read_images_by_state](#readcontainerimagesbystate)</td></tr></table> | Retrieve count of image states running on containers |
-| <table><tr><td colspan='2'>__[ReadContainersSensorCoverage](#readcontainerssensorcoverage)__</td></tr><tr><td>PEP8</td><td>[read_sensor_coverage](#readcontainerssensorcoverage)</td></tr></table> | Bucket containers by agent type and calculate sensor coverage |
-| <table><tr><td colspan='2'>__[ReadContainerVulnerabilitiesBySeverityCount](#readcontainervulnerabilitiesbyseveritycount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_severity](#readcontainervulnerabilitiesbyseveritycount)</td></tr></table> | Retrieve container vulnerabilities by severity counts |
-| <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
-| <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
-| <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
-| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
-| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
-| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
-| <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
-| <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
-| <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
-| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_namespaces_by_date_range](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
-| <table><tr><td colspan='2'>__[ReadNamespaceCount](#readnamespacecount)__</td></tr><tr><td>PEP8</td><td>[read_namespace_count](#readnamespacecount)</td></tr></table> | Retrieve namespace counts |
-| <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
-| <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
-| <table><tr><td colspan='2'>__[ReadNodesByDateRangeCount](#readnodesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_date_range](#readnodesbydaterangecount)</td></tr></table> | Retrieve nodes by date range counts |
-| <table><tr><td colspan='2'>__[ReadNodeCount](#readnodecount)__</td></tr><tr><td>PEP8</td><td>[read_node_count](#readnodecount) or [read_node_counts](#readnodecount)</td></tr></table> | Retrieve node counts |
-| <table><tr><td colspan='2'>__[ReadPodsByDateRangeCount](#readpodsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts_by_date_range](#readpodsbydaterangecount)</td></tr></table> | Retrieve pods by date range counts |
-| <table><tr><td colspan='2'>__[ReadPodCount](#readpodcount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts](#readpodcount)</td></tr></table> | Retrieve pod counts |
-| <table><tr><td colspan='2'>__[ReadClusterCombined](#readclustercombined)__</td></tr><tr><td>PEP8</td><td>[read_clusters_combined](#readclustercombined)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadClusterCombinedV2](#readclustercombinedv2)__</td></tr><tr><td>PEP8</td><td>[read_clusters_combined_v2](#readclustercombinedv2)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadRunningContainerImages](#readrunningcontainerimages)__</td></tr><tr><td>PEP8</td><td>[read_running_images](#readrunningcontainerimages)</td></tr></table> | Retrieve images on running containers |
-| <table><tr><td colspan='2'>__[ReadContainerCombined](#readcontainercombined)__</td></tr><tr><td>PEP8</td><td>[read_containers_combined](#readcontainercombined)</td></tr></table> | Retrieve containers identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadDeploymentCombined](#readdeploymentcombined)__</td></tr><tr><td>PEP8</td><td>[read_deployments_combined](#readdeploymentcombined)</td></tr></table> | Retrieve kubernetes deployments identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[SearchAndReadKubernetesIomEntities](#searchandreadkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[search_and_read_ioms](#searchandreadkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM by the provided search criteria |
-| <table><tr><td colspan='2'>__[ReadNodeCombined](#readnodecombined)__</td></tr><tr><td>PEP8</td><td>[read_nodes_combined](#readnodecombined)</td></tr></table> | Retrieve kubernetes nodes identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
-| <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
-| <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
+| <table><tr><td colspan='2'>__[ReadClustersByDateRangeCount](#readclustersbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_date_range](#readclustersbydaterangecount)</td></tr></table> | Retrieve clusters by date range counts |
+| <table><tr><td colspan='2'>__[ReadClustersByKubernetesVersionCount](#readclustersbykubernetesversioncount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_version](#readclustersbykubernetesversioncount)</td></tr></table> | Bucket clusters by kubernetes version |
+| <table><tr><td colspan='2'>__[ReadClustersByStatusCount](#readclustersbystatuscount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_status](#readclustersbystatuscount)</td></tr></table> | Bucket clusters by status |
+| <table><tr><td colspan='2'>__[ReadClusterCount](#readclustercount)__</td></tr><tr><td>PEP 8</td><td>[read_cluster_count](#readclustercount)</td></tr></table> | Retrieve cluster counts |
+| <table><tr><td colspan='2'>__[ReadContainersByDateRangeCount](#readcontainersbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_containers_by_date_range](#readcontainersbydaterangecount)</td></tr></table> | Retrieve containers by date range counts |
+| <table><tr><td colspan='2'>__[ReadContainerCountByRegistry](#readcontainercountbyregistry)__</td></tr><tr><td>PEP 8</td><td>[read_containers_by_registry](#readcontainercountbyregistry)</td></tr></table> | Retrieve top container image registries |
+| <table><tr><td colspan='2'>__[FindContainersCountAffectedByZeroDayVulnerabilities](#findcontainerscountaffectedbyzerodayvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_zero_day_affected_counts](#findcontainerscountaffectedbyzerodayvulnerabilities)</td></tr></table> | Retrieve containers count affected by zero day vulnerabilities |
+| <table><tr><td colspan='2'>__[ReadVulnerableContainerImageCount](#readvulnerablecontainerimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerable_container_count](#readvulnerablecontainerimagecount)</td></tr></table> | Retrieve count of vulnerable images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerCount](#readcontainercount)__</td></tr><tr><td>PEP 8</td><td>[read_container_counts](#readcontainercount)</td></tr></table> | Retrieve container counts |
+| <table><tr><td colspan='2'>__[FindContainersByContainerRunTimeVersion](#findcontainersbycontainerruntimeversion)__</td></tr><tr><td>PEP 8</td><td>[find_containers_by_runtime_version](#findcontainersbycontainerruntimeversion)</td></tr></table> | Retrieve containers by container_runtime_version |
+| <table><tr><td colspan='2'>__[GroupContainersByManaged](#groupcontainersbymanaged)__</td></tr><tr><td>PEP 8</td><td>[group_managed_containers](#groupcontainersbymanaged)</td></tr></table> | Group the containers by Managed |
+| <table><tr><td colspan='2'>__[ReadContainerImageDetectionsCountByDate](#readcontainerimagedetectionscountbydate)__</td></tr><tr><td>PEP 8</td><td>[read_detections_count_by_date](#readcontainerimagedetectionscountbydate)</td></tr></table> | Retrieve count of image assessment detections on running containers over a period of time |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByState](#readcontainerimagesbystate)__</td></tr><tr><td>PEP 8</td><td>[read_images_by_state](#readcontainerimagesbystate)</td></tr></table> | Retrieve count of image states running on containers |
+| <table><tr><td colspan='2'>__[ReadContainersSensorCoverage](#readcontainerssensorcoverage)__</td></tr><tr><td>PEP 8</td><td>[read_sensor_coverage](#readcontainerssensorcoverage)</td></tr></table> | Bucket containers by agent type and calculate sensor coverage |
+| <table><tr><td colspan='2'>__[ReadContainerVulnerabilitiesBySeverityCount](#readcontainervulnerabilitiesbyseveritycount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_severity](#readcontainervulnerabilitiesbyseveritycount)</td></tr></table> | Retrieve container vulnerabilities by severity counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
+| <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
+| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
+| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
+| <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
+| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
+| <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP 8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP 8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
+| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_namespaces_by_date_range_count](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
+| <table><tr><td colspan='2'>__[ReadNamespaceCount](#readnamespacecount)__</td></tr><tr><td>PEP 8</td><td>[read_namespace_count](#readnamespacecount)</td></tr></table> | Retrieve namespace counts |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP 8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
+| <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP 8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
+| <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP 8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
+| <table><tr><td colspan='2'>__[ReadNodesByDateRangeCount](#readnodesbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_node_counts_by_date_range](#readnodesbydaterangecount)</td></tr></table> | Retrieve nodes by date range counts |
+| <table><tr><td colspan='2'>__[ReadNodeCount](#readnodecount)__</td></tr><tr><td>PEP 8</td><td>[read_node_count](#readnodecount) or [read_node_counts](#readnodecount)</td></tr></table> | Retrieve node counts |
+| <table><tr><td colspan='2'>__[ReadPodsByDateRangeCount](#readpodsbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_pod_counts_by_date_range](#readpodsbydaterangecount)</td></tr></table> | Retrieve pods by date range counts |
+| <table><tr><td colspan='2'>__[ReadPodCount](#readpodcount)__</td></tr><tr><td>PEP 8</td><td>[read_pod_counts](#readpodcount)</td></tr></table> | Retrieve pod counts |
+| <table><tr><td colspan='2'>__[ReadClusterCombined](#readclustercombined)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_combined](#readclustercombined)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadClusterCombinedV2](#readclustercombinedv2)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_combined_v2](#readclustercombinedv2)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadRunningContainerImages](#readrunningcontainerimages)__</td></tr><tr><td>PEP 8</td><td>[read_running_images](#readrunningcontainerimages)</td></tr></table> | Retrieve images on running containers |
+| <table><tr><td colspan='2'>__[ReadContainerCombined](#readcontainercombined)__</td></tr><tr><td>PEP 8</td><td>[read_containers_combined](#readcontainercombined)</td></tr></table> | Retrieve containers identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadDeploymentCombined](#readdeploymentcombined)__</td></tr><tr><td>PEP 8</td><td>[read_deployments_combined](#readdeploymentcombined)</td></tr></table> | Retrieve kubernetes deployments identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[SearchAndReadKubernetesIomEntities](#searchandreadkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[search_and_read_ioms](#searchandreadkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadNodeCombined](#readnodecombined)__</td></tr><tr><td>PEP 8</td><td>[read_nodes_combined](#readnodecombined)</td></tr></table> | Retrieve kubernetes nodes identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP 8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
+| <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP 8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
+| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Provides a list of AWS accounts. |
 | <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script. |
-| <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
+| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> | Delete AWS accounts. |
 | <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP 8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided. |
 | <table><tr><td colspan='2'>__[ListAzureAccounts](#listazureaccounts)__</td></tr><tr><td>PEP 8</td><td>[list_azure_accounts](#listazureaccounts)</td></tr></table> | Provides the azure subscriptions registered to Kubernetes Protection. |
 | <table><tr><td colspan='2'>__[CreateAzureSubscription](#createazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[create_azure_subscription](#createazuresubscription)</td></tr></table> | Create Azure Subscriptions. |
@@ -71,6 +71,7 @@
 | <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP 8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations. |
 | <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service. |
 | <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP 8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint. |
+| <table><tr><td colspan='2'>__[PostSearchKubernetesIOMEntities](#postsearchkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[search_kubernetes_ioms](#postsearchkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM entities by filter criteria |
 | <table><tr><td colspan='2'>__[PatchAzureServicePrincipal](#patchazureserviceprincipal)__</td></tr><tr><td>PEP 8</td><td>[update_azure_service_principal](#patchazureserviceprincipal)</td></tr></table> | Adds the client ID for the given tenant ID to our system. |
 
 #### Passing credentials
@@ -148,6 +149,8 @@ response = falcon.command("ReadClustersByDateRangeCount")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClustersByKubernetesVersionCount
 Bucket clusters by kubernetes version
 
@@ -168,7 +171,7 @@ Bucket clusters by kubernetes version
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,namespace,node_count,pod_count,pod_name,tags |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -218,6 +221,8 @@ response = falcon.command("ReadClustersByKubernetesVersionCount", filter="string
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClustersByStatusCount
 Bucket clusters by status
 
@@ -238,7 +243,7 @@ Bucket clusters by status
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,namespace,node_count,pod_count,pod_name,tags |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -288,6 +293,8 @@ response = falcon.command("ReadClustersByStatusCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClusterCount
 Retrieve cluster counts
 
@@ -308,7 +315,7 @@ Retrieve cluster counts
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve count of Kubernetes clusters that match a query in Falcon Query Language (FQL). Supported filters:  access,agent_status,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,namespace,node_count,pod_count,pod_name,tags |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -357,6 +364,8 @@ response = falcon.command("ReadClusterCount", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadContainersByDateRangeCount
 Retrieve containers by date range counts
@@ -428,6 +437,8 @@ response = falcon.command("ReadContainersByDateRangeCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerCountByRegistry
 Retrieve top container image registries
 
@@ -465,7 +476,10 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.read_containers_by_registry(under_assessment=boolean, limit=integer)
+response = falcon.read_containers_by_registry(filter="string",
+                                              under_assessment=boolean,
+                                              limit=integer
+                                              )
 
 print(response)
 ```
@@ -480,7 +494,10 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.ReadContainerCountByRegistry(under_assessment=boolean, limit=integer)
+response = falcon.ReadContainerCountByRegistry(filter="string",
+                                               under_assessment=boolean,
+                                               limit=integer
+                                               )
 
 print(response)
 ```
@@ -495,10 +512,16 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("ReadContainerCountByRegistry", under_assessment=boolean, limit=integer)
+response = falcon.command("ReadContainerCountByRegistry",
+                          filter="string",
+                          under_assessment=boolean,
+                          limit=integer
+                          )
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### FindContainersCountAffectedByZeroDayVulnerabilities
 Retrieve containers count affected by zero day vulnerabilities
@@ -566,6 +589,8 @@ response = falcon.command("FindContainersCountAffectedByZeroDayVulnerabilities")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadVulnerableContainerImageCount
 Retrieve count of vulnerable images running on containers
@@ -637,6 +662,8 @@ response = falcon.command("ReadVulnerableContainerImageCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerCount
 Retrieve container counts
 
@@ -706,6 +733,8 @@ response = falcon.command("ReadContainerCount", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### FindContainersByContainerRunTimeVersion
 Retrieve containers by container_runtime_version
@@ -790,6 +819,8 @@ response = falcon.command("FindContainersByContainerRunTimeVersion",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GroupContainersByManaged
 Group the containers by Managed
 
@@ -859,6 +890,8 @@ response = falcon.command("GroupContainersByManaged", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadContainerImageDetectionsCountByDate
 Retrieve count of image assessment detections on running containers over a period of time
@@ -930,6 +963,8 @@ response = falcon.command("ReadContainerImageDetectionsCountByDate", filter="str
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerImagesByState
 Retrieve count of image states running on containers
 
@@ -999,6 +1034,8 @@ response = falcon.command("ReadContainerImagesByState", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadContainersSensorCoverage
 Bucket containers by agent type and calculate sensor coverage
@@ -1070,6 +1107,8 @@ response = falcon.command("ReadContainersSensorCoverage", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerVulnerabilitiesBySeverityCount
 Retrieve container vulnerabilities by severity counts
 
@@ -1140,6 +1179,8 @@ response = falcon.command("ReadContainerVulnerabilitiesBySeverityCount", filter=
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadDeploymentsByDateRangeCount
 Retrieve deployments by date range counts
 
@@ -1206,6 +1247,8 @@ response = falcon.command("ReadDeploymentsByDateRangeCount")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadDeploymentCount
 Retrieve deployment counts
@@ -1277,6 +1320,8 @@ response = falcon.command("ReadDeploymentCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClusterEnrichment
 Retrieve cluster enrichment data
 
@@ -1298,7 +1343,7 @@ Retrieve cluster enrichment data
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __cluster_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more cluster ids for which to retrieve enrichment info |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,last_seen,namespace |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1353,6 +1398,8 @@ response = falcon.command("ReadClusterEnrichment", cluster_id=id_list, filter="s
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerEnrichment
 Retrieve container enrichment data
 
@@ -1374,7 +1421,7 @@ Retrieve container enrichment data
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __container_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more container ids for which to retrieve enrichment info |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,last_seen,namespace |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1430,6 +1477,8 @@ response = falcon.command("ReadContainerEnrichment", container_id=id_list, filte
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadDeploymentEnrichment
 Retrieve deployment enrichment data
 
@@ -1451,7 +1500,7 @@ Retrieve deployment enrichment data
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __deployment_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more deployment ids for which to retrieve enrichment info |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,last_seen,namespace |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1507,6 +1556,8 @@ response = falcon.command("ReadDeploymentEnrichment", deployment_id=id_list, fil
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNodeEnrichment
 Retrieve node enrichment data
 
@@ -1528,7 +1579,7 @@ Retrieve node enrichment data
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __node_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more node names for which to retrieve enrichment info |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,last_seen,namespace |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1584,6 +1635,7 @@ response = falcon.command("ReadNodeEnrichment", node_name=id_list, filter="strin
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPodEnrichment
 Retrieve pod enrichment data
@@ -1606,7 +1658,7 @@ Retrieve pod enrichment data
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __pod_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | One or more pod ids for which to retrieve enrichment info |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  last_seen |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Supported filters:  cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,last_seen,namespace |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1661,6 +1713,8 @@ response = falcon.command("ReadPodEnrichment", pod_id=id_list, filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadDistinctContainerImageCount
 Retrieve count of distinct images running on containers
@@ -1732,6 +1786,8 @@ response = falcon.command("ReadDistinctContainerImageCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerImagesByMostUsed
 Bucket container by image-digest
 
@@ -1801,6 +1857,8 @@ response = falcon.command("ReadContainerImagesByMostUsed", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadKubernetesIomByDateRange
 Returns the count of Kubernetes IOMs by the date. by default it's for 7 days.
@@ -1872,11 +1930,13 @@ response = falcon.command("ReadKubernetesIomByDateRange", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNamespacesByDateRangeCount
 Retrieve namespaces by date range counts
 
 #### PEP8 method name
-*read_namespaces_by_date_range*
+*read_namespaces_by_date_range_count*
 
 #### Endpoint
 | Method | Route |
@@ -1904,7 +1964,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.read_namespaces_by_date_range()
+response = falcon.read_namespaces_by_date_range_count()
 
 print(response)
 ```
@@ -1923,6 +1983,8 @@ response = falcon.command("ReadNamespacesByDateRangeCount")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadNamespaceCount
 Retrieve namespace counts
@@ -1978,6 +2040,8 @@ response = falcon.command("ReadNamespaceCount", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadKubernetesIomCount
 Returns the total count of Kubernetes IOMs over the past seven days
@@ -2049,6 +2113,8 @@ response = falcon.command("ReadKubernetesIomCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNodesByCloudCount
 Bucket nodes by cloud providers
 
@@ -2118,6 +2184,8 @@ response = falcon.command("ReadNodesByCloudCount", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadNodesByContainerEngineVersionCount
 Bucket nodes by their container engine version
@@ -2189,6 +2257,8 @@ response = falcon.command("ReadNodesByContainerEngineVersionCount", filter="stri
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNodesByDateRangeCount
 Retrieve nodes by date range counts
 
@@ -2259,11 +2329,13 @@ response = falcon.command("ReadNodesByDateRangeCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNodeCount
 Retrieve node counts
 
 #### PEP8 method name
-*read_node_counts*
+*read_node_count*
 
 #### Endpoint
 | Method | Route |
@@ -2328,6 +2400,8 @@ response = falcon.command("ReadNodeCount", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPodsByDateRangeCount
 Retrieve pods by date range counts
@@ -2396,6 +2470,7 @@ response = falcon.command("ReadPodsByDateRangeCount")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPodCount
 Retrieve pod counts
@@ -2467,6 +2542,8 @@ response = falcon.command("ReadPodCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClusterCombined
 Retrieve kubernetes clusters identified by the provided filter criteria
 
@@ -2487,7 +2564,7 @@ Retrieve kubernetes clusters identified by the provided filter criteria
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes clusters using a query in Falcon Query Language (FQL). Supported filters:  access,agent_id,agent_status,agent_type,cid,cloud_account_id,cloud_name,cloud_region,cloud_service,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,node_count,pod_count,tags |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes clusters using a query in Falcon Query Language (FQL). Supported filters:  access,agent_id,agent_status,agent_type,cid,cloud_account_id,cloud_name,cloud_region,cloud_service,cluster_id,cluster_name,cluster_status,container_count,iar_version,kubernetes_version,last_seen,management_status,node_count,pod_count,tags, namespace, pod_name |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
@@ -2550,6 +2627,8 @@ response = falcon.command("ReadClusterCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadClusterCombinedV2
 Retrieve kubernetes clusters identified by the provided filter criteria
 
@@ -2568,13 +2647,13 @@ Retrieve kubernetes clusters identified by the provided filter criteria
 - Produces: _application/json_
 
 #### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Data type | Description |
+| Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes clusters using a query in Falcon Query Language (FQL). Supported filter fields: `access`, `agent_id`, `agent_status`, `agent_type`, `cid`, `cloud_account_id`, `cloud_name`, `cloud_region`, `cloud_service`, `cluster_id`, `cluster_name`, `cluster_status`, `container_count`, `iar_coverage`, `kac_agent_id`, `kubernetes_version`, `last_seen`, `management_status`, `node_count`, `pod_count`, and `tags` |
-| | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
-| | __include_counts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag to include node, pod and container counts in the response |
-| | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
-| | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Kubernetes clusters using a query in Falcon Query Language (FQL). Supported filter fields: `access`, `agent_id`, `agent_status`, `agent_type`, `cid`, `cloud_account_id`, `cloud_name`, `cloud_region`, `cloud_service`, `cluster_id`, `cluster_name`, `cluster_status`, `container_count`, `iar_coverage`, `kac_agent_id`, `kubernetes_version`, `last_seen`, `management_status`, `node_count`, `pod_count`, `namespace`, `pod_name` and `tags` |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+| __include_counts__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag to include node, pod and container counts in the response |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -2584,6 +2663,7 @@ Retrieve kubernetes clusters identified by the provided filter criteria
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2602,6 +2682,7 @@ print(response)
 ```python
 from falconpy import KubernetesProtection
 
+# Do not hardcode API credentials!
 falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -2620,6 +2701,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2633,6 +2715,8 @@ response = falcon.command("ReadClusterCombinedV2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadRunningContainerImages
 Retrieve images on running containers
@@ -2654,7 +2738,7 @@ Retrieve images on running containers
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve list of images on running containers using a query in Falcon Query Language (FQL). Supported filters:  cid,hosts,image_digest,image_has_been_assessed,image_id,image_name,image_registry,image_repository,image_tag,last_seen,running_status |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Retrieve list of images on running containers using a query in Falcon Query Language (FQL). Supported filters:  cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,hosts,image_digest,image_has_been_assessed,image_id,image_name,image_registry,image_repository,image_tag,last_seen,namespace,running_status |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Field to sort results by |
@@ -2708,13 +2792,6 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-PARAMS = {
-    "filter": "string",
-    "limit": integer,
-    "offset": integer,
-    "sort": "string"
-}
-
 response = falcon.command("ReadRunningContainerImages",
                           filter="string",
                           limit=integer,
@@ -2723,6 +2800,8 @@ response = falcon.command("ReadRunningContainerImages",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadContainerCombined
 Retrieve containers identified by the provided filter criteria
@@ -2807,6 +2886,8 @@ response = falcon.command("ReadContainerCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadDeploymentCombined
 Retrieve kubernetes deployments identified by the provided filter criteria
 
@@ -2889,6 +2970,8 @@ response = falcon.command("ReadDeploymentCombined",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchAndReadKubernetesIomEntities
 Search Kubernetes IOM by the provided search criteria
@@ -2973,6 +3056,8 @@ response = falcon.command("SearchAndReadKubernetesIomEntities",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadNodeCombined
 Retrieve kubernetes nodes identified by the provided filter criteria
 
@@ -3055,6 +3140,8 @@ response = falcon.command("ReadNodeCombined",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPodCombined
 Retrieve kubernetes pods identified by the provided filter criteria
@@ -3139,6 +3226,8 @@ response = falcon.command("ReadPodCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadKubernetesIomEntities
 Retrieve Kubernetes IOM entities identified by the provided IDs
 
@@ -3159,7 +3248,7 @@ Retrieve Kubernetes IOM entities identified by the provided IDs
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | Search Kubernetes IOMs by ids - The maximum amount is 100 IDs |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Search Kubernetes IOMs by ids - The maximum amount is 100 IDs |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -3214,6 +3303,8 @@ response = falcon.command("ReadKubernetesIomEntities", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchKubernetesIoms
 Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query
@@ -3305,7 +3396,9 @@ response = falcon.command("SearchKubernetesIoms",
 print(response)
 ```
 
-### GetAWSAccountsMixin0
+> Back to [Table of Contents](#table-of-contents)
+
+### GetAWSAccounts
 Provides a list of AWS accounts.
 
 #### PEP8 method name
@@ -3327,12 +3420,11 @@ Provides a list of AWS accounts.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | AWS Account ID(s). |
-| __is_horizon_account__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by whether an account originates from Horizon or not. Allowed values: __False__ or __True__ |
+| __is_horizon_acct__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by whether an account originates from Horizon or not. Allowed values: __False__ or __True__ |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter by account status. |
-| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -3352,7 +3444,7 @@ response = falcon.get_aws_accounts(status="string",
                                    limit=integer,
                                    offset=integer,
                                    ids=id_list,
-                                   is_horizon_account="string"
+                                   is_horizon_acct="string"
                                    )
 
 print(response)
@@ -3370,11 +3462,11 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetAWSAccountsMixin0(status="string",
+response = falcon.GetAWSAccounts(status="string",
                                        limit=integer,
                                        offset=integer,
                                        ids=id_list,
-                                       is_horizon_account="string"
+                                       is_horizon_acct="string"
                                        )
 
 print(response)
@@ -3392,12 +3484,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetAWSAccountsMixin0",
+response = falcon.command("GetAWSAccounts",
                           status="string",
                           limit=integer,
                           offset=integer,
                           ids=id_list,
-                          is_horizon_account="string"
+                          is_horizon_acct="string"
                           )
 
 
@@ -3427,9 +3519,9 @@ Creates a new AWS account in our system for a customer and generates the install
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
-| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Account ID. |
-| __region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cloud region. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Account ID. |
+| __region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cloud region. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 
@@ -3675,7 +3767,7 @@ Provides the azure subscriptions registered to Kubernetes Protection.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Tenant ID(s). |
 | __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Azure Subscription ID(s). |
-| __is_horizon_account__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if we should filter by accounts originating from Horizon. |
+| __is_horizon_acct__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if we should filter by accounts originating from Horizon. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -3702,7 +3794,7 @@ response = falcon.list_azure_accounts(status="string",
                                       offset=integer,
                                       ids=id_list,
                                       subscription_id=sub_list,
-                                      is_horizon_account=boolean
+                                      is_horizon_acct=boolean
                                       )
 
 print(response)
@@ -3727,7 +3819,7 @@ response = falcon.ListAzureAccounts(status="string",
                                     offset=integer,
                                     ids=id_list,
                                     subscription_id=sub_list,
-                                    is_horizon_account=boolean
+                                    is_horizon_acct=boolean
                                     )
 
 print(response)
@@ -3753,7 +3845,7 @@ response = falcon.command("ListAzureAccounts",
                           offset=integer,
                           ids=id_list,
                           subscription_id=sub_list,
-                          is_horizon_account=boolean
+                          is_horizon_acct=boolean
                           )
 
 print(response)
@@ -3782,9 +3874,9 @@ Creates a new Azure Subscription in our system
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
-| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Subscription ID. |
-| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Tenant ID. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Subscription ID. |
+| __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Azure Tenant ID. |
 
 
 #### Usage
@@ -4456,7 +4548,7 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
+| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster name. For EKS this will be the cluster ARN. |
 | __is_self_managed_cluster__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Set to `True` if the cluster is not managed by a cloud provider, and `False` if it is. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -4603,7 +4695,7 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
+| __cluster_names__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
 | __account_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster account ID. For EKS this will be the AWS account ID. |
 | __locations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud location. |
 | __cluster_service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster service. |
@@ -4780,6 +4872,100 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
+### PostSearchKubernetesIOMEntities
+Search Kubernetes IOM entities by filter criteria
+
+#### PEP8 method name
+*search_kubernetes_ioms*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/combined/kubernetes-ioms/search/v1`|
+
+#### Required Scope
+![falcon-container-image:read](https://img.shields.io/badge/Falcon-Container-Image-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | FQL filter to search Kubernetes IOM entities |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of entities to return |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort specification for results |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.search_kubernetes_ioms(filter="string",
+                                         limit=100,
+                                         sort="string"
+                                         )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import KubernetesProtection
+
+# Do not hardcode API credentials!
+falcon = KubernetesProtection(client_id=CLIENT_ID,
+                              client_secret=CLIENT_SECRET
+                              )
+
+response = falcon.PostSearchKubernetesIOMEntities(filter="string",
+                                                  limit=100,
+                                                  sort="string"
+                                                  )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "pit": "string",
+    "search_after": [
+        None
+    ]
+}
+
+response = falcon.command("PostSearchKubernetesIOMEntities",
+                          body=body_payload,
+                          filter="string",
+                          limit=100,
+                          sort="string"
+                          )
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
 ### PatchAzureServicePrincipal
 Adds the client ID for the given tenant ID to our system.
 
@@ -4789,7 +4975,7 @@ Adds the client ID for the given tenant ID to our system.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-POST-af0) | `/kubernetes-protection/entities/service-principal/azure/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/kubernetes-protection/entities/service-principal/azure/v1` |
 
 #### Required Scope 
 ![kubernetes-protection:write](https://img.shields.io/badge/Kubernetes_Protection-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)

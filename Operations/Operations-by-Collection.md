@@ -3,38 +3,42 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-100-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-1045-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-106-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-1364-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) |
-| [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) | [Compliance Assessments](#compliance-assessments) |
-| [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
-| [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
-| [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
-| [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](#data-scanner)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) |
-| [Deployments](#deployments) | [Detects](#detects)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
+| [Admission Control Policies](#admission-control-policies) | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) |
+| [CAO Hunting](#cao-hunting) | [Case Management](#case-management) | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) |
+| [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) |
+| [Cloud Policies](#cloud-policies) | [Cloud Security](#cloud-security) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Security Compliance](#cloud-security-compliance) |
+| [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) |
+| [Container Alerts](#container-alerts) | [Container Detections](#container-detections) | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) |
+| [Container Packages](#container-packages) |
+| [Container Vulnerabilities](#container-vulnerabilities) | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [Correlation Rules Admin](#correlation-rules-admin) |
+| [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
+| [Data Protection Configuration](#data-protection-configuration) | [Data Scanner](#data-scanner)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) | [Deployments](#deployments) |
+| [Detects](#detects) | [Device Content](#device-content) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
 | [Downloads](#downloads) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Exposure Management](#exposure-management) |
 | [FaaS Execution](#faas-execution) | [Falcon Complete Dashboard](#falcon-complete-dashboard) | [Falcon Container](#falcon-container) | [Falcon Intelligence Sandbox](#falcon-intelligence-sandbox) |
 | [FDR](#fdr) | [FileVantage](#filevantage) | [Firewall Management](#firewall-management) | [Firewall Policies](#firewall-policies) |
 | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Host Migration](#host-migration) | [Hosts](#hosts) |
 | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
 | [Intel](#intel) | [Intelligence Feeds](#intelligence-feeds) | [Intelligence Indicator Graph](#intelligence-indicator-graph) | [IOA Exclusions](#ioa-exclusions) |
-| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Protection](#kubernetes-protection) | 
-| [Kubernetes Container Compliance](#kubernetes-container-compliance) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
-| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) | [OAuth2](#oauth2) |
-| [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) |
-| [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
-| [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) |
-| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) |
-| [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
-| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
-| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
+| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Container Compliance](#kubernetes-container-compliance) |
+| [Kubernetes Protection](#kubernetes-protection) | [Maintenance Token](#maintenance-token) | [MalQuery](#malquery) | [Message Center](#message-center) |
+| [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) |
+| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) |
+| [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) |
+| [Response Policies](#response-policies) | [SaaS Security](#saas-security) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
+| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) |
+| [Serverless Exports](#serverless-exports) | (Serverless Vulnerabilities)(#serverless-vulnerabilities) |[Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Spotlight Vulnerability Metadata](#spotlight-vulnerability-metadata) |
+| [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) |
+| [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) |
 
 
 ## Alerts
@@ -107,16 +111,107 @@
 | <a href='ASPM#gettags' title='GetTags'>GetTags</a> | Get all tags. |
 | <a href='ASPM#upserttags' title='UpsertTags'>UpsertTags</a> | Create new or update existing tag. You can update unique tags table or regular tags table. |
 | <a href='ASPM#deletetags' title='DeleteTags'>DeleteTags</a> | Remove existing tags. |
+| <a href='ASPM#postgroupv2' title='PostGroupV2'>PostGroupV2</a> | Create group. |
+| <a href='ASPM#deletegroup' title='DeleteGroup'>DeleteGroup</a> | Delete group. |
+| <a href='ASPM#updatedefaultgroup' title='UpdateDefaultGroup'>UpdateDefaultGroup</a> | Update default group. |
+| <a href='ASPM#getgroupv2' title='GetGroupV2'>GetGroupV2</a> | Get group details. |
+| <a href='ASPM#updategroup' title='UpdateGroup'>UpdateGroup</a> | Update group. |
+| <a href='ASPM#getgrouphierarchy' title='GetGroupHierarchy'>GetGroupHierarchy</a> | Get group hierarchy. |
+| <a href='ASPM#getgroupsv2' title='GetGroupsV2'>GetGroupsV2</a> | Get groups V2. |
+| <a href='ASPM#getusersv2' title='GetUsersV2'>GetUsersV2</a> | List users. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Admission Control Policies
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Admission-Control-Policies#admission_control_get_policies' title='admission_control_get_policies'>admission_control_get_policies</a> | Get admission control policies. |
+| <a href='Admission-Control-Policies#admission_control_create_policy' title='admission_control_create_policy'>admission_control_create_policy</a> | Create an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_update_policy' title='admission_control_update_policy'>admission_control_update_policy</a> | Update an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_delete_policies' title='admission_control_delete_policies'>admission_control_delete_policies</a> | Delete an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_add_host_groups' title='admission_control_add_host_groups'>admission_control_add_host_groups</a> | Add one or more host groups to an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_remove_host_groups' title='admission_control_remove_host_groups'>admission_control_remove_host_groups</a> | Remove one or more host groups from an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_update_policy_precedence' title='admission_control_update_policy_precedence'>admission_control_update_policy_precedence</a> | Update admission control policy precedence. |
+| <a href='Admission-Control-Policies#admission_control_add_rule_group_custom_rule' title='admission_control_add_rule_group_custom_rule'>admission_control_add_rule_group_custom_rule</a> | Add one or more custom Rego rules to a rule group in an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_remove_rule_group_custom_rule' title='admission_control_remove_rule_group_custom_rule'>admission_control_remove_rule_group_custom_rule</a> | Delete one or more custom Rego rules from all rule groups in an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_set_rule_group_precedence' title='admission_control_set_rule_group_precedence'>admission_control_set_rule_group_precedence</a> | Change precedence of rule groups within an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_replace_rule_group_selectors' title='admission_control_replace_rule_group_selectors'>admission_control_replace_rule_group_selectors</a> | Replace labels and/or namespaces of a rule group within an admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_create_rule_groups' title='admission_control_create_rule_groups'>admission_control_create_rule_groups</a> | Create one or more rule groups and add them to an existing admission control policy. |
+| <a href='Admission-Control-Policies#admission_control_update_rule_groups' title='admission_control_update_rule_groups'>admission_control_update_rule_groups</a> | Update a rule group. |
+| <a href='Admission-Control-Policies#admission_control_delete_rule_groups' title='admission_control_delete_rule_groups'>admission_control_delete_rule_groups</a> | Delete rule groups. |
+| <a href='Admission-Control-Policies#admission_control_query_policies' title='admission_control_query_policies'>admission_control_query_policies</a> | Search admission control policies. |
 
 > Back to [Table of Contents](#table-of-contents)
 
 ## CAO Hunting
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='CAO-Hunting#aggregatehuntingguides' title='AggregateHuntingGuides'>AggregateHuntingGuides</a> | Aggregate hunting guides. |
 | <a href='CAO-Hunting#aggregateintelligencequeries' title='AggregateIntelligenceQueries'>AggregateIntelligenceQueries</a> | Aggregate intelligence queries. |
 | <a href='CAO-Hunting#getarchiveexport' title='GetArchiveExport'>GetArchiveExport</a> | Creates an Archive Export. |
+| <a href='CAO-Hunting#gethuntingguides' title='GetHuntingGuides'>GetHuntingGuides</a> | Retrieves a list of hunting guides. |
 | <a href='CAO-Hunting#getintelligencequeries' title='GetIntelligenceQueries'>GetIntelligenceQueries</a> | Retrieves a list of Intelligence queries. |
+| <a href='CAO-Hunting#searchhuntingguides' title='SearchHuntingGuides'>SearchHuntingGuides</a> | Search hunting guides that match the provided conditions. |
 | <a href='CAO-Hunting#searchintelligencequeries' title='SearchIntelligenceQueries'>SearchIntelligenceQueries</a> | Search intelligence queries that match the provided conditions. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Case Management
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Case-Management#aggregates_file_details_post_v1' title='aggregates_file_details_post_v1'>aggregates_file_details_post_v1</a> | Get file details aggregates as specified via json in the request body. |
+| <a href='Case-Management#combined_file_details_get_v1' title='combined_file_details_get_v1'>combined_file_details_get_v1</a> | Query file details. |
+| <a href='Case-Management#entities_file_details_get_v1' title='entities_file_details_get_v1'>entities_file_details_get_v1</a> | Get file details by id. |
+| <a href='Case-Management#entities_file_details_patch_v1' title='entities_file_details_patch_v1'>entities_file_details_patch_v1</a> | Update file details. |
+| <a href='Case-Management#entities_files_bulk_download_post_v1' title='entities_files_bulk_download_post_v1'>entities_files_bulk_download_post_v1</a> | Download multiple existing file from case as a ZIP. |
+| <a href='Case-Management#entities_files_download_get_v1' title='entities_files_download_get_v1'>entities_files_download_get_v1</a> | Download existing file from case. |
+| <a href='Case-Management#entities_files_upload_post_v1' title='entities_files_upload_post_v1'>entities_files_upload_post_v1</a> | Upload file for case. |
+| <a href='Case-Management#entities_files_delete_v1' title='entities_files_delete_v1'>entities_files_delete_v1</a> | Delete file details by id. |
+| <a href='Case-Management#queries_file_details_get_v1' title='queries_file_details_get_v1'>queries_file_details_get_v1</a> | Query for ids of file details. |
+| <a href='Case-Management#aggregates_notification_groups_post_v1' title='aggregates_notification_groups_post_v1'>aggregates_notification_groups_post_v1</a> | Get notification groups aggregations. |
+| <a href='Case-Management#aggregates_notification_groups_post_v2' title='aggregates_notification_groups_post_v2'>aggregates_notification_groups_post_v2</a> | Get notification groups aggregations. |
+| <a href='Case-Management#aggregates_slas_post_v1' title='aggregates_slas_post_v1'>aggregates_slas_post_v1</a> | Get SLA aggregations. |
+| <a href='Case-Management#aggregates_templates_post_v1' title='aggregates_templates_post_v1'>aggregates_templates_post_v1</a> | Get templates aggregations. |
+| <a href='Case-Management#entities_fields_get_v1' title='entities_fields_get_v1'>entities_fields_get_v1</a> | Get fields by ID. |
+| <a href='Case-Management#entities_notification_groups_get_v1' title='entities_notification_groups_get_v1'>entities_notification_groups_get_v1</a> | Get notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_post_v1' title='entities_notification_groups_post_v1'>entities_notification_groups_post_v1</a> | Create notification group. |
+| <a href='Case-Management#entities_notification_groups_patch_v1' title='entities_notification_groups_patch_v1'>entities_notification_groups_patch_v1</a> | Update notification group. |
+| <a href='Case-Management#entities_notification_groups_delete_v1' title='entities_notification_groups_delete_v1'>entities_notification_groups_delete_v1</a> | Delete notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_get_v2' title='entities_notification_groups_get_v2'>entities_notification_groups_get_v2</a> | Get notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_post_v2' title='entities_notification_groups_post_v2'>entities_notification_groups_post_v2</a> | Create notification group. |
+| <a href='Case-Management#entities_notification_groups_patch_v2' title='entities_notification_groups_patch_v2'>entities_notification_groups_patch_v2</a> | Update notification group. |
+| <a href='Case-Management#entities_notification_groups_delete_v2' title='entities_notification_groups_delete_v2'>entities_notification_groups_delete_v2</a> | Delete notification groups by ID. |
+| <a href='Case-Management#entities_slas_get_v1' title='entities_slas_get_v1'>entities_slas_get_v1</a> | Get SLAs by ID. |
+| <a href='Case-Management#entities_slas_post_v1' title='entities_slas_post_v1'>entities_slas_post_v1</a> | Create SLA. |
+| <a href='Case-Management#entities_slas_patch_v1' title='entities_slas_patch_v1'>entities_slas_patch_v1</a> | Update SLA. |
+| <a href='Case-Management#entities_slas_delete_v1' title='entities_slas_delete_v1'>entities_slas_delete_v1</a> | Delete SLAs. |
+| <a href='Case-Management#entities_template_snapshots_get_v1' title='entities_template_snapshots_get_v1'>entities_template_snapshots_get_v1</a> | Get template snapshots. |
+| <a href='Case-Management#entities_templates_export_get_v1' title='entities_templates_export_get_v1'>entities_templates_export_get_v1</a> | Export templates to files in a zip archive. |
+| <a href='Case-Management#entities_templates_import_post_v1' title='entities_templates_import_post_v1'>entities_templates_import_post_v1</a> | Import a template from a file. |
+| <a href='Case-Management#entities_templates_get_v1' title='entities_templates_get_v1'>entities_templates_get_v1</a> | Get templates by ID. |
+| <a href='Case-Management#entities_templates_post_v1' title='entities_templates_post_v1'>entities_templates_post_v1</a> | Create template. |
+| <a href='Case-Management#entities_templates_patch_v1' title='entities_templates_patch_v1'>entities_templates_patch_v1</a> | Update template. |
+| <a href='Case-Management#entities_templates_delete_v1' title='entities_templates_delete_v1'>entities_templates_delete_v1</a> | Delete templates. |
+| <a href='Case-Management#queries_fields_get_v1' title='queries_fields_get_v1'>queries_fields_get_v1</a> | Query fields. |
+| <a href='Case-Management#queries_notification_groups_get_v1' title='queries_notification_groups_get_v1'>queries_notification_groups_get_v1</a> | Query notification groups. |
+| <a href='Case-Management#queries_notification_groups_get_v2' title='queries_notification_groups_get_v2'>queries_notification_groups_get_v2</a> | Query notification groups. |
+| <a href='Case-Management#queries_slas_get_v1' title='queries_slas_get_v1'>queries_slas_get_v1</a> | Query SLAs. |
+| <a href='Case-Management#queries_template_snapshots_get_v1' title='queries_template_snapshots_get_v1'>queries_template_snapshots_get_v1</a> | Query template snapshots. |
+| <a href='Case-Management#queries_templates_get_v1' title='queries_templates_get_v1'>queries_templates_get_v1</a> | Query templates. |
+| <a href='Case-Management#entities_alert_evidence_post_v1' title='entities_alert_evidence_post_v1'>entities_alert_evidence_post_v1</a> | Adds the given list of alert evidence to the specified case. |
+| <a href='Case-Management#entities_case_tags_post_v1' title='entities_case_tags_post_v1'>entities_case_tags_post_v1</a> | Adds the given list of tags to the specified case. |
+| <a href='Case-Management#entities_case_tags_delete_v1' title='entities_case_tags_delete_v1'>entities_case_tags_delete_v1</a> | Removes the specified tags from the specified case. |
+| <a href='Case-Management#entities_cases_put_v2' title='entities_cases_put_v2'>entities_cases_put_v2</a> | Creates the given Case. |
+| <a href='Case-Management#entities_cases_post_v2' title='entities_cases_post_v2'>entities_cases_post_v2</a> | Retrieves all Cases given their IDs. |
+| <a href='Case-Management#entities_cases_patch_v2' title='entities_cases_patch_v2'>entities_cases_patch_v2</a> | Updates given fields on the specified case. |
+| <a href='Case-Management#entities_event_evidence_post_v1' title='entities_event_evidence_post_v1'>entities_event_evidence_post_v1</a> | Adds the given list of event evidence to the specified case. |
+| <a href='Case-Management#queries_cases_get_v1' title='queries_cases_get_v1'>queries_cases_get_v1</a> | Retrieves all Cases IDs that match a given query. |
+| <a href='Case-Management#aggregates_access_tags_post_v1' title='aggregates_access_tags_post_v1'>aggregates_access_tags_post_v1</a> | Get access tag aggregates. |
+| <a href='Case-Management#entities_access_tags_get_v1' title='entities_access_tags_get_v1'>entities_access_tags_get_v1</a> | Get access tags. |
+| <a href='Case-Management#queries_access_tags_get_v1' title='queries_access_tags_get_v1'>queries_access_tags_get_v1</a> | Query access tags. |
+| <a href='Case-Management#entities_get_rtr_file_metadata_post_v1' title='entities_get_rtr_file_metadata_post_v1'>entities_get_rtr_file_metadata_post_v1</a> | Get metadata for a file via RTR without retrieving it. |
+| <a href='Case-Management#entities_retrieve_rtr_file_post_v1' title='entities_retrieve_rtr_file_post_v1'>entities_retrieve_rtr_file_post_v1</a> | Retrieve a file from host using RTR and add it to a case. |
+| <a href='Case-Management#entities_retrieve_rtr_recent_file_post_v1' title='entities_retrieve_rtr_recent_file_post_v1'>entities_retrieve_rtr_recent_file_post_v1</a> | Retrieve a recently fetched RTR file and add it to a case. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -140,6 +235,8 @@
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_delete_account' title='cloud_registration_aws_delete_account'>cloud_registration_aws_delete_account</a> | Deletes an existing AWS account or organization in our system. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_update_account' title='cloud_registration_aws_update_account'>cloud_registration_aws_update_account</a> | Patches a existing account in our system for a customer. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_query_accounts' title='cloud_registration_aws_query_accounts'>cloud_registration_aws_query_accounts</a> | Retrieve existing AWS accounts by account IDs. |
+| <a href='Cloud-AWS-Registration#cloud_registration_aws_trigger_health_check' title='cloud_registration_aws_trigger_health_check'>cloud_registration_aws_trigger_health_check</a> | Trigger a health check for AWS accounts. |
+| <a href='Cloud-AWS-Registration#cloud_registration_aws_validate_accounts' title='cloud_registration_aws_validate_accounts'>cloud_registration_aws_validate_accounts</a> | Validate AWS account configuration. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -152,21 +249,70 @@
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_registration' title='cloud_registration_azure_delete_registration'>cloud_registration_azure_delete_registration</a> | Deletes existing Azure registrations. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_azure_script' title='cloud_registration_azure_download_azure_script'>cloud_registration_azure_download_azure_script</a> | Download Azure deployment script. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | Retrieve script to create resources. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger a health check for Azure accounts. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription' title='cloud_registration_azure_delete_legacy_subscription'>cloud_registration_azure_delete_legacy_subscription</a> | Delete legacy Azure subscriptions. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_validate_registration' title='cloud_registration_azure_validate_registration'>cloud_registration_azure_validate_registration</a> | Validate Azure registration configuration. |
 
+> Back to [Table of Contents](#table-of-contents)
 
+## Cloud GCP Registration
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_get_registration' title='cloud_registration_gcp_get_registration'>cloud_registration_gcp_get_registration</a> | Retrieve existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_create_registration' title='cloud_registration_gcp_create_registration'>cloud_registration_gcp_create_registration</a> | Create a GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_put_registration' title='cloud_registration_gcp_put_registration'>cloud_registration_gcp_put_registration</a> | Replace an existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_update_registration' title='cloud_registration_gcp_update_registration'>cloud_registration_gcp_update_registration</a> | Update an existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_delete_registration' title='cloud_registration_gcp_delete_registration'>cloud_registration_gcp_delete_registration</a> | Delete existing GCP registrations. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_trigger_health_check' title='cloud_registration_gcp_trigger_health_check'>cloud_registration_gcp_trigger_health_check</a> | Trigger a health check for GCP accounts. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_get_entities' title='cloud_registration_gcp_get_entities'>cloud_registration_gcp_get_entities</a> | Retrieve all GCP entities grouped by type with support for FQL filtering, sorting, and pagination. |
 
 > Back to [Table of Contents](#table-of-contents)
 
 ## Cloud OCI Registration
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_get_account' title='cloud_security_registration_oci_get_account'>cloud_security_registration_oci_get_account</a> | Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pagination. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_rotate_key' title='cloud_security_registration_oci_rotate_key'>cloud_security_registration_oci_rotate_key</a> | Refresh key for the OCI Tenancy. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_validate_tenancy' title='cloud_security_registration_oci_validate_tenancy'>cloud_security_registration_oci_validate_tenancy</a> | Validate the OCI account in CSPM for a provided CID. For internal clients only. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_create_account' title='cloud_security_registration_oci_create_account'>cloud_security_registration_oci_create_account</a> | Create OCI tenancy account in CSPM. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_delete_account' title='cloud_security_registration_oci_delete_account'>cloud_security_registration_oci_delete_account</a> | Delete an existing OCI tenancy in CSPM. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_update_account' title='cloud_security_registration_oci_update_account'>cloud_security_registration_oci_update_account</a> | Update an existing OCI account. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_download_script' title='cloud_security_registration_oci_download_script'>cloud_security_registration_oci_download_script</a> | Retrieve script to create resources in tenancy OCID. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_get_account' title='cloud_security_registration_oci_get_account'>cloud_security_registration_oci_get_account</a> | Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pagination. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_rotate_key' title='cloud_security_registration_oci_rotate_key'>cloud_security_registration_oci_rotate_key</a> | Refresh key for the OCI Tenancy. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_validate_tenancy' title='cloud_security_registration_oci_validate_tenancy'>cloud_security_registration_oci_validate_tenancy</a> | Validate the OCI account in CSPM for a provided CID. For internal clients only. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_create_account' title='cloud_security_registration_oci_create_account'>cloud_security_registration_oci_create_account</a> | Create OCI tenancy account in CSPM. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_delete_account' title='cloud_security_registration_oci_delete_account'>cloud_security_registration_oci_delete_account</a> | Delete an existing OCI tenancy in CSPM. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_update_account' title='cloud_security_registration_oci_update_account'>cloud_security_registration_oci_update_account</a> | Update an existing OCI account. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_download_script' title='cloud_security_registration_oci_download_script'>cloud_security_registration_oci_download_script</a> | Retrieve script to create resources in tenancy OCID. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Policies
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Policies#replacecontrolrules' title='ReplaceControlRules'>ReplaceControlRules</a> | Assign rules to a compliance control (full replace). |
+| <a href='Cloud-Policies#getcompliancecontrols' title='GetComplianceControls'>GetComplianceControls</a> | Get compliance controls by ID. |
+| <a href='Cloud-Policies#createcompliancecontrol' title='CreateComplianceControl'>CreateComplianceControl</a> | Create a new custom compliance control. |
+| <a href='Cloud-Policies#updatecompliancecontrol' title='UpdateComplianceControl'>UpdateComplianceControl</a> | Update a custom compliance control. |
+| <a href='Cloud-Policies#deletecompliancecontrol' title='DeleteComplianceControl'>DeleteComplianceControl</a> | Delete custom compliance controls. |
+| <a href='Cloud-Policies#renamesectioncomplianceframework' title='RenameSectionComplianceFramework'>RenameSectionComplianceFramework</a> | Rename a section in a custom compliance framework. |
+| <a href='Cloud-Policies#getcomplianceframeworks' title='GetComplianceFrameworks'>GetComplianceFrameworks</a> | Get compliance frameworks by ID. |
+| <a href='Cloud-Policies#createcomplianceframework' title='CreateComplianceFramework'>CreateComplianceFramework</a> | Create a new custom compliance framework. |
+| <a href='Cloud-Policies#updatecomplianceframework' title='UpdateComplianceFramework'>UpdateComplianceFramework</a> | Update a custom compliance framework. |
+| <a href='Cloud-Policies#deletecomplianceframework' title='DeleteComplianceFramework'>DeleteComplianceFramework</a> | Delete a custom compliance framework and all associated controls and rule assignments. |
+| <a href='Cloud-Policies#getevaluationresult' title='GetEvaluationResult'>GetEvaluationResult</a> | Get evaluation results based on the provided rule. |
+| <a href='Cloud-Policies#getruleoverride' title='GetRuleOverride'>GetRuleOverride</a> | Get a rule override. |
+| <a href='Cloud-Policies#createruleoverride' title='CreateRuleOverride'>CreateRuleOverride</a> | Create a new rule override. |
+| <a href='Cloud-Policies#updateruleoverride' title='UpdateRuleOverride'>UpdateRuleOverride</a> | Update a rule override. |
+| <a href='Cloud-Policies#deleteruleoverride' title='DeleteRuleOverride'>DeleteRuleOverride</a> | Delete a rule override. |
+| <a href='Cloud-Policies#getrule' title='GetRule'>GetRule</a> | Get a rule by id. |
+| <a href='Cloud-Policies#createrule' title='CreateRule'>CreateRule</a> | Create a new rule. |
+| <a href='Cloud-Policies#updaterule' title='UpdateRule'>UpdateRule</a> | Update a rule. |
+| <a href='Cloud-Policies#deleterulemixin0' title='DeleteRuleMixin0'>DeleteRuleMixin0</a> | Delete a rule. |
+| <a href='Cloud-Policies#querycompliancecontrols' title='QueryComplianceControls'>QueryComplianceControls</a> | Query for compliance controls by various parameters. |
+| <a href='Cloud-Policies#querycomplianceframeworks' title='QueryComplianceFrameworks'>QueryComplianceFrameworks</a> | Query for compliance frameworks by various parameters. |
+| <a href='Cloud-Policies#queryrule' title='QueryRule'>QueryRule</a> | Query for rules by various parameters. |
+| <a href='Cloud-Policies#getruleinputschema' title='GetRuleInputSchema'>GetRuleInputSchema</a> | Get rule input schema for given resource type. |
+| <a href='Cloud-Policies#getenrichedasset' title='GetEnrichedAsset'>GetEnrichedAsset</a> | Get enriched assets that combine a primary resource with all its related resources. |
+| <a href='Cloud-Policies#getsuppressionrules' title='GetSuppressionRules'>GetSuppressionRules</a> | Get Suppression Rules by ID. |
+| <a href='Cloud-Policies#createsuppressionrule' title='CreateSuppressionRule'>CreateSuppressionRule</a> | Create a new suppression rule. |
+| <a href='Cloud-Policies#updatesuppressionrule' title='UpdateSuppressionRule'>UpdateSuppressionRule</a> | Update a suppression rule. |
+| <a href='Cloud-Policies#deletesuppressionrules' title='DeleteSuppressionRules'>DeleteSuppressionRules</a> | Delete Suppression Rules by ID. |
+| <a href='Cloud-Policies#querysuppressionrules' title='QuerySuppressionRules'>QuerySuppressionRules</a> | Query suppression rules with filtering, sorting and pagination. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -188,19 +334,51 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Cloud Security
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security#combined_cloud_risks' title='combined_cloud_risks'>combined_cloud_risks</a> | Get cloud risks with full details based on filters and sort criteria. |
+| <a href='Cloud-Security#listcloudgroupsexternal' title='ListCloudGroupsExternal'>ListCloudGroupsExternal</a> | Query Cloud Groups and return entities with full details. |
+| <a href='Cloud-Security#listcloudgroupsbyidexternal' title='ListCloudGroupsByIDExternal'>ListCloudGroupsByIDExternal</a> | Retrieve Cloud Groups by their UUIDs. |
+| <a href='Cloud-Security#createcloudgroupexternal' title='CreateCloudGroupExternal'>CreateCloudGroupExternal</a> | Create a new Cloud Group with specified properties and selectors. |
+| <a href='Cloud-Security#updatecloudgroupexternal' title='UpdateCloudGroupExternal'>UpdateCloudGroupExternal</a> | Update an existing Cloud Group's properties. |
+| <a href='Cloud-Security#deletecloudgroupsexternal' title='DeleteCloudGroupsExternal'>DeleteCloudGroupsExternal</a> | Delete Cloud Groups in batch by their UUIDs. |
+| <a href='Cloud-Security#listcloudgroupidsexternal' title='ListCloudGroupIDsExternal'>ListCloudGroupIDsExternal</a> | Query Cloud Groups and return only their IDs. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Cloud Security Assets
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Cloud-Security-Assets#cloud_security_assets_combined_application_findings' title='cloud_security_assets_combined_application_findings'>cloud_security_assets_combined_application_findings</a> | Get findings for an application resource with pagination. |
 | <a href='Cloud-Security-Assets#cloud_security_assets_combined_compliance_by_account' title='cloud_security_assets_combined_compliance_by_account'>cloud_security_assets_combined_compliance_by_account</a> | Gets combined compliance data aggregated by account and region. Results can be filtered and sorted. |
 | <a href='#cloud_security_assets_entities_get' title='cloud_security_assets_entities_get'>cloud_security_assets_entities_get</a> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <a href='#cloud_security_assets_queries' title='cloud_security_assets_queries'>cloud_security_assets_queries</a> | Gets a list of resource IDs for the given parameters, filters and sort criteria. |
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Cloud Security Compliance
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security-Compliance#cloud_compliance_framework_posture_summaries' title='cloud_compliance_framework_posture_summaries'>cloud_compliance_framework_posture_summaries</a> | Get cloud compliance framework posture summaries. |
+| <a href='Cloud-Security-Compliance#cloud_compliance_rule_posture_summaries' title='cloud_compliance_rule_posture_summaries'>cloud_compliance_rule_posture_summaries</a> | Get cloud compliance rule posture summaries. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Security Detections
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security-Detections#cspm_evaluations_iom_entities' title='cspm_evaluations_iom_entities'>cspm_evaluations_iom_entities</a> | Get CSPM evaluation IOM entities. |
+| <a href='Cloud-Security-Detections#cspm_evaluations_iom_queries' title='cspm_evaluations_iom_queries'>cspm_evaluations_iom_queries</a> | Query CSPM evaluation IOMs. |
+| <a href='Cloud-Security-Detections#cspm_evaluations_combined_iom_by_rule' title='cspm_evaluations_combined_iom_by_rule'>cspm_evaluations_combined_iom_by_rule</a> | Return IOMs grouped by rule. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Cloud Snapshots
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
+| <a href='Cloud-Snapshots#combineddetections' title='CombinedDetections'>CombinedDetections</a> | Search IaC Detections using a query in Falcon Query Language. |
+| <a href='Cloud-Snapshots#getcredentials' title='GetCredentials'>GetCredentials</a> | Retrieve the registry credentials. |
 | <a href='Cloud-Snapshots#getcredentialsiac' title='GetCredentialsIAC'>GetCredentialsIAC</a> | Retrieve the registry credentials (external endpoint). |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | Launch a snapshot scan for a given cloud asset. |
 | <a href='Cloud-Snapshots#readdeploymentscombined' title='ReadDeploymentsCombined'>ReadDeploymentsCombined</a> | Search for snapshot jobs identified by the provided filter. |
@@ -347,6 +525,16 @@
 | <a href='Correlation-Rules#entities_rules_get_v2' title='entities_rules_get_v2'>entities_rules_get_v2</a> | Retrieve rule versions by IDs. |
 | <a href='Correlation-Rules#queries_rules_get_v1' title='queries_rules_get_v1'>queries_rules_get_v1</a> | Find all rule IDs matching the query and filter. |
 | <a href='Correlation-Rules#queries_rules_get_v2' title='queries_rules_get_v2'>queries_rules_get_v2</a> | Find all rule version IDs matching the query and filter. |
+| <a href='Correlation-Rules#entities_templates_rules_post_v1' title='entities_templates_rules_post_v1'>entities_templates_rules_post_v1</a> | Create rule from template. |
+| <a href='Correlation-Rules#entities_templates_get_v1mixin0' title='entities_templates_get_v1Mixin0'>entities_templates_get_v1Mixin0</a> | Retrieve rule templates by IDs. |
+| <a href='Correlation-Rules#queries_templates_get_v1mixin0' title='queries_templates_get_v1Mixin0'>queries_templates_get_v1Mixin0</a> | Search rule template IDs matching the filter. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Correlation Rules Admin
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Correlation-Rules-Admin#entities_rules_ownership_put_v1' title='entities_rules_ownership_put_v1'>entities_rules_ownership_put_v1</a> | Change the owner of an existing Correlation Rule. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -383,16 +571,15 @@
 | <a href='CSPM-Registration#getcspmazuremanagementgroup' title='GetCSPMAzureManagementGroup'>GetCSPMAzureManagementGroup</a> | Return information about Azure management group registration |
 | <a href='CSPM-Registration#deletecspmazuremanagementgroup' title='DeleteCSPMAzureManagementGroup'>DeleteCSPMAzureManagementGroup</a> | Deletes Azure management groups from the system. |
 | <a href='CSPM-Registration#createcspmazuremanagementgroup' title='CreateCSPMAzureManagementGroup'>CreateCSPMAzureManagementGroup</a> | Creates a new management group in our system for a customer. |
-| <a href='CSPM-Registration#getcspmcgpaccount' title='GetCSPMCGPAccount'>GetCSPMCGPAccount</a> | Returns information about the current status of an GCP account. |
-| <a href='CSPM-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
-| <a href='CSPM-Registration#deletecspmgcpaccount' title='DeleteCSPMGCPAccount'>DeleteCSPMGCPAccount</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Deletes a GCP account from the system. |
-| <a href='CSPM-Registration#updatecspmgcpaccount' title='UpdateCSPMGCPAccount'>UpdateCSPMGCPAccount</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Patches a existing account in our system for a customer. |
-| <a href='CSPM-Registration#connectcspmgcpaccount' title='ConnectCSPMGCPAccount'>ConnectCSPMGCPAccount</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
-| <a href='CSPM-Registration#getcspmgcpserviceaccountsext' title='GetCSPMGCPServiceAccountsExt'>GetCSPMGCPServiceAccountsExt</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Returns the service account id and client email for external clients. |
-| <a href='CSPM-Registration#updatecspmgcpserviceaccountsext' title='UpdateCSPMGCPServiceAccountsExt'>UpdateCSPMGCPServiceAccountsExt</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Updates an existing GCP service account. |
-| <a href='CSPM-Registration#getcspmgcpuserscriptsattachment' title='GetCSPMGCPUserScriptsAttachment'>GetCSPMGCPUserScriptsAttachment</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <a href='CSPM-Registration#getcspmgcpvalidateaccountsext' title='GetCSPMGCPValidateAccountsExt'>GetCSPMGCPValidateAccountsExt</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Run a synchronous health check. |
-| <a href='CSPM-Registration#validatecspmgcpserviceaccountext' title='ValidateCSPMGCPServiceAccountExt'>ValidateCSPMGCPServiceAccountExt</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Validates credentials for a service account |
+| <a href='CSPM-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <a href='CSPM-Registration#deletecspmgcpaccount' title='DeleteCSPMGCPAccount'>DeleteCSPMGCPAccount</a> | Deletes a GCP account from the system. |
+| <a href='CSPM-Registration#updatecspmgcpaccount' title='UpdateCSPMGCPAccount'>UpdateCSPMGCPAccount</a> | Patches a existing account in our system for a customer. |
+| <a href='CSPM-Registration#connectcspmgcpaccount' title='ConnectCSPMGCPAccount'>ConnectCSPMGCPAccount</a> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <a href='CSPM-Registration#getcspmgcpserviceaccountsext' title='GetCSPMGCPServiceAccountsExt'>GetCSPMGCPServiceAccountsExt</a> | Returns the service account id and client email for external clients. |
+| <a href='CSPM-Registration#updatecspmgcpserviceaccountsext' title='UpdateCSPMGCPServiceAccountsExt'>UpdateCSPMGCPServiceAccountsExt</a> | Updates an existing GCP service account. |
+| <a href='CSPM-Registration#getcspmgcpuserscriptsattachment' title='GetCSPMGCPUserScriptsAttachment'>GetCSPMGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <a href='CSPM-Registration#getcspmgcpvalidateaccountsext' title='GetCSPMGCPValidateAccountsExt'>GetCSPMGCPValidateAccountsExt</a> | Run a synchronous health check. |
+| <a href='CSPM-Registration#validatecspmgcpserviceaccountext' title='ValidateCSPMGCPServiceAccountExt'>ValidateCSPMGCPServiceAccountExt</a> | Validates credentials for a service account |
 
 
 > Back to [Table of Contents](#table-of-contents)
@@ -477,6 +664,59 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Data Protection Configuration
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Data-Protection-Configuration#entities_classification_get_v2' title='entities_classification_get_v2'>entities_classification_get_v2</a> | Get the classifications that match the provided ids. |
+| <a href='Data-Protection-Configuration#entities_classification_post_v2' title='entities_classification_post_v2'>entities_classification_post_v2</a> | Create classifications. |
+| <a href='Data-Protection-Configuration#entities_classification_patch_v2' title='entities_classification_patch_v2'>entities_classification_patch_v2</a> | Update classifications. |
+| <a href='Data-Protection-Configuration#entities_classification_delete_v2' title='entities_classification_delete_v2'>entities_classification_delete_v2</a> | Delete classifications that match the provided ids. |
+| <a href='Data-Protection-Configuration#entities_cloud_application_get' title='entities_cloud_application_get'>entities_cloud_application_get</a> | Get a particular cloud-application. |
+| <a href='Data-Protection-Configuration#entities_cloud_application_create' title='entities_cloud_application_create'>entities_cloud_application_create</a> | Persist the given cloud application for the provided entity instance. |
+| <a href='Data-Protection-Configuration#entities_cloud_application_patch' title='entities_cloud_application_patch'>entities_cloud_application_patch</a> | Update a cloud application. |
+| <a href='Data-Protection-Configuration#entities_cloud_application_delete' title='entities_cloud_application_delete'>entities_cloud_application_delete</a> | Delete cloud application. |
+| <a href='Data-Protection-Configuration#entities_content_pattern_get' title='entities_content_pattern_get'>entities_content_pattern_get</a> | Get a particular content-pattern(s). |
+| <a href='Data-Protection-Configuration#entities_content_pattern_create' title='entities_content_pattern_create'>entities_content_pattern_create</a> | Persist the given content pattern for the provided entity instance. |
+| <a href='Data-Protection-Configuration#entities_content_pattern_patch' title='entities_content_pattern_patch'>entities_content_pattern_patch</a> | Update a content pattern. |
+| <a href='Data-Protection-Configuration#entities_content_pattern_delete' title='entities_content_pattern_delete'>entities_content_pattern_delete</a> | Delete content pattern. |
+| <a href='Data-Protection-Configuration#entities_enterprise_account_get' title='entities_enterprise_account_get'>entities_enterprise_account_get</a> | Get a particular enterprise-account(s). |
+| <a href='Data-Protection-Configuration#entities_enterprise_account_create' title='entities_enterprise_account_create'>entities_enterprise_account_create</a> | Persist the given enterprise account for the provided entity instance. |
+| <a href='Data-Protection-Configuration#entities_enterprise_account_patch' title='entities_enterprise_account_patch'>entities_enterprise_account_patch</a> | Update a enterprise account. |
+| <a href='Data-Protection-Configuration#entities_enterprise_account_delete' title='entities_enterprise_account_delete'>entities_enterprise_account_delete</a> | Delete enterprise account. |
+| <a href='Data-Protection-Configuration#entities_file_type_get' title='entities_file_type_get'>entities_file_type_get</a> | Get a particular file-type. |
+| <a href='Data-Protection-Configuration#entities_sensitivity_label_get_v2' title='entities_sensitivity_label_get_v2'>entities_sensitivity_label_get_v2</a> | Get sensitivity label matching the IDs (V2). |
+| <a href='Data-Protection-Configuration#entities_sensitivity_label_create_v2' title='entities_sensitivity_label_create_v2'>entities_sensitivity_label_create_v2</a> | Create new sensitivity label (V2). |
+| <a href='Data-Protection-Configuration#entities_sensitivity_label_delete_v2' title='entities_sensitivity_label_delete_v2'>entities_sensitivity_label_delete_v2</a> | Delete sensitivity labels matching the IDs (V2). |
+| <a href='Data-Protection-Configuration#entities_local_application_group_get' title='entities_local_application_group_get'>entities_local_application_group_get</a> | Get a local application group. |
+| <a href='Data-Protection-Configuration#entities_local_application_group_create' title='entities_local_application_group_create'>entities_local_application_group_create</a> | Create a local application group. |
+| <a href='Data-Protection-Configuration#entities_local_application_group_patch' title='entities_local_application_group_patch'>entities_local_application_group_patch</a> | Update a local application group. |
+| <a href='Data-Protection-Configuration#entities_local_application_group_delete' title='entities_local_application_group_delete'>entities_local_application_group_delete</a> | Delete a local application group. |
+| <a href='Data-Protection-Configuration#entities_local_application_get' title='entities_local_application_get'>entities_local_application_get</a> | Get a local application. |
+| <a href='Data-Protection-Configuration#entities_local_application_create' title='entities_local_application_create'>entities_local_application_create</a> | Create a local application. |
+| <a href='Data-Protection-Configuration#entities_local_application_patch' title='entities_local_application_patch'>entities_local_application_patch</a> | Update a local application. |
+| <a href='Data-Protection-Configuration#entities_local_application_delete' title='entities_local_application_delete'>entities_local_application_delete</a> | Delete a local application. |
+| <a href='Data-Protection-Configuration#entities_policy_get_v2' title='entities_policy_get_v2'>entities_policy_get_v2</a> | Get policies that match the provided ids. |
+| <a href='Data-Protection-Configuration#entities_policy_post_v2' title='entities_policy_post_v2'>entities_policy_post_v2</a> | Create policies. |
+| <a href='Data-Protection-Configuration#entities_policy_patch_v2' title='entities_policy_patch_v2'>entities_policy_patch_v2</a> | Update policies. |
+| <a href='Data-Protection-Configuration#entities_policy_delete_v2' title='entities_policy_delete_v2'>entities_policy_delete_v2</a> | Delete policies that match the provided ids. |
+| <a href='Data-Protection-Configuration#entities_policy_precedence_post_v1' title='entities_policy_precedence_post_v1'>entities_policy_precedence_post_v1</a> | Update Policy Precedence. |
+| <a href='Data-Protection-Configuration#entities_web_location_get_v2' title='entities_web_location_get_v2'>entities_web_location_get_v2</a> | Get web-location entities matching the provided ID(s). |
+| <a href='Data-Protection-Configuration#entities_web_location_create_v2' title='entities_web_location_create_v2'>entities_web_location_create_v2</a> | Persist the given web-locations. |
+| <a href='Data-Protection-Configuration#entities_web_location_patch_v2' title='entities_web_location_patch_v2'>entities_web_location_patch_v2</a> | Update a web-location. |
+| <a href='Data-Protection-Configuration#entities_web_location_delete_v2' title='entities_web_location_delete_v2'>entities_web_location_delete_v2</a> | Delete web-location. |
+| <a href='Data-Protection-Configuration#queries_classification_get_v2' title='queries_classification_get_v2'>queries_classification_get_v2</a> | Search for classifications that match the provided criteria. |
+| <a href='Data-Protection-Configuration#queries_cloud_application_get_v2' title='queries_cloud_application_get_v2'>queries_cloud_application_get_v2</a> | Get all cloud-application IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_content_pattern_get_v2' title='queries_content_pattern_get_v2'>queries_content_pattern_get_v2</a> | Get all content-pattern IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_enterprise_account_get_v2' title='queries_enterprise_account_get_v2'>queries_enterprise_account_get_v2</a> | Get all enterprise-account IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_file_type_get_v2' title='queries_file_type_get_v2'>queries_file_type_get_v2</a> | Get all file-type IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_sensitivity_label_get_v2' title='queries_sensitivity_label_get_v2'>queries_sensitivity_label_get_v2</a> | Get all sensitivity label IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_local_application_group_get' title='queries_local_application_group_get'>queries_local_application_group_get</a> | Get all local application group IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_local_application_get' title='queries_local_application_get'>queries_local_application_get</a> | Get all local application IDs matching the query with filter. |
+| <a href='Data-Protection-Configuration#queries_policy_get_v2' title='queries_policy_get_v2'>queries_policy_get_v2</a> | Search for policies that match the provided criteria. |
+| <a href='Data-Protection-Configuration#queries_web_location_get_v2' title='queries_web_location_get_v2'>queries_web_location_get_v2</a> | Get web-location IDs matching the query with filter. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Data Scanner
 > ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 > This service collection has been deprecated.
@@ -511,15 +751,12 @@
 > Back to [Table of Contents](#table-of-contents)
 
 ## Detects
-> ![Deprecated](https://img.shields.io/badge/-deprecated-red)
-> This service collection has been deprecated.
-
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a> | Get detect aggregates as specified via json in request body. |
-| <a href='Detects#updatedetectsbyidsv2' title='UpdateDetectsByIdsV2'>UpdateDetectsByIdsV2</a> | Modify the state, assignee, and visibility of detections |
-| <a href='Detects#getdetectsummaries' title='GetDetectSummaries'>GetDetectSummaries</a> | View information about detections |
-| <a href='Detects#querydetects' title='QueryDetects'>QueryDetects</a> | Search for detection IDs that match a given query |
+| <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Get detect aggregates as specified via json in request body. |
+| <a href='Detects#updatedetectsbyidsv2' title='UpdateDetectsByIdsV2'>UpdateDetectsByIdsV2</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Modify the state, assignee, and visibility of detections |
+| <a href='Detects#getdetectsummaries' title='GetDetectSummaries'>GetDetectSummaries</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | View information about detections |
+| <a href='Detects#querydetects' title='QueryDetects'>QueryDetects</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Search for detection IDs that match a given query |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -577,8 +814,10 @@
 ## Downloads
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Downloads#downloadfile' title='DownloadFile'>DownloadFile</a> | Retrieve a pre-signed URL for the requested file. |
-| <a href='Downloads#enumeratefile' title='EnumerateFile'>EnumerateFile</a> | Enumerate a list of files available for CID. |
+| <a href='Downloads#downloadfile' title='DownloadFile'>DownloadFile</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Retrieve a pre-signed URL for the requested file. |
+| <a href='Downloads#enumeratefile' title='EnumerateFile'>EnumerateFile</a><BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Enumerate a list of files available for CID. |
+| <a href='Downloads#fetchfilesdownloadinfo' title='FetchFilesDownloadInfo'>FetchFilesDownloadInfo</a> | Get files info and pre-signed download URLs. |
+| <a href='Downloads#fetchfilesdownloadinfov2' title='FetchFilesDownloadInfoV2'>FetchFilesDownloadInfoV2</a> | Get cloud security tools info and pre-signed download URLs. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -630,6 +869,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Falcon-Container#headimagescaninventory' title='HeadImageScanInventory'>HeadImageScanInventory</a> | Get headers for POST request for image scan inventory |
+| <a href='Falcon-Container#policychecks' title='PolicyChecks'>PolicyChecks</a> | Check if an image matches policy requirements. |
 | <a href='Falcon-Container#postimagescaninventory' title='PostImageScanInventory'>PostImageScanInventory</a> | Post image scan inventory |
 | <a href='Falcon-Container#downloadexportfile' title='DownloadExportFile'>DownloadExportFile</a> | Download an export file. |
 | <a href='Falcon-Container#readexportjobs' title='ReadExportJobs'>ReadExportJobs</a> | Read export jobs entities. |
@@ -639,6 +879,8 @@
 | <a href='Falcon-Container#getcredentials' title='GetCredentials'>GetCredentials</a> | Gets the registry credentials. |
 | <a href='Falcon-Container#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | Retrieve vulnerabilities for a specified image. |
 | <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | Retrieve an assessment report for an image by specifying repository and tag. |
+| <a href='Falcon-Container#getreportbyreference' title='GetReportByReference'>GetReportByReference</a> | Get a report by reference ID. |
+| <a href='Falcon-Container#getreportbyscanid' title='GetReportByScanID'>GetReportByScanID</a> | Get a report by scan ID. |
 | <a href='Falcon-Container#deleteimagedetails' title='DeleteImageDetails'>DeleteImageDetails</a> | Delete image details from the CrowdStrike registry. |
 | <a href='Falcon-Container#imagematchespolicy' title='ImageMatchesPolicy'>ImageMatchesPolicy</a> | Check if an image matches a policy by specifying repository and tag. |
 | <a href='Falcon-Container#readregistryentities' title='ReadRegistryEntities'>ReadRegistryEntities</a> | Retrieve registry entities associated with the client ID. |
@@ -656,7 +898,6 @@
 | <a href='Falcon-Complete-Dashboard#aggregatealerts' title='AggregateAlerts'>AggregateAlerts</a> | Retrieve aggregate alerts values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | Retrieve aggregate blocklist ticket values based on the matched filter |
-| <a href='Falcon-Complete-Dashboard#aggregatedetections' title='AggregateDetections'>AggregateDetections</a> | Retrieve aggregate detection values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatedevicecountcollection' title='AggregateDeviceCountCollection'>AggregateDeviceCountCollection</a> | Retrieve aggregate host/devices count based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateescalations' title='AggregateEscalations'>AggregateEscalations</a> | Retrieve aggregate escalation ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatefcincidents' title='AggregateFCIncidents'>AggregateFCIncidents</a> | Retrieve aggregate incident values based on the matched filter |
@@ -667,7 +908,6 @@
 | <a href='Falcon-Complete-Dashboard#queryalertidsbyfilter' title='QueryAlertIdsByFilter'>QueryAlertIdsByFilter</a> | Retrieve alert IDs that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
-| <a href='Falcon-Complete-Dashboard#querydetectionidsbyfilter' title='QueryDetectionIdsByFilter'>QueryDetectionIdsByFilter</a> | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#getdevicecountcollectionqueriesbyfilter' title='GetDeviceCountCollectionQueriesByFilter'>GetDeviceCountCollectionQueriesByFilter</a> | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryescalationsfilter' title='QueryEscalationsFilter'>QueryEscalationsFilter</a> | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryincidentidsbyfilter' title='QueryIncidentIdsByFilter'>QueryIncidentIdsByFilter</a> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
@@ -729,7 +969,7 @@
 | <a href='FileVantage#updaterulegroupprecedence' title='updateRuleGroupPrecedence'>updateRuleGroupPrecedence</a> | Updates the rule precedence for all ruels in the identified rule group. |
 | <a href='FileVantage#getrules' title='getRules'>getRules</a> | Retrieves the configuration for one or more rules. |
 | <a href='FileVantage#createrules' title='createRules'>createRules</a> | Creates a new rule configuration within the specified rule group. |
-| <a href='FileVantage#deleterules' title='deleteRules'>deleteRules</a>| Deletes one or more rules from the specified rule group. |
+| <a href='FileVantage#deleterules' title='deleteRules'>deleteRules</a> | Deletes one or more rules from the specified rule group. |
 | <a href='FileVantage#updaterules' title='updateRules'>updateRules</a> | Updates the provided rule configuration within the specified rule group. |
 | <a href='FileVantage#getrulegroups' title='getRuleGroups'>getRuleGroups</a> | Retrieves the rule group details for one or more rule groups. |
 | <a href='FileVantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | Creates a new rule group of the specified type. |
@@ -985,6 +1225,15 @@
 | <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | Delete the IOA exclusions by id |
 | <a href='IOA-Exclusions#updateioaexclusionsv1' title='updateIOAExclusionsV1'>updateIOAExclusionsV1</a> | Update the IOA exclusions |
 | <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | Search for IOA exclusions. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_aggregates_v2' title='ss_ioa_exclusions_aggregates_v2'>ss_ioa_exclusions_aggregates_v2</a> | Get Self Service IOA Exclusion aggregates as specified via json in the request body. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_get_reports_v2' title='ss_ioa_exclusions_get_reports_v2'>ss_ioa_exclusions_get_reports_v2</a> | Create a report of Self Service IOA Exclusions scoped by the given filters. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_get_v2' title='ss_ioa_exclusions_get_v2'>ss_ioa_exclusions_get_v2</a> | Get the Self Service IOA Exclusions rules by id. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_create_v2' title='ss_ioa_exclusions_create_v2'>ss_ioa_exclusions_create_v2</a> | Create new Self Service IOA Exclusions. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_update_v2' title='ss_ioa_exclusions_update_v2'>ss_ioa_exclusions_update_v2</a> | Update the Self Service IOA Exclusions rule by id. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_delete_v2' title='ss_ioa_exclusions_delete_v2'>ss_ioa_exclusions_delete_v2</a> | Delete the Self Service IOA Exclusions rule by id. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_matched_rule_v2' title='ss_ioa_exclusions_matched_rule_v2'>ss_ioa_exclusions_matched_rule_v2</a> | Get Self Service IOA Exclusions rules for matched IFN/CLI for child, parent and grandparent. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_new_rules_v2' title='ss_ioa_exclusions_new_rules_v2'>ss_ioa_exclusions_new_rules_v2</a> | Get defaults for Self Service IOA Exclusions based on provided IFN/CLI for child, parent and grandparent. |
+| <a href='IOA-Exclusions#ss_ioa_exclusions_search_v2' title='ss_ioa_exclusions_search_v2'>ss_ioa_exclusions_search_v2</a> | Search for Self Service IOA Exclusions. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1036,43 +1285,48 @@
 ## IT Automation
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
 | <a href='IT-Automation#itautomationcombinedscheduledtasks' title='ITAutomationCombinedScheduledTasks'>ITAutomationCombinedScheduledTasks</a> | Returns full details of scheduled tasks matching the filter query parameter |
-| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
-| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
-| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
-| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
-| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
-| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
-| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
-| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
-| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
-| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
-| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
 | <a href='IT-Automation#itautomationcanceltaskexecution' title='ITAutomationCancelTaskExecution'>ITAutomationCancelTaskExecution</a> | Cancel a task execution |
-| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
-| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
-| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
-| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
-| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
-| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
-| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
-| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
-| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
-| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
-| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
-| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
-| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
-| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
-| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
+| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
 | <a href='IT-Automation#itautomationcreatetask' title='ITAutomationCreateTask'>ITAutomationCreateTask</a> | Create a task |
-| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
+| <a href='IT-Automation#itautomationcreateusergroup' title='ITAutomationCreateUserGroup'>ITAutomationCreateUserGroup</a> | Create a user group |
+| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
+| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
 | <a href='IT-Automation#itautomationdeletetask' title='ITAutomationDeleteTask'>ITAutomationDeleteTask</a> | Delete a task |
+| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
+| <a href='IT-Automation#itautomationdeleteusergroup' title='ITAutomationDeleteUserGroup'>ITAutomationDeleteUserGroup</a> | Delete a user group |
+| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
+| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
+| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
+| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
+| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
+| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
+| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
+| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
+| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
+| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
+| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
+| <a href='IT-Automation#itautomationgetusergroup' title='ITAutomationGetUserGroup'>ITAutomationGetUserGroup</a> | Retrieve a user group |
 | <a href='IT-Automation#itautomationquerypolicies' title='ITAutomationQueryPolicies'>ITAutomationQueryPolicies</a> | Query policies |
+| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
+| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
 | <a href='IT-Automation#itautomationsearchscheduledtasks' title='ITAutomationSearchScheduledTasks'>ITAutomationSearchScheduledTasks</a> | Search scheduled tasks |
 | <a href='IT-Automation#itautomationsearchtaskexecutions' title='ITAutomationSearchTaskExecutions'>ITAutomationSearchTaskExecutions</a> | Search task executions |
 | <a href='IT-Automation#itautomationsearchtaskgroups' title='ITAutomationSearchTaskGroups'>ITAutomationSearchTaskGroups</a> | Search task groups |
 | <a href='IT-Automation#itautomationsearchtasks' title='ITAutomationSearchTasks'>ITAutomationSearchTasks</a> | Search tasks |
+| <a href='IT-Automation#itautomationsearchusergroup' title='ITAutomationSearchUserGroup'>ITAutomationSearchUserGroup</a> | Search user groups |
+| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
+| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
+| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
+| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
+| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
+| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
+| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
+| <a href='IT-Automation#itautomationupdateusergroup' title='ITAutomationUpdateUserGroup'>ITAutomationUpdateUserGroup</a> | Update a user group |
 
 
 
@@ -1124,6 +1378,7 @@
 | <a href='Kubernetes-Protection#searchandreadkubernetesiomentities' title='SearchAndReadKubernetesIomEntities'>SearchAndReadKubernetesIomEntities</a> | Search Kubernetes IOM by the provided search criteria |
 | <a href='Kubernetes-Protection#readnodecombined' title='ReadNodeCombined'>ReadNodeCombined</a> | Retrieve kubernetes nodes identified by the provided filter criteria |
 | <a href='Kubernetes-Protection#readpodcombined' title='ReadPodCombined'>ReadPodCombined</a> | Retrieve kubernetes pods identified by the provided filter criteria |
+| <a href='Kubernetes-Protection#postsearchkubernetesiomentities' title='PostSearchKubernetesIOMEntities'>PostSearchKubernetesIOMEntities</a> | Search for Kubernetes IOM entities using POST request with filter criteria. |
 | <a href='Kubernetes-Protection#readkubernetesiomentities' title='ReadKubernetesIomEntities'>ReadKubernetesIomEntities</a> | Retrieve Kubernetes IOM entities identified by the provided IDs |
 | <a href='Kubernetes-Protection#searchkubernetesioms' title='SearchKubernetesIoms'>SearchKubernetesIoms</a> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
 | <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | Provides a list of AWS accounts. |
@@ -1163,6 +1418,13 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## Maintenance Token
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Maintenance-Token#incrementuninstalltoken' title='incrementUninstallToken'>incrementUninstallToken</a> | Increment a bulk maintenance token. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## MalQuery
 | Operation ID | Description |
 | :--- | :--- |
@@ -1198,11 +1460,20 @@
 ## ML Exclusions
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='ML-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
-| <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
-| <a href='ML-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
-| <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
-| <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
+| <a href='Ml-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
+| <a href='Ml-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
+| <a href='Ml-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
+| <a href='Ml-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
+| <a href='Ml-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
+| <a href='Ml-Exclusions#exclusions_aggregates_v2' title='exclusions_aggregates_v2'>exclusions_aggregates_v2</a> | Get exclusion aggregates as specified via json in request body. |
+| <a href='Ml-Exclusions#exclusions_get_all_v2' title='exclusions_get_all_v2'>exclusions_get_all_v2</a> | Get all exclusions. |
+| <a href='Ml-Exclusions#exclusions_perform_action_v2' title='exclusions_perform_action_v2'>exclusions_perform_action_v2</a> | Actions used to manipulate the content of exclusions, with ancestor fields. |
+| <a href='Ml-Exclusions#exclusions_get_reports_v2' title='exclusions_get_reports_v2'>exclusions_get_reports_v2</a> | Create a report of ML exclusions scoped by the given filters. |
+| <a href='Ml-Exclusions#exclusions_get_v2' title='exclusions_get_v2'>exclusions_get_v2</a> | Get the exclusions by id, with ancestor fields. |
+| <a href='Ml-Exclusions#exclusions_create_v2' title='exclusions_create_v2'>exclusions_create_v2</a> | Create the exclusions, with ancestor fields. |
+| <a href='Ml-Exclusions#exclusions_update_v2' title='exclusions_update_v2'>exclusions_update_v2</a> | Update the exclusions by id, with ancestor fields. |
+| <a href='Ml-Exclusions#exclusions_delete_v2' title='exclusions_delete_v2'>exclusions_delete_v2</a> | Delete the exclusions by id, with ancestor fields. |
+| <a href='Ml-Exclusions#exclusions_search_v2' title='exclusions_search_v2'>exclusions_search_v2</a> | Search for exclusions, with ancestor fields. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1253,13 +1524,53 @@
 ## NGSIEM
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | Upload a lookup file to NGSIEM. |
-| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | Download lookup file from NGSIEM. |
-| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#createdashboardfromtemplate' title='CreateDashboardFromTemplate'>CreateDashboardFromTemplate</a> | Create a dashboard from a template. |
+| <a href='NGSIEM#createlookupfile' title='CreateLookupFile'>CreateLookupFile</a> | Create a new lookup file. |
+| <a href='NGSIEM#createparser' title='CreateParser'>CreateParser</a> | Create a new parser. |
+| <a href='NGSIEM#createparserfromtemplate' title='CreateParserFromTemplate'>CreateParserFromTemplate</a> | Create a parser from a template. |
+| <a href='NGSIEM#createsavedquery' title='CreateSavedQuery'>CreateSavedQuery</a> | Create a new saved query. |
+| <a href='NGSIEM#deletedashboard' title='DeleteDashboard'>DeleteDashboard</a> | Delete a dashboard. |
+| <a href='NGSIEM#deletelookupfile' title='DeleteLookupFile'>DeleteLookupFile</a> | Delete a lookup file. |
+| <a href='NGSIEM#deleteparser' title='DeleteParser'>DeleteParser</a> | Delete a parser. |
+| <a href='NGSIEM#deletesavedquery' title='DeleteSavedQuery'>DeleteSavedQuery</a> | Delete a saved query. |
+| <a href='NGSIEM#getdashboardtemplate' title='GetDashboardTemplate'>GetDashboardTemplate</a> | Get a dashboard template. |
+| <a href='NGSIEM#getlookupfile' title='GetLookupFile'>GetLookupFile</a> | Get a lookup file. |
 | <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | Download lookup file in package from NGSIEM. |
-| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | Initiate a NGSIEM search. |
+| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | Download lookup file from NGSIEM. |
+| <a href='NGSIEM#getparser' title='GetParser'>GetParser</a> | Get a parser. |
+| <a href='NGSIEM#getparsertemplate' title='GetParserTemplate'>GetParserTemplate</a> | Get a parser template. |
+| <a href='NGSIEM#getsavedquerytemplate' title='GetSavedQueryTemplate'>GetSavedQueryTemplate</a> | Get a saved query template. |
 | <a href='NGSIEM#getsearchstatusv1' title='GetSearchStatusV1'>GetSearchStatusV1</a> | Get status of a NGSIEM search. |
+| <a href='NGSIEM#listdashboards' title='ListDashboards'>ListDashboards</a> | List all dashboards. |
+| <a href='NGSIEM#listlookupfiles' title='ListLookupFiles'>ListLookupFiles</a> | List all lookup files. |
+| <a href='NGSIEM#listparsers' title='ListParsers'>ListParsers</a> | List all parsers. |
+| <a href='NGSIEM#listsavedqueries' title='ListSavedQueries'>ListSavedQueries</a> | List all saved queries. |
+| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | Initiate a NGSIEM search. |
 | <a href='NGSIEM#stopsearchv1' title='StopSearchV1'>StopSearchV1</a> | Stop a NGSIEM search. |
+| <a href='NGSIEM#updatedashboardfromtemplate' title='UpdateDashboardFromTemplate'>UpdateDashboardFromTemplate</a> | Update a dashboard from a template. |
+| <a href='NGSIEM#updatelookupfile' title='UpdateLookupFile'>UpdateLookupFile</a> | Update a lookup file. |
+| <a href='NGSIEM#updateparser' title='UpdateParser'>UpdateParser</a> | Update a parser. |
+| <a href='NGSIEM#updatesavedqueryfromtemplate' title='UpdateSavedQueryFromTemplate'>UpdateSavedQueryFromTemplate</a> | Update a saved query from a template. |
+| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | Upload a lookup file to NGSIEM. |
+| <a href='NGSIEM#updatelookupfileentries' title='UpdateLookupFileEntries'>UpdateLookupFileEntries</a> | Update entries in an existing Lookup File in NGSIEM. |
+| <a href='NGSIEM#updateparserautoupdatepolicy' title='UpdateParserAutoUpdatePolicy'>UpdateParserAutoUpdatePolicy</a> | Update a parser auto update policy. |
+| <a href='NGSIEM#installparser' title='InstallParser'>InstallParser</a> | Install a CrowdStrike-managed out-of-the-box (OOTB) parser. |
+| <a href='NGSIEM#bulkinstallparsers' title='BulkInstallParsers'>BulkInstallParsers</a> | Install multiple CrowdStrike-managed out-of-the-box (OOTB) parsers. |
+| <a href='NGSIEM#externallistdataconnections' title='ExternalListDataConnections'>ExternalListDataConnections</a> | List and search data connections. |
+| <a href='NGSIEM#externallistdataconnectors' title='ExternalListDataConnectors'>ExternalListDataConnectors</a> | List available data connectors. |
+| <a href='NGSIEM#externalgetdataconnectionstatus' title='ExternalGetDataConnectionStatus'>ExternalGetDataConnectionStatus</a> | Get data connection provisioning status. |
+| <a href='NGSIEM#externalupdatedataconnectionstatus' title='ExternalUpdateDataConnectionStatus'>ExternalUpdateDataConnectionStatus</a> | Update data connection status. |
+| <a href='NGSIEM#externalgetdataconnectiontoken' title='ExternalGetDataConnectionToken'>ExternalGetDataConnectionToken</a> | Get Ingest token for data connection. |
+| <a href='NGSIEM#externalregeneratedataconnectiontoken' title='ExternalRegenerateDataConnectionToken'>ExternalRegenerateDataConnectionToken</a> | Regenerate Ingest token for data connection. |
+| <a href='NGSIEM#externalgetdataconnectionbyid' title='ExternalGetDataConnectionByID'>ExternalGetDataConnectionByID</a> | Get data connection by ID. |
+| <a href='NGSIEM#externalcreatedataconnection' title='ExternalCreateDataConnection'>ExternalCreateDataConnection</a> | Create a new data connection. |
+| <a href='NGSIEM#externalupdatedataconnection' title='ExternalUpdateDataConnection'>ExternalUpdateDataConnection</a> | Update a data connection. |
+| <a href='NGSIEM#externaldeletedataconnection' title='ExternalDeleteDataConnection'>ExternalDeleteDataConnection</a> | Delete a data connection. |
+| <a href='NGSIEM#externallistconnectorconfigs' title='ExternalListConnectorConfigs'>ExternalListConnectorConfigs</a> | List configurations for a data connector. |
+| <a href='NGSIEM#externalcreateconnectorconfig' title='ExternalCreateConnectorConfig'>ExternalCreateConnectorConfig</a> | Create a new configuration for a data connector. |
+| <a href='NGSIEM#externalpatchconnectorconfig' title='ExternalPatchConnectorConfig'>ExternalPatchConnectorConfig</a> | Patch configurations for a data connector. |
+| <a href='NGSIEM#externaldeleteconnectorconfigs' title='ExternalDeleteConnectorConfigs'>ExternalDeleteConnectorConfigs</a> | Delete data connection config. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1307,16 +1618,16 @@
 ## Prevention Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Prevention-Policies#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Prevention-Policies#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
-| <a href='Prevention-Policies#performpreventionpoliciesaction' title='performPreventionPoliciesAction'>performPreventionPoliciesAction</a> | Perform the specified action on the Prevention Policies specified in the request |
-| <a href='Prevention-Policies#setpreventionpoliciesprecedence' title='setPreventionPoliciesPrecedence'>setPreventionPoliciesPrecedence</a> | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| <a href='Prevention-Policies#getpreventionpolicies' title='getPreventionPolicies'>getPreventionPolicies</a> | Retrieve a set of Prevention Policies by specifying their IDs |
-| <a href='Prevention-Policies#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Create Prevention Policies by specifying details about the policy to create |
-| <a href='Prevention-Policies#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | Delete a set of Prevention Policies by specifying their IDs |
-| <a href='Prevention-Policies#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
-| <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+| <a href='Prevention-Policy#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Prevention-Policy#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
+| <a href='Prevention-Policy#performpreventionpoliciesaction' title='performPreventionPoliciesAction'>performPreventionPoliciesAction</a> | Perform the specified action on the Prevention Policies specified in the request |
+| <a href='Prevention-Policy#setpreventionpoliciesprecedence' title='setPreventionPoliciesPrecedence'>setPreventionPoliciesPrecedence</a> | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| <a href='Prevention-Policy#getpreventionpolicies' title='getPreventionPolicies'>getPreventionPolicies</a> | Retrieve a set of Prevention Policies by specifying their IDs |
+| <a href='Prevention-Policy#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Create Prevention Policies by specifying details about the policy to create |
+| <a href='Prevention-Policy#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | Delete a set of Prevention Policies by specifying their IDs |
+| <a href='Prevention-Policy#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
+| <a href='Prevention-Policy#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Prevention-Policy#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1338,7 +1649,7 @@
 | <a href='Quick-Scan#getscansaggregates' title='GetScansAggregates'>GetScansAggregates</a> | Get scans aggregations as specified via json in request body. |
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#scansamples' title='ScanSamples'>ScanSamples</a> | Submit a volume of files for ml scanning. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
-| <a href='Quick-Scan#querysubmissionsmixin0' title='QuerySubmissionsMixin0'>QuerySubmissionsMixin0</a> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
+| <a href='Quick-Scan#querysubmissions' title='QuerySubmissions'>QuerySubmissions</a> | Find IDs for submitted scans by providing a FQL filter and paging details. Returns a set of volume IDs that match your criteria. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1394,12 +1705,15 @@
 | <a href='Real-Time-Response-Admin#rtr_getput_files' title='RTR_GetPut_Files'>RTR_GetPut_Files</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_getput_filesv2' title='RTR_GetPut_FilesV2'>RTR_GetPut_FilesV2</a> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_createput_files' title='RTR_CreatePut_Files'>RTR_CreatePut_Files</a> | Upload a new put-file to use for the RTR `put` command. |
+| <a href='Real-Time-Response-Admin#rtr_createput_filesv2' title='RTR_CreatePut_FilesV2'>RTR_CreatePut_FilesV2</a> | Upload a new put-file to use for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_deleteput_files' title='RTR_DeletePut_Files'>RTR_DeletePut_Files</a> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
 | <a href='Real-Time-Response-Admin#rtr_getscripts' title='RTR_GetScripts'>RTR_GetScripts</a> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_getscriptsv2' title='RTR_GetScriptsV2'>RTR_GetScriptsV2</a> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_createscripts' title='RTR_CreateScripts'>RTR_CreateScripts</a> | Upload a new custom-script to use for the RTR `runscript` command. |
+| <a href='Real-Time-Response-Admin#rtr_createscriptsv2' title='RTR_CreateScriptsV2'>RTR_CreateScriptsV2</a> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <a href='Real-Time-Response-Admin#rtr_deletescripts' title='RTR_DeleteScripts'>RTR_DeleteScripts</a> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | Upload a new scripts to replace an existing one. |
+| <a href='Real-Time-Response-Admin#rtr_updatescriptsv2' title='RTR_UpdateScriptsV2'>RTR_UpdateScriptsV2</a> | Upload a new scripts to replace an existing one. |
 | <a href='Real-Time-Response-Admin#rtr_listfalconscripts' title='RTR_ListFalconScripts'>RTR_ListFalconScripts</a> | Get a list of Falcon script IDs available to the user to run |
 | <a href='Real-Time-Response-Admin#rtr_listput_files' title='RTR_ListPut_Files'>RTR_ListPut_Files</a> | Get a list of put-file ID's that are available to the user for the `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_listscripts' title='RTR_ListScripts'>RTR_ListScripts</a> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
@@ -1488,6 +1802,33 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
+## SaaS Security
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='SaaS-Security#getactivitymonitorv3' title='GetActivityMonitorV3'>GetActivityMonitorV3</a> | Get activity monitor. |
+| <a href='SaaS-Security#getalertsv3' title='GetAlertsV3'>GetAlertsV3</a> | Get alerts. |
+| <a href='SaaS-Security#getappinventory' title='GetAppInventory'>GetAppInventory</a> | Get application inventory. |
+| <a href='SaaS-Security#getappinventoryusers' title='GetAppInventoryUsers'>GetAppInventoryUsers</a> | Get application inventory users. |
+| <a href='SaaS-Security#getassetinventoryv3' title='GetAssetInventoryV3'>GetAssetInventoryV3</a> | Get asset inventory. |
+| <a href='SaaS-Security#getdeviceinventoryv3' title='GetDeviceInventoryV3'>GetDeviceInventoryV3</a> | Get device inventory. |
+| <a href='SaaS-Security#getintegrationsv3' title='GetIntegrationsV3'>GetIntegrationsV3</a> | Get integrations. |
+| <a href='SaaS-Security#getmetricsv3' title='GetMetricsV3'>GetMetricsV3</a> | Get metrics. |
+| <a href='SaaS-Security#getsecuritycheckaffectedv3' title='GetSecurityCheckAffectedV3'>GetSecurityCheckAffectedV3</a> | Get affected resources for security checks. |
+| <a href='SaaS-Security#getsecuritycheckcomplianceV3' title='GetSecurityCheckComplianceV3'>GetSecurityCheckComplianceV3</a> | Get security check compliance. |
+| <a href='SaaS-Security#getsecuritychecksv3' title='GetSecurityChecksV3'>GetSecurityChecksV3</a> | Get security checks. |
+| <a href='SaaS-Security#getsupportedsaasv3' title='GetSupportedSaasV3'>GetSupportedSaasV3</a> | Get supported SaaS applications. |
+| <a href='SaaS-Security#getsystemlogsv3' title='GetSystemLogsV3'>GetSystemLogsV3</a> | Get system logs. |
+| <a href='SaaS-Security#getsystemusersv3' title='GetSystemUsersV3'>GetSystemUsersV3</a> | Get system users. |
+| <a href='SaaS-Security#getuserinventoryv3' title='GetUserInventoryV3'>GetUserInventoryV3</a> | Get user inventory. |
+| <a href='SaaS-Security#dismissaffectedentityv3' title='DismissAffectedEntityV3'>DismissAffectedEntityV3</a> | Dismiss affected entity. |
+| <a href='SaaS-Security#dismisssecuritycheckv3' title='DismissSecurityCheckV3'>DismissSecurityCheckV3</a> | Dismiss security check. |
+| <a href='SaaS-Security#integrationbuilderendtransactionv3' title='IntegrationBuilderEndTransactionV3'>IntegrationBuilderEndTransactionV3</a> | End integration builder transaction. |
+| <a href='SaaS-Security#integrationbuildergetstatusv3' title='IntegrationBuilderGetStatusV3'>IntegrationBuilderGetStatusV3</a> | Get integration builder status. |
+| <a href='SaaS-Security#integrationbuilderresetv3' title='IntegrationBuilderResetV3'>IntegrationBuilderResetV3</a> | Reset integration builder. |
+| <a href='SaaS-Security#integrationbuilderuploadv3' title='IntegrationBuilderUploadV3'>IntegrationBuilderUploadV3</a> | Upload integration builder. |
+
+> Back to [Table of Contents](#table-of-contents)
+
 ## Scheduled Reports
 | Operation ID | Description |
 | :--- | :--- |
@@ -1509,6 +1850,10 @@
 | <a href='Sensor-Download#getsensorinstallersccidbyquery' title='GetSensorInstallersCCIDByQuery'>GetSensorInstallersCCIDByQuery</a> | Get CCID to use with sensor installers |
 | <a href='Sensor-Download#getsensorinstallersbyquery' title='GetSensorInstallersByQuery'>GetSensorInstallersByQuery</a> | Get sensor installer IDs by provided query |
 | <a href='Sensor-Download#getsensorinstallersbyqueryv2' title='GetSensorInstallersByQueryV2'>GetSensorInstallersByQueryV2</a> | Get sensor installer IDs by provided query |
+| <a href='Sensor-Download#getcombinedsensorinstallersbyqueryv3' title='GetCombinedSensorInstallersByQueryV3'>GetCombinedSensorInstallersByQueryV3</a> | Get sensor installer details by provided query. |
+| <a href='Sensor-Download#downloadsensorinstallerbyidv3' title='DownloadSensorInstallerByIdV3'>DownloadSensorInstallerByIdV3</a> | Download sensor installer by SHA256 ID. |
+| <a href='Sensor-Download#getsensorinstallersentitiesv3' title='GetSensorInstallersEntitiesV3'>GetSensorInstallersEntitiesV3</a> | Get sensor installer details by provided SHA256 IDs. |
+| <a href='Sensor-Download#getsensorinstallersbyqueryv3' title='GetSensorInstallersByQueryV3'>GetSensorInstallersByQueryV3</a> | Get sensor installer IDs by provided query. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1539,6 +1884,7 @@
 ## Sensor Usage
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Sensor-Usage#getsensorusagehourly' title='GetSensorUsageHourly'>GetSensorUsageHourly</a> | Fetches hourly average. Each data point represents the average of how many unique AIDs were seen per hour. |
 | <a href='Sensor-Usage#getsensorusageweekly' title='GetSensorUsageWeekly'>GetSensorUsageWeekly</a> | Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days. |
 
 > Back to [Table of Contents](#table-of-contents)
@@ -1554,19 +1900,23 @@
 
 > Back to [Table of Contents](#table-of-contents)
 
-## Serverless Vulnerabilities
+## Serverless Exports
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Serverless-Vulnerabilities#getcombinedvulnerabilitiessarif' title='GetCombinedVulnerabilitiesSARIF'>GetCombinedVulnerabilitiesSARIF</a> | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
+| <a href='Serverless-Exports#downloadexportfilemixin0' title='DownloadExportFileMixin0'>DownloadExportFileMixin0</a> | Download an export file. |
+| <a href='Serverless-Exports#launchexportjobmixin0' title='LaunchExportJobMixin0'>LaunchExportJobMixin0</a> | Launch an export job of a Lambda Security resource. |
+| <a href='Serverless-Exports#queryexportjobsmixin0' title='QueryExportJobsMixin0'>QueryExportJobsMixin0</a> | Query export jobs entities. |
+| <a href='Serverless-Exports#readexportjobsmixin0' title='ReadExportJobsMixin0'>ReadExportJobsMixin0</a> | Read export jobs entities. |
 
 > Back to [Table of Contents](#table-of-contents)
 
 ## Spotlight Evaluation Logic
 | Operation ID | Description |
 | :--- | :--- |
-| [combinedQueryEvaluationLogic](Spotlight-Evaluation-Logic#combinedqueryevaluationlogic) | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic entities which match the filter criteria. |
-| [getEvaluationLogic](Spotlight-Evaluation-Logic#getevaluationlogic) | Get details on evaluation logic items by providing one or more IDs. |
-| [queryEvaluationLogic](Spotlight-Evaluation-Logic#queryevaluationlogic) | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
+| <a href='Spotlight-Evaluation-Logic#combinedqueryevaluationlogic' title='combinedQueryEvaluationLogic'>combinedQueryEvaluationLogic</a> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic entities which match the filter criteria. |
+| <a href='Spotlight-Evaluation-Logic#combinedsupportedevaluationext' title='combinedSupportedEvaluationExt'>combinedSupportedEvaluationExt</a> | Perform a combined query and get for RiskSupportedEvaluation entities. |
+| <a href='Spotlight-Evaluation-Logic#getevaluationlogic' title='getEvaluationLogic'>getEvaluationLogic</a> | Get details on evaluation logic items by providing one or more IDs. |
+| <a href='Spotlight-Evaluation-Logic#queryevaluationlogic' title='queryEvaluationLogic'>queryEvaluationLogic</a> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
 
 
 > Back to [Table of Contents](#table-of-contents)
@@ -1578,6 +1928,13 @@
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Get details on remediation by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Spotlight Vulnerability Metadata
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Spotlight-Vulnerability-Metadata#combinevulnmetadataext' title='combineVulnMetadataExt'>combineVulnMetadataExt</a> | Perform a combined query and get operation for retrieving Risk (vulnerability metadata) entities. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1619,7 +1976,8 @@
 | <a href='User-Management#aggregateusersv1' title='aggregateUsersV1'>aggregateUsersV1</a> | Get user aggregates as specified via json in request body. |
 | <a href='User-Management#combineduserrolesv1' title='combinedUserRolesV1'>combinedUserRolesV1</a> | Get User Grant(s). This endpoint lists both direct as well as flight control grants between a User and a Customer. |
 | <a href='User-Management#combineduserrolesv2' title='CombinedUserRolesV2'>CombinedUserRolesV2</a> | Get User Grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
-| <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | Get info about a role |
+| <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> <br/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Get info about a role |
+| <a href='User-Management#entitiesrolesgetv2' title='entitiesRolesGETV2'>entitiesRolesGETV2</a> | Get info about a role |
 | <a href='User-Management#useractionv1' title='userActionV1'>userActionV1</a> | Apply actions to one or more User. Available action names: reset_2fa, reset_password. User UUIDs can be provided in `ids` param as part of request payload. |
 | <a href='User-Management#userrolesactionv1' title='userRolesActionV1'>userRolesActionV1</a> | Grant or Revoke one or more role(s) to a user against a CID. User UUID, CID and Role ID(s) can be provided in request payload. Available Action(s) : grant, revoke |
 | <a href='User-Management#retrieveusersgetv1' title='retrieveUsersGETV1'>retrieveUsersGETV1</a> | Get info about users including their name, UID and CID by providing user UUIDs |
@@ -1661,9 +2019,12 @@
 | <a href='Workflows#workflowtriggerscombined' title='WorkflowTriggersCombined'>WorkflowTriggersCombined</a> | Search workflow triggers based on the provided filter |
 | <a href='Workflows#workflowdefinitionsexport' title='WorkflowDefinitionsExport'>WorkflowDefinitionsExport</a> | Exports a workflow definition for the given definition ID |
 | <a href='Workflows#workflowdefinitionsimport' title='WorkflowDefinitionsImport'>WorkflowDefinitionsImport</a> | Imports a workflow definition based on the provided model |
+| <a href='Workflows#workflowdefinitionsstatus' title='WorkflowDefinitionsStatus'>WorkflowDefinitionsStatus</a> | Get the status of a workflow definition. |
 | <a href='Workflows#workflowdefinitionsupdate' title='WorkflowDefinitionsUpdate'>WorkflowDefinitionsUpdate</a> | Updates a workflow definition based on the provided model. |
 | <a href='Workflows#workflowgethumaninputv1' title='WorkflowGetHumanInputV1'>WorkflowGetHumanInputV1</a> | Gets one or more specific human inputs by their IDs. |
 | <a href='Workflows#workflowupdatehumaninputv1' title='WorkflowUpdateHumanInputV1'>WorkflowUpdateHumanInputV1</a> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
+| <a href='Workflows#workflowexecutesinglenodenv1' title='WorkflowExecuteSingleNodeV1'>WorkflowExecuteSingleNodeV1</a> | Executes a single activity node. |
+| <a href='Workflows#v1_child_executions_query' title='v1_child_executions_query'>v1_child_executions_query</a> | Search for child executions by providing a FQL filter and paging details. |
 
 > Back to [Table of Contents](#table-of-contents)
 

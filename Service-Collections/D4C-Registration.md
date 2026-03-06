@@ -15,11 +15,11 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetD4CAwsAccount](#getd4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[get_aws_account](#getd4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns information about the current status of an AWS account. |
-| <table><tr><td colspan='2'>__[CreateD4CAwsAccount](#created4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[create_aws_account](#created4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
-| <table><tr><td colspan='2'>__[DeleteD4CAwsAccount](#deleted4cawsaccount)__</td></tr><tr><td>PEP8</td><td>[delete_aws_account](#deleted4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes an existing AWS account or organization in our system. |
-| <table><tr><td colspan='2'>__[GetD4CAwsConsoleSetupURLs](#getd4cawsconsolesetupurls)__</td></tr><tr><td>PEP8</td><td>[get_aws_console_setup](#getd4cawsconsolesetupurls)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
-| <table><tr><td colspan='2'>__[GetD4CAWSAccountScriptsAttachment](#getd4cawsaccountscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_aws_account_scripts](#getd4cawsaccountscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
+| <table><tr><td colspan='2'>__[GetD4CAwsAccount](#getd4cawsaccount)__</td></tr><tr><td>PEP 8</td><td>[get_aws_account](#getd4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns information about the current status of an AWS account. |
+| <table><tr><td colspan='2'>__[CreateD4CAwsAccount](#created4cawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#created4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteD4CAwsAccount](#deleted4cawsaccount)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_account](#deleted4cawsaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes an existing AWS account or organization in our system. |
+| <table><tr><td colspan='2'>__[GetD4CAwsConsoleSetupURLs](#getd4cawsconsolesetupurls)__</td></tr><tr><td>PEP 8</td><td>[get_aws_console_setup](#getd4cawsconsolesetupurls)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
+| <table><tr><td colspan='2'>__[GetD4CAWSAccountScriptsAttachment](#getd4cawsaccountscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_aws_account_scripts](#getd4cawsaccountscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their AWS environment as a downloadable attachment. |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudAzureAccount](#getdiscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[get_azure_account](#getdiscovercloudazureaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return information about Azure account registration |
 | <table><tr><td colspan='2'>__[CreateDiscoverCloudAzureAccount](#creatediscovercloudazureaccount)__</td></tr><tr><td>PEP 8</td><td>[create_azure_account](#creatediscovercloudazureaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <table><tr><td colspan='2'>__[UpdateDiscoverCloudAzureAccountClientID](#updatediscovercloudazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatediscovercloudazureaccountclientid)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
@@ -31,12 +31,12 @@
 | <table><tr><td colspan='2'>__[GetDiscoverCloudAzureTenantIDs](#getdiscovercloudazuretenantids)__</td></tr><tr><td>PEP 8</td><td>[get_azure_tenant_ids](#getdiscovercloudazuretenantids)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return all available Azure tenant IDs. |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScriptsAttachment](#getdiscovercloudgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getdiscovercloudgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetDiscoverCloudGCPUserScripts](#getdiscovercloudgcpuserscripts)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts](#getdiscovercloudgcpuserscripts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
-| <table><tr><td colspan='2'>__[GetHorizonD4CScripts](#gethorizond4cscripts)__</td></tr><tr><td>PEP8</td><td>[get_aws_horizon_scripts](#gethorizond4cscripts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns static install scripts for Horizon. |
-| <table><tr><td colspan='2'>__[DeleteD4CGCPAccount](#deleted4cgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deleted4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes a GCP account from the system. |
-| <table><tr><td colspan='2'>__[ConnectD4CGCPAccount](#connectd4cgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectd4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
-| <table><tr><td colspan='2'>__[GetD4CGCPServiceAccountsExt](#getd4cgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getd4cgcpserviceaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns the service account id and client email for external clients. |
-| <table><tr><td colspan='2'>__[UpdateD4CGCPServiceAccountsExt](#updated4cgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updated4cgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
-| <table><tr><td colspan='2'>__[GetD4CGCPUserScriptsAttachment](#getd4cgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getd4cgcpuserscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetHorizonD4CScripts](#gethorizond4cscripts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_horizon_scripts](#gethorizond4cscripts)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns static install scripts for Horizon. |
+| <table><tr><td colspan='2'>__[DeleteD4CGCPAccount](#deleted4cgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[delete_gcp_account](#deleted4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Deletes a GCP account from the system. |
+| <table><tr><td colspan='2'>__[ConnectD4CGCPAccount](#connectd4cgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[connect_gcp_account](#connectd4cgcpaccount)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <table><tr><td colspan='2'>__[GetD4CGCPServiceAccountsExt](#getd4cgcpserviceaccountsext)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_service_account](#getd4cgcpserviceaccountsext)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[UpdateD4CGCPServiceAccountsExt](#updated4cgcpserviceaccountsext)__</td></tr><tr><td>PEP 8</td><td>[update_gcp_service_account](#updated4cgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
+| <table><tr><td colspan='2'>__[GetD4CGCPUserScriptsAttachment](#getd4cgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getd4cgcpuserscriptsattachment)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 
 #### Passing credentials
 > **WARNING**
@@ -84,8 +84,9 @@ This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -109,6 +110,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -132,6 +134,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -191,8 +194,9 @@ This operation has been superseded by the [CreateCSPMAwsAccount](CSPM-Registrati
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -213,6 +217,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -233,6 +238,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -291,8 +297,9 @@ This operation has been superseded by the [DeleteCSPMAwsAccount](CSPM-Registrati
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -309,6 +316,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -325,6 +333,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -381,8 +390,9 @@ This operation has been superseded by the [GetCSPMAwsConsoleSetupURLs](CSPM-Regi
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -397,6 +407,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -411,6 +422,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -450,6 +462,9 @@ This operation has been superseded by the [GetCSPMAwsAccountScriptsAttachment](C
 | __aws_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The AWS region to be used during registration. |
 | __behavior_assessment_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable behavior assessment. Allowed values: `true` or `false` |
 | __dspm_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable DSPM. Allowed values: `true` or `false` |
+| __dspm_host_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host account ID. |
+| __dspm_host_integration_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host integration role name. |
+| __dspm_host_scanner_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host scanner role name. |
 | __dspm_regions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | DSPM regions. |
 | __dspm_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM role. |
 | __falcon_client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The Falcon client ID used during registration. |
@@ -468,8 +483,9 @@ This operation has been superseded by the [GetCSPMAwsAccountScriptsAttachment](C
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -485,6 +501,9 @@ response = falcon.get_aws_account_scripts(accounts=account_list,
                                           aws_region="string",
                                           behavior_assessment_enabled="string",
                                           dspm_enabled="string",
+                                          dspm_host_account_id="string",
+                                          dspm_host_integration_role_name="string",
+                                          dspm_host_scanner_role_name="string",
                                           dspm_regions=dspm_region_list,
                                           dspm_role="string",
                                           falcon_client_id="string",
@@ -505,6 +524,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -520,6 +540,9 @@ response = falcon.GetD4CAWSAccountScriptsAttachment(accounts=account_list,
                                                     aws_region="string",
                                                     behavior_assessment_enabled="string",
                                                     dspm_enabled="string",
+                                                    dspm_host_account_id="string",
+                                                    dspm_host_integration_role_name="string",
+                                                    dspm_host_scanner_role_name="string",
                                                     dspm_regions=dspm_region_list,
                                                     dspm_role="string",
                                                     falcon_client_id="string",
@@ -541,6 +564,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -557,6 +581,9 @@ response = falcon.command("GetD4CAWSAccountScriptsAttachment",
                           aws_region="string",
                           behavior_assessment_enabled="string",
                           dspm_enabled="string",
+                          dspm_host_account_id="string",
+                          dspm_host_integration_role_name="string",
+                          dspm_host_scanner_role_name="string",
                           dspm_regions=dspm_region_list,
                           dspm_role="string",
                           falcon_client_id="string",
@@ -967,7 +994,7 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.get_azure_user_scripts_attachment(subscription_ids=subscriptions,
-                                                    azure_management_group=True,
+                                                    azure_management_group=boolean,
                                                     tenant_id=tenants,
                                                     template="string"
                                                     )
@@ -990,7 +1017,7 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.GetDiscoverCloudAzureUserScriptsAttachment(subscription_ids=subscriptions,
-                                                             azure_management_group=True,
+                                                             azure_management_group=boolean,
                                                              tenant_id=tenants,
                                                              template="string"
                                                              )
@@ -1014,7 +1041,7 @@ tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'T
 
 response = falcon.command("GetDiscoverCloudAzureUserScriptsAttachment",
                           subscription_ids=subscriptions,
-                          azure_management_group=True,
+                          azure_management_group=boolean,
                           tenant_id=tenants,
                           template="string"
                           )
@@ -1671,8 +1698,9 @@ This operation has been deprecated and will be removed from the SDK when this en
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.d4c_registration import D4CRegistration
+from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1691,6 +1719,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1709,6 +1738,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1757,6 +1787,7 @@ Deletes a GCP account from the system.
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1773,6 +1804,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1789,6 +1821,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1800,6 +1833,7 @@ response = falcon.command("DeleteD4CGCPAccount", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### ConnectD4CGCPAccount
 Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: `parent_id`, `parent_type` and `service_account_id`.
@@ -1839,6 +1873,7 @@ Creates a new GCP account with newly-uploaded service account or connects with e
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1860,6 +1895,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1881,6 +1917,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1904,6 +1941,8 @@ response = falcon.command("ConnectD4CGCPAccount", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetD4CGCPServiceAccountsExt
 Returns the service account id and client email for external clients.
@@ -1937,6 +1976,7 @@ Returns the service account id and client email for external clients.
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1951,6 +1991,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -1965,6 +2006,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1973,6 +2015,8 @@ response = falcon.command("GetD4CGCPServiceAccountsExt", id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateD4CGCPServiceAccountsExt
 Updates an existing GCP service account.
@@ -2111,6 +2155,8 @@ response = falcon.command("UpdateD4CGCPServiceAccountsExt", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetD4CGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
@@ -2143,6 +2189,7 @@ Return a script for customer to run in their cloud environment to grant us acces
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -2159,6 +2206,7 @@ print(response)
 ```python
 from falconpy import D4CRegistration
 
+# Do not hardcode API credentials!
 falcon = D4CRegistration(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -2178,6 +2226,7 @@ print(response)
 ```python
 from falconpy import APIHarness
 
+# Do not hardcode API credentials!
 falcon = APIHarness(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -2192,3 +2241,5 @@ response = falcon.command("GetD4CGCPUserScriptsAttachment",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

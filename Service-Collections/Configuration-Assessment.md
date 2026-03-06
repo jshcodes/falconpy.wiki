@@ -11,8 +11,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getCombinedAssessmentsQuery](#getcombinedassessmentsquery)__</td></tr><tr><td>PEP8</td><td>[query_combined_assessments](#getcombinedassessmentsquery)</td></tr></table> | Search for assessments in your environment by providing an FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
-| <table><tr><td colspan='2'>__[getRuleDetails](#getruledetails)__</td></tr><tr><td>PEP8</td><td>[get_rule_details](#getruledetails)</td></tr></table> | Get rules details for provided one or more rule IDs |
+| <table><tr><td colspan='2'>__[getCombinedAssessmentsQuery](#getcombinedassessmentsquery)__</td></tr><tr><td>PEP 8</td><td>[query_combined_assessments](#getcombinedassessmentsquery)</td></tr></table> | Search for assessments in your environment by providing an FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
+| <table><tr><td colspan='2'>__[getRuleDetails](#getruledetails)__</td></tr><tr><td>PEP 8</td><td>[get_rule_details](#getruledetails)</td></tr></table> | Get rules details for provided one or more rule IDs |
 
 #### Passing credentials
 > **WARNING**
@@ -108,6 +108,8 @@ response = falcon.command("getCombinedAssessmentsQuery",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getRuleDetails
 Get rules details for provided one or more rule IDs
 
@@ -184,3 +186,4 @@ response = falcon.command("getRuleDetails", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

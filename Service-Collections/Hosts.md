@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/hosts) posted to the repository.
@@ -13,17 +13,17 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[CombinedHiddenDevicesByFilter](#combinedhiddendevicesbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_hidden_devices_combined](#combinedhiddendevicesbyfilter)</td></tr></table> | Search for hidden hosts in your environment by platform, hostname, IP, and other criteria. Returns full device records. |
-| <table><tr><td colspan='2'>__[CombinedDevicesByFilter](#combineddevicesbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_devices_by_filter_combined](#combineddevicesbyfilter)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria. Returns full device records. |
+| <table><tr><td colspan='2'>__[CombinedHiddenDevicesByFilter](#combinedhiddendevicesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_hidden_devices_combined](#combinedhiddendevicesbyfilter)</td></tr></table> | Search for hidden hosts in your environment by platform, hostname, IP, and other criteria. Returns full device records. |
+| <table><tr><td colspan='2'>__[CombinedDevicesByFilter](#combineddevicesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_devices_by_filter_combined](#combineddevicesbyfilter)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria. Returns full device records. |
 | <table><tr><td colspan='2'>__[GetDeviceDetails](#getdevicedetails)__ ![Redirect](https://img.shields.io/badge/-redirect-yellow) ![Recommended](https://img.shields.io/badge/-recommended-green)</td></tr><tr><td>PEP 8</td><td>[get_device_details](#getdevicedetails)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __5000__) |
 | <table><tr><td colspan='2'>__[GetDeviceDetailsV1](#getdevicedetailsv1)__ ![Deprecated](https://img.shields.io/badge/-deprecated-red)</td></tr><tr><td>PEP 8</td><td>[get_device_details_v1](#getdevicedetailsv1)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __500__) |
 | <table><tr><td colspan='2'>__[GetDeviceDetailsV2](#getdevicedetailsv2)__</td></tr><tr><td>PEP 8</td><td>[get_device_details_v2](#getdevicedetailsv2)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __100__) |
 | <table><tr><td colspan='2'>__[PostDeviceDetailsV2](#postdevicedetailsv2)__</td></tr><tr><td>PEP 8</td><td>[post_device_details_v2](#postdevicedetailsv2)</td></tr></table> | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API. (Maximum: __5000__)|
 | <table><tr><td colspan='2'>__[PerformActionV2](#performactionv2)__</td></tr><tr><td>PEP 8</td><td>[perform_action](#performactionv2)</td></tr></table> | Take various actions on the hosts in your environment. Contain or lift containment on a host. Delete or restore a host. |
-| <table><tr><td colspan='2'>__[entities_perform_action](#entities_perform_action)__</td></tr><tr><td>PEP8</td><td>[perform_group_action](#entities_perform_action)</td></tr></table> | Performs the specified action on the provided prevention policy IDs. |
+| <table><tr><td colspan='2'>__[entities_perform_action](#entities_perform_action)__</td></tr><tr><td>PEP 8</td><td>[perform_group_action](#entities_perform_action)</td></tr></table> | Performs the specified action on the provided prevention policy IDs. |
 | <table><tr><td colspan='2'>__[QueryDevicesByFilter](#querydevicesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_devices_by_filter](#querydevicesbyfilter)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
 | <table><tr><td colspan='2'>__[QueryDevicesByFilterScroll](#querydevicesbyfilterscroll)__</td></tr><tr><td>PEP 8</td><td>[query_devices_by_filter_scroll](#querydevicesbyfilterscroll)</td></tr></table> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
-| <table><tr><td colspan='2'>__[QueryDeviceLoginHistory](#querydeviceloginhistory)__</td></tr><tr><td>PEP 8</td><td>[query_device_login_history](#querydeviceloginhistory)</td></tr></table> | Retrieve details about recent login sessions for a set of devices. |
+| <table><tr><td colspan='2'>__[QueryDeviceLoginHistory](#querydeviceloginhistory)__</td></tr><tr><td>PEP 8</td><td>[query_device_login_history_v1](#querydeviceloginhistoryv1)</td></tr></table> | Retrieve details about recent login sessions for a set of devices. |
 | <table><tr><td colspan='2'>__[QueryDeviceLoginHistoryV2](#querydeviceloginhistoryv2)__</td></tr><tr><td>PEP 8</td><td>[query_device_login_history_v2](#querydeviceloginhistoryv2)</td></tr></table> | Retrieve details about recent login sessions for a set of devices. |
 | <table><tr><td colspan='2'>__[QueryGetNetworkAddressHistoryV1](#querygetnetworkaddresshistoryv1)__</td></tr><tr><td>PEP 8</td><td>[query_network_address_history](#querygetnetworkaddresshistoryv1)</td></tr></table> | Retrieve history of IP and MAC addresses of devices. |
 | <table><tr><td colspan='2'>__[GetOnlineState_V1](#getonlinestate_v1)__</td></tr><tr><td>PEP 8</td><td>[get_online_state](#getonlinestate_v1)</td></tr></table> | Get the online status for one or more hosts by specifying each host’s unique ID. |
@@ -63,7 +63,7 @@ Search for hidden hosts in your environment by platform, hostname, IP, and other
 | __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, comma delimited if specifying more than one field. For example: fields=hostname,device_id would return device records only containing the hostname and device_id |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to page from, provided from the previous call as the "next" value, for the next result set. For the first call, do not supply an offset. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc). If not specified, the default sort will be device_id.asc. This should be supplied for each consecutive call. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc). Available sort options: `_all`, `agent_load_flags`, `agent_version`, `bios_manufacturer`, `bios_version`, `chassis_type`, `chassis_type_desc`, `cid`, `config_id_base`, `config_id_build`, `config_id_platform`, `connection_ip`, `connection_mac_address`, `cpu_signature`, `cpu_vendor`, `default_gateway_ip`, `deployment_type`, `detection_suppression_status`, `device_id`, `device_policies.airlock.applied`, `device_policies.airlock.policy_id`, `device_policies.airlock.policy_type`, `device_policies.application-abuse-prevention.applied`, `device_policies.application-abuse-prevention.policy_id`, `device_policies.application-abuse-prevention.policy_type`, `device_policies.automox.applied`, `device_policies.automox.policy_id`, `device_policies.automox.policy_type`, `device_policies.aws-verified-access.applied`, `device_policies.aws-verified-access.policy_id`, `device_policies.aws-verified-access.policy_type`, `device_policies.browser-extension.applied`, `device_policies.browser-extension.policy_id`, `device_policies.browser-extension.policy_type`, `device_policies.cloud-ml.applied`, `device_policies.cloud-ml.policy_id`, `device_policies.cloud-ml.policy_type`, `device_policies.consumer-subscription.applied`, `device_policies.consumer-subscription.policy_id`, `device_policies.consumer-subscription.policy_type`, `device_policies.content-update.applied`, `device_policies.content-update.policy_id`, `device_policies.content-update.policy_type`, `device_policies.data-protection.applied`, `device_policies.data-protection.policy_id`, `device_policies.data-protection.policy_type`, `device_policies.data-protection-cloud.applied`, `device_policies.data-protection-cloud.policy_id`, `device_policies.data-protection-cloud.policy_type`, `device_policies.device_control.applied`, `device_policies.device_control.policy_id`, `device_policies.device_control.policy_type`, `device_policies.exposure-management.applied`, `device_policies.exposure-management.policy_id`, `device_policies.exposure-management.policy_type`, `device_policies.fem-browser-extension-control.applied`, `device_policies.fem-browser-extension-control.policy_id`, `device_policies.fem-browser-extension-control.policy_type`, `device_policies.fim.applied`, `device_policies.fim.policy_id`, `device_policies.fim.policy_type`, `device_policies.firewall.applied`, `device_policies.firewall.policy_id`, `device_policies.firewall.policy_type`, `device_policies.firewall.rule_set_id`, `device_policies.host-retention.applied`, `device_policies.host-retention.policy_id`, `device_policies.host-retention.policy_type`, `device_policies.identity-endpoint.applied`, `device_policies.identity-endpoint.policy_id`, `device_policies.identity-endpoint.policy_type`, `device_policies.identity-protection.applied`, `device_policies.identity-protection.policy_id`, `device_policies.identity-protection.policy_type`, `device_policies.it-automation.applied`, `device_policies.it-automation.policy_id`, `device_policies.it-automation.policy_type`, `device_policies.jumpcloud.applied`, `device_policies.jumpcloud.policy_id`, `device_policies.jumpcloud.policy_type`, `device_policies.kubernetes-admission-control.applied`, `device_policies.kubernetes-admission-control.policy_id`, `device_policies.kubernetes-admission-control.policy_type`, `device_policies.logscale-collector.applied`, `device_policies.logscale-collector.policy_id`, `device_policies.logscale-collector.policy_type`, `device_policies.mobile.applied`, `device_policies.mobile.policy_id`, `device_policies.mobile.policy_type`, `device_policies.netskope.applied`, `device_policies.netskope.policy_id`, `device_policies.netskope.policy_type`, `device_policies.network-scan-content.applied`, `device_policies.network-scan-content.policy_id`, `device_policies.network-scan-content.policy_type`, `device_policies.prevention.applied`, `device_policies.prevention.policy_id`, `device_policies.prevention.policy_type`, `device_policies.remote_response.applied`, `device_policies.remote_response.policy_id`, `device_policies.remote_response.policy_type`, `device_policies.sca.applied`, `device_policies.sca.policy_id`, `device_policies.sca.policy_type`, `device_policies.sensor_update.applied`, `device_policies.sensor_update.policy_id`, `device_policies.sensor_update.policy_type`, `device_policies.sensor_update.uninstall_protection`, `device_policies.system-tray.applied`, `device_policies.system-tray.policy_id`, `device_policies.system-tray.policy_type`, `device_policies.vulnerability-management.applied`, `device_policies.vulnerability-management.policy_id`, `device_policies.vulnerability-management.policy_type`, `device_policies.ztl.applied`, `device_policies.ztl.policy_id`, `device_policies.ztl.policy_type`, `email`, `external_ip`, `filesystem_containment_status`, `first_login_timestamp`, `first_login_user`, `first_seen`, `group_hash`, `groups`, `host_utc_offset`, `hostname`, `instance_id`, `internet_exposure`, `k8s_cluster_git_version`, `k8s_cluster_id`, `k8s_cluster_version`, `kernel_version`, `last_login_timestamp`, `last_login_uid`, `last_login_user`, `last_login_user_sid`, `last_reboot`, `last_seen`, `license_activation_state`, `linux_sensor_mode`, `local_ip`, `local_ip.raw`, `mac_address`, `machine_domain`, `major_version`, `managed_apps.airlock.version`, `managed_apps.automox.version`, `managed_apps.aws-verified-access.version`, `managed_apps.identity-protection.version`, `managed_apps.jumpcloud.version`, `managed_apps.netskope.version`, `migration_completed_time`, `minor_version`, `modified_timestamp`, `os_build`, `os_product_name`, `os_version`, `ou`, `platform_id`, `platform_name`, `pod_annotations`, `pod_host_ip4`, `pod_host_ip6`, `pod_hostname`, `pod_id`, `pod_ip4`, `pod_ip6`, `pod_labels`, `pod_name`, `pod_namespace`, `pod_service_account_name`, `pointer_size`, `policies.applied`, `policies.policy_id`, `policies.policy_type`, `policy_id`, `product_type`, `product_type_desc`, `reduced_functionality_mode`, `release_group`, `rtr_state`, `safe_mode`, `serial_number`, `service_provider`, `service_provider_account_id`, `site_name`, `status`, `system_manufacturer`, `system_product_name`, `tags`, `zone_group`. If not specified, the default sort will be device_id.asc. This should be supplied for each consecutive call. |
 
 #### Usage
 
@@ -72,6 +72,7 @@ Search for hidden hosts in your environment by platform, hostname, IP, and other
 ```python
 from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -90,6 +91,7 @@ print(response)
 ```python
 from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -108,6 +110,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -121,6 +124,8 @@ response = falcon.command("CombinedHiddenDevicesByFilter",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedDevicesByFilter
 Search for hosts in your environment by platform, hostname, IP, and other criteria. Returns full device records.
@@ -147,7 +152,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-10000] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The offset to page from, provided from the previous call as the "next" value, for the next result set. For the first call, do not supply an offset. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc). If not specified, the default sort will be device_id.asc. This should be supplied for each consecutive call. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc). Available sort options: `_all`, `agent_load_flags`, `agent_version`, `bios_manufacturer`, `bios_version`, `chassis_type`, `chassis_type_desc`, `cid`, `config_id_base`, `config_id_build`, `config_id_platform`, `connection_ip`, `connection_mac_address`, `cpu_signature`, `cpu_vendor`, `default_gateway_ip`, `deployment_type`, `detection_suppression_status`, `device_id`, `device_policies.airlock.applied`, `device_policies.airlock.policy_id`, `device_policies.airlock.policy_type`, `device_policies.application-abuse-prevention.applied`, `device_policies.application-abuse-prevention.policy_id`, `device_policies.application-abuse-prevention.policy_type`, `device_policies.automox.applied`, `device_policies.automox.policy_id`, `device_policies.automox.policy_type`, `device_policies.aws-verified-access.applied`, `device_policies.aws-verified-access.policy_id`, `device_policies.aws-verified-access.policy_type`, `device_policies.browser-extension.applied`, `device_policies.browser-extension.policy_id`, `device_policies.browser-extension.policy_type`, `device_policies.cloud-ml.applied`, `device_policies.cloud-ml.policy_id`, `device_policies.cloud-ml.policy_type`, `device_policies.consumer-subscription.applied`, `device_policies.consumer-subscription.policy_id`, `device_policies.consumer-subscription.policy_type`, `device_policies.content-update.applied`, `device_policies.content-update.policy_id`, `device_policies.content-update.policy_type`, `device_policies.data-protection.applied`, `device_policies.data-protection.policy_id`, `device_policies.data-protection.policy_type`, `device_policies.data-protection-cloud.applied`, `device_policies.data-protection-cloud.policy_id`, `device_policies.data-protection-cloud.policy_type`, `device_policies.device_control.applied`, `device_policies.device_control.policy_id`, `device_policies.device_control.policy_type`, `device_policies.exposure-management.applied`, `device_policies.exposure-management.policy_id`, `device_policies.exposure-management.policy_type`, `device_policies.fem-browser-extension-control.applied`, `device_policies.fem-browser-extension-control.policy_id`, `device_policies.fem-browser-extension-control.policy_type`, `device_policies.fim.applied`, `device_policies.fim.policy_id`, `device_policies.fim.policy_type`, `device_policies.firewall.applied`, `device_policies.firewall.policy_id`, `device_policies.firewall.policy_type`, `device_policies.firewall.rule_set_id`, `device_policies.host-retention.applied`, `device_policies.host-retention.policy_id`, `device_policies.host-retention.policy_type`, `device_policies.identity-endpoint.applied`, `device_policies.identity-endpoint.policy_id`, `device_policies.identity-endpoint.policy_type`, `device_policies.identity-protection.applied`, `device_policies.identity-protection.policy_id`, `device_policies.identity-protection.policy_type`, `device_policies.it-automation.applied`, `device_policies.it-automation.policy_id`, `device_policies.it-automation.policy_type`, `device_policies.jumpcloud.applied`, `device_policies.jumpcloud.policy_id`, `device_policies.jumpcloud.policy_type`, `device_policies.kubernetes-admission-control.applied`, `device_policies.kubernetes-admission-control.policy_id`, `device_policies.kubernetes-admission-control.policy_type`, `device_policies.logscale-collector.applied`, `device_policies.logscale-collector.policy_id`, `device_policies.logscale-collector.policy_type`, `device_policies.mobile.applied`, `device_policies.mobile.policy_id`, `device_policies.mobile.policy_type`, `device_policies.netskope.applied`, `device_policies.netskope.policy_id`, `device_policies.netskope.policy_type`, `device_policies.network-scan-content.applied`, `device_policies.network-scan-content.policy_id`, `device_policies.network-scan-content.policy_type`, `device_policies.prevention.applied`, `device_policies.prevention.policy_id`, `device_policies.prevention.policy_type`, `device_policies.remote_response.applied`, `device_policies.remote_response.policy_id`, `device_policies.remote_response.policy_type`, `device_policies.sca.applied`, `device_policies.sca.policy_id`, `device_policies.sca.policy_type`, `device_policies.sensor_update.applied`, `device_policies.sensor_update.policy_id`, `device_policies.sensor_update.policy_type`, `device_policies.sensor_update.uninstall_protection`, `device_policies.system-tray.applied`, `device_policies.system-tray.policy_id`, `device_policies.system-tray.policy_type`, `device_policies.vulnerability-management.applied`, `device_policies.vulnerability-management.policy_id`, `device_policies.vulnerability-management.policy_type`, `device_policies.ztl.applied`, `device_policies.ztl.policy_id`, `device_policies.ztl.policy_type`, `email`, `external_ip`, `filesystem_containment_status`, `first_login_timestamp`, `first_login_user`, `first_seen`, `group_hash`, `groups`, `host_utc_offset`, `hostname`, `instance_id`, `internet_exposure`, `k8s_cluster_git_version`, `k8s_cluster_id`, `k8s_cluster_version`, `kernel_version`, `last_login_timestamp`, `last_login_uid`, `last_login_user`, `last_login_user_sid`, `last_reboot`, `last_seen`, `license_activation_state`, `linux_sensor_mode`, `local_ip`, `local_ip.raw`, `mac_address`, `machine_domain`, `major_version`, `managed_apps.airlock.version`, `managed_apps.automox.version`, `managed_apps.aws-verified-access.version`, `managed_apps.identity-protection.version`, `managed_apps.jumpcloud.version`, `managed_apps.netskope.version`, `migration_completed_time`, `minor_version`, `modified_timestamp`, `os_build`, `os_product_name`, `os_version`, `ou`, `platform_id`, `platform_name`, `pod_annotations`, `pod_host_ip4`, `pod_host_ip6`, `pod_hostname`, `pod_id`, `pod_ip4`, `pod_ip6`, `pod_labels`, `pod_name`, `pod_namespace`, `pod_service_account_name`, `pointer_size`, `policies.applied`, `policies.policy_id`, `policies.policy_type`, `policy_id`, `product_type`, `product_type_desc`, `reduced_functionality_mode`, `release_group`, `rtr_state`, `safe_mode`, `serial_number`, `service_provider`, `service_provider_account_id`, `site_name`, `status`, `system_manufacturer`, `system_product_name`, `tags`, `zone_group`. If not specified, the default sort will be device_id.asc. This should be supplied for each consecutive call. |
 
 #### Usage
 
@@ -156,6 +161,7 @@ Search for hosts in your environment by platform, hostname, IP, and other criter
 ```python
 from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -174,6 +180,7 @@ print(response)
 ```python
 from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -192,6 +199,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -205,6 +213,8 @@ response = falcon.command("CombinedDevicesByFilter",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetDeviceDetails
 Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the [QueryDevicesByFilterScroll](https://www.falconpy.io/Service-Collections/Hosts.html#querydevicesbyfilterscroll) operation, the Falcon console or the Streaming API.
@@ -659,8 +669,9 @@ Performs the specified action on the provided prevention policy IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -686,6 +697,7 @@ print(response)
 ```python
 from falconpy import Hosts
 
+# Do not hardcode API credentials!
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -711,6 +723,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -796,7 +809,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
 | platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>_`Windows`_</li><li>_`Mac`_</li><li>_`Linux`_</li></ul> |
-| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
 | reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<ul><li>_`yes`_</li><li>_`no`_</li><li>_Unknown_ (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
 | release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
 | serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _`C42AFKEBM563`_ |
@@ -928,7 +941,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
 | platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>_`Windows`_</li><li>_`Mac`_</li><li>_`Linux`_</li></ul> |
-| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
 | reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<ul><li>_`yes`_</li><li>_`no`_</li><li>_Unknown_ (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
 | release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
 | serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _`C42AFKEBM563`_ |
@@ -1021,7 +1034,7 @@ Retrieve details about recent login sessions for a set of devices.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"> ![Uber Class Required](https://img.shields.io/badge/-Required-red)<BR/><img width="135"> | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. |
 
 
@@ -1040,7 +1053,7 @@ falcon = Hosts(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.query_device_login_history(ids=id_list)
+response = falcon.query_device_login_history_v1(ids=id_list)
 
 print(response)
 ```
@@ -1102,9 +1115,11 @@ Retrieve details about recent login sessions for a set of devices.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"> ![Uber Class Required](https://img.shields.io/badge/-Required-red)<BR/><img width="135"> | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. |
-
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of results to return. Integer. Default: 10, Max: 100 |
+| __from__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ |The inclusive beginning of the time window to search. |
+| __to__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The inclusive end of the time window to search. String. |
 
 #### Usage
 In order to use this method, either a __body__ payload or the __ids__ keyword must be provided.
@@ -1182,7 +1197,7 @@ Retrieve history of IP and MAC addresses of devices.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Required](https://img.shields.io/badge/-Required-red)<BR/><img width="150"> | body | _string_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | The host agent ID (AID) of the host you want to query. Get an agent ID from a detection, the Falcon console, or the Streaming API.<BR/><BR/>Provide the ID in JSON format with the key `ids` and the value in square brackets, such as:   `"ids": ["123456789"]` |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent ID (AID) of the host you want to query. If you provide IDs to the method using this keyword, you do not have to provide a __body__ payload. (Service class usage only) |
 
 #### Usage

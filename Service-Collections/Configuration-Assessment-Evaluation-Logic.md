@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getEvaluationLogicMixin0](#getevaluationlogicmixin0)__</td></tr><tr><td>PEP8</td><td>[get_evaluation_logic](#getevaluationlogicmixin0)</td></tr></table> | Get details on evaluation logic items by providing one or more finding IDs. |
+| <table><tr><td colspan='2'>__[getEvaluationLogicMixin0](#getevaluationlogicmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_evaluation_logic](#getevaluationlogicmixin0)</td></tr></table> | Get details on evaluation logic items by providing one or more finding IDs. |
 
 #### Passing credentials
 > **WARNING**
@@ -95,3 +95,4 @@ response = falcon.command("getEvaluationLogicMixin0", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

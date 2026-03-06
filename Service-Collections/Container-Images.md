@@ -10,19 +10,19 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateImageAssessmentHistory](#aggregateimageassessmenthistory)__</td></tr><tr><td>PEP8</td><td>[aggregate_assessment_history](#aggregateimageassessmenthistory)</td></tr></table> | Image assessment history |
-| <table><tr><td colspan='2'>__[AggregateImageCountByBaseOS](#aggregateimagecountbybaseos)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_base_os](#aggregateimagecountbybaseos)</td></tr></table> | Aggregate count of images grouped by Base OS distribution |
-| <table><tr><td colspan='2'>__[AggregateImageCountByState](#aggregateimagecountbystate)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_state](#aggregateimagecountbystate)</td></tr></table> | Aggregate count of images grouped by state |
-| <table><tr><td colspan='2'>__[AggregateImageCount](#aggregateimagecount)__</td></tr><tr><td>PEP8</td><td>[aggregate_count](#aggregateimagecount)</td></tr></table> | Aggregate count of images |
-| <table><tr><td colspan='2'>__[CombinedBaseImages](#combinedbaseimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_base_images](#combinedbaseimages)</td></tr></table> | Retrieve base images identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details |
-| <table><tr><td colspan='2'>__[CombinedImageByVulnerabilityCount](#combinedimagebyvulnerabilitycount)__</td></tr><tr><td>PEP8</td><td>[get_combined_images_by_vulnerability_count](#combinedimagebyvulnerabilitycount)</td></tr></table> | Retrieve top x images with the most vulnerabilities |
-| <table><tr><td colspan='2'>__[CombinedImageDetail](#combinedimagedetail)__</td></tr><tr><td>PEP8</td><td>[get_combined_detail](#combinedimagedetail)</td></tr></table> | Retrieve image entities identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
-| <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
-| <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
-| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | Creates base images using the provided details |
-| <table><tr><td colspan='2'>__[DeleteBaseImages](#deletebaseimages)__</td></tr><tr><td>PEP8</td><td>[delete_base_images](#deletebaseimages)</td></tr></table> | Delete base images by base image UUID |
+| <table><tr><td colspan='2'>__[AggregateImageAssessmentHistory](#aggregateimageassessmenthistory)__</td></tr><tr><td>PEP 8</td><td>[aggregate_assessment_history](#aggregateimageassessmenthistory)</td></tr></table> | Image assessment history |
+| <table><tr><td colspan='2'>__[AggregateImageCountByBaseOS](#aggregateimagecountbybaseos)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count_by_base_os](#aggregateimagecountbybaseos)</td></tr></table> | Aggregate count of images grouped by Base OS distribution |
+| <table><tr><td colspan='2'>__[AggregateImageCountByState](#aggregateimagecountbystate)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count_by_state](#aggregateimagecountbystate)</td></tr></table> | Aggregate count of images grouped by state |
+| <table><tr><td colspan='2'>__[AggregateImageCount](#aggregateimagecount)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count](#aggregateimagecount)</td></tr></table> | Aggregate count of images |
+| <table><tr><td colspan='2'>__[CombinedBaseImages](#combinedbaseimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_base_images](#combinedbaseimages)</td></tr></table> | Retrieve base images identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details |
+| <table><tr><td colspan='2'>__[CombinedImageByVulnerabilityCount](#combinedimagebyvulnerabilitycount)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images_by_vulnerability_count](#combinedimagebyvulnerabilitycount)</td></tr></table> | Retrieve top x images with the most vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageDetail](#combinedimagedetail)__</td></tr><tr><td>PEP 8</td><td>[get_combined_detail](#combinedimagedetail)</td></tr></table> | Retrieve image entities identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP 8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
+| <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP 8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP 8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
+| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP 8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | Creates base images using the provided details |
+| <table><tr><td colspan='2'>__[DeleteBaseImages](#deletebaseimages)__</td></tr><tr><td>PEP 8</td><td>[delete_base_images](#deletebaseimages)</td></tr></table> | Delete base images by base image UUID |
 
 #### Passing credentials
 > **WARNING**
@@ -101,6 +101,8 @@ response = falcon.command("AggregateImageAssessmentHistory", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateImageCountByBaseOS
 Aggregate count of images grouped by Base OS distribution
 
@@ -121,7 +123,7 @@ Aggregate count of images grouped by Base OS distribution
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -171,6 +173,8 @@ response = falcon.command("AggregateImageCountByBaseOS", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateImageCountByState
 Aggregate count of images grouped by state
 
@@ -191,7 +195,7 @@ Aggregate count of images grouped by state
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -241,6 +245,8 @@ response = falcon.command("AggregateImageCountByState", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateImageCount
 Aggregate count of images
 
@@ -261,7 +267,7 @@ Aggregate count of images
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`, `crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, and `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`, `crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `index_digest`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, and `vulnerability_severity` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -311,6 +317,8 @@ response = falcon.command("AggregateImageCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedBaseImages
 Retrieve base images identified by the provided filter criteria
 
@@ -345,7 +353,7 @@ falcon = ContainerImages(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.get_combined_detail(filter="string")
+response = falcon.get_combined_base_images(filter="string")
 print(response)
 ```
 
@@ -359,7 +367,7 @@ falcon = ContainerImages(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.CombinedImageDetail(filter="string")
+response = falcon.CombinedBaseImages(filter="string")
 print(response)
 ```
 
@@ -373,9 +381,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("CombinedImageDetail", filter="string")
+response = falcon.command("CombinedBaseImages", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCombinedImages
 Get image assessment results by providing an FQL filter and paging details
@@ -397,7 +407,7 @@ Get image assessment results by providing an FQL filter and paging details
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `container_id`, `container_running_status`, `cve_id`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `tag`, and `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `container_id`, `container_running_status`, `cve_id`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `tag`, and `vulnerability_severity` |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve [1-100] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
@@ -460,6 +470,8 @@ response = falcon.command("GetCombinedImages",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageByVulnerabilityCount
 Retrieve top x images with the most vulnerabilities
 
@@ -480,7 +492,7 @@ Retrieve top x images with the most vulnerabilities
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | This is not used in the backend but is added here for compatibility purposes as some clients expects this i.e UI widgets. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
@@ -539,6 +551,8 @@ response = falcon.command("CombinedImageByVulnerabilityCount",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageDetail
 Retrieve image entities identified by the provided filter criteria
 
@@ -559,7 +573,7 @@ Retrieve image entities identified by the provided filter criteria
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __with_config__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | (true/false) include image config, default is false |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
@@ -626,6 +640,8 @@ response = falcon.command("CombinedImageDetail",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadCombinedImagesExport
 Retrieve images with an option to expand aggregated vulnerabilities/detections
 
@@ -646,7 +662,7 @@ Retrieve images with an option to expand aggregated vulnerabilities/detections
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`,`crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`,`crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `index_digest`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, `vulnerability_severity` |
 | __expand_vulnerabilities__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand vulnerabilities |
 | __expand_detections__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand detections |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
@@ -716,6 +732,8 @@ response = falcon.command("ReadCombinedImagesExport",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedImageIssuesSummary
 Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities
@@ -808,6 +826,8 @@ response = falcon.command("CombinedImageIssuesSummary",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageVulnerabilitySummary
 aggregates information about vulnerabilities for an image
 
@@ -898,6 +918,8 @@ response = falcon.command("CombinedImageVulnerabilitySummary",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateBaseImagesEntities
 Creates base images using the provided details
@@ -992,6 +1014,8 @@ response = falcon.command("CreateBaseImagesEntities", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteBaseImages
 Delete base images by base image UUID
 
@@ -1064,3 +1088,5 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("DeleteBaseImages", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadUnidentifiedContainersByDateRangeCount](#readunidentifiedcontainersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_count_by_date_range](#readunidentifiedcontainersbydaterangecount)</td></tr></table> | Returns the count of Unidentified Containers over the last 7 days |
-| <table><tr><td colspan='2'>__[ReadUnidentifiedContainersCount](#readunidentifiedcontainerscount)__</td></tr><tr><td>PEP8</td><td>[read_count](#readunidentifiedcontainerscount)</td></tr></table> | Returns the total count of Unidentified Containers over a time period |
-| <table><tr><td colspan='2'>__[SearchAndReadUnidentifiedContainers](#searchandreadunidentifiedcontainers)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadunidentifiedcontainers)</td></tr></table> | Search Unidentified Containers by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadUnidentifiedContainersByDateRangeCount](#readunidentifiedcontainersbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_count_by_date_range](#readunidentifiedcontainersbydaterangecount)</td></tr></table> | Returns the count of Unidentified Containers over the last 7 days |
+| <table><tr><td colspan='2'>__[ReadUnidentifiedContainersCount](#readunidentifiedcontainerscount)__</td></tr><tr><td>PEP 8</td><td>[read_count](#readunidentifiedcontainerscount)</td></tr></table> | Returns the total count of Unidentified Containers over a time period |
+| <table><tr><td colspan='2'>__[SearchAndReadUnidentifiedContainers](#searchandreadunidentifiedcontainers)__</td></tr><tr><td>PEP 8</td><td>[search_and_read](#searchandreadunidentifiedcontainers)</td></tr></table> | Search Unidentified Containers by the provided search criteria |
 
 #### Passing credentials
 > **WARNING**
@@ -41,7 +41,8 @@ Returns the count of Unidentified Containers over the last 7 days
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -90,6 +91,8 @@ response = falcon.command("ReadUnidentifiedContainersByDateRangeCount", filter="
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadUnidentifiedContainersCount
 Returns the total count of Unidentified Containers over a time period
 
@@ -110,7 +113,8 @@ Returns the total count of Unidentified Containers over a time period
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -159,6 +163,8 @@ response = falcon.command("ReadUnidentifiedContainersCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### SearchAndReadUnidentifiedContainers
 Search Unidentified Containers by the provided search criteria
 
@@ -179,10 +185,11 @@ Search Unidentified Containers by the provided search criteria
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Search Unidentified Containers using a query in Falcon Query Language (FQL). Supported filters:  assessed_images_count,cid,cloud_account_id,cloud_name,cloud_region,cluster_id,cluster_name,containers_impacted_count,detections_count,image_assessment_detections_count,last_seen,namespace,node_name,severity,unassessed_images_count,visible_to_k8s |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to sort the records on. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -241,3 +248,4 @@ response = falcon.command("SearchAndReadUnidentifiedContainers",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

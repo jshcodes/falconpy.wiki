@@ -96,6 +96,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetAggregateFiles
 Get quarantine file aggregates as specified via json in request body.
 
@@ -272,7 +274,7 @@ BODY = {
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }
@@ -281,6 +283,8 @@ response = falcon.command("GetAggregateFiles", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetQuarantineFiles
 Get quarantine file metadata for specified ids.
@@ -362,6 +366,8 @@ response = falcon.command("GetQuarantineFiles", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateQuarantinedDetectsByIds
 Apply action by quarantine file ids
@@ -454,6 +460,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryQuarantineFiles
 Get quarantine file ids that match the provided filter criteria.
 
@@ -544,6 +552,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateQfByQuery
 Apply quarantine file actions by query.
 
@@ -633,3 +643,4 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)

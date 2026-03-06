@@ -13,19 +13,19 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combined_applications](#combined_applications)__</td></tr><tr><td>PEP8</td><td>[query_combined_applications](#combined_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on applications which match the filter criteria. |
-| <table><tr><td colspan='2'>__[combined_hosts](#combined_hosts)__</td></tr><tr><td>PEP8</td><td>[query_combined_hosts](#combined_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria. |
-| <table><tr><td colspan='2'>__[get_accounts](#get_accounts)__</td></tr><tr><td>PEP8</td><td>[get_accounts](#get_accounts)</td></tr></table> | Get details on accounts by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_applications](#get_applications)__</td></tr><tr><td>PEP8</td><td>[get_applications](#get_applications)</td></tr></table> | Get details on applications by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_hosts](#get_hosts)__</td></tr><tr><td>PEP8</td><td>[get_hosts](#get_hosts)</td></tr></table> | Get details on assets by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_iot_hosts](#get_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[get_iot_hosts](#get_iot_hosts)</td></tr></table> | Get details on IoT assets by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_logins](#get_logins)__</td></tr><tr><td>PEP8</td><td>[get_logins](#get_logins)</td></tr></table> | Get details on logins by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[query_accounts](#query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#query_accounts)</td></tr></table> | Search for accounts in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_iot_hostsV2](#query_iot_hostsv2)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts_v2](#query_iot_hostsv2)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combined_applications](#combined_applications)__</td></tr><tr><td>PEP 8</td><td>[query_combined_applications](#combined_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on applications which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combined_hosts](#combined_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_combined_hosts](#combined_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria. |
+| <table><tr><td colspan='2'>__[get_accounts](#get_accounts)__</td></tr><tr><td>PEP 8</td><td>[get_accounts](#get_accounts)</td></tr></table> | Get details on accounts by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_applications](#get_applications)__</td></tr><tr><td>PEP 8</td><td>[get_applications](#get_applications)</td></tr></table> | Get details on applications by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_hosts](#get_hosts)__</td></tr><tr><td>PEP 8</td><td>[get_hosts](#get_hosts)</td></tr></table> | Get details on assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_iot_hosts](#get_iot_hosts)__</td></tr><tr><td>PEP 8</td><td>[get_iot_hosts](#get_iot_hosts)</td></tr></table> | Get details on IoT assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_logins](#get_logins)__</td></tr><tr><td>PEP 8</td><td>[get_logins](#get_logins)</td></tr></table> | Get details on logins by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[query_accounts](#query_accounts)__</td></tr><tr><td>PEP 8</td><td>[query_accounts](#query_accounts)</td></tr></table> | Search for accounts in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP 8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hostsV2](#query_iot_hostsv2)__</td></tr><tr><td>PEP 8</td><td>[query_iot_hosts_v2](#query_iot_hostsv2)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP 8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -55,7 +55,7 @@ Search for applications in your environment by providing a [FQL](Falcon-Query-La
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __facet__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Select various details blocks to be returned for each application entity. Supported values: <ul><li>`browser_extension`</li><li>`host_info`</li><li>`install_usage`</li></ul> |
+| __facet__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Select various details blocks to be returned for each application entity. Supported values: <ul><li>`browser_extension`</li><li>`host_info`</li><li>`install_usage`</li><li>`package`</li><li>`ide_extension`</li></ul> |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Filter applications using a [FQL query](Falcon-Query-Language). A list of available filters can be found [here](#available-filters). |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The number of account IDs to return in this response (Max: __1000__, Default: __100__).<BR/><BR/> Use with the `after` parameter to manage pagination of results. |
 | __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | A pagination token used with the limit parameter to manage pagination of results. On your first request, don't provide an after token. On subsequent requests, provide the after token from the previous response to continue from that place in the results. |
@@ -169,6 +169,8 @@ response = falcon.command("combined_applications",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### combined_hosts
 Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria.
 
@@ -189,6 +191,7 @@ Search for assets in your environment by providing an FQL (Falcon Query Language
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __facet__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Select various details blocks to be returned for each host entity. <BR/><BR/> Supported values: system_insights, third_party, risk_factors. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Filter assets using a [FQL query](Falcon-Query-Language). <BR/><BR/>A complete list of available filters can be found [here](#available-fql-filters-1). |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The number of asset IDs to return in this response (Max: __1000__, Default: __100__).<BR/><BR/> Use with the `after` parameter to manage pagination of results. |
 | __after__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | A pagination token used with the limit parameter to manage pagination of results. On your first request, don't provide an after token. On subsequent requests, provide the after token from the previous response to continue from that place in the results. |
@@ -224,11 +227,12 @@ Available filter fields that support exact match:
 | assigned_to | department | fqdn | used_for |
 | object_guid | object_sid | ad_user_account_control | account_enabled |
 | creation_timestamp | email | os_service_pack | location |
-| state | cpu_manufacturer | discovering_by | &nbsp; |
+| state | cpu_manufacturer | discovering_by | scan_details.scan_id |
+| scan_details.schedule_id | &nbsp; | &nbsp; | &nbsp; |
 
 Available filter fields that supports wildcard (*): id, aid, entity_type, country, city, platform_name, os_version, kernel_version, product_type_desc, tags, groups, agent_version, system_product_name, system_manufacturer, system_serial_number, bios_manufacturer, bios_version, ou, machine_domain, site_name, external_ip, hostname, network_interfaces.local_ip, network_interfaces.mac_address, network_interfaces.interface_alias, network_interfaces.interface_description, network_interfaces.network_prefix, last_discoverer_aid, discoverer_aids, discoverer_tags, discoverer_platform_names, discoverer_product_type_descs, confidence, internet_exposure, os_is_eol, data_providers, mac_addresses, local_ip_addresses, reduced_functionality_mode, disk_sizes.disk_name, cpu_processor_name, encryption_status, encrypted_drives, unencrypted_drives, os_security.secure_boot_requested_status, os_security.device_guard_status, os_security.device_guard_status, os_security.device_guard_status, os_security.system_guard_status, os_security.credential_guard_status, os_security.iommu_protection_status, os_security.secure_boot_enabled_status, os_security.uefi_memory_protection_status, os_security.virtualization_based_security_status, os_security.kernel_dma_protection_status, bios_hashes_data.sha256_hash, bios_hashes_data.measurement_type, bios_id, mount_storage_info.mount_path, form_factor, servicenow_id, owned_by, managed_by, assigned_to, department, fqdn, used_for, object_guid, object_sid, account_enabled, email, os_service_pack, location, state, cpu_manufacturer, discovering_by
 
-Available filter fields that supports range comparisons (>, <, >=, <=): first_seen_timestamp, last_seen_timestamp, local_ips_count, discoverer_count, confidence, number_of_disk_drives, processor_package_count, physical_core_count, data_providers_count, logical_core_count, total_disk_space, disk_sizes.disk_space, total_memory, encrypted_drives_count, unencrypted_drives_count, total_bios_files, average_processor_usage, average_memory_usage, average_memory_usage_pct, max_processor_usage, max_memory_usage, max_memory_usage_pct, used_disk_space, used_disk_space_pct, available_disk_space, available_disk_space_pct, mount_storage_info.used_space, mount_storage_info.available_space, ad_user_account_control, creation_timestamp
+Available filter fields that supports range comparisons (>, <, >=, <=): first_seen_timestamp, last_seen_timestamp, local_ips_count, discoverer_count, confidence, number_of_disk_drives, processor_package_count, physical_core_count, data_providers_count, logical_core_count, total_disk_space, disk_sizes.disk_space, total_memory, encrypted_drives_count, unencrypted_drives_count, total_bios_files, average_processor_usage, average_memory_usage, average_memory_usage_pct, max_processor_usage, max_memory_usage, max_memory_usage_pct, used_disk_space, used_disk_space_pct, available_disk_space, available_disk_space_pct, mount_storage_info.used_space, mount_storage_info.available_space, ad_user_account_control, creation_timestamp, scan_details.scan_date, vulnerability_assessment_date
 
 All filter fields and operations supports negation (!).
 
@@ -247,7 +251,8 @@ falcon = Discover(client_id=CLIENT_ID,
 response = falcon.query_combined_hosts(after="string",
                                        limit=integer,
                                        sort="string",
-                                       filter="string"
+                                       filter="string",
+                                       facet="string"
                                        )
 print(response)
 ```
@@ -265,7 +270,8 @@ falcon = Discover(client_id=CLIENT_ID,
 response = falcon.combined_hosts(after="string",
                                  limit=integer,
                                  sort="string",
-                                 filter="string"
+                                 filter="string",
+                                 facet="string"
                                  )
 print(response)
 ```
@@ -284,10 +290,13 @@ response = falcon.command("combined_hosts",
                           after="string",
                           limit=integer,
                           sort="string",
-                          filter="string"
+                          filter="string",
+                          facet="string"
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_accounts
 Get details on assets by providing one or more IDs.
@@ -348,6 +357,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_applications
 Get details on applications by providing one or more IDs.
 
@@ -406,6 +417,8 @@ response = falcon.command("get_applications", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_hosts
 Get details on assets by providing one or more IDs.
@@ -466,6 +479,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_iot_hosts
 Get details on assets by providing one or more IDs.
 
@@ -525,6 +540,8 @@ response = falcon.command("get_iot_hosts", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_logins
 Get details on assets by providing one or more IDs.
 
@@ -583,6 +600,8 @@ response = falcon.command("get_logins", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_accounts
 Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
@@ -672,6 +691,8 @@ response = falcon.command("query_accounts",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_applications
 Search for applications in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria.
@@ -785,6 +806,8 @@ response = falcon.command("query_applications",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_hosts
 Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
 
@@ -837,7 +860,8 @@ The following table lists acceptable values for the filter keyword described abo
 | first_seen_timestamp | system_product_name |
 | groups | system_serial_number |
 | hostname | tags |
-| id | &nbsp; |
+| id | scan_details.scan_id |
+| scan_details.schedule_id | &nbsp; |
 
 #### Usage
 
@@ -879,6 +903,8 @@ response = falcon.command("query_hosts",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_iot_hosts
 Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
@@ -983,6 +1009,8 @@ response = falcon.command("query_iot_hosts",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_logins
 Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
 
@@ -1074,6 +1102,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_iot_hostsV2
 Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
@@ -1175,3 +1204,5 @@ response = falcon.command("query_iot_hosts_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

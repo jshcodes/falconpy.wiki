@@ -11,7 +11,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[RTRAuditSessions](#rtrauditsessions)__</td></tr><tr><td>PEP8</td><td>[audit_sessions](#rtrauditsessions)</td></tr></table> | Get all the RTR sessions created for a customer in a specified duration |
+| <table><tr><td colspan='2'>__[RTRAuditSessions](#rtrauditsessions)__</td></tr><tr><td>PEP 8</td><td>[audit_sessions](#rtrauditsessions)</td></tr></table> | Get all the RTR sessions created for a customer in a specified duration |
 
 #### Passing credentials
 > **WARNING**
@@ -104,6 +104,8 @@ response = falcon.command("RTRAuditSessions",
                           offset="string",
                           with_command_info=boolean
                           )
+
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

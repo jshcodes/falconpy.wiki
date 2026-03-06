@@ -6,9 +6,9 @@
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
-[![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel)
+[![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples#intel)
 
-> This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/samples/samples#intel) posted to the repository.
+> This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples#intel) posted to the repository.
 
 ## Table of Contents
 | Operation ID | Description |
@@ -17,7 +17,7 @@
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorEntities](#queryintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_entities](#queryintelindicatorentities)</td></tr></table> | Get info about indicators that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryMalwareEntities](#querymalwareentities)__</td></tr><tr><td>PEP 8</td><td>[query_malware_entities](#querymalwareentities)</td></tr></table> | Get malware entities that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelReportEntities](#queryintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[query_report_entities](#queryintelreportentities)</td></tr></table> | Get info about reports that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[GetMalwareMitreReport](#getmalwaremitrereport)__</td></tr><tr><td>PEP8</td><td>[get_malware_report](#getmalwaremitrereport)</td></tr></table> | Export Mitre ATT&CK information for a given malware family. |
+| <table><tr><td colspan='2'>__[GetMalwareMitreReport](#getmalwaremitrereport)__</td></tr><tr><td>PEP 8</td><td>[get_malware_report](#getmalwaremitrereport)</td></tr></table> | Export Mitre ATT&CK information for a given malware family. |
 | <table><tr><td colspan='2'>__[GetIntelActorEntities](#getintelactorentities)__</td></tr><tr><td>PEP 8</td><td>[get_actor_entities](#getintelactorentities)</td></tr></table> | Retrieve specific actors using their actor IDs. |
 | <table><tr><td colspan='2'>__[GetIntelIndicatorEntities](#getintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[get_indicator_entities](#getintelindicatorentities)</td></tr></table> | Retrieve specific indicators using their indicator IDs. |
 | <table><tr><td colspan='2'>__[GetMalwareEntities](#getmalwareentities)__</td></tr><tr><td>PEP 8</td><td>[get_malware_entities](#getmalwareentities)</td></tr></table> | Get malware entities for specified IDs. |
@@ -28,7 +28,7 @@
 | <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
 | <table><tr><td colspan='2'>__[GetLatestIntelRuleFile](#getlatestintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_latest_rule_file](#getlatestintelrulefile)</td></tr></table> | Download the latest rule set. |
 | <table><tr><td colspan='2'>__[GetIntelRuleEntities](#getintelruleentities)__</td></tr><tr><td>PEP 8</td><td>[get_rule_entities](#getintelruleentities)</td></tr></table> | Retrieve details for rule sets for the specified ids. |
-| <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
+| <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
 | <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP 8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryMalware](#querymalware)__</td></tr><tr><td>PEP 8</td><td>[query_malware](#querymalware)</td></tr></table> | Get malware family names that match provided FQL filters. |
@@ -36,7 +36,7 @@
 | <table><tr><td colspan='2'>__[QueryMitreAttacks](#querymitreattacks)__</td></tr><tr><td>PEP 8</td><td>[query_mitre_attacks](#querymitreattacks)</td></tr></table> | Gets MITRE tactics and techniques for the given actor. |
 | <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
-| <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
+| <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
 
 #### Passing credentials
 > **WARNING**
@@ -253,7 +253,7 @@ Get info about indicators that match provided FQL filters.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>reports.slug</td></tr><tr><td>kill_chains</td><td>targets</td></tr><tr><td>labels</td><td>threat_types</td></tr><tr><td>labels.created_on</td><td>type</td></tr><tr><td>labels.last_valid_on</td><td>vulnerabilities</td></tr></table> |
 | __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
 | __include_relations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if related indicators should be returned. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
@@ -351,7 +351,7 @@ Get info about reports that match provided FQL filters.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __fields__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The fields to return, or a predefined set of fields in the form of the collection name surrounded by two underscores like:  \_\_\<collection>\_\_. <BR/><BR/> Ex: slug \_\_full__. <BR/><BR/>  Defaults to \_\_basic__. |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr><tr><td>actors.animal_classifier</td><td>malware</td></tr><tr><td>malware.community_identifiers</td><td>malware.family_name</td></tr><td>malware.slug</td><td>&nbsp;</td></tr></table> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr><tr><td>actors.animal_classifier</td><td>malware</td></tr><tr><td>malware.community_identifiers</td><td>malware.family_name</td></tr><tr><td>malware.slug</td><td>summary</td></tr></table> |
 | __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
@@ -459,6 +459,7 @@ Export Mitre ATT&CK information for a given malware family.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -473,6 +474,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -487,6 +489,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -692,6 +695,7 @@ Get malware entities for specified IDs.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -709,6 +713,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -726,6 +731,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -834,8 +840,8 @@ Retrieves report and observable IDs associated with the given actor and attacks.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The actor / attack IDs to retrieve. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The actor / attack IDs to retrieve. |
 
 #### Usage
 
@@ -1298,16 +1304,17 @@ Get vulnerabilities by ID(s).
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Vulnerability IDs to retrieve. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Vulnerability IDs to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1324,6 +1331,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1340,6 +1348,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1465,7 +1474,7 @@ Get indicators IDs that match provided FQL filters.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>targets</td></tr><tr><td>kill_chains</td><td>threat_types</td></tr><tr><td>labels</td><td>type</td></tr><tr><td>labels.created_on</td><td>vulnerabilities</td></tr><tr><td>labels.last_valid_on</td><td>&nbsp;</td></tr></table> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include:<BR/><table><tr><td>_marker</td><td>labels.name</td></tr><tr><td>actors</td><td>last_updated</td></tr><tr><td>deleted</td><td>malicious_confidence</td></tr><tr><td>domain_types</td><td>malware_families</td></tr><tr><td>id</td><td>published_date</td></tr><tr><td>indicator</td><td>reports</td></tr><tr><td>ip_address_types</td><td>reports.slug</td></tr><tr><td>kill_chains</td><td>targets</td></tr><tr><td>labels</td><td>threat_types</td></tr><tr><td>labels.created_on</td><td>type</td></tr><tr><td>labels.last_valid_on</td><td>vulnerabilities</td></tr></table> |
 | __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
 | __include_relations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if related indicators should be returned. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
@@ -1577,6 +1586,7 @@ Get malware family names that match provided FQL filters.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1595,6 +1605,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1613,6 +1624,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1659,6 +1671,7 @@ Gets MITRE tactics and techniques for the given malware.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1676,6 +1689,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1693,6 +1707,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1799,7 +1814,7 @@ Get report IDs that match provided FQL filters.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr><tr><td>actors.animal_classifier</td><td>malware</td></tr><tr><td>malware.community_identifiers</td><td>malware.family_name</td></tr><td>malware.slug</td><td>&nbsp;</td></tr></table> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. <BR/><BR/>Filter parameters include: <table><tr><td>actors</td><td>sub_type.name</td></tr><tr><td>actors.id</td><td>sub_type.slug</td></tr><tr><td>actors.name</td><td>tags</td></tr><tr><td>actors.slug</td><td>tags.id</td></tr><tr><td>actors.url</td><td>tags.slug</td></tr><tr><td>created_date</td><td>tags.value</td></tr><tr><td>description</td><td>target_countries</td></tr><tr><td>id</td><td>target_countries.id</td></tr><tr><td>last_modified_date</td><td>target_countries.slug</td></tr><tr><td>motivations</td><td>target_countries.value</td></tr><tr><td>motivations.id</td><td>target_industries</td></tr><tr><td>motivations.slug</td><td>target_industries.id</td></tr><tr><td>motivations.value</td><td>target_industries.slug</td></tr><tr><td>name</td><td>target_industries.value</td></tr><tr><td>name.raw</td><td>type</td></tr><tr><td>short_description</td><td>type.id</td></tr><tr><td>slug</td><td>type.name</td></tr><tr><td>sub_type</td><td>type.slug</td></tr><tr><td>sub_type.id</td><td>url</td></tr><tr><td>actors.animal_classifier</td><td>malware</td></tr><tr><td>malware.community_identifiers</td><td>malware.family_name</td></tr><tr><td>malware.slug</td><td>summary</td></tr></table> |
 | __include_deleted__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Flag indicating if both published and deleted indicators should be returned. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 5000) |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
@@ -2016,8 +2031,9 @@ Query for vulnerabilities IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2037,6 +2053,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2056,6 +2073,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

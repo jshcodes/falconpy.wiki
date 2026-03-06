@@ -4,16 +4,16 @@
 # Using the Tailored Intelligence service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page%20Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetEventsBody](#geteventsbody)__</td></tr><tr><td>PEP8</td><td>[get_event_body](#geteventsbody)</td></tr></table> | Get event body for the provided event ID |
-| <table><tr><td colspan='2'>__[GetEventsEntities](#geteventsentities)__</td></tr><tr><td>PEP8</td><td>[get_event_entities](#geteventsentities)</td></tr></table> | Get events entities for specified ids. |
-| <table><tr><td colspan='2'>__[QueryEvents](#queryevents)__</td></tr><tr><td>PEP8</td><td>[query_events](#queryevents)</td></tr></table> | Get events ids that match the provided filter criteria. |
-| <table><tr><td colspan='2'>__[GetRulesEntities](#getrulesentities)__</td></tr><tr><td>PEP8</td><td>[get_rule_entities](#getrulesentities)</td></tr></table> | Get rules entities for specified ids. |
-| <table><tr><td colspan='2'>__[QueryRules](#queryrules)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queryrules)</td></tr></table> | Get rules ids that match the provided filter criteria. |
+| <table><tr><td colspan='2'>__[GetEventsBody](#geteventsbody)__</td></tr><tr><td>PEP 8</td><td>[get_event_body](#geteventsbody)</td></tr></table> | Get event body for the provided event ID |
+| <table><tr><td colspan='2'>__[GetEventsEntities](#geteventsentities)__</td></tr><tr><td>PEP 8</td><td>[get_event_entities](#geteventsentities)</td></tr></table> | Get events entities for specified ids. |
+| <table><tr><td colspan='2'>__[QueryEvents](#queryevents)__</td></tr><tr><td>PEP 8</td><td>[query_events](#queryevents)</td></tr></table> | Get events ids that match the provided filter criteria. |
+| <table><tr><td colspan='2'>__[GetRulesEntities](#getrulesentities)__</td></tr><tr><td>PEP 8</td><td>[get_rule_entities](#getrulesentities)</td></tr></table> | Get rules entities for specified ids. |
+| <table><tr><td colspan='2'>__[QueryRules](#queryrules)__</td></tr><tr><td>PEP 8</td><td>[query_rules](#queryrules)</td></tr></table> | Get rules ids that match the provided filter criteria. |
 
 
 #### Passing credentials
@@ -421,9 +421,8 @@ response = falcon.command("QueryRules",
                           filter="string",
                           q="string"
                           )
+
 print(response)
-
 ```
-
 
 > Back to [Table of Contents](#table-of-contents)

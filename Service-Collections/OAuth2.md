@@ -97,6 +97,8 @@ response = falcon.command("oauth2RevokeToken", data=PAYLOAD)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### oauth2AccessToken
 Generate an OAuth2 access token
 
@@ -177,3 +179,4 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)

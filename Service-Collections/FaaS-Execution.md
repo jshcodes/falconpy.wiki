@@ -5,12 +5,12 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.9-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadRequestBody](#readrequestbody)__</td></tr><tr><td>PEP8</td><td>[read_request_body](#readrequestbody)</td></tr></table> | Retrieve a large request body, such as a file, that has spilled into object storage. |
+| <table><tr><td colspan='2'>__[ReadRequestBody](#readrequestbody)__</td></tr><tr><td>PEP 8</td><td>[read_request_body](#readrequestbody)</td></tr></table> | Retrieve a large request body, such as a file, that has spilled into object storage. |
 
 #### Passing credentials
 > **WARNING**
@@ -54,15 +54,16 @@ Retrieve a large request body, such as a file, that has spilled into object stor
 ```python
 from falconpy import FaaSExecution
 
+# Do not hardcode API credentials!
 falcon = FaaSExecution(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.ReadRequestBody(id="string",
-                                  fn="string",
-                                  filename="string",
-                                  sha256="string"
-                                  )
+response = falcon.read_request_body(id="string",
+                                    fn="string",
+                                    filename="string",
+                                    sha256="string"
+                                    )
 print(response)
 ```
 
@@ -71,6 +72,7 @@ print(response)
 ```python
 from falconpy import FaaSExecution
 
+# Do not hardcode API credentials!
 falcon = FaaSExecution(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -88,6 +90,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -101,3 +104,4 @@ response = falcon.command("ReadRequestBody",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

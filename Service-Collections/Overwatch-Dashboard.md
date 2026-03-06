@@ -5,7 +5,11 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.6-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
+
+![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+
+> This service collection is now deprecated.
 
 ## Table of Contents
 | Operation ID | Description |
@@ -98,6 +102,8 @@ response = falcon.command("AggregatesDetectionsGlobalCounts", filter="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregatesEventsCollections
 Get OverWatch detection event collection info by providing an aggregate query
@@ -276,7 +282,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -285,6 +291,8 @@ response = falcon.command("AggregatesEventsCollections", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregatesEvents
 Get aggregate OverWatch detection event info by providing an aggregate query
@@ -463,7 +471,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -472,6 +480,8 @@ response = falcon.command("AggregatesEvents", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregatesIncidentsGlobalCounts
 Get the total number of incidents pushed across all customers
@@ -544,6 +554,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregatesOWEventsGlobalCounts
 Get the total number of OverWatch events across all customers
 
@@ -615,3 +627,4 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)

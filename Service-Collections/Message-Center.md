@@ -10,17 +10,17 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateCases](#aggregatecases)__</td></tr><tr><td>PEP8</td><td>[aggregate_cases](#aggregatecases)</td></tr></table> | Retrieve aggregate case values based on the matched filter |
-| <table><tr><td colspan='2'>__[GetCaseActivityByIds](#getcaseactivitybyids)__</td></tr><tr><td>PEP8</td><td>[get_case_activity](#getcaseactivitybyids)</td></tr></table> | Retrieve activities for given id's |
-| <table><tr><td colspan='2'>__[CaseAddActivity](#caseaddactivity)__</td></tr><tr><td>PEP8</td><td>[add_case_activity](#caseaddactivity)</td></tr></table> | Add an activity to case. Only activities of type comment are allowed via API |
-| <table><tr><td colspan='2'>__[CaseDownloadAttachment](#casedownloadattachment)__</td></tr><tr><td>PEP8</td><td>[download_case_attachment](#casedownloadattachment)</td></tr></table> | retrieves an attachment for the case, given the attachment id |
-| <table><tr><td colspan='2'>__[CaseAddAttachment](#caseaddattachment)__</td></tr><tr><td>PEP8</td><td>[add_case_attachment](#caseaddattachment)</td></tr></table> | Upload an attachment for the case. |
-| <table><tr><td colspan='2'>__[CreateCase](#createcase)__</td></tr><tr><td>PEP8</td><td>[create_case](#createcase)</td></tr></table> | create a new case |
-| <table><tr><td colspan='2'>__[CreateCaseV2](#createcasev2)__</td></tr><tr><td>PEP8</td><td>[create_case_v2](#createcasev2)</td></tr></table> | create a new case |
-| <table><tr><td colspan='2'>__[UpdateCase](#updatecase)__</td></tr><tr><td>PEP8</td><td>[update_case](#updatecase)</td></tr></table> | update an existing case |
-| <table><tr><td colspan='2'>__[GetCaseEntitiesByIDs](#getcaseentitiesbyids)__</td></tr><tr><td>PEP8</td><td>[get_cases](#getcaseentitiesbyids)</td></tr></table> | Retrieve message center cases |
-| <table><tr><td colspan='2'>__[QueryActivityByCaseID](#queryactivitybycaseid)__</td></tr><tr><td>PEP8</td><td>[query_activities](#queryactivitybycaseid)</td></tr></table> | Retrieve activities id's for a case |
-| <table><tr><td colspan='2'>__[QueryCasesIdsByFilter](#querycasesidsbyfilter)__</td></tr><tr><td>PEP8</td><td>[query_cases](#querycasesidsbyfilter)</td></tr></table> | Retrieve case id's that match the provided filter criteria |
+| <table><tr><td colspan='2'>__[AggregateCases](#aggregatecases)__</td></tr><tr><td>PEP 8</td><td>[aggregate_cases](#aggregatecases)</td></tr></table> | Retrieve aggregate case values based on the matched filter |
+| <table><tr><td colspan='2'>__[GetCaseActivityByIds](#getcaseactivitybyids)__</td></tr><tr><td>PEP 8</td><td>[get_case_activity](#getcaseactivitybyids)</td></tr></table> | Retrieve activities for given id's |
+| <table><tr><td colspan='2'>__[CaseAddActivity](#caseaddactivity)__</td></tr><tr><td>PEP 8</td><td>[add_case_activity](#caseaddactivity)</td></tr></table> | Add an activity to case. Only activities of type comment are allowed via API |
+| <table><tr><td colspan='2'>__[CaseDownloadAttachment](#casedownloadattachment)__</td></tr><tr><td>PEP 8</td><td>[download_case_attachment](#casedownloadattachment)</td></tr></table> | retrieves an attachment for the case, given the attachment id |
+| <table><tr><td colspan='2'>__[CaseAddAttachment](#caseaddattachment)__</td></tr><tr><td>PEP 8</td><td>[add_case_attachment](#caseaddattachment)</td></tr></table> | Upload an attachment for the case. |
+| <table><tr><td colspan='2'>__[CreateCase](#createcase)__</td></tr><tr><td>PEP 8</td><td>[create_case](#createcase)</td></tr></table> | create a new case |
+| <table><tr><td colspan='2'>__[CreateCaseV2](#createcasev2)__</td></tr><tr><td>PEP 8</td><td>[create_case_v2](#createcasev2)</td></tr></table> | create a new case |
+| <table><tr><td colspan='2'>__[UpdateCase](#updatecase)__</td></tr><tr><td>PEP 8</td><td>[update_case](#updatecase)</td></tr></table> | update an existing case |
+| <table><tr><td colspan='2'>__[GetCaseEntitiesByIDs](#getcaseentitiesbyids)__</td></tr><tr><td>PEP 8</td><td>[get_cases](#getcaseentitiesbyids)</td></tr></table> | Retrieve message center cases |
+| <table><tr><td colspan='2'>__[QueryActivityByCaseID](#queryactivitybycaseid)__</td></tr><tr><td>PEP 8</td><td>[query_activities](#queryactivitybycaseid)</td></tr></table> | Retrieve activities id's for a case |
+| <table><tr><td colspan='2'>__[QueryCasesIdsByFilter](#querycasesidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_cases](#querycasesidsbyfilter)</td></tr></table> | Retrieve case id's that match the provided filter criteria |
 
 #### Passing credentials
 > **WARNING**
@@ -201,6 +201,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetCaseActivityByIds
 Retrieve activities for given id's
 
@@ -281,6 +283,8 @@ response = falcon.command("GetCaseActivityByIds", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CaseAddActivity
 Add an activity to case. Only activities of type comment are allowed via API
@@ -370,6 +374,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CaseDownloadAttachment
 retrieves an attachment for the case, given the attachment id
 
@@ -437,6 +443,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 with open("savefile.exe", "w") as save_file:
     save_file.write(falcon.command("CaseDownloadAttachment", id="string"))
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CaseAddAttachment
 Upload an attachment for the case.
@@ -531,6 +539,8 @@ response = falcon.command("CaseAddAttachment",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateCase
 create a new case
@@ -669,6 +679,8 @@ response = falcon.command("CreateCase", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateCaseV2
 create a new case
@@ -811,6 +823,8 @@ response = falcon.command("CreateCaseV2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateCase
 update an existing case
 
@@ -943,6 +957,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetCaseEntitiesByIDs
 Retrieve message center cases
 
@@ -1024,6 +1040,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryActivityByCaseID
 Retrieve activities id's for a case
 
@@ -1048,7 +1066,7 @@ Retrieve activities id's for a case
 | __case_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Case ID to search for activities. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The filter expression that should be used to limit the results. [FQL Syntax](Falcon-Query-Language). |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. (Max: 500) |
-| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by.<BR/><BR/>(Ex: case.created_time.desc)<BR/><BR/>Available sort fields<ul><li>case.created_time</li><li>case.id</li><li>case.last_modified_time</li><li>case.status</li><li>case.type</li></ul> |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -1111,6 +1129,8 @@ response = falcon.command("QueryActivityByCaseID",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryCasesIdsByFilter
 Retrieve case id's that match the provided filter criteria
@@ -1196,3 +1216,4 @@ response = falcon.command("QueryCasesIdsByFilter",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

@@ -10,22 +10,22 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregate_query_scan_host_metadata](#aggregate_query_scan_host_metadata)__</td></tr><tr><td>PEP8</td><td>[aggregate_query_scan_host_metadata](#aggregate_query_scan_host_metadata)</td></tr></table> | Get aggregates on ODS scan-hosts data. |
-| <table><tr><td colspan='2'>__[aggregate_scans](#aggregate_scans)__</td></tr><tr><td>PEP8</td><td>[aggregate_scans](#aggregate_scans)</td></tr></table> | Get aggregates on ODS scan data. |
-| <table><tr><td colspan='2'>__[aggregate_scheduled_scans](#aggregate_scheduled_scans)__</td></tr><tr><td>PEP8</td><td>[aggregate_scheduled_scans](#aggregate_scheduled_scans)</td></tr></table> | Get aggregates on ODS scheduled-scan data. |
-| <table><tr><td colspan='2'>__[get_malicious_files_by_ids](#get_malicious_files_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_malicious_files](#get_malicious_files_by_ids)</td></tr></table> | Get malicious files by ids. |
-| <table><tr><td colspan='2'>__[cancel_scans](#cancel_scans)__</td></tr><tr><td>PEP8</td><td>[cancel_scans](#cancel_scans)</td></tr></table> | Cancel ODS scans for the given scan ids. |
-| <table><tr><td colspan='2'>__[get_scan_host_metadata_by_ids](#get_scan_host_metadata_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_scan_hosts](#get_scan_host_metadata_by_ids)</td></tr></table> | Get scan hosts by ids. |
-| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)</td></tr></table> | Get Scans by IDs. |
-| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)</td></tr></table> | Get Scans by IDs. |
-| <table><tr><td colspan='2'>__[create_scan](#create_scan)__</td></tr><tr><td>PEP8</td><td>[create_scan](#create_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
-| <table><tr><td colspan='2'>__[get_scheduled_scans_by_scan_ids](#get_scheduled_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_scans](#get_scheduled_scans_by_scan_ids)</td></tr></table> | Get ScheduledScans by IDs. |
-| <table><tr><td colspan='2'>__[schedule_scan](#schedule_scan)__</td></tr><tr><td>PEP8</td><td>[schedule_scan](#schedule_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
-| <table><tr><td colspan='2'>__[delete_scheduled_scans](#delete_scheduled_scans)__</td></tr><tr><td>PEP8</td><td>[delete_scheduled_scans](#delete_scheduled_scans)</td></tr></table> | Delete ODS scheduled-scans for the given scheduled-scan ids. |
-| <table><tr><td colspan='2'>__[query_malicious_files](#query_malicious_files)__</td></tr><tr><td>PEP8</td><td>[query_malicious_files](#query_malicious_files)</td></tr></table> | Query malicious files. |
-| <table><tr><td colspan='2'>__[query_scan_host_metadata](#query_scan_host_metadata)__</td></tr><tr><td>PEP8</td><td>[query_scan_hosts](#query_scan_host_metadata)</td></tr></table> | Query scan hosts. |
-| <table><tr><td colspan='2'>__[query_scans](#query_scans)__</td></tr><tr><td>PEP8</td><td>[query_scans](#query_scans)</td></tr></table> | Query Scans. |
-| <table><tr><td colspan='2'>__[query_scheduled_scans](#query_scheduled_scans)__</td></tr><tr><td>PEP8</td><td>[query_scheduled_scans](#query_scheduled_scans)</td></tr></table> | Query ScheduledScans. |
+| <table><tr><td colspan='2'>__[aggregate_query_scan_host_metadata](#aggregate_query_scan_host_metadata)__</td></tr><tr><td>PEP 8</td><td>[aggregate_query_scan_host_metadata](#aggregate_query_scan_host_metadata)</td></tr></table> | Get aggregates on ODS scan-hosts data. |
+| <table><tr><td colspan='2'>__[aggregate_scans](#aggregate_scans)__</td></tr><tr><td>PEP 8</td><td>[aggregate_scans](#aggregate_scans)</td></tr></table> | Get aggregates on ODS scan data. |
+| <table><tr><td colspan='2'>__[aggregate_scheduled_scans](#aggregate_scheduled_scans)__</td></tr><tr><td>PEP 8</td><td>[aggregate_scheduled_scans](#aggregate_scheduled_scans)</td></tr></table> | Get aggregates on ODS scheduled-scan data. |
+| <table><tr><td colspan='2'>__[get_malicious_files_by_ids](#get_malicious_files_by_ids)__</td></tr><tr><td>PEP 8</td><td>[get_malicious_files](#get_malicious_files_by_ids)</td></tr></table> | Get malicious files by ids. |
+| <table><tr><td colspan='2'>__[cancel_scans](#cancel_scans)__</td></tr><tr><td>PEP 8</td><td>[cancel_scans](#cancel_scans)</td></tr></table> | Cancel ODS scans for the given scan ids. |
+| <table><tr><td colspan='2'>__[get_scan_host_metadata_by_ids](#get_scan_host_metadata_by_ids)__</td></tr><tr><td>PEP 8</td><td>[get_scan_hosts](#get_scan_host_metadata_by_ids)</td></tr></table> | Get scan hosts by ids. |
+| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP 8</td><td>[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)</td></tr></table> | Get Scans by IDs. |
+| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)__</td></tr><tr><td>PEP 8</td><td>[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)</td></tr></table> | Get Scans by IDs. |
+| <table><tr><td colspan='2'>__[create_scan](#create_scan)__</td></tr><tr><td>PEP 8</td><td>[create_scan](#create_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
+| <table><tr><td colspan='2'>__[get_scheduled_scans_by_scan_ids](#get_scheduled_scans_by_scan_ids)__</td></tr><tr><td>PEP 8</td><td>[get_scheduled_scans](#get_scheduled_scans_by_scan_ids)</td></tr></table> | Get ScheduledScans by IDs. |
+| <table><tr><td colspan='2'>__[schedule_scan](#schedule_scan)__</td></tr><tr><td>PEP 8</td><td>[schedule_scan](#schedule_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
+| <table><tr><td colspan='2'>__[delete_scheduled_scans](#delete_scheduled_scans)__</td></tr><tr><td>PEP 8</td><td>[delete_scheduled_scans](#delete_scheduled_scans)</td></tr></table> | Delete ODS scheduled-scans for the given scheduled-scan ids. |
+| <table><tr><td colspan='2'>__[query_malicious_files](#query_malicious_files)__</td></tr><tr><td>PEP 8</td><td>[query_malicious_files](#query_malicious_files)</td></tr></table> | Query malicious files. |
+| <table><tr><td colspan='2'>__[query_scan_host_metadata](#query_scan_host_metadata)__</td></tr><tr><td>PEP 8</td><td>[query_scan_hosts](#query_scan_host_metadata)</td></tr></table> | Query scan hosts. |
+| <table><tr><td colspan='2'>__[query_scans](#query_scans)__</td></tr><tr><td>PEP 8</td><td>[query_scans](#query_scans)</td></tr></table> | Query Scans. |
+| <table><tr><td colspan='2'>__[query_scheduled_scans](#query_scheduled_scans)__</td></tr><tr><td>PEP 8</td><td>[query_scheduled_scans](#query_scheduled_scans)</td></tr></table> | Query ScheduledScans. |
 
 #### Passing credentials
 > **WARNING**
@@ -175,6 +175,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -211,7 +212,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -317,6 +318,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -353,7 +355,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -458,6 +460,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -494,7 +497,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -553,6 +556,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -613,6 +617,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -673,6 +678,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -734,6 +740,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       ) )
@@ -794,6 +801,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       ) )
@@ -886,6 +894,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -971,6 +980,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1072,6 +1082,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1164,6 +1175,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1230,6 +1242,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1299,6 +1312,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1335,7 +1349,7 @@ Query Scans.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results.<BR/>Available filters:<ul><li>`id`</li><li>`cid`</li><li>`profile_id`</li><li>`description.keyword`</li><li>`initiated_from`</li><li>`filecount.scanned`</li><li>`filecount.malicious`</li><li>`filecount.quarantined`</li><li>`filecount.skipped`</li><li>`affected_hosts_count`</li><li>`status`</li><li>`severity`</li><li>`scan_started_on`</li><li>`scan_completed_on`</li><li>`created_on`</li><li>`created_by`</li><li>`last_updated`</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results.<BR/>Available filters:<ul><li>`id`</li><li>`cid`</li><li>`profile_id`</li><li>`description`</li><li>`description.keyword`</li><li>`aspm.description.keyword`</li><li>`initiated_from`</li><li>`filecount.scanned`</li><li>`filecount.malicious`</li><li>`filecount.quarantined`</li><li>`filecount.skipped`</li><li>`affected_hosts_count`</li><li>`status`</li><li>`severity`</li><li>`scan_started_on`</li><li>`scan_completed_on`</li><li>`created_on`</li><li>`created_by`</li><li>`last_updated`</li></ul> |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of resources to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_timestamp.desc) |
@@ -1368,6 +1382,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1404,7 +1419,7 @@ Query ScheduledScans.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results.<BR/>Available filters:<ul><li>`id`</li><li>`cid`</li><li>`description`</li><li>`initiated_from`</li><li>`status`</li><li>`schedule.start_timestamp`</li><li>`schedule.Interval`</li><li>`created_on`</li><li>`created_by`</li><li>`last_updated`</li><li>`deleted`</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL Syntax](Falcon-Query-Language) formatted string used to limit the results.<BR/>Available filters:<ul><li>`id`</li><li>`cid`</li><li>`description`</li><li>`aspm.description.keyword`</li><li>`initiated_from`</li><li>`status`</li><li>`schedule.start_timestamp`</li><li>`schedule.Interval`</li><li>`created_on`</li><li>`created_by`</li><li>`last_updated`</li><li>`deleted`</li></ul> |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of resources to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. (Ex: created_timestamp.desc) |
@@ -1437,6 +1452,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1450,6 +1466,5 @@ response = falcon.command("query_scheduled_scans",
 
 print(response)
 ```
-
 
 > Back to [Table of Contents](#table-of-contents)

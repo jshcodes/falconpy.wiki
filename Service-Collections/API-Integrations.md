@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetCombinedPluginConfigs](#getcombinedpluginconfigs)__</td></tr><tr><td>PEP8</td><td>[get_plugin_configs](#getcombinedpluginconfigs)</td></tr></table> | Queries for config resources and returns details |
-| <table><tr><td colspan='2'>__[ExecuteCommandProxy](#executecommandproxy)__</td></tr><tr><td>PEP8</td><td>[execute_command_proxy](#executecommandproxy)</td></tr></table> | Execute a command and proxy the response directly. |
-| <table><tr><td colspan='2'>__[ExecuteCommand](#executecommand)__</td></tr><tr><td>PEP8</td><td>[execute_command](#executecommand)</td></tr></table> | Execute a command. |
+| <table><tr><td colspan='2'>__[GetCombinedPluginConfigs](#getcombinedpluginconfigs)__</td></tr><tr><td>PEP 8</td><td>[get_plugin_configs](#getcombinedpluginconfigs)</td></tr></table> | Queries for config resources and returns details |
+| <table><tr><td colspan='2'>__[ExecuteCommandProxy](#executecommandproxy)__</td></tr><tr><td>PEP 8</td><td>[execute_command_proxy](#executecommandproxy)</td></tr></table> | Execute a command and proxy the response directly. |
+| <table><tr><td colspan='2'>__[ExecuteCommand](#executecommand)__</td></tr><tr><td>PEP 8</td><td>[execute_command](#executecommand)</td></tr></table> | Execute a command. |
 
 #### Passing credentials
 > **WARNING**
@@ -55,6 +55,7 @@ Queries for config resources and returns details
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -72,6 +73,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -89,6 +91,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -125,7 +128,7 @@ Execute a command and proxy the response directly.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a dictionary. Not required when using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
 | __config_auth_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration authorization type for plugin to execute. Only application for security scheme plugins. If not provided, execution will use the default authorization type. |
 | __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. If omitted, the oldest configuration ID will be used. |
 | __definition_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the definition containing the operation to execute. |
@@ -147,6 +150,7 @@ Execute a command and proxy the response directly.
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -168,6 +172,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -189,6 +194,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -245,7 +251,7 @@ Execute a command.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a dictionary. Not required when using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
 | __config_auth_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration authorization type for plugin to execute. Only application for security scheme plugins. If not provided, execution will use the default authorization type. |
 | __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. If omitted, the oldest configuration ID will be used. |
 | __definition_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the definition containing the operation to execute. |
@@ -267,6 +273,7 @@ Execute a command.
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -288,6 +295,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -308,6 +316,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )

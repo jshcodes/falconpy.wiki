@@ -5,17 +5,17 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[UploadFileQuickScanPro](#uploadfilequickscanpro)__</td></tr><tr><td>PEP8</td><td>[upload_file](#uploadfilequickscanpro)</td></tr></table> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
-| <table><tr><td colspan='2'>__[DeleteFile](#deletefile)__</td></tr><tr><td>PEP8</td><td>[delete_file](#deletefile)</td></tr></table> | Deletes file by its sha256 identifier. |
-| <table><tr><td colspan='2'>__[GetScanResult](#getscanresult)__</td></tr><tr><td>PEP8</td><td>[get_scan_result](#getscanresult)</td></tr></table> | Gets the result of an QuickScan Pro scan. |
-| <table><tr><td colspan='2'>__[LaunchScan](#launchscan)__</td></tr><tr><td>PEP8</td><td>[launch_scan](#launchscan)</td></tr></table> | Starts scanning a file uploaded through [UploadFileMixin0Mixin93](#uploadfilemixin0mixin93). |
-| <table><tr><td colspan='2'>__[DeleteScanResult](#deletescanresult)__</td></tr><tr><td>PEP8</td><td>[delete_scan_result](#deletescanresult)</td></tr></table> | Deletes the result of an QuickScan Pro scan. |
-| <table><tr><td colspan='2'>__[QueryScanResults](#queryscanresults)__</td></tr><tr><td>PEP8</td><td>[query_scan_results](#queryscanresults)</td></tr></table> | Gets QuickScan Pro scan jobs for a given FQL filter. |
+| <table><tr><td colspan='2'>__[UploadFileQuickScanPro](#uploadfilequickscanpro)__</td></tr><tr><td>PEP 8</td><td>[upload_file](#uploadfilequickscanpro)</td></tr></table> | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <table><tr><td colspan='2'>__[DeleteFile](#deletefile)__</td></tr><tr><td>PEP 8</td><td>[delete_file](#deletefile)</td></tr></table> | Deletes file by its sha256 identifier. |
+| <table><tr><td colspan='2'>__[GetScanResult](#getscanresult)__</td></tr><tr><td>PEP 8</td><td>[get_scan_result](#getscanresult)</td></tr></table> | Gets the result of an QuickScan Pro scan. |
+| <table><tr><td colspan='2'>__[LaunchScan](#launchscan)__</td></tr><tr><td>PEP 8</td><td>[launch_scan](#launchscan)</td></tr></table> | Starts scanning a file uploaded through [UploadFileQuickScanPro](#uploadfilequickscanpro). |
+| <table><tr><td colspan='2'>__[DeleteScanResult](#deletescanresult)__</td></tr><tr><td>PEP 8</td><td>[delete_scan_result](#deletescanresult)</td></tr></table> | Deletes the result of an QuickScan Pro scan. |
+| <table><tr><td colspan='2'>__[QueryScanResults](#queryscanresults)__</td></tr><tr><td>PEP 8</td><td>[query_scan_results](#queryscanresults)</td></tr></table> | Gets QuickScan Pro scan jobs for a given FQL filter. |
 
 #### Passing credentials
 > **WARNING**
@@ -47,7 +47,10 @@ Uploads a file to be further analyzed with QuickScan Pro. The samples expire aft
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __file__ | ![Service Class Support](https://img.shields.io/badge/-Required-red) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _file_ | Binary file to be uploaded. Max file size: 256 MB. |
+| __file_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | Name of the file being uploaded. |
 | __scan__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _boolean_ | If `True`, after upload, it starts scanning immediately. Default scan mode is `False`. |
+| __password__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | MULTIPART ONLY - Password for encrypted archives (use for multipart/form-data uploads). If `scan` is true, the value is used for the scan just starting. |
+| __x_file_password__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | header | _string_ | OCTET-STREAM ONLY - Password for encrypted archives (use for octet-stream uploads). If `scan` is true, the value is used for the scan just starting. |
 
 #### Usage
 
@@ -56,6 +59,7 @@ Uploads a file to be further analyzed with QuickScan Pro. The samples expire aft
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -63,7 +67,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
-    response = falcon.upload_file(file=file_upload.read(), scan=boolean)
+    response = falcon.upload_file(file=file_upload.read(), file_name=scan_file, scan=boolean)
 
 print(response)
 ```
@@ -73,6 +77,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -80,7 +85,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
-    response = falcon.UploadFileQuickScanPro(file=file_upload.read(), scan=boolean)
+    response = falcon.UploadFileQuickScanPro(file=file_upload.read(), file_name=scan_file, scan=boolean)
 
 print(response)
 ```
@@ -90,15 +95,17 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+scan_file = "file_to_scan.ext"
+
 form_payload = {
+    "file_name": scan_file,
     "scan": boolean
 }
-
-scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
     response = falcon.command("UploadFileQuickScanPro",
@@ -140,6 +147,7 @@ Deletes file by its SHA256 identifier.
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -156,6 +164,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -172,6 +181,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -216,6 +226,7 @@ Gets the result of an QuickScan Pro scan.
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -232,6 +243,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -248,6 +260,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -293,6 +306,7 @@ Starts scanning a file uploaded through '/quickscanpro/entities/files/v1'.
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -307,6 +321,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -321,13 +336,16 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
 body_payload = {
     "resources": [
-        "sha256": "string"
+        {
+            "sha256": "string"
+        }
     ]
 }
 
@@ -369,6 +387,7 @@ Deletes the result of an QuickScan Pro scan.
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -385,6 +404,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -401,6 +421,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -435,9 +456,9 @@ Gets QuickScan Pro scan jobs for a given FQL filter.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query which mentions the SHA256 field |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Required-red) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | query | _string_ | _Required._ FQL query which mentions the SHA256 field. Empty value means to not filter on anything. Available filter fields that support match (~): `_all`, `mitre_attacks.description`. Available filter fields that support exact match: `cid`, `sha256`, `id`, `status`, `type`, `entity`, `executor`, `verdict`, `verdict_reason`, `verdict_source`, `file_size`, `file_type_short`, `artifacts.file_artifacts.sha256`, `artifacts.file_artifacts.filename`, `artifacts.file_artifacts.verdict`, `artifacts.file_artifacts.verdict_reasons`, `artifacts.url_artifacts.url`, `artifacts.url_artifacts.verdict`, `artifacts.url_artifacts.verdict_reasons`, `mitre_attacks.attack_id`, `mitre_attacks.attack_id_wiki`, `mitre_attacks.tactic`, `mitre_attacks.technique`, `mitre_attacks.capec_id`, `mitre_attacks.parent.attack_id`, `mitre_attacks.parent.attack_id_wiki`, `mitre_attacks.parent.technique`. Available filter fields that support wildcard (*): `mitre_attacks.description`. Available filter fields that support range comparisons (>, <, >=, <=): `created_timestamp`, `updated_timestamp`, `file_size`. All filter fields and operations support negation (!). `_all` field is used to search between all fields. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving ids from. |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of IDs to return. Max: 5000. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of IDs to return. Max: 5000. Default: 50. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort order: `asc` or `desc`. Sort supported fields `created_timestamp` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -448,6 +469,7 @@ Gets QuickScan Pro scan jobs for a given FQL filter.
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -465,6 +487,7 @@ print(response)
 ```python
 from falconpy import QuickScanPro
 
+# Do not hardcode API credentials!
 falcon = QuickScanPro(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -482,6 +505,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -492,6 +516,7 @@ response = falcon.command("QueryScanResults",
                           limit=integer,
                           sort="string"
                           )
+
 print(response)
 ```
 
