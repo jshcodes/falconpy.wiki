@@ -956,8 +956,8 @@ operation_dictionary = {
     "schedule": {
         "definition": "string"
     },
-    "start_on": "2025-02-12T02:11:22.284Z",
-    "stop_on": "2025-02-12T02:11:22.284Z"
+    "start_on": "string",
+    "stop_on": "string"
 }
 
 search_dictionary = {
@@ -1016,8 +1016,8 @@ operation_dictionary = {
     "schedule": {
         "definition": "string"
     },
-    "start_on": "2025-02-12T02:11:22.284Z",
-    "stop_on": "2025-02-12T02:11:22.284Z"
+    "start_on": "string",
+    "stop_on": "string"
 }
 
 search_dictionary = {
@@ -1081,8 +1081,8 @@ body_payload = {
         "schedule": {
             "definition": "string"
         },
-        "start_on": "2025-02-12T02:11:22.284Z",
-        "stop_on": "2025-02-12T02:11:22.284Z"
+        "start_on": "string",
+        "stop_on": "string"
     },
     "search": {
         "filter": "string",
@@ -1090,7 +1090,7 @@ body_payload = {
         "outcome": "string",
         "trigger_mode": "string"
     },
-    "severity": 0,
+    "severity": integer,
     "status": "string",
     "tactic": "string",
     "technique": "string",
@@ -1254,8 +1254,8 @@ operation_dictionary = {
     "schedule": {
         "definition": "string"
     },
-    "start_on": "2025-02-12T02:11:22.284Z",
-    "stop_on": "2025-02-12T02:11:22.284Z"
+    "start_on": "string",
+    "stop_on": "string"
 }
 
 search_dictionary = {
@@ -1316,8 +1316,8 @@ operation_dictionary = {
     "schedule": {
         "definition": "string"
     },
-    "start_on": "2025-02-12T02:11:22.284Z",
-    "stop_on": "2025-02-12T02:11:22.284Z"
+    "start_on": "string",
+    "stop_on": "string"
 }
 
 search_dictionary = {
@@ -1383,8 +1383,9 @@ body_payload = [{
         "schedule": {
             "definition": "string"
         },
-        "start_on": "2025-02-12T02:11:22.284Z",
-        "stop_on": "2025-02-12T02:11:22.284Z"
+    	"start_on": "string",
+    	"stop_on": "string"
+
     },
     "search": {
         "filter": "string",
@@ -1392,7 +1393,7 @@ body_payload = [{
         "outcome": "string",
         "trigger_mode": "string"
     },
-    "severity": 0,
+    "severity": integer,
     "status": "string",
     "tactic": "string",
     "technique": "string",

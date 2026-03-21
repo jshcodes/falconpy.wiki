@@ -183,7 +183,7 @@ BODY = {
   "batch_id": "string",
   "command_string": "string",
   "optional_hosts": target_hosts,
-  "persist_all": true
+  "persist_all": boolean
 }
 
 response = falcon.command("BatchAdminCmd",
@@ -398,7 +398,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 BODY = {
   "base_command": "string",
   "command_string": "string",
-  "persist": true,
+  "persist": boolean,
   "session_id": "string"
 }
 

@@ -576,7 +576,7 @@ BODY = {
             "clone_id": "string",
             "description": "string",
             "name": "string",
-            "platform_name": "Windows",
+            "platform_name": "string",
             "settings": [
                 {
                     "id": "string",

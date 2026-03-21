@@ -1150,8 +1150,8 @@ BODY = {
     "rule_updates": [
         {
             "description": "string",
-            "disposition_id": 0,
-            "enabled": true,
+            "disposition_id": integer,
+            "enabled": boolean,
             "field_values": [
                 {
                     "final_value": "string",
@@ -1170,11 +1170,11 @@ BODY = {
             "instance_id": "string",
             "name": "string",
             "pattern_severity": "string",
-            "rulegroup_version": 0
+            "rulegroup_version": integer
         }
     ],
     "rulegroup_id": "string",
-    "rulegroup_version": 0
+    "rulegroup_version": integer
 }
 
 response = falcon.command("update_rules", body=BODY)

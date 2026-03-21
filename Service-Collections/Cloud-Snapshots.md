@@ -16,9 +16,9 @@
 | <table><tr><td colspan='2'>__[RegisterCspmSnapshotAccount](#registercspmsnapshotaccount)__</td></tr><tr><td>PEP 8</td><td>[register_account](#registercspmsnapshotaccount)</td></tr></table> | Register customer cloud account for snapshot scanning. |
 | <table><tr><td colspan='2'>__[ReadDeploymentsEntities](#readdeploymentsentities)__</td></tr><tr><td>PEP 8</td><td>[get_scan_jobs](#readdeploymentsentities)</td></tr></table> | Retrieve snapshot jobs identified by the provided IDs. |
 | <table><tr><td colspan='2'>__[CreateDeploymentEntity](#createdeploymententity)__</td></tr><tr><td>PEP 8</td><td>[launch_scan_job](#createdeploymententity)</td></tr></table> | Launch a snapshot scan for a given cloud asset. |
-| <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetCredentialsIAC](#getcredentialsiac)__</td></tr><tr><td>PEP 8</td><td>[get_iac_credentials](#getcredentialsiac)</td></tr></table> | Gets the registry credentials (external endpoint). |
 | <table><tr><td colspan='2'>__[GetScanReport](#getscanreport)__</td></tr><tr><td>PEP 8</td><td>[get_scan_reports](#getscanreport)</td></tr></table> | Retrieve the scan report for an instance. |
+| <table><tr><td colspan='2'>__[GetCredentialsMixin0](#getcredentialsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentialsmixin0)</td></tr></table> | Gets the registry credentials |
 
 
 #### Passing credentials
@@ -479,75 +479,6 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCredentials
-Gets the registry credentials
-
-#### PEP8 method name
-*get_credentials*
-
-#### Endpoint
-| Method | Route |
-| :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/snapshots/entities/image-registry-credentials/v1` |
-
-#### Required Scope
-![snapshot-scanner-image-download:read](https://img.shields.io/badge/Snapshot_Scanner_Image_Download-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-
-#### Content-Type
-- Produces: _application/json_
-
-#### Keyword Arguments
-No keywords or arguments accepted.
-
-#### Usage
-
-##### Service class example (PEP8 syntax)
-
-```python
-from falconpy import CloudSnapshots
-
-# Do not hardcode API credentials!
-falcon = CloudSnapshots(client_id=CLIENT_ID,
-                        client_secret=CLIENT_SECRET
-                        )
-
-response = falcon.get_credentials()
-
-print(response)
-```
-
-##### Service class example (Operation ID syntax)
-
-```python
-from falconpy import CloudSnapshots
-
-# Do not hardcode API credentials!
-falcon = CloudSnapshots(client_id=CLIENT_ID,
-                        client_secret=CLIENT_SECRET
-                        )
-
-response = falcon.GetCredentials()
-
-print(response)
-```
-
-##### Uber class example
-
-```python
-from falconpy import APIHarnessV2
-
-# Do not hardcode API credentials!
-falcon = APIHarnessV2(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
-response = falcon.command("GetCredentialsMixin0")
-
-print(response)
-```
-
-> Back to [Table of Contents](#table-of-contents)
-
 ### GetCredentialsIAC
 Gets the registry credentials (external endpoint)
 
@@ -695,3 +626,70 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
+### GetCredentialsMixin0
+Gets the registry credentials
+
+#### PEP8 method name
+*get_credentials*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/snapshots/entities/image-registry-credentials/v1`|
+
+#### Required Scope
+![snapshot-scanner:read](https://img.shields.io/badge/Snapshot_Scanner-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_credentials()
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudSnapshots
+
+# Do not hardcode API credentials!
+falcon = CloudSnapshots(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.GetCredentialsMixin0()
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetCredentialsMixin0")
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)

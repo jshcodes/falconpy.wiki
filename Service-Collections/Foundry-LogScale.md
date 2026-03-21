@@ -773,7 +773,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -785,7 +785,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],
@@ -834,7 +834,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -846,7 +846,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],
@@ -895,7 +895,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -907,7 +907,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],

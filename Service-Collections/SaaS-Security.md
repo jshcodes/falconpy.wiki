@@ -259,7 +259,7 @@ response = falcon.get_activity_monitor(integration_id="string",
                                        from_date="2023-01-01T00:00:00Z",
                                        to_date="2023-01-31T23:59:59Z",
                                        limit=integer,
-                                       skip=0
+                                       skip=integer
                                        )
 print(response)
 ```
@@ -281,7 +281,7 @@ response = falcon.GetActivityMonitorV3(integration_id="string",
                                        from_date="2023-01-01T00:00:00Z",
                                        to_date="2023-01-31T23:59:59Z",
                                        limit=integer,
-                                       skip=0
+                                       skip=integer
                                        )
 print(response)
 ```
@@ -304,7 +304,7 @@ response = falcon.command("GetActivityMonitorV3",
                           from_date="2023-01-01T00:00:00Z",
                           to_date="2023-01-31T23:59:59Z",
                           limit=integer,
-                          skip=0
+                          skip=integer
                           )
 print(response)
 ```
@@ -358,10 +358,10 @@ response = falcon.get_alerts(id="string",
                              limit=integer,
                              offset=integer,
                              last_id="string",
-                             type="configuration_drift",
+                             type="string",
                              integration_id="string",
-                             from_date="2023-01-01",
-                             to_date="2023-01-31",
+                             from_date="string",
+                             to_date="string",
                              ascending=boolean
                              )
 print(response)
@@ -381,10 +381,10 @@ response = falcon.GetAlertsV3(id="string",
                               limit=integer,
                               offset=integer,
                               last_id="string",
-                              type="configuration_drift",
+                              type="string",
                               integration_id="string",
-                              from_date="2023-01-01",
-                              to_date="2023-01-31",
+                              from_date="string",
+                              to_date="string",
                               ascending=boolean
                               )
 print(response)
@@ -405,10 +405,10 @@ response = falcon.command("GetAlertsV3",
                          limit=integer,
                          offset=integer,
                          last_id="string",
-                         type="configuration_drift",
+                         type="string",
                          integration_id="string",
-                         from_date="2023-01-01",
-                         to_date="2023-01-31",
+                         from_date="string",
+                         to_date="string",
                          ascending=boolean
                          )
 print(response)
@@ -463,12 +463,12 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.get_application_inventory(type="string",
                                   limit=integer,
                                   offset=integer,
-                                  status="approved,in review",
+                                  status="string",
                                   access_level="string",
                                   scopes="string",
                                   users="string",
                                   groups="string",
-                                  last_activity="was 30",
+                                  last_activity="string",
                                   integration_id="string"
                                   )
 print(response)
@@ -487,12 +487,12 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.GetAppInventory(type="string",
                                 limit=integer,
                                 offset=integer,
-                                status="approved,in review",
+                                status="string",
                                 access_level="string",
                                 scopes="string",
                                 users="string",
                                 groups="string",
-                                last_activity="was 30",
+                                last_activity="string",
                                 integration_id="string"
                                 )
 print(response)
@@ -512,12 +512,12 @@ response = falcon.command("GetAppInventory",
                          type="string",
                          limit=integer,
                          offset=integer,
-                         status="approved,in review",
+                         status="string",
                          access_level="string",
                          scopes="string",
                          users="string",
                          groups="string",
-                         last_activity="was 30",
+                         last_activity="string",
                          integration_id="string"
                          )
 print(response)
@@ -559,7 +559,7 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_application_users(item_id="integration_id|||app_id")
+response = falcon.get_application_users(item_id="string")
 print(response)
 ```
 
@@ -573,7 +573,7 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.GetAppInventoryUsers(item_id="integration_id|||app_id")
+response = falcon.GetAppInventoryUsers(item_id="string")
 print(response)
 ```
 
@@ -588,7 +588,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetAppInventoryUsers",
-                         item_id="integration_id|||app_id"
+                         item_id="string"
                          )
 print(response)
 ```
@@ -646,8 +646,8 @@ response = falcon.get_asset_inventory(integration_id="string",
                                       offset=integer,
                                       resource_type="string",
                                       access_level="string",
-                                      last_accessed="was 30",
-                                      last_modified="was 30",
+                                      last_accessed="string",
+                                      last_modified="string",
                                       resource_name="string",
                                       password_protected=boolean,
                                       resource_owner="string",
@@ -672,8 +672,8 @@ response = falcon.GetAssetInventoryV3(integration_id="string",
                                       offset=integer,
                                       resource_type="string",
                                       access_level="string",
-                                      last_accessed="was 30",
-                                      last_modified="was 30",
+                                      last_accessed="string",
+                                      last_modified="string",
                                       resource_name="string",
                                       password_protected=boolean,
                                       resource_owner="string",
@@ -699,8 +699,8 @@ response = falcon.command("GetAssetInventoryV3",
                           offset=integer,
                           resource_type="string",
                           access_level="string",
-                          last_accessed="was 30",
-                          last_modified="was 30",
+                          last_accessed="string",
+                          last_modified="string",
                           resource_name="string",
                           password_protected=boolean,
                           resource_owner="string",
@@ -755,7 +755,7 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.get_device_inventory(integration_id="string",
                                         limit=integer,
                                         offset=integer,
-                                        email="user@example.com",
+                                        email="string",
                                         privileged_only=boolean,
                                         unassociated_devices=boolean
                                         )
@@ -775,7 +775,7 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.GetDeviceInventoryV3(integration_id="string",
                                      limit=integer,
                                      offset=integer,
-                                     email="user@example.com",
+                                     email="string",
                                      privileged_only=boolean,
                                      unassociated_devices=boolean
                                      )
@@ -796,7 +796,7 @@ response = falcon.command("GetDeviceInventoryV3",
                          integration_id="string",
                          limit=integer,
                          offset=integer,
-                         email="user@example.com",
+                         email="string",
                          privileged_only=boolean,
                          unassociated_devices=boolean
                          )
@@ -917,13 +917,13 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_metrics(status="Failed",
+response = falcon.get_metrics(status="string",
                                limit=integer,
                                offset=integer,
                                integration_id="string",
-                               impact="1",
+                               impact="string",
                                compliance=boolean,
-                               check_type="apps"
+                               check_type="string"
                                )
 print(response)
 ```
@@ -938,13 +938,13 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.GetMetricsV3(status="Failed",
+response = falcon.GetMetricsV3(status="string",
                              limit=integer,
                              offset=integer,
                              integration_id="string",
-                             impact="1",
+                             impact="string",
                              compliance=boolean,
-                             check_type="apps"
+                             check_type="string"
                              )
 print(response)
 ```
@@ -960,13 +960,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetMetricsV3",
-                         status="Failed",
+                         status="string",
                          limit=integer,
                          offset=integer,
                          integration_id="string",
-                         impact="1",
+                         impact="string",
                          compliance=boolean,
-                         check_type="apps"
+                         check_type="string"
                          )
 print(response)
 ```
@@ -1171,11 +1171,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.get_security_checks(id="string",
                                       limit=integer,
                                       offset=integer,
-                                      status="Failed",
+                                      status="string",
                                       integration_id="string",
-                                      impact="High",
+                                      impact="string",
                                       compliance=boolean,
-                                      check_type="apps",
+                                      check_type="string",
                                       check_tags="string"
                                       )
 print(response)
@@ -1194,11 +1194,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
 response = falcon.GetSecurityChecksV3(id="string",
                                       limit=integer,
                                       offset=integer,
-                                      status="Failed",
+                                      status="string",
                                       integration_id="string",
-                                      impact="High",
+                                      impact="string",
                                       compliance=boolean,
-                                      check_type="apps",
+                                      check_type="string",
                                       check_tags="string"
                                       )
 print(response)
@@ -1218,11 +1218,11 @@ response = falcon.command("GetSecurityChecksV3",
                           id="string",
                           limit=integer,
                           offset=integer,
-                          status="Failed",
+                          status="string",
                           integration_id="string",
-                          impact="High",
+                          impact="string",
                           compliance=boolean,
-                          check_type="apps",
+                          check_type="string",
                           check_tags="string"
                           )
 print(response)
@@ -1338,10 +1338,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_system_logs(from_date="2023-01-01",
+response = falcon.get_system_logs(from_date="string",
                                   limit=integer,
                                   offset=integer,
-                                  to_date="2023-01-31",
+                                  to_date="string",
                                   total_count=boolean
                                   )
 print(response)
@@ -1357,10 +1357,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.GetSystemLogsV3(from_date="2023-01-01",
+response = falcon.GetSystemLogsV3(from_date="string",
                                   limit=integer,
                                   offset=integer,
-                                  to_date="2023-01-31",
+                                  to_date="string",
                                   total_count=boolean
                                   )
 print(response)
@@ -1377,10 +1377,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("GetSystemLogsV3",
-                          from_date="2023-01-01",
+                          from_date="string",
                           limit=integer,
                           offset=integer,
-                          to_date="2023-01-31",
+                          to_date="string",
                           total_count=boolean
                           )
 print(response)
@@ -1419,8 +1419,9 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
+
 
 response = falcon.get_system_users()
 print(response)
@@ -1433,8 +1434,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.GetSystemUsersV3()
 print(response)
@@ -1492,13 +1493,13 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.get_user_inventory(integration_id="string",
                                      limit=integer,
                                      offset=integer,
-                                     email="user@example.com",
+                                     email="string",
                                      privileged_only=boolean
                                      )
 print(response)
@@ -1511,13 +1512,13 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.GetUserInventoryV3(integration_id="string",
                                      limit=integer,
                                      offset=integer,
-                                     email="user@example.com",
+                                     email="string",
                                      privileged_only=boolean
                                      )
 print(response)
@@ -1537,7 +1538,7 @@ response = falcon.command("GetUserInventoryV3",
                           integration_id="string",
                           limit=integer,
                           offset=integer,
-                          email="user@example.com",
+                          email="string",
                           privileged_only=boolean
                           )
 print(response)
@@ -1577,8 +1578,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                             client_secret=CLIENT_SECRET
-                             )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.complete_integration_upload(id="string")
 print(response)
@@ -1591,8 +1592,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                             client_secret=CLIENT_SECRET
-                             )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.IntegrationBuilderEndTransactionV3(id="string")
 print(response)
@@ -1662,8 +1663,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.IntegrationBuilderGetStatusV3(id="string")
 print(response)
@@ -1680,8 +1681,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("IntegrationBuilderGetStatusV3",
-                         id="string"
-                         )
+                          id="string"
+                          )
 print(response)
 ```
 
@@ -1719,8 +1720,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.reset_integration_builder(id="string")
 print(response)
@@ -1733,8 +1734,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.IntegrationBuilderResetV3(id="string")
 print(response)
@@ -1795,13 +1796,13 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                            client_secret=CLIENT_SECRET
-                            )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.upload_integration_builder(data="string",
-                                                id="string",
-                                                source_id="string"
-                                                )
+					     id="string",
+					     source_id="string"
+					     )
 print(response)
 ```
 
@@ -1812,8 +1813,8 @@ from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
 falcon = SaasSecurity(client_id=CLIENT_ID,
-                             client_secret=CLIENT_SECRET
-                             )
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.IntegrationBuilderUploadV3(data="string",
                                              id="string",

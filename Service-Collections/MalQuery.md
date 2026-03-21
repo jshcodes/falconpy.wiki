@@ -198,7 +198,7 @@ filter_m = ["string", "string"]
 BODY = {
   "options": {
     "filter_meta": filter_m,
-    "limit": 0
+    "limit": integer
   },
   "patterns": pattern
 }
@@ -730,7 +730,7 @@ BODY = {
   "options": {
     "filter_filetypes": filter_types,
     "filter_meta": filter_metas,
-    "limit": 0,
+    "limit": integer,
     "max_date": "string",
     "max_size": "string",
     "min_date": "string",
@@ -848,7 +848,7 @@ BODY = {
   "options": {
     "filter_filetypes": filter_types,
     "filter_meta": filter_metas,
-    "limit": 0,
+    "limit": integer,
     "max_date": "string",
     "max_size": "string",
     "min_date": "string",

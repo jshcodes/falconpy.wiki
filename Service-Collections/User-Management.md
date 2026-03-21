@@ -1546,7 +1546,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.create_user(first_name="string",
                               last_name="string",
-                              uid="username@domain.com",
+                              uid="string",
                               password="string"
                               )
 print(response)
@@ -1565,7 +1565,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.CreateUser(first_name="string",
                              last_name="string",
-                             uid="username@domain.com",
+                             uid="string",
                              password="string"
                              )
 print(response)
@@ -1586,7 +1586,7 @@ BODY = {
     "firstName": "string",
     "lastName": "string",
     "password": "string",
-    "uid": "username@domain.com"
+    "uid": "string"
 }
 
 response = falcon.command("CreateUser", body=BODY)
@@ -1637,7 +1637,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.create_user_mssp(first_name="string",
                                    last_name="string",
-                                   uid="username@domain.com"
+                                   uid="string"
                                    )
 print(response)
 ```
@@ -1654,7 +1654,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.createUserV1(first_name="string",
                                last_name="string",
-                               uid="username@domain.com"
+                               uid="string"
                                )
 print(response)
 ```
@@ -1672,7 +1672,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 BODY = {
     "firstName": "string",
     "lastName": "string",
-    "uid": "username@domain.com"
+    "uid": "string"
 }
 
 response = falcon.command("createUserV1", body=BODY)

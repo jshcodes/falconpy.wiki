@@ -323,11 +323,11 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 
 blocked = {
     "custom_message": "string",
-    "use_custom": True
+    "use_custom": boolean
 }
 restricted = {
     "custom_message": "string",
-    "use_custom": True
+    "use_custom": boolean
 }
 
 response = falcon.update_default_policies(blocked_custom_message="string",
@@ -350,11 +350,11 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 
 blocked = {
     "custom_message": "string",
-    "use_custom": True
+    "use_custom": boolean
 }
 restricted = {
     "custom_message": "string",
-    "use_custom": True
+    "use_custom": boolean
 }
 
 response = falcon.updateDefaultDeviceControlPolicies(blocked_custom_message="string",
@@ -974,7 +974,7 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 dc_settings = {
     "classes": [
     {
-        "action": "FULL_ACCESS",
+        "action": "string",
         "exceptions": [
         {
             "action": "string",
@@ -1021,7 +1021,7 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 dc_settings = {
     "classes": [
     {
-        "action": "FULL_ACCESS",
+        "action": "string",
         "exceptions": [
         {
             "action": "string",
@@ -1076,7 +1076,7 @@ body_payload = {
             "settings": {
                 "classes": [
                 {
-                    "action": "FULL_ACCESS",
+                    "action": "string",
                     "exceptions": [
                     {
                         "action": "string",
@@ -1159,8 +1159,8 @@ bluetooth_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+    "end_user_notification": "string",
+    "enforcement_mode": "string"
 }
 
 
@@ -1175,10 +1175,10 @@ usb_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+    "end_user_notification": "string",
+    "enforcement_mode": "string",
     "enhanced_file_metadata": boolean,
-    "whitelist_mode": "ENABLE_ALWAYS,DISABLE_VIRTUAL"
+    "whitelist_mode": "string"
 }
 
 response = falcon.create_policies_v2(bluetooth_settings=bluetooth_settings,
@@ -1208,8 +1208,8 @@ bluetooth_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+    "end_user_notification": "string",
+    "enforcement_mode": "string"
 }
 
 
@@ -1224,10 +1224,10 @@ usb_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+    "end_user_notification": "string",
+    "enforcement_mode": "string",
     "enhanced_file_metadata": boolean,
-    "whitelist_mode": "ENABLE_ALWAYS,DISABLE_VIRTUAL"
+    "whitelist_mode": "string"
 }
 
 response = falcon.postDeviceControlPoliciesV2(bluetooth_settings=bluetooth_settings,
@@ -1260,8 +1260,8 @@ body_payload = {
             "use_custom": boolean
           }
         },
-        "end_user_notification": "NOTIFY_USER,SILENT",
-        "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+        "end_user_notification": "string",
+        "enforcement_mode": "string"
       },
       "clone_id": "string",
       "description": "string",
@@ -1278,10 +1278,10 @@ body_payload = {
             "use_custom": boolean
           }
         },
-        "end_user_notification": "NOTIFY_USER,SILENT",
-        "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+        "end_user_notification": "string",
+        "enforcement_mode": "string",
         "enhanced_file_metadata": boolean,
-        "whitelist_mode": "ENABLE_ALWAYS,DISABLE_VIRTUAL"
+        "whitelist_mode": "string"
       }
     }
   ]
@@ -1393,12 +1393,9 @@ Update device control policy's classes (USB and Bluetooth).
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __bluetooth_settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Device Control policy bluetooth specific settings. |
-| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control policy description. |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control policy ID to be updated. |
-| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control policy name. |
-| __platform_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control policy platform name. |
-| __usb_settings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Device Control policy USB specific settings. |
+| __bluetooth_classes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Bluetooth device control policy. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Device Control policy ID. |
+| __usb_classes__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | USB device control policy. |
 
 #### Usage
 
@@ -1412,40 +1409,72 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-bluetooth_settings = {
-    "custom_end_user_notifications": {
-        "blocked_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
+bluetooth_classes = {
+    "classes": [
+        {
+            "action": "string",
+            "class": "string",
+            "minor_classes": [
+                {
+                    "action": "string",
+                    "minor_class": "string"
+                }
+            ]
         }
-    },
-    "end_user_notification": "string",
-    "enforcement_mode": "string"
+    ],
+    "delete_exceptions": [
+        "string"
+    ],
+    "upsert_exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "description": "string",
+            "expiration_time": "string",
+            "id": "string",
+            "minor_classes": [
+                "string"
+            ],
+            "product_id": "string",
+            "product_name": "string",
+            "vendor_id": "string",
+            "vendor_id_source": "string",
+            "vendor_name": "string"
+        }
+    ]
 }
 
-usb_settings = {
-    "custom_notifications": {
-        "blocked_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
-        },
-        "restricted_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
+usb_classes = {
+    "classes": [
+        {
+            "action": "string",
+            "class": "string"
         }
-    },
-    "end_user_notification": "string",
-    "enforcement_mode": "string",
-    "enhanced_file_metadata": boolean,
-    "whitelist_mode": "string"
+    ],
+    "delete_exceptions": [
+        "string"
+    ],
+    "upsert_exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "combined_id": "string",
+            "description": "string",
+            "expiration_time": "string",
+            "id": "string",
+            "product_id": "string",
+            "product_name": "string",
+            "serial_number": "string",
+            "use_wildcard": boolean,
+            "vendor_id": "string",
+            "vendor_name": "string"
+        }
+    ]
 }
 
-response = falcon.update_policy_classes(bluetooth_settings=bluetooth_settings,
-                                        description="string",
+response = falcon.update_policy_classes(bluetooth_classes=bluetooth_classes,
                                         id="string",
-                                        name="string",
-                                        platform_name="string",
-                                        usb_settings=usb_settings
+                                        usb_classes=usb_classes
                                         )
 print(response)
 ```
@@ -1460,40 +1489,72 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-bluetooth_settings = {
-    "custom_end_user_notifications": {
-        "blocked_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
+bluetooth_classes = {
+    "classes": [
+        {
+            "action": "string",
+            "class": "string",
+            "minor_classes": [
+                {
+                    "action": "string",
+                    "minor_class": "string"
+                }
+            ]
         }
-    },
-    "end_user_notification": "string",
-    "enforcement_mode": "string"
+    ],
+    "delete_exceptions": [
+        "string"
+    ],
+    "upsert_exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "description": "string",
+            "expiration_time": "string",
+            "id": "string",
+            "minor_classes": [
+                "string"
+            ],
+            "product_id": "string",
+            "product_name": "string",
+            "vendor_id": "string",
+            "vendor_id_source": "string",
+            "vendor_name": "string"
+        }
+    ]
 }
 
-usb_settings = {
-    "custom_notifications": {
-        "blocked_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
-        },
-        "restricted_notification": {
-            "custom_message": "string",
-            "use_custom": boolean
+usb_classes = {
+    "classes": [
+        {
+            "action": "string",
+            "class": "string"
         }
-    },
-    "end_user_notification": "string",
-    "enforcement_mode": "string",
-    "enhanced_file_metadata": boolean,
-    "whitelist_mode": "string"
+    ],
+    "delete_exceptions": [
+        "string"
+    ],
+    "upsert_exceptions": [
+        {
+            "action": "string",
+            "class": "string",
+            "combined_id": "string",
+            "description": "string",
+            "expiration_time": "string",
+            "id": "string",
+            "product_id": "string",
+            "product_name": "string",
+            "serial_number": "string",
+            "use_wildcard": boolean,
+            "vendor_id": "string",
+            "vendor_name": "string"
+        }
+    ]
 }
 
-response = falcon.patchDeviceControlPoliciesClassesV1(bluetooth_settings=bluetooth_settings,
-                                                      description="string",
+response = falcon.patchDeviceControlPoliciesClassesV1(bluetooth_classes=bluetooth_classes,
                                                       id="string",
-                                                      name="string",
-                                                      platform_name="string",
-                                                      usb_settings=usb_settings
+                                                      usb_classes=usb_classes
                                                       )
 print(response)
 ```
@@ -1511,35 +1572,67 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 body_payload = {
     "policies": [
         {
-            "bluetooth_settings": {
-                "custom_end_user_notifications": {
-                    "blocked_notification": {
-                        "custom_message": "string",
-                        "use_custom": boolean
+            "bluetooth_classes": {
+                "classes": [
+                    {
+                        "action": "string",
+                        "class": "string",
+                        "minor_classes": [
+                            {
+                                "action": "string",
+                                "minor_class": "string"
+                            }
+                        ]
                     }
-                },
-                "end_user_notification": "string",
-                "enforcement_mode": "string"
+                ],
+                "delete_exceptions": [
+                    "string"
+                ],
+                "upsert_exceptions": [
+                    {
+                        "action": "string",
+                        "class": "string",
+                        "description": "string",
+                        "expiration_time": "string",
+                        "id": "string",
+                        "minor_classes": [
+                            "string"
+                        ],
+                        "product_id": "string",
+                        "product_name": "string",
+                        "vendor_id": "string",
+                        "vendor_id_source": "string",
+                        "vendor_name": "string"
+                    }
+                ]
             },
-            "description": "string",
             "id": "string",
-            "name": "string",
-            "platform_name": "string",
-            "usb_settings": {
-                "custom_notifications": {
-                    "blocked_notification": {
-                        "custom_message": "string",
-                        "use_custom": boolean
-                    },
-                    "restricted_notification": {
-                        "custom_message": "string",
-                        "use_custom": boolean
+            "usb_classes": {
+                "classes": [
+                    {
+                        "action": "string",
+                        "class": "string"
                     }
-                },
-                "end_user_notification": "string",
-                "enforcement_mode": "string",
-                "enhanced_file_metadata": boolean,
-                "whitelist_mode": "string"
+                ],
+                "delete_exceptions": [
+                    "string"
+                ],
+                "upsert_exceptions": [
+                    {
+                        "action": "string",
+                        "class": "string",
+                        "combined_id": "string",
+                        "description": "string",
+                        "expiration_time": "string",
+                        "id": "string",
+                        "product_id": "string",
+                        "product_name": "string",
+                        "serial_number": "string",
+                        "use_wildcard": boolean,
+                        "vendor_id": "string",
+                        "vendor_name": "string"
+                    }
+                ]
             }
         }
     ]
@@ -1593,7 +1686,7 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 dc_settings = {
     "classes": [
         {
-            "action": "FULL_ACCESS",
+            "action": "string",
             "exceptions": [
                 {
                     "action": "string",
@@ -1640,7 +1733,7 @@ falcon = DeviceControlPolicies(client_id=CLIENT_ID,
 dc_settings = {
     "classes": [
         {
-            "action": "FULL_ACCESS",
+            "action": "string",
             "exceptions": [
                 {
                     "action": "string",
@@ -1694,7 +1787,7 @@ body_payload = {
             "settings": {
                 "classes": [
                 {
-                    "action": "FULL_ACCESS",
+                    "action": "string",
                     "exceptions": [
                     {
                         "action": "string",
@@ -1775,8 +1868,8 @@ bluetooth_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+    "end_user_notification": "string",
+    "enforcement_mode": "string"
 }
 
 
@@ -1791,10 +1884,10 @@ usb_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+    "end_user_notification": "string",
+    "enforcement_mode": "string",
     "enhanced_file_metadata": boolean,
-    "whitelist_mode": "ENABLE_ALWAYS,DISABLE_VIRTUAL"
+    "whitelist_mode": "string"
 }
 
 response = falcon.update_policies_v2(bluetooth_settings=bluetooth_settings,
@@ -1824,8 +1917,8 @@ bluetooth_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+    "end_user_notification": "string",
+    "enforcement_mode": "string"
 }
 
 
@@ -1840,10 +1933,10 @@ usb_settings = {
             "use_custom": boolean
         }
     },
-    "end_user_notification": "NOTIFY_USER,SILENT",
-    "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+    "end_user_notification": "string",
+    "enforcement_mode": "string",
     "enhanced_file_metadata": boolean,
-    "whitelist_mode": "ENABLE_ALWAYS,DISABLE_VIRTUAL"
+    "whitelist_mode": "string"
 }
 
 response = falcon.patchDeviceControlPoliciesV2(bluetooth_settings=bluetooth_settings,
@@ -1876,8 +1969,8 @@ body_payload = {
             "use_custom": boolean
           }
         },
-        "end_user_notification": "NOTIFY_USER,SILENT",
-        "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF"
+        "end_user_notification": "string",
+        "enforcement_mode": "string"
       },
       "description": "string",
       "id": "string",
@@ -1893,8 +1986,8 @@ body_payload = {
             "use_custom": boolean
           }
         },
-        "end_user_notification": "NOTIFY_USER,SILENT",
-        "enforcement_mode": "MONITOR_ONLY,MONITOR_ENFORCE,OFF",
+        "end_user_notification": "string",
+        "enforcement_mode": "string",
         "enhanced_file_metadata": boolean
       }
     }

@@ -3,8 +3,8 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-106-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-1364-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-105-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-1337-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
@@ -31,7 +31,7 @@
 | [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Container Compliance](#kubernetes-container-compliance) |
 | [Kubernetes Protection](#kubernetes-protection) | [Maintenance Token](#maintenance-token) | [MalQuery](#malquery) | [Message Center](#message-center) |
 | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) |
-| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Prevention Policies](#prevention-policies) |
 | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) |
 | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) |
 | [Response Policies](#response-policies) | [SaaS Security](#saas-security) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
@@ -44,15 +44,15 @@
 ## Alerts
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
+| <a href='Alerts#getqueriesalertsv2' title='GetQueriesAlertsV2'>GetQueriesAlertsV2</a> | retrieves all Alerts ids that match a given query |
+| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
+| <a href='Alerts#patchentitiesalertsv3' title='PatchEntitiesAlertsV3'>PatchEntitiesAlertsV3</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
 | <a href='Alerts#postaggregatesalertsv1' title='PostAggregatesAlertsV1'>PostAggregatesAlertsV1</a> | retrieves aggregate values for Alerts across all CIDs |
 | <a href='Alerts#postaggregatesalertsv2' title='PostAggregatesAlertsV2'>PostAggregatesAlertsV2</a> | retrieves aggregate values for Alerts across all CIDs |
 | <a href='Alerts#postcombinedalertsv1' title='PostCombinedAlertsV1'>PostCombinedAlertsV1</a> | Retrieves all Alerts that match a particular FQL filter. This API is intended for retrieval of large amounts of Alerts(>10k) using a pagination based on a `after` token. |
 | <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | retrieves all Alerts given their ids |
 | <a href='Alerts#postentitiesalertsv2' title='PostEntitiesAlertsV2'>PostEntitiesAlertsV2</a> | retrieves all Alerts given their composite ids |
-| <a href='Alerts#patchentitiesalertsv2' title='PatchEntitiesAlertsV2'>PatchEntitiesAlertsV2</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
-| <a href='Alerts#patchentitiesalertsv3' title='PatchEntitiesAlertsV3'>PatchEntitiesAlertsV3</a> | Perform actions on detections identified by detection ID(s) in request. Each action has a name and a description which describes what the action does. If a request adds and removes tag in a single request, the order of processing would be to remove tags before adding new ones in. |
-| <a href='Alerts#getqueriesalertsv1' title='GetQueriesAlertsV1'>GetQueriesAlertsV1</a> | retrieves all Alerts ids that match a given query |
-| <a href='Alerts#getqueriesalertsv2' title='GetQueriesAlertsV2'>GetQueriesAlertsV2</a> | retrieves all Alerts ids that match a given query |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -252,6 +252,12 @@
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger a health check for Azure accounts. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription' title='cloud_registration_azure_delete_legacy_subscription'>cloud_registration_azure_delete_legacy_subscription</a> | Delete legacy Azure subscriptions. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_validate_registration' title='cloud_registration_azure_validate_registration'>cloud_registration_azure_validate_registration</a> | Validate Azure registration configuration. |
+| <a href="Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription" title="cloud_registration_azure_delete_legacy_subscription">cloud_registration_azure_delete_legacy_subscription</a> | Delete existing legacy Azure subscriptions. |
+| <a href="Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check" title="cloud_registration_azure_trigger_health_check">cloud_registration_azure_trigger_health_check</a> | Trigger health check scan for Azure registrations |
+| <a href="Cloud-Azure-Registration#cloud_registration_azure_validate_registration" title="cloud_registration_azure_validate_registration">cloud_registration_azure_validate_registration</a> | Validate an Azure registration by checking service principal, role assignments and deployment stack (if the deployment method is Bicep) |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription' title='cloud_registration_azure_delete_legacy_subscription'>cloud_registration_azure_delete_legacy_subscription</a> | Delete existing legacy Azure subscriptions. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger health check scan for Azure registrations |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_validate_registration' title='cloud_registration_azure_validate_registration'>cloud_registration_azure_validate_registration</a> | Validate an Azure registration by checking service principal, role assignments and deployment stack (if the deployment method is Bicep) |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -378,13 +384,14 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Cloud-Snapshots#combineddetections' title='CombinedDetections'>CombinedDetections</a> | Search IaC Detections using a query in Falcon Query Language. |
-| <a href='Cloud-Snapshots#getcredentials' title='GetCredentials'>GetCredentials</a> | Retrieve the registry credentials. |
 | <a href='Cloud-Snapshots#getcredentialsiac' title='GetCredentialsIAC'>GetCredentialsIAC</a> | Retrieve the registry credentials (external endpoint). |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | Launch a snapshot scan for a given cloud asset. |
 | <a href='Cloud-Snapshots#readdeploymentscombined' title='ReadDeploymentsCombined'>ReadDeploymentsCombined</a> | Search for snapshot jobs identified by the provided filter. |
 | <a href='Cloud-Snapshots#readdeploymentsentities' title='ReadDeploymentsEntities'>ReadDeploymentsEntities</a> | Retrieve snapshot jobs identified by the provided IDs. |
 | <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | Register an account for snapshot scanning. |
 | <a href='Cloud-Snapshots#getscanreport' title='GetScanReport'>GetScanReport</a> | Retrieve the scan report for an instance. |
+| <a href="Cloud-Snapshots#getcredentialsmixin0" title="GetCredentialsMixin0">GetCredentialsMixin0</a> | Gets the registry credentials |
+| <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Gets the registry credentials |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -651,11 +658,7 @@
 | <a href='D4C-Registration#updatediscovercloudazureaccountclientid' title='UpdateDiscoverCloudAzureAccountClientID'>UpdateDiscoverCloudAzureAccountClientID</a> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='D4C-Registration#getdiscovercloudazureuserscriptsattachment' title='GetDiscoverCloudAzureUserScriptsAttachment'>GetDiscoverCloudAzureUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <a href='D4C-Registration#getdiscovercloudazureuserscripts' title='GetDiscoverCloudAzureUserScripts'>GetDiscoverCloudAzureUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
-| <a href='D4C-Registration#getdiscovercloudcgpaccount' title='GetDiscoverCloudCGPAccount'>GetDiscoverCloudCGPAccount</a> | Returns information about the current status of an GCP account. |
-| <a href='D4C-Registration#creatediscovercloudgcpaccount' title='CreateDiscoverCloudGCPAccount'>CreateDiscoverCloudGCPAccount</a> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <a href='D4c-Registration#discovercloudazuredownloadcertificate' title='DiscoverCloudAzureDownloadCertificate'>DiscoverCloudAzureDownloadCertificate</a> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
-| <a href='D4C-Registration#getdiscovercloudgcpuserscriptsattachment' title='GetDiscoverCloudGCPUserScriptsAttachment'>GetDiscoverCloudGCPUserScriptsAttachment</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <a href='D4C-Registration#getdiscovercloudgcpuserscripts' title='GetDiscoverCloudGCPUserScripts'>GetDiscoverCloudGCPUserScripts</a> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 | <a href='D4C-Registration#deleted4cgcpaccount' title='DeleteD4CGCPAccount'>DeleteD4CGCPAccount</a> | Deletes a GCP account from the system. |
 | <a href='D4C-Registration#connectd4cgcpaccount' title='ConnectD4CGCPAccount'>ConnectD4CGCPAccount</a> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
 | <a href='D4C-Registration#getd4cgcpserviceaccountsext' title='GetD4CGCPServiceAccountsExt'>GetD4CGCPServiceAccountsExt</a> | Returns the service account id and client email for external clients. |
@@ -876,7 +879,6 @@
 | <a href='Falcon-Container#launchexportjob' title='LaunchExportJob'>LaunchExportJob</a> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource. |
 | <a href='Falcon-Container#queryexportjobs' title='QueryExportJobs'>QueryExportJobs</a> | Query export jobs entities. |
 | <a href='Falcon-Container#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | Gets image assessment results by providing a FQL filter and paging details. |
-| <a href='Falcon-Container#getcredentials' title='GetCredentials'>GetCredentials</a> | Gets the registry credentials. |
 | <a href='Falcon-Container#readimagevulnerabilities' title='ReadImageVulnerabilities'>ReadImageVulnerabilities</a> | Retrieve vulnerabilities for a specified image. |
 | <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <a href='Falcon-Container#getreportbyreference' title='GetReportByReference'>GetReportByReference</a> | Get a report by reference ID. |
@@ -1108,6 +1110,7 @@
 | <a href='Hosts#queryhiddendevices' title='QueryHiddenDevices'>QueryHiddenDevices</a> | Retrieve hidden hosts that match the provided filter criteria. |
 | <a href='Hosts#querydevicesbyfilterscroll' title='QueryDevicesByFilterScroll'>QueryDevicesByFilterScroll</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria with continuous pagination capability (based on offset pointer which expires after 2 minutes with no maximum limit) |
 | <a href='Hosts#querydevicesbyfilter' title='QueryDevicesByFilter'>QueryDevicesByFilter</a> | Search for hosts in your environment by platform, hostname, IP, and other criteria. |
+| <a href="Hosts#querydeviceloginhistory" title="QueryDeviceLoginHistory">QueryDeviceLoginHistory</a> | Retrieve details about recent login sessions for a set of devices. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1212,7 +1215,6 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <a href='Intelligence-Indicator-Graph#lookupindicators' title='LookupIndicators'>LookupIndicators</a> | Get indicators based on their value. |
-| <a href='Intelligence-Indicator-Graph#getindicatoraggregates' title='GetIndicatorAggregates'>GetIndicatorAggregates</a> | Get indicator aggregates as specified via json in request body. |
 | <a href='Intelligence-Indicator-Graph#searchindicators' title='SearchIndicators'>SearchIndicators</a> | Search indicators based on FQL filter. |
 
 > Back to [Table of Contents](#table-of-contents)
@@ -1448,9 +1450,7 @@
 | <a href='Message-Center#caseaddactivity' title='CaseAddActivity'>CaseAddActivity</a> | Add an activity to case. Only activities of type comment are allowed via API |
 | <a href='Message-Center#casedownloadattachment' title='CaseDownloadAttachment'>CaseDownloadAttachment</a> | retrieves an attachment for the case, given the attachment id |
 | <a href='Message-Center#caseaddattachment' title='CaseAddAttachment'>CaseAddAttachment</a> | Upload an attachment for the case. |
-| <a href='Message-Center#createcase' title='CreateCase'>CreateCase</a> | create a new case |
 | <a href='Message-Center#createcasev2' title='CreateCaseV2'>CreateCaseV2</a> | create a new case |
-| <a href='Message-Center#updatecase' title='UpdateCase'>UpdateCase</a> | update an existing case |
 | <a href='Message-Center#getcaseentitiesbyids' title='GetCaseEntitiesByIDs'>GetCaseEntitiesByIDs</a> | Retrieve message center cases |
 | <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | Retrieve activities id's for a case |
 | <a href='Message-Center#querycasesidsbyfilter' title='QueryCasesIdsByFilter'>QueryCasesIdsByFilter</a> | Retrieve case id's that match the provided filter criteria |
@@ -1602,16 +1602,6 @@
 | <a href='ODS#query_scans' title='query_scans'>query_scans</a> | Query Scans. |
 | <a href='ODS#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
 
-> Back to [Table of Contents](#table-of-contents)
-
-## Overwatch Dashboard
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Overwatch-Dashboard#aggregatesdetectionsglobalcounts' title='AggregatesDetectionsGlobalCounts'>AggregatesDetectionsGlobalCounts</a> | Get the total number of detections pushed across all customers |
-| <a href='Overwatch-Dashboard#aggregateseventscollections' title='AggregatesEventsCollections'>AggregatesEventsCollections</a> | Get OverWatch detection event collection info by providing an aggregate query |
-| <a href='Overwatch-Dashboard#aggregatesevents' title='AggregatesEvents'>AggregatesEvents</a> | Get aggregate OverWatch detection event info by providing an aggregate query |
-| <a href='Overwatch-Dashboard#aggregatesincidentsglobalcounts' title='AggregatesIncidentsGlobalCounts'>AggregatesIncidentsGlobalCounts</a> | Get the total number of incidents pushed across all customers |
-| <a href='Overwatch-Dashboard#aggregatesoweventsglobalcounts' title='AggregatesOWEventsGlobalCounts'>AggregatesOWEventsGlobalCounts</a> | Get the total number of OverWatch events across all customers |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1928,6 +1918,8 @@
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Get details on remediation by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
+| <a href="Spotlight-Vulnerabilities#getremediations" title="getRemediations">getRemediations</a> | Get details on remediations by providing one or more IDs |
+| <a href='Spotlight-Vulnerabilities#getremediations' title='getRemediations'>getRemediations</a> | Get details on remediations by providing one or more IDs |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -2025,6 +2017,7 @@
 | <a href='Workflows#workflowupdatehumaninputv1' title='WorkflowUpdateHumanInputV1'>WorkflowUpdateHumanInputV1</a> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
 | <a href='Workflows#workflowexecutesinglenodenv1' title='WorkflowExecuteSingleNodeV1'>WorkflowExecuteSingleNodeV1</a> | Executes a single activity node. |
 | <a href='Workflows#v1_child_executions_query' title='v1_child_executions_query'>v1_child_executions_query</a> | Search for child executions by providing a FQL filter and paging details. |
+| <a href='Workflows#workflowexecutesinglenodev1' title='WorkflowExecuteSingleNodeV1'>WorkflowExecuteSingleNodeV1</a> | Executes a single activity node, resulting in an execution where test_mode=true and single_node_execution=true, associated with a definition ID if provided |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -2034,6 +2027,8 @@
 | <a href='Zero-Trust-Assessment#getassessmentv1' title='getAssessmentV1'>getAssessmentV1</a> | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
 | <a href='Zero-Trust-Assessment#getauditv1' title='getAuditV1'>getAuditV1</a> | Get the Zero Trust Assessment audit report for one customer ID (CID). |
 | <a href='Zero-Trust-Assessment#getassessmentsbyscorev1' title='getAssessmentsByScoreV1'>getAssessmentsByScoreV1</a> | Get Zero Trust Assessment data for one or more hosts by providing a customer ID (CID) and a range of scores. |
+| <a href="Zero-Trust-Assessment#getcombinedassessmentsquery" title="getCombinedAssessmentsQuery">getCombinedAssessmentsQuery</a> | Search for assessments in your environment by providing an FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
+| <a href='Zero-Trust-Assessment#getcombinedassessmentsquery' title='getCombinedAssessmentsQuery'>getCombinedAssessmentsQuery</a> | Search for assessments in your environment by providing an FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
 
 
 > Back to [Table of Contents](#table-of-contents)
